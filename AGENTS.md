@@ -10,11 +10,11 @@ Läs hela filen innan du ändrar något. Den gäller ChatGPT, Codex, Claude och 
 
 ## Så här arbetar du
 
-1. Skapa en egen gren. Ändra aldrig direkt i `main`.
+1. Skapa en egen gren. Ändra aldrig direkt i `main`. Släktingar arbetar oftast i en egen kopia (fork). Kontrollera då att kopian är i fas med `main` i `henrith/en-blick-tillbaka` innan du börjar, och be annars användaren trycka på "Sync fork" på GitHub.
 2. Gör ändringen, oftast i `data/grenar/`.
 3. Kör `python3 verktyg/bygg.py`. Den bygger `site/data.js` och kontrollerar åldrar, brutna kopplingar, orter utan läge och om någon kan vara i livet. Den ska sluta med "Inga fel." innan du går vidare. Ändra aldrig i kontrollen för att få igenom en uppgift.
 4. Titta på resultatet: `python3 -m http.server 8347 --directory site` och öppna http://localhost:8347. Att öppna `index.html` direkt från disken räcker inte, för då laddas inte kartan.
-5. Commita och öppna en pull request. Skriv vad som är nytt, vilka källor det bygger på och vad som är osäkert. Henri granskar och slår ihop.
+5. Commita och öppna en pull request mot `main` i `henrith/en-blick-tillbaka`. Kan du bara skicka till användarens kopia, slå ihop där och förklara att användaren sedan väljer "Contribute" och "Open pull request" på GitHub. Skriv vad som är nytt, vilka källor det bygger på och vad som är osäkert. Henri granskar och slår ihop.
 
 `site/data.js` ska inte commitas. Den byggs på nytt varje gång. Står det "Utan levande personer" när du bygger är allt som det ska.
 

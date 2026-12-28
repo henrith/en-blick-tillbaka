@@ -17,6 +17,16 @@ Vem som helst på internet kan läsa det här repot. Därför innehåller det ba
 - **Lägga till personer och källor:** ändra i `data/grenar/` och skicka ett ändringsförslag. Formatet beskrivs i [AGENTS.md](AGENTS.md).
 - **Ändra själva sidan:** koden finns i `site/`.
 
+### Med ChatGPT eller en annan AI
+
+1. Skaffa ett gratis konto på GitHub och logga in.
+2. Tryck på **Fork** högst upp på den här sidan. Då får du en egen kopia som du kan ändra i utan att något här går sönder.
+3. Koppla din AI till GitHub och ge den tillgång till din kopia.
+4. Be den läsa `AGENTS.md` först och berätta sedan vad du vill lägga till.
+5. När du är nöjd: öppna din kopia på GitHub och välj **Contribute** och **Open pull request**. Då kommer förslaget hit.
+
+Har det gått en tid sedan sist, tryck på **Sync fork** i din kopia innan du börjar, så att du har det senaste.
+
 Henri går igenom ändringsförslagen, slår ihop dem och lägger upp dem på familjens sida.
 
 ## Se sidan på din egen dator
