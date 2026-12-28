@@ -1,0 +1,15 @@
+# Levande släktingar och privata anteckningar. Får aldrig läggas ut.
+data/privat/
+# Byggs av verktyg/bygg.py och kan innehålla levande personer
+site/data.js
+webb/skyddat/
+# Inställningar och hemligheter
+.env*
+.vercel/
+.claude/
+node_modules/
+# Tillfälligt
+verktyg/.sid
+verktyg/log.jsonl
+__pycache__/
+.DS_Store

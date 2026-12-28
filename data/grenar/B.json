@@ -1,0 +1,794 @@
+{
+ "gren": "B",
+ "titel": "Thunberg i Tjust",
+ "personer": [
+  {
+   "id": "oscar-edvin",
+   "namn": "Oscar Edvin Thunberg",
+   "kon": "M",
+   "far": "anders-fredrik",
+   "mor": "maria-sophia",
+   "makar": [],
+   "yrke": "målare",
+   "status": "belagt",
+   "anm": "Dödsår och yrke finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Västervik, SE/VALA/00443/C/11",
+     "sida": "sida 283, nr 51",
+     "bild": "A0010321_00145",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0010321_00145",
+     "lasning": "51. April 8, dp April 14: Oscar Edvin (1). Statdräng Anders Fredrik Thunberg o. H. Maria Sofia Johansdr (1 1/4 år). Örserum pag 4. Dopvittnen bl.a. Drängen C. F. Thunberg fr. Horn",
+     "styrker": "Födelse, föräldrar och ort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/71",
+     "sida": "sida 4, Örserum",
+     "bild": "C0029245_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029245_00014",
+     "lasning": "Anders Fredrik Thunberg, Statdräng, 33 24/5 Loftah:r, gift 26/12 1876, enkl. 6/5 76, fr. Ludvigsdal 76; H. Maria Sofia Johansdr 53 17/10 Westrum; hans b. i 1 g.: D. Anna Maria 64 23/11 Lofta, S. Gustaf Alfred 70 17/10 Loftah:r; gemens. S. Oscar Edvin 78 8/4 Wvik",
+     "styrker": "Hela familjen samlad med exakta födelsedata; andra giftet 26/12 1876"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "8 april 1878",
+     "ar": 1878,
+     "ort": "Örserum, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/C/11"
+    },
+    {
+     "typ": "bodde",
+     "text": "1878 till 22 oktober 1878",
+     "ar": 1878,
+     "ort": "Örserum, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 22 oktober 1878",
+     "ar": 1878,
+     "ort": "Törnsfall",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    }
+   ]
+  },
+  {
+   "id": "anders-fredrik",
+   "namn": "Anders Fredrik Thunberg",
+   "kon": "M",
+   "far": "anders-thunberg",
+   "mor": "anna-caisa",
+   "makar": [
+    "maja-lena-carlsdotter-1830",
+    "maria-sophia"
+   ],
+   "yrke": "dräng, statdräng",
+   "status": "belagt",
+   "anm": "Född drygt två månader innan föräldrarna gifte sig. Modern dog när han var ett och ett halvt år, och 1836 bodde han i Loftahammar medan fadern var dräng i Lofta. Gift två gånger. I första giftet fanns minst tre barn: Carl Fredrik, född 1859, Anna Maria, född 1864, och Gustaf Alfred, född 1870.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 164, nr 26",
+     "bild": "C0028052_00092",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00092",
+     "lasning": "26. Anders Fredric Tunberg, fr. Charlottenberg (oägta), född 24(?) maj, döpt 26 maj 1833. Modren: Pig. Anna Cajsa Lomberg. Fadren uppgifv. vara dräng. And. Tunberg fr. Fiskaret. Lofta S.",
+     "styrker": "Födelse utom äktenskap, mor och uppgiven far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/71",
+     "sida": "sida 4, Örserum",
+     "bild": "C0029245_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029245_00014",
+     "lasning": "Anders Fredrik Thunberg, Statdräng, 33 24/5 Loftah:r, gift 26/12 1876, enkl. 6/5 76, fr. Ludvigsdal 76; H. Maria Sofia Johansdr 53 17/10 Westrum; hans b. i 1 g.: D. Anna Maria 64 23/11 Lofta, S. Gustaf Alfred 70 17/10 Loftah:r; gemens. S. Oscar Edvin 78 8/4 Wvik",
+     "styrker": "Hela familjen samlad med exakta födelsedata; andra giftet 26/12 1876"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/66",
+     "sida": "sida 89, Ludvigsdahl",
+     "bild": "C0029240_00089",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029240_00089",
+     "lasning": "Anders Fredrik Thunberg, Dräng, 33 24/5 Loftah:r, gift 3/11 58, enkl. 6/5 76, från Lofta 75 19/11 nr 160; H. Maja Lena Carlsdr 30 29/11 Lofta, död 6/5 76; D. Anna Maria 64 23/11 Lofta; S. Gustaf Alfred 70 17/10 Loftah:r; Carl Fredr. Thunberg, Dräng, 59 (dag otydlig)/3 Lofta, från Lofta 75 nr 161",
+     "styrker": "Första giftet 3/11 1858 och första hustruns död 6/5 1876"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Lofta, SE/VALA/00231/C/5",
+     "sida": "sida 167, nr 20",
+     "bild": "A0008165_00089",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008165_00089",
+     "lasning": "1858, 20. And. Fredr. Thunberg, Maja Lena Carlsdotter, 3/11, Dräng i Hagen /Hasselby/, Piga i Hasselby",
+     "styrker": "Första vigseln, dag, ort och yrke"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/19",
+     "sida": "sida 117, Jonstorp",
+     "bild": "C0028008_00130",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028008_00130",
+     "lasning": "And. Fred. Tunberg, 24/5 33 Loftah., fr. Älgenäs 52, till Kälttorpet 54",
+     "styrker": "Bostad, samma födelsedag"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/20",
+     "sida": "sida 110, Kälttorpet",
+     "bild": "C0028009_00121",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028009_00121",
+     "lasning": "Samma man, fr. Jonstorp 54, till Hagen 56",
+     "styrker": "Bostad"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/20",
+     "sida": "sida 109, Hagen",
+     "bild": "C0028009_00120",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028009_00120",
+     "lasning": "Samma man, fr. Kälttorpet 56",
+     "styrker": "Bostad"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/20",
+     "sida": "sida 104, Hasselby",
+     "bild": "C0028009_00115",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028009_00115",
+     "lasning": "Samma man, fr. Hagen 58, till Tinntorp 59",
+     "styrker": "Bostad"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/20",
+     "sida": "sida 111, Tinntorp",
+     "bild": "C0028009_00122",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028009_00122",
+     "lasning": "Med hustru och sonen Carl Fredrik f. 29/3 59; till Hasselby 60",
+     "styrker": "Hushållet efter första giftet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "24 maj 1833",
+     "ar": 1833,
+     "ort": "Charlottenberg, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "3 november 1858 med Maja Lena Carlsdotter",
+     "ar": 1858,
+     "ort": "Lofta",
+     "kalla": "Lofta, SE/VALA/00231/C/5"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1876 med Maria Sophia Johansdotter",
+     "ar": 1876,
+     "ort": "",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1852",
+     "ar": 1852,
+     "ort": "Älgenäs, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/19"
+    },
+    {
+     "typ": "bodde",
+     "text": "1852 till 1854",
+     "ar": 1852,
+     "ort": "Jonstorp, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/19"
+    },
+    {
+     "typ": "bodde",
+     "text": "1854 till 1856",
+     "ar": 1854,
+     "ort": "Kälttorpet, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/20"
+    },
+    {
+     "typ": "bodde",
+     "text": "1856 till 1858",
+     "ar": 1856,
+     "ort": "Hagen, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/20"
+    },
+    {
+     "typ": "bodde",
+     "text": "1858 till 1859",
+     "ar": 1858,
+     "ort": "Hasselby, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/20"
+    },
+    {
+     "typ": "bodde",
+     "text": "1859 till 1860",
+     "ar": 1859,
+     "ort": "Tintorp, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/20"
+    },
+    {
+     "typ": "bodde",
+     "text": "1860",
+     "ar": 1860,
+     "ort": "Hasselby, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/20"
+    },
+    {
+     "typ": "bodde",
+     "text": "19 november 1875 till 1876",
+     "ar": 1875,
+     "ort": "Ludvigsdal, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/66"
+    },
+    {
+     "typ": "bodde",
+     "text": "1876 till 22 oktober 1878",
+     "ar": 1876,
+     "ort": "Örserum, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 22 oktober 1878",
+     "ar": 1878,
+     "ort": "Törnsfall",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    }
+   ]
+  },
+  {
+   "id": "maja-lena-carlsdotter-1830",
+   "namn": "Maja Lena Carlsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-fredrik"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "Anders Fredriks första hustru, och inte mor till Oscar Edvin.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/66",
+     "sida": "sida 89, Ludvigsdahl",
+     "bild": "C0029240_00089",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029240_00089",
+     "lasning": "Anders Fredrik Thunberg, Dräng, 33 24/5 Loftah:r, gift 3/11 58, enkl. 6/5 76, från Lofta 75 19/11 nr 160; H. Maja Lena Carlsdr 30 29/11 Lofta, död 6/5 76; D. Anna Maria 64 23/11 Lofta; S. Gustaf Alfred 70 17/10 Loftah:r; Carl Fredr. Thunberg, Dräng, 59 (dag otydlig)/3 Lofta, från Lofta 75 nr 161",
+     "styrker": "Första giftet 3/11 1858 och första hustruns död 6/5 1876"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Lofta, SE/VALA/00231/C/5",
+     "sida": "sida 167, nr 20",
+     "bild": "A0008165_00089",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008165_00089",
+     "lasning": "1858, 20. And. Fredr. Thunberg, Maja Lena Carlsdotter, 3/11, Dräng i Hagen /Hasselby/, Piga i Hasselby",
+     "styrker": "Första vigseln, dag, ort och yrke"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "29 november 1830",
+     "ar": 1830,
+     "ort": "Lofta",
+     "kalla": "Västervik, SE/VALA/00443/A I/66"
+    },
+    {
+     "typ": "död",
+     "text": "6 maj 1876",
+     "ar": 1876,
+     "ort": "Ludvigsdal, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/66"
+    },
+    {
+     "typ": "gift",
+     "text": "3 november 1858 med Anders Fredrik Thunberg",
+     "ar": 1858,
+     "ort": "Lofta",
+     "kalla": "Lofta, SE/VALA/00231/C/5"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1858",
+     "ar": 1858,
+     "ort": "Hasselby, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/C/5"
+    }
+   ]
+  },
+  {
+   "id": "maria-sophia",
+   "namn": "Maria Sophia Johansdotter",
+   "kon": "K",
+   "far": "johan-fredrik-andersson-golpan",
+   "mor": "lovisa-andersdotter-1824",
+   "makar": [
+    "anders-fredrik"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "En annan Maria Sofia föddes i Gölpan samma år. Hon är utesluten på dag och föräldrar.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Västrum, SE/VALA/00454/C I/4",
+     "sida": "sida 137, nr 59",
+     "bild": "C0029360_00074",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029360_00074",
+     "lasning": "59. Maria Sophia från Gölpa, född 17, döpt 23 October 1853. Föräldrar Gifta drängen Johan Fredric Andersson o. H. Lovisa Andersdotter, moderns ålder 29",
+     "styrker": "Födelsedag, ort och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/71",
+     "sida": "sida 4, Örserum",
+     "bild": "C0029245_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029245_00014",
+     "lasning": "Anders Fredrik Thunberg, Statdräng, 33 24/5 Loftah:r, gift 26/12 1876, enkl. 6/5 76, fr. Ludvigsdal 76; H. Maria Sofia Johansdr 53 17/10 Westrum; hans b. i 1 g.: D. Anna Maria 64 23/11 Lofta, S. Gustaf Alfred 70 17/10 Loftah:r; gemens. S. Oscar Edvin 78 8/4 Wvik",
+     "styrker": "Hela familjen samlad med exakta födelsedata; andra giftet 26/12 1876"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västervik, SE/VALA/00443/A I/66",
+     "sida": "sida 88, Ludveksdahl, rad 20",
+     "bild": "C0029240_00088",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029240_00088",
+     "lasning": "Maria Sofia Johansdr, Piga, 53 17/10 Westrum, från T..f.. (Törnsfall?) 74 nr 205",
+     "styrker": "Tjänade på samma gård som Anders Fredrik före giftet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "17 oktober 1853",
+     "ar": 1853,
+     "ort": "Gölpan, Västrum",
+     "kalla": "Västrum, SE/VALA/00454/C I/4"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1876 med Anders Fredrik Thunberg",
+     "ar": 1876,
+     "ort": "",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    },
+    {
+     "typ": "bodde",
+     "text": "1874 till 1876",
+     "ar": 1874,
+     "ort": "Ludvigsdal, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    },
+    {
+     "typ": "bodde",
+     "text": "1876 till 22 oktober 1878",
+     "ar": 1876,
+     "ort": "Örserum, Västervik",
+     "kalla": "Västervik, SE/VALA/00443/A I/71"
+    }
+   ]
+  },
+  {
+   "id": "anders-thunberg",
+   "namn": "Anders Thunberg",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-caisa"
+   ],
+   "yrke": "dräng",
+   "status": "belagt",
+   "anm": "Kallas Anders Fredrik i vigselboken men Carl Fredrik i dödboken 1834 och i två längder. Födelsedagen, Stockholm och sonen visar att det är samma man. Var namnet Thunberg kommer från är inte känt.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/10",
+     "sida": "sida 176, Fiskartorp",
+     "bild": "C0027999_00189",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027999_00189",
+     "lasning": "Dr. And. Fr. Thunberg, Stockh., 01 25/6, fr. Eds C. 31; Lyst till ägtenskap 1833; till Loftahr 33 25/10",
+     "styrker": "Födelsedag och födelseort Stockholm; flyttade från Eds kapell (Östra Ed) 1831"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/12",
+     "sida": "sida 194, Hörfvan",
+     "bild": "C0028001_00206",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028001_00206",
+     "lasning": "Dr. Carl Fr. Thunberg, Stockh., 01 25/6, fr. Loftah 35, till Sandvik 36. Enkling. Har en Son Anders Fredric f. 1833, som bor i Loftah.",
+     "styrker": "Samma födelsedag och födelseort, nu änkling, med sonen Anders Fredrik"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/10",
+     "sida": "sida 175, Hörfvan",
+     "bild": "C0027999_00188",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027999_00188",
+     "lasning": "Enkl. Dr. Carl Fr. Thunberg, Stockholm 01 25/6, Loftahr 35. Anteckning, delvis [oläsligt]: 1834 ... har en son ... f. 1833",
+     "styrker": "Födelseorten utskriven som Stockholm"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/12",
+     "sida": "sida 190, Sandvik",
+     "bild": "C0028001_00201",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028001_00201",
+     "lasning": "Dr. And. Fred. Thunberg, Stockh., 01 25/6, fr. Hörfvan 36, till Segersgärde(?) 37",
+     "styrker": "Samma man skrivs här Anders igen"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 164, nr 26",
+     "bild": "C0028052_00092",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00092",
+     "lasning": "26. Anders Fredric Tunberg, fr. Charlottenberg (oägta), född 24(?) maj, döpt 26 maj 1833. Modren: Pig. Anna Cajsa Lomberg. Fadren uppgifv. vara dräng. And. Tunberg fr. Fiskaret. Lofta S.",
+     "styrker": "Nämns som far när Anders Fredrik Thunberg föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 255, nr 8",
+     "bild": "C0028052_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00136",
+     "lasning": "1833, Augusti månad, No 8: 32 Anders Fred. Thunberg, d. 4, Tjenstedräng fr. Winöfiskaretorp och L[ofta]; 22 Anna Cajsa Lomberg, Piga från Askerum. Lyst d. 16, 23 och 30 Junii",
+     "styrker": "Föräldrarna gifte sig tio veckor efter sonens födelse; åldrar 32 och 22 år"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 452, nr 50",
+     "bild": "C0028052_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
+     "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
+     "styrker": "Död, föräldrar, giftermålsdag och en son"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "25 juni 1801",
+     "ar": 1801,
+     "ort": "Stockholm",
+     "kalla": "Lofta, SE/VALA/00231/A I/10"
+    },
+    {
+     "typ": "gift",
+     "text": "4 augusti 1833 med Anna Caisa Lomberg",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1831",
+     "ar": 1831,
+     "ort": "Östra Ed",
+     "kalla": "Lofta, SE/VALA/00231/A I/10"
+    },
+    {
+     "typ": "bodde",
+     "text": "1831 till 25 oktober 1833",
+     "ar": 1831,
+     "ort": "Fiskaretorpet, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/10"
+    },
+    {
+     "typ": "bodde",
+     "text": "25 oktober 1833 till 1835",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "kalla": "Lofta, SE/VALA/00231/A I/10"
+    },
+    {
+     "typ": "bodde",
+     "text": "1835 till 1836",
+     "ar": 1835,
+     "ort": "Hörvan, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/12"
+    },
+    {
+     "typ": "bodde",
+     "text": "1836 till 1837",
+     "ar": 1836,
+     "ort": "Sandvik, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/12"
+    },
+    {
+     "typ": "bodde",
+     "text": "1837",
+     "ar": 1837,
+     "ort": "Segersgärde, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/12"
+    }
+   ]
+  },
+  {
+   "id": "anna-caisa",
+   "namn": "Anna Caisa Lomberg",
+   "kon": "K",
+   "far": "sergeant-lomberg",
+   "mor": "cajsa-rabb",
+   "makar": [
+    "anders-thunberg"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "Födelsedagen kommer från dödboken och är svårläst. Hon dog 22 år gammal.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 452, nr 50",
+     "bild": "C0028052_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
+     "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
+     "styrker": "Död, föräldrar, giftermålsdag och en son"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Lofta, SE/VALA/00231/A I/10",
+     "sida": "sida 175, Hörfvan",
+     "bild": "C0027999_00188",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027999_00188",
+     "lasning": "Pig. Anna Cajsa Lomberg, Loftah, 12 (dag och månad otydliga), fr. Ed 29, till Ed 31 24/10",
+     "styrker": "Född 1812 i Loftahammar; piga i Hörfvan 1829-1831"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 164, nr 26",
+     "bild": "C0028052_00092",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00092",
+     "lasning": "26. Anders Fredric Tunberg, fr. Charlottenberg (oägta), född 24(?) maj, döpt 26 maj 1833. Modren: Pig. Anna Cajsa Lomberg. Fadren uppgifv. vara dräng. And. Tunberg fr. Fiskaret. Lofta S.",
+     "styrker": "Nämns som mor när Anders Fredrik Thunberg föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 255, nr 8",
+     "bild": "C0028052_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00136",
+     "lasning": "1833, Augusti månad, No 8: 32 Anders Fred. Thunberg, d. 4, Tjenstedräng fr. Winöfiskaretorp och L[ofta]; 22 Anna Cajsa Lomberg, Piga från Askerum. Lyst d. 16, 23 och 30 Junii",
+     "styrker": "Föräldrarna gifte sig tio veckor efter sonens födelse; åldrar 32 och 22 år"
+    },
+    {
+     "typ": "Inflyttningslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/17",
+     "sida": "sida 179, inflyttade 1831 nr 52",
+     "bild": "C0029296_00189",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00189",
+     "lasning": "November 1831: 52. Pig. Anna Cajsa Lomberg, från D:o (Lofta), till Stenbrovad",
+     "styrker": "Flytten från Lofta till Västra Ed 1831"
+    },
+    {
+     "typ": "Utflyttningslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/17",
+     "sida": "sida 182, utflyttade 1832 nr 13",
+     "bild": "C0029296_00192",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00192",
+     "lasning": "Maji 13: 13. Pig. Anna Cajsa Lomberg, från Stenbrovad, till Loftahammar",
+     "styrker": "Flytten till Loftahammar ett år före sonens födelse"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "11 januari 1812 (osäker läsning)",
+     "ar": 1812,
+     "ort": "Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "död",
+     "text": "11 november 1834",
+     "ar": 1834,
+     "ort": "Bågvik, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "4 augusti 1833 med Anders Thunberg",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1829 till 24 oktober 1831",
+     "ar": 1829,
+     "ort": "Hörvan, Lofta",
+     "kalla": "Lofta, SE/VALA/00231/A I/10"
+    },
+    {
+     "typ": "bodde",
+     "text": "november 1831 till 13 maj 1832",
+     "ar": 1831,
+     "ort": "Stenbrovad, Västra Ed",
+     "kalla": "Västra Ed, SE/VALA/00444/A I/17"
+    },
+    {
+     "typ": "bodde",
+     "text": "1833",
+     "ar": 1833,
+     "ort": "Charlottenberg, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1833",
+     "ar": 1833,
+     "ort": "Askerum, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 11 november 1834",
+     "ar": 1834,
+     "ort": "Bågvik, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    }
+   ]
+  },
+  {
+   "id": "sergeant-lomberg",
+   "namn": "Sergeant Lomberg",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "sergeant",
+   "status": "troligt",
+   "anm": "Bara känd från dotterns dödsnotis. Förnamn och regemente saknas.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 452, nr 50",
+     "bild": "C0028052_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
+     "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
+     "styrker": "Död, föräldrar, giftermålsdag och en son"
+    }
+   ],
+   "uppgifter": []
+  },
+  {
+   "id": "cajsa-rabb",
+   "namn": "Cajsa Rabb",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "piga",
+   "status": "troligt",
+   "anm": "Bara känd från dotterns dödsnotis.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Loftahammar, SE/VALA/00232/C/4",
+     "sida": "sida 452, nr 50",
+     "bild": "C0028052_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
+     "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
+     "styrker": "Död, föräldrar, giftermålsdag och en son"
+    }
+   ],
+   "uppgifter": []
+  },
+  {
+   "id": "johan-fredrik-andersson-golpan",
+   "namn": "Johan Fredrik Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "lovisa-andersdotter-1824"
+   ],
+   "yrke": "dräng",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Västrum, SE/VALA/00454/C I/4",
+     "sida": "sida 137, nr 59",
+     "bild": "C0029360_00074",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029360_00074",
+     "lasning": "59. Maria Sophia från Gölpa, född 17, döpt 23 October 1853. Föräldrar Gifta drängen Johan Fredric Andersson o. H. Lovisa Andersdotter, moderns ålder 29",
+     "styrker": "Nämns som far när Maria Sophia Johansdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1853",
+     "ar": 1853,
+     "ort": "Gölpan, Västrum",
+     "kalla": "Västrum, SE/VALA/00454/C I/4"
+    }
+   ]
+  },
+  {
+   "id": "lovisa-andersdotter-1824",
+   "namn": "Lovisa Andersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "johan-fredrik-andersson-golpan"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost. Födelseåret är räknat från åldern 29 år 1853.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Västrum, SE/VALA/00454/C I/4",
+     "sida": "sida 137, nr 59",
+     "bild": "C0029360_00074",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029360_00074",
+     "lasning": "59. Maria Sophia från Gölpa, född 17, döpt 23 October 1853. Föräldrar Gifta drängen Johan Fredric Andersson o. H. Lovisa Andersdotter, moderns ålder 29",
+     "styrker": "Nämns som mor när Maria Sophia Johansdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1824",
+     "ar": 1824,
+     "ort": "",
+     "kalla": "Västrum, SE/VALA/00454/C I/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1853",
+     "ar": 1853,
+     "ort": "Gölpan, Västrum",
+     "kalla": "Västrum, SE/VALA/00454/C I/4"
+    }
+   ]
+  }
+ ],
+ "avvikelser": [
+  {
+   "titel": "Anders Thunbergs födelseort",
+   "bok": "Född 1801 i Stockby, Fiskaretorpet, Lofta (boken, s. 40).",
+   "motsagelse": "Husförhörslängderna i Lofta har Stockholm, oftast förkortat Stockh., och dagen 25 juni 1801. Stockby är troligen en felläsning av förkortningen. På Fiskaretorpet arbetade han 1831 till 1833.",
+   "person": "anders-thunberg"
+  },
+  {
+   "titel": "Anders Fredriks första vigsel",
+   "bok": "Gift 1839 med Maja Lena Carlsdotter (boken, s. 40).",
+   "motsagelse": "Vigselboken i Lofta har 3 november 1858. År 1839 var han sex år.",
+   "person": "anders-fredrik"
+  },
+  {
+   "titel": "Barnen i Anders Fredriks första gifte",
+   "bok": "Två barn (boken, s. 40).",
+   "motsagelse": "Det fanns minst ett till: Carl Fredrik, född 29 mars 1859 i Tintorp, Lofta. Han var troligen den C. F. Thunberg som var dopvittne åt Oscar Edvin 1878.",
+   "person": "anders-fredrik"
+  }
+ ],
+ "steg": {
+  "anders-thunberg": "Husförhörslängderna i Östra Ed från 1820-talet bör visa när och varifrån han kom.",
+  "sergeant-lomberg": "Kalmar regementes rullor omkring 1810 kan ge förnamnet.",
+  "cajsa-rabb": "Dotterns födelsepost är inte hittad än.",
+  "johan-fredrik-andersson-golpan": "Vigseln i Västrum är inte läst än.",
+  "lovisa-andersdotter-1824": "Vigseln i Västrum är inte läst än."
+ }
+}

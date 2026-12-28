@@ -1,0 +1,1483 @@
+{
+ "gren": "C",
+ "titel": "Västmanland",
+ "personer": [
+  {
+   "id": "per-ulrik",
+   "namn": "Per Ulrik Björkman",
+   "kon": "M",
+   "far": "johan-bjorkman",
+   "mor": "johanna-h",
+   "makar": [
+    "augusta"
+   ],
+   "yrke": "fabriksarbetare",
+   "status": "belagt",
+   "anm": "Födelsedagen är densamma i Kungsåra och i Kolbäcks församlingsbok, så det är samma person. Familjen kom från Amsberg i Dalarna till Sörstafors 1901.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/7",
+     "sida": "år 1865, nr 15",
+     "bild": "F0005105_00069",
+     "url": "https://sok.riksarkivet.se/bildvisning/F0005105_00069",
+     "lasning": "Per Ulric, född Okt 7, döpt Okt 11. Statdrängen Johan Björkman och dess Hu Johanna Gustf. Hellsten i Kihlsta. Faddrar: afsk. P. U. Hellsten och dess Hu, Kungsby(n); Statdr. A. Lundquist och dess Hu, Kihlsta. Modr 26 år",
+     "styrker": "Födelse, föräldrar, ort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/9",
+     "sida": "sida 3",
+     "bild": "C0009576_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009576_00010",
+     "lasning": "Kihlsta. Statdrängen Johan Björkman 11/6 1814 Björksta; Hu Johanna Gustafva Hellsten 23/1 1840 Kungsåra; Dr Augusta Carolina 1849 i mannens tidigare gifte; Sn Johan Eric 1864; Sn Per Ulric 7/10 1865 K:ra",
+     "styrker": "Hushåll, exakta födelsedatum och födelsesocknar"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Kolbäck, SE/ULA/10531/A II a/1 a",
+     "sida": "sida 244",
+     "bild": "00177231_00251",
+     "url": "https://sok.riksarkivet.se/bildvisning/00177231_00251",
+     "lasning": "Sörstafors. Per Ulrik Björkman fabriksarb. 65 7/10 Vestm. Kungsåra, gift 28/10 88, från Amsberg, Falu län 01 1/10; h. Josefina Augusta Visell 64 5/5 Sala; barn Judit Josefina 89, Per Allan 92, Hanna Adolfina 95, Erik Emanuel 00 (Amsberg), Anny Susanna 03 10/4; son till nr 6 Karl Oskar 86 16/11 Kungsåra",
+     "styrker": "Hushåll, vigseldag, födelsedata och födelsesocknar"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Kolbäck, SE/ULA/10531/C/9",
+     "sida": "sida 104 (1903, nr 20)",
+     "bild": "00177267_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/00177267_00107",
+     "lasning": "Anny Susanna, April 10. P. U. Björkman fabr.arb., Sörstafors, 7.10 65; Josefina Augusta Visell 5.5 64; sida 244 i församlingsboken",
+     "styrker": "Nämns som far när Annie Susanna Björkman föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "7 oktober 1865",
+     "ar": 1865,
+     "ort": "Kihlsta, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/C/7"
+    },
+    {
+     "typ": "gift",
+     "text": "28 oktober 1888 med Augusta Josefina Wisell",
+     "ar": 1888,
+     "ort": "",
+     "kalla": "Kolbäck, SE/ULA/10531/A II a/1 a"
+    },
+    {
+     "typ": "bodde",
+     "text": "1865",
+     "ar": 1865,
+     "ort": "Kihlsta, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1900 till 1901",
+     "ar": 1900,
+     "ort": "Amsberg, Stora Tuna",
+     "kalla": "Kolbäck, SE/ULA/10531/A II a/1 a"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1 oktober 1901",
+     "ar": 1901,
+     "ort": "Sörstafors, Kolbäck",
+     "kalla": "Kolbäck, SE/ULA/10531/A II a/1 a"
+    }
+   ]
+  },
+  {
+   "id": "johan-bjorkman",
+   "namn": "Johan Björkman",
+   "kon": "M",
+   "far": "anders-andersson",
+   "mor": "johanna-p",
+   "makar": [
+    "johanna-h"
+   ],
+   "yrke": "statdräng",
+   "status": "belagt",
+   "anm": "Hette först Andersson och tog namnet Björkman efter Björksta. Gift första gången med Anna Andersdotter Sandberg från Ängsö. Andra vigseln och dödsåret finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/9",
+     "sida": "sida 3",
+     "bild": "C0009576_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009576_00010",
+     "lasning": "Kihlsta. Statdrängen Johan Björkman 11/6 1814 Björksta; Hu Johanna Gustafva Hellsten 23/1 1840 Kungsåra; Dr Augusta Carolina 1849 i mannens tidigare gifte; Sn Johan Eric 1864; Sn Per Ulric 7/10 1865 K:ra",
+     "styrker": "Hushåll, exakta födelsedatum och födelsesocknar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/9",
+     "sida": "sida 95",
+     "bild": "C0009576_00091",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009576_00091",
+     "lasning": "Statdräng Johan Björkman 1814 Björksta; Hu Anna Andersdr Sandberg 1812 Ängsö; Dr Augusta Carolina 1849",
+     "styrker": "Första hustrun, samma man"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 1",
+     "bild": "C0009574_00009",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00009",
+     "lasning": "Kihlsta. Johan Andersson Björkman 1814 Björksta; hu Anna Andersdr Sandberg, Ängsö",
+     "styrker": "Att Björkman tidigare hette Andersson"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/4",
+     "sida": "år 1814, nr 11",
+     "bild": "C0008893_00102",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008893_00102",
+     "lasning": "Johan, född Jun. 11, döpt Jun. 12. Torp. Anders Andersson, Torp på Mälhammars ägor, dess Hustru Johanna Persdotter, 28 år",
+     "styrker": "Födelse, föräldrar, moderns ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "11 juni 1814",
+     "ar": 1814,
+     "ort": "Målhammar, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1860 till 1863",
+     "ar": 1860,
+     "ort": "Ändesta, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1863",
+     "ar": 1863,
+     "ort": "Kihlsta, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/9"
+    }
+   ]
+  },
+  {
+   "id": "johanna-h",
+   "namn": "Johanna Gustava Hellsten",
+   "kon": "K",
+   "far": "per-ulric-hellsten-1801",
+   "mor": "maria-sophia-ramstrom-1817",
+   "makar": [
+    "johan-bjorkman"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "Vigselåret finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/7",
+     "sida": "år 1840, nr 2",
+     "bild": "F0005105_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/F0005105_00016",
+     "lasning": "Johanna Gustafva, Janu 23, Janu 26. Soldaten vid Lif Compagniet Per Ulric Hellsten och dess hustru Maria Sophia Ramström på Kungsby ägor, 23 år",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/9",
+     "sida": "sida 3",
+     "bild": "C0009576_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009576_00010",
+     "lasning": "Kihlsta. Statdrängen Johan Björkman 11/6 1814 Björksta; Hu Johanna Gustafva Hellsten 23/1 1840 Kungsåra; Dr Augusta Carolina 1849 i mannens tidigare gifte; Sn Johan Eric 1864; Sn Per Ulric 7/10 1865 K:ra",
+     "styrker": "Hushåll, exakta födelsedatum och födelsesocknar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 64",
+     "bild": "C0009574_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00068",
+     "lasning": "Kungsby ägor. Soldat N:o 37(?) Pehr Ulr. Hellsten 1801 Kungsåra, gift 2:a ggn 26/12 1837; Hu Maria Sophia Ramström 25/10 1817 Ihrsta; barn i första giftet Johan Petter 1828, Anders Gustaf 1831, Ulric 1834; i det senare Maria Sophia 1838, Johanna Gustafva 23/1 1840, Carl August 1842, Maria Ulrica 1844. Längst ned: Hellstens moder Er. Ers:s Enka Anna Jansdotter [12 eller 17]/10 1759 Kärrbo",
+     "styrker": "Hushåll, födelsedata, vigseldag, soldatens mor"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "23 januari 1840",
+     "ar": 1840,
+     "ort": "Kungsby, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/C/7"
+    }
+   ]
+  },
+  {
+   "id": "anders-andersson",
+   "namn": "Anders Andersson",
+   "kon": "M",
+   "far": "anders-ersson-1755",
+   "mor": null,
+   "makar": [
+    "johanna-p"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Födelseåret 1783 står i husförhörslängden och i boken, men ingen passande födelsepost finns det året. Modern är därför inte utpekad.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Björksta, SE/ULA/10118/E I/1",
+     "sida": "år 1811, nr 4",
+     "bild": "C0008897_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008897_00039",
+     "lasning": "Lysning 28 apr, 5 och 12 maj, vigda 19 maj 1811. Torparen And. Andersson i Ängvaktartorp och pigan Johanna Pehrsdotter ifrån Wedby; bifall av brudens giftoman och moder",
+     "styrker": "Vigsel, hemvist"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/9",
+     "sida": "sida 213",
+     "bild": "C0008877_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008877_00232",
+     "lasning": "Ängvaktartorp. And. Anders. 1783 Björksta, g. 19/5 1811; Johanna Pehrsdr 8/12 1786 Qvarntorp; Anna Stina 1812, Johan 11/6 1814, Anders 2/6 1816",
+     "styrker": "Hushåll, vigseldag, födelsedata"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/9",
+     "sida": "sida 225",
+     "bild": "C0008877_00244",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008877_00244",
+     "lasning": "Säby. A. A:s Fader Anders Ersson 1755 Bja, gift 26/10 1813; Hustrun Ulrica Lovisa Lundberg 10/6 1769 Tillinge",
+     "styrker": "Anders Anderssons far, hans födelseår och omgifte"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/10",
+     "sida": "sida 222",
+     "bild": "C0008878_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008878_00231",
+     "lasning": "Familjen i Säby",
+     "styrker": "Hushåll"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/10",
+     "sida": "sida 249",
+     "bild": "C0008878_00258",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008878_00258",
+     "lasning": "Familjen i Röjdningen, flyttade 1822",
+     "styrker": "Hushåll"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/4",
+     "sida": "år 1814, nr 11",
+     "bild": "C0008893_00102",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008893_00102",
+     "lasning": "Johan, född Jun. 11, döpt Jun. 12. Torp. Anders Andersson, Torp på Mälhammars ägor, dess Hustru Johanna Persdotter, 28 år",
+     "styrker": "Nämns som far när Johan Björkman föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1783",
+     "ar": 1783,
+     "ort": "Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/9"
+    },
+    {
+     "typ": "gift",
+     "text": "19 maj 1811 med Johanna Persdotter",
+     "ar": 1811,
+     "ort": "",
+     "kalla": "Björksta, SE/ULA/10118/E I/1"
+    },
+    {
+     "typ": "bodde",
+     "text": "1811",
+     "ar": 1811,
+     "ort": "Ängvaktartorp, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "",
+     "ar": null,
+     "ort": "Säby, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1822",
+     "ar": 1822,
+     "ort": "Röjdningen, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/10"
+    }
+   ]
+  },
+  {
+   "id": "johanna-p",
+   "namn": "Johanna Persdotter",
+   "kon": "K",
+   "far": "pehr-soldat-vedby",
+   "mor": "anna-matsdotter-1753",
+   "makar": [
+    "anders-andersson"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Född i Kvarntorp under Vedby. Födelsedagen är densamma i födelseboken och två längder.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/3",
+     "sida": "år 1786, nr 31",
+     "bild": "C0008892_00096",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008892_00096",
+     "lasning": "Johanna, född 8 dec, döpt 10 dec. Pehr Skäddare(?) Soldat och dess hustru Anna Mathsdotter. Faddrar: Bonden Eric Olsson i Wedby och dess hustru Brita Ersdotter m.fl.",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/8 b",
+     "sida": "sida 16",
+     "bild": "C0008876_00030",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008876_00030",
+     "lasning": "Vedby ägor, Kvarntorp. Torp. Jan Matsson 1756 Ängsö, d. 27 nov 1798; Hu Anna Matsdr 1753 Badelunda, båda gifta 2:a ggn 1795; hennes barn Johan Pehrsson 1782 och Johanna 8/12 1786, Vedby ägor; Son Anders 6/12 1796",
+     "styrker": "Moderns födelseår och socken, att Johanna är hennes barn i förra giftet"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Björksta, SE/ULA/10118/E I/1",
+     "sida": "år 1811, nr 4",
+     "bild": "C0008897_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008897_00039",
+     "lasning": "Lysning 28 apr, 5 och 12 maj, vigda 19 maj 1811. Torparen And. Andersson i Ängvaktartorp och pigan Johanna Pehrsdotter ifrån Wedby; bifall av brudens giftoman och moder",
+     "styrker": "Vigsel, hemvist"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/9",
+     "sida": "sida 213",
+     "bild": "C0008877_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008877_00232",
+     "lasning": "Ängvaktartorp. And. Anders. 1783 Björksta, g. 19/5 1811; Johanna Pehrsdr 8/12 1786 Qvarntorp; Anna Stina 1812, Johan 11/6 1814, Anders 2/6 1816",
+     "styrker": "Hushåll, vigseldag, födelsedata"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/4",
+     "sida": "år 1814, nr 11",
+     "bild": "C0008893_00102",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008893_00102",
+     "lasning": "Johan, född Jun. 11, döpt Jun. 12. Torp. Anders Andersson, Torp på Mälhammars ägor, dess Hustru Johanna Persdotter, 28 år",
+     "styrker": "Nämns som mor när Johan Björkman föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "8 december 1786",
+     "ar": 1786,
+     "ort": "Vedby, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/C/3"
+    },
+    {
+     "typ": "gift",
+     "text": "19 maj 1811 med Anders Andersson",
+     "ar": 1811,
+     "ort": "",
+     "kalla": "Björksta, SE/ULA/10118/E I/1"
+    }
+   ]
+  },
+  {
+   "id": "per-ulric-hellsten-1801",
+   "namn": "Per Ulric Hellsten",
+   "kon": "M",
+   "far": "eric-ersson-quistberga",
+   "mor": "anna-jansdotter-1759",
+   "makar": [
+    "maria-sophia-ramstrom-1817"
+   ],
+   "yrke": "soldat vid Livkompaniet",
+   "status": "belagt",
+   "anm": "Gift två gånger. Maria Sophia var andra hustrun.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1801, nr 5",
+     "bild": "C0009585_00105",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00105",
+     "lasning": "Pehr Ulric, Julii 4, Julii 5. Frälse Bonden Eric Ersson och dess hustru Anna Jansdott: i Quistberga, 42 åhr gl:. Bland faddrarna pig. Catharina Jansdotter på Springsta gård i Kärrbo",
+     "styrker": "Födelse, föräldrar, moderns ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 64",
+     "bild": "C0009574_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00068",
+     "lasning": "Kungsby ägor. Soldat N:o 37(?) Pehr Ulr. Hellsten 1801 Kungsåra, gift 2:a ggn 26/12 1837; Hu Maria Sophia Ramström 25/10 1817 Ihrsta; barn i första giftet Johan Petter 1828, Anders Gustaf 1831, Ulric 1834; i det senare Maria Sophia 1838, Johanna Gustafva 23/1 1840, Carl August 1842, Maria Ulrica 1844. Längst ned: Hellstens moder Er. Ers:s Enka Anna Jansdotter [12 eller 17]/10 1759 Kärrbo",
+     "styrker": "Hushåll, födelsedata, vigseldag, soldatens mor"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1837, nr 3",
+     "bild": "C0009585_00042",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00042",
+     "lasning": "Lysning 3, 10 och 17 dec, vigda 26 dec 1837. Soldaten och Enklingen vid Lif Compagniet Pehr Ulric Hellsten och pigan Maria Sophia Ramström på Kungsby ägor, Han 36, Hon 20 år. Anm: Brudens Fader, Torparen Ramström på Prostgårds ägor uti Ihrsta var närvarande och lemnade muntel. sitt bifall till detta äktenskap",
+     "styrker": "Vigsel, åldrar, brudens far och hemsocken"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/7",
+     "sida": "år 1840, nr 2",
+     "bild": "F0005105_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/F0005105_00016",
+     "lasning": "Johanna Gustafva, Janu 23, Janu 26. Soldaten vid Lif Compagniet Per Ulric Hellsten och dess hustru Maria Sophia Ramström på Kungsby ägor, 23 år",
+     "styrker": "Nämns som far när Johanna Gustava Hellsten föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "4 juli 1801",
+     "ar": 1801,
+     "ort": "Quistberga, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1837 med Maria Sophia Ramström",
+     "ar": 1837,
+     "ort": "",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    },
+    {
+     "typ": "bodde",
+     "text": "1837",
+     "ar": 1837,
+     "ort": "Kungsby, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/7"
+    }
+   ]
+  },
+  {
+   "id": "maria-sophia-ramstrom-1817",
+   "namn": "Maria Sophia Ramström",
+   "kon": "K",
+   "far": "anders-gustaf-ramstrom",
+   "mor": "anna-andersdotter-1784",
+   "makar": [
+    "per-ulric-hellsten-1801"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "Kom till Kungsåra 1837 från Badelunda.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Irsta, SE/ULA/10483/C/4",
+     "sida": "år 1817, nr 29",
+     "bild": "C0009344_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009344_00101",
+     "lasning": "Maria Sophia, October 25, Octob. 25. Torparen Anders Gustaf Ramström och dess hustru Anna Andersdotter i Stubbhagen, Hustrun 33 år gl.",
+     "styrker": "Födelse, föräldrar, moderns ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 64",
+     "bild": "C0009574_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00068",
+     "lasning": "Kungsby ägor. Soldat N:o 37(?) Pehr Ulr. Hellsten 1801 Kungsåra, gift 2:a ggn 26/12 1837; Hu Maria Sophia Ramström 25/10 1817 Ihrsta; barn i första giftet Johan Petter 1828, Anders Gustaf 1831, Ulric 1834; i det senare Maria Sophia 1838, Johanna Gustafva 23/1 1840, Carl August 1842, Maria Ulrica 1844. Längst ned: Hellstens moder Er. Ers:s Enka Anna Jansdotter [12 eller 17]/10 1759 Kärrbo",
+     "styrker": "Hushåll, födelsedata, vigseldag, soldatens mor"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1837, nr 3",
+     "bild": "C0009585_00042",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00042",
+     "lasning": "Lysning 3, 10 och 17 dec, vigda 26 dec 1837. Soldaten och Enklingen vid Lif Compagniet Pehr Ulric Hellsten och pigan Maria Sophia Ramström på Kungsby ägor, Han 36, Hon 20 år. Anm: Brudens Fader, Torparen Ramström på Prostgårds ägor uti Ihrsta var närvarande och lemnade muntel. sitt bifall till detta äktenskap",
+     "styrker": "Vigsel, åldrar, brudens far och hemsocken"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/7",
+     "sida": "år 1840, nr 2",
+     "bild": "F0005105_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/F0005105_00016",
+     "lasning": "Johanna Gustafva, Janu 23, Janu 26. Soldaten vid Lif Compagniet Per Ulric Hellsten och dess hustru Maria Sophia Ramström på Kungsby ägor, 23 år",
+     "styrker": "Nämns som mor när Johanna Gustava Hellsten föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "25 oktober 1817",
+     "ar": 1817,
+     "ort": "Stubbhagen, Irsta",
+     "kalla": "Irsta, SE/ULA/10483/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1837 med Per Ulric Hellsten",
+     "ar": 1837,
+     "ort": "",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    },
+    {
+     "typ": "bodde",
+     "text": "1837",
+     "ar": 1837,
+     "ort": "Kungsby, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/7"
+    }
+   ]
+  },
+  {
+   "id": "eric-ersson-quistberga",
+   "namn": "Eric Ersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-jansdotter-1759"
+   ],
+   "yrke": "frälsebonde",
+   "status": "belagt",
+   "anm": "Dog senast 1846, då hustrun står som änka.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1801, nr 5",
+     "bild": "C0009585_00105",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00105",
+     "lasning": "Pehr Ulric, Julii 4, Julii 5. Frälse Bonden Eric Ersson och dess hustru Anna Jansdott: i Quistberga, 42 åhr gl:. Bland faddrarna pig. Catharina Jansdotter på Springsta gård i Kärrbo",
+     "styrker": "Nämns som far när Per Ulric Hellsten föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 64",
+     "bild": "C0009574_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00068",
+     "lasning": "Kungsby ägor. Soldat N:o 37(?) Pehr Ulr. Hellsten 1801 Kungsåra, gift 2:a ggn 26/12 1837; Hu Maria Sophia Ramström 25/10 1817 Ihrsta; barn i första giftet Johan Petter 1828, Anders Gustaf 1831, Ulric 1834; i det senare Maria Sophia 1838, Johanna Gustafva 23/1 1840, Carl August 1842, Maria Ulrica 1844. Längst ned: Hellstens moder Er. Ers:s Enka Anna Jansdotter [12 eller 17]/10 1759 Kärrbo",
+     "styrker": "Hushåll, födelsedata, vigseldag, soldatens mor"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1801",
+     "ar": 1801,
+     "ort": "Quistberga, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    }
+   ]
+  },
+  {
+   "id": "anna-jansdotter-1759",
+   "namn": "Anna Jansdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "eric-ersson-quistberga"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dagen i oktober läses som 12 eller 17.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1801, nr 5",
+     "bild": "C0009585_00105",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00105",
+     "lasning": "Pehr Ulric, Julii 4, Julii 5. Frälse Bonden Eric Ersson och dess hustru Anna Jansdott: i Quistberga, 42 åhr gl:. Bland faddrarna pig. Catharina Jansdotter på Springsta gård i Kärrbo",
+     "styrker": "Nämns som mor när Per Ulric Hellsten föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Kungsåra, SE/ULA/10672/A I/7",
+     "sida": "sida 64",
+     "bild": "C0009574_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009574_00068",
+     "lasning": "Kungsby ägor. Soldat N:o 37(?) Pehr Ulr. Hellsten 1801 Kungsåra, gift 2:a ggn 26/12 1837; Hu Maria Sophia Ramström 25/10 1817 Ihrsta; barn i första giftet Johan Petter 1828, Anders Gustaf 1831, Ulric 1834; i det senare Maria Sophia 1838, Johanna Gustafva 23/1 1840, Carl August 1842, Maria Ulrica 1844. Längst ned: Hellstens moder Er. Ers:s Enka Anna Jansdotter [12 eller 17]/10 1759 Kärrbo",
+     "styrker": "Hushåll, födelsedata, vigseldag, soldatens mor"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "oktober 1759",
+     "ar": 1759,
+     "ort": "Kärrbo",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/7"
+    },
+    {
+     "typ": "bodde",
+     "text": "1801",
+     "ar": 1801,
+     "ort": "Quistberga, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1840",
+     "ar": 1840,
+     "ort": "Kungsby, Kungsåra",
+     "kalla": "Kungsåra, SE/ULA/10672/A I/7"
+    }
+   ]
+  },
+  {
+   "id": "anders-ersson-1755",
+   "namn": "Anders Ersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Utpekad som Anders Anderssons far i husförhörslängden. Gifte om sig 1813 med Ulrica Lovisa Lundberg.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/9",
+     "sida": "sida 225",
+     "bild": "C0008877_00244",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008877_00244",
+     "lasning": "Säby. A. A:s Fader Anders Ersson 1755 Bja, gift 26/10 1813; Hustrun Ulrica Lovisa Lundberg 10/6 1769 Tillinge",
+     "styrker": "Anders Anderssons far, hans födelseår och omgifte"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Björksta, SE/ULA/10118/E I/1",
+     "sida": "år 1813, nr 9",
+     "bild": "C0008897_00041",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008897_00041",
+     "lasning": "Vigda 26 okt 1813. Enklingen Anders Ersson i Säby(?) i tjenst hos Bonden Eric Ersson och Enkan Lovisa Ulrica Lundberg i [oläsligt]. Mycket blek text",
+     "styrker": "Omgifte, stämmer med längden"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1755",
+     "ar": 1755,
+     "ort": "Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1813",
+     "ar": 1813,
+     "ort": "Säby, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/9"
+    }
+   ]
+  },
+  {
+   "id": "pehr-soldat-vedby",
+   "namn": "Pehr, soldat i Vedby",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-matsdotter-1753"
+   ],
+   "yrke": "soldat",
+   "status": "troligt",
+   "anm": "Soldatnamnet är svårläst, kanske Skäddare. Dog före 1795, då hustrun gifte om sig.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/3",
+     "sida": "år 1786, nr 31",
+     "bild": "C0008892_00096",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008892_00096",
+     "lasning": "Johanna, född 8 dec, döpt 10 dec. Pehr Skäddare(?) Soldat och dess hustru Anna Mathsdotter. Faddrar: Bonden Eric Olsson i Wedby och dess hustru Brita Ersdotter m.fl.",
+     "styrker": "Nämns som far när Johanna Persdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/8 b",
+     "sida": "sida 16",
+     "bild": "C0008876_00030",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008876_00030",
+     "lasning": "Vedby ägor, Kvarntorp. Torp. Jan Matsson 1756 Ängsö, d. 27 nov 1798; Hu Anna Matsdr 1753 Badelunda, båda gifta 2:a ggn 1795; hennes barn Johan Pehrsson 1782 och Johanna 8/12 1786, Vedby ägor; Son Anders 6/12 1796",
+     "styrker": "Moderns födelseår och socken, att Johanna är hennes barn i förra giftet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1782 till 1786",
+     "ar": 1782,
+     "ort": "Vedby, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/8 b"
+    }
+   ]
+  },
+  {
+   "id": "anna-matsdotter-1753",
+   "namn": "Anna Matsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "pehr-soldat-vedby"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Gifte om sig 1795 med torparen Jan Matsson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Björksta, SE/ULA/10118/C/3",
+     "sida": "år 1786, nr 31",
+     "bild": "C0008892_00096",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008892_00096",
+     "lasning": "Johanna, född 8 dec, döpt 10 dec. Pehr Skäddare(?) Soldat och dess hustru Anna Mathsdotter. Faddrar: Bonden Eric Olsson i Wedby och dess hustru Brita Ersdotter m.fl.",
+     "styrker": "Nämns som mor när Johanna Persdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/8 b",
+     "sida": "sida 16",
+     "bild": "C0008876_00030",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008876_00030",
+     "lasning": "Vedby ägor, Kvarntorp. Torp. Jan Matsson 1756 Ängsö, d. 27 nov 1798; Hu Anna Matsdr 1753 Badelunda, båda gifta 2:a ggn 1795; hennes barn Johan Pehrsson 1782 och Johanna 8/12 1786, Vedby ägor; Son Anders 6/12 1796",
+     "styrker": "Moderns födelseår och socken, att Johanna är hennes barn i förra giftet"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Björksta, SE/ULA/10118/A I/7 b",
+     "sida": "sida 14",
+     "bild": "C0008874_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0008874_00028",
+     "lasning": "Jan Mats.s hustru Anna Matsd. 1753 Balund, 95; son Johan 1782 Bj; dotter Johanna 1786 Bj",
+     "styrker": "Samma familj 1795"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1753",
+     "ar": 1753,
+     "ort": "Badelunda",
+     "kalla": "Björksta, SE/ULA/10118/A I/7 b"
+    },
+    {
+     "typ": "bodde",
+     "text": "1782",
+     "ar": 1782,
+     "ort": "Vedby, Björksta",
+     "kalla": "Björksta, SE/ULA/10118/A I/8 b"
+    }
+   ]
+  },
+  {
+   "id": "anders-gustaf-ramstrom",
+   "namn": "Anders Gustaf Ramström",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-andersdotter-1784"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Levde 1837 och var med vid dotterns vigsel.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Irsta, SE/ULA/10483/C/4",
+     "sida": "år 1817, nr 29",
+     "bild": "C0009344_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009344_00101",
+     "lasning": "Maria Sophia, October 25, Octob. 25. Torparen Anders Gustaf Ramström och dess hustru Anna Andersdotter i Stubbhagen, Hustrun 33 år gl.",
+     "styrker": "Nämns som far när Maria Sophia Ramström föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Kungsåra, SE/ULA/10672/C/6",
+     "sida": "år 1837, nr 3",
+     "bild": "C0009585_00042",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009585_00042",
+     "lasning": "Lysning 3, 10 och 17 dec, vigda 26 dec 1837. Soldaten och Enklingen vid Lif Compagniet Pehr Ulric Hellsten och pigan Maria Sophia Ramström på Kungsby ägor, Han 36, Hon 20 år. Anm: Brudens Fader, Torparen Ramström på Prostgårds ägor uti Ihrsta var närvarande och lemnade muntel. sitt bifall till detta äktenskap",
+     "styrker": "Vigsel, åldrar, brudens far och hemsocken"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1817",
+     "ar": 1817,
+     "ort": "Stubbhagen, Irsta",
+     "kalla": "Irsta, SE/ULA/10483/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1837",
+     "ar": 1837,
+     "ort": "Prästgården, Irsta",
+     "kalla": "Kungsåra, SE/ULA/10672/C/6"
+    }
+   ]
+  },
+  {
+   "id": "anna-andersdotter-1784",
+   "namn": "Anna Andersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-gustaf-ramstrom"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Födelseåret är räknat från åldern 33 år 1817.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Irsta, SE/ULA/10483/C/4",
+     "sida": "år 1817, nr 29",
+     "bild": "C0009344_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0009344_00101",
+     "lasning": "Maria Sophia, October 25, Octob. 25. Torparen Anders Gustaf Ramström och dess hustru Anna Andersdotter i Stubbhagen, Hustrun 33 år gl.",
+     "styrker": "Nämns som mor när Maria Sophia Ramström föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1784",
+     "ar": 1784,
+     "ort": "",
+     "kalla": "Irsta, SE/ULA/10483/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1817",
+     "ar": 1817,
+     "ort": "Stubbhagen, Irsta",
+     "kalla": "Irsta, SE/ULA/10483/C/4"
+    }
+   ]
+  },
+  {
+   "id": "augusta",
+   "namn": "Augusta Josefina Wisell",
+   "kon": "K",
+   "far": "wisell-sala",
+   "mor": "josefina-augusta-sahlqvist-1839",
+   "makar": [
+    "per-ulrik"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "I kyrkböckerna är ordningen Josefina Augusta, och efternamnet skrivs även Visell.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Sala stadsförsamling, SE/ULA/11305/C/5",
+     "sida": "år 1864, nr 43",
+     "bild": "A0016288_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0016288_00046",
+     "lasning": "Josephina Augusta, Maj 5, Maj 7. [Hyttman?] Wisell och dess Hu Joseph. Aug. Sahlqvist, Stentorpet, moderns ålder 25. Bland faddrarna Dr. August Sahlqvist och syster [Karla?] Sahlqvist",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Kolbäck, SE/ULA/10531/A II a/1 a",
+     "sida": "sida 244",
+     "bild": "00177231_00251",
+     "url": "https://sok.riksarkivet.se/bildvisning/00177231_00251",
+     "lasning": "Sörstafors. Per Ulrik Björkman fabriksarb. 65 7/10 Vestm. Kungsåra, gift 28/10 88, från Amsberg, Falu län 01 1/10; h. Josefina Augusta Visell 64 5/5 Sala; barn Judit Josefina 89, Per Allan 92, Hanna Adolfina 95, Erik Emanuel 00 (Amsberg), Anny Susanna 03 10/4; son till nr 6 Karl Oskar 86 16/11 Kungsåra",
+     "styrker": "Hushåll, vigseldag, födelsedata och födelsesocknar"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Kolbäck, SE/ULA/10531/C/9",
+     "sida": "sida 104 (1903, nr 20)",
+     "bild": "00177267_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/00177267_00107",
+     "lasning": "Anny Susanna, April 10. P. U. Björkman fabr.arb., Sörstafors, 7.10 65; Josefina Augusta Visell 5.5 64; sida 244 i församlingsboken",
+     "styrker": "Nämns som mor när Annie Susanna Björkman föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "5 maj 1864",
+     "ar": 1864,
+     "ort": "Stentorpet, Sala",
+     "kalla": "Sala stadsförsamling, SE/ULA/11305/C/5"
+    },
+    {
+     "typ": "gift",
+     "text": "28 oktober 1888 med Per Ulrik Björkman",
+     "ar": 1888,
+     "ort": "",
+     "kalla": "Kolbäck, SE/ULA/10531/A II a/1 a"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1 oktober 1901",
+     "ar": 1901,
+     "ort": "Sörstafors, Kolbäck",
+     "kalla": "Kolbäck, SE/ULA/10531/A II a/1 a"
+    }
+   ]
+  },
+  {
+   "id": "wisell-sala",
+   "namn": "Wisell, förnamn okänt",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "josefina-augusta-sahlqvist-1839"
+   ],
+   "yrke": "troligen hyttman",
+   "status": "belagt",
+   "anm": "Födelseboken ger bara yrke och efternamn, och yrket är svårläst.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Sala stadsförsamling, SE/ULA/11305/C/5",
+     "sida": "år 1864, nr 43",
+     "bild": "A0016288_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0016288_00046",
+     "lasning": "Josephina Augusta, Maj 5, Maj 7. [Hyttman?] Wisell och dess Hu Joseph. Aug. Sahlqvist, Stentorpet, moderns ålder 25. Bland faddrarna Dr. August Sahlqvist och syster [Karla?] Sahlqvist",
+     "styrker": "Nämns som far när Augusta Josefina Wisell föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1864",
+     "ar": 1864,
+     "ort": "Stentorpet, Sala",
+     "kalla": "Sala stadsförsamling, SE/ULA/11305/C/5"
+    }
+   ]
+  },
+  {
+   "id": "josefina-augusta-sahlqvist-1839",
+   "namn": "Josefina Augusta Sahlqvist",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "wisell-sala"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Födelseåret är räknat från åldern 25 år 1864.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Sala stadsförsamling, SE/ULA/11305/C/5",
+     "sida": "år 1864, nr 43",
+     "bild": "A0016288_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0016288_00046",
+     "lasning": "Josephina Augusta, Maj 5, Maj 7. [Hyttman?] Wisell och dess Hu Joseph. Aug. Sahlqvist, Stentorpet, moderns ålder 25. Bland faddrarna Dr. August Sahlqvist och syster [Karla?] Sahlqvist",
+     "styrker": "Nämns som mor när Augusta Josefina Wisell föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1839",
+     "ar": 1839,
+     "ort": "",
+     "kalla": "Sala stadsförsamling, SE/ULA/11305/C/5"
+    },
+    {
+     "typ": "bodde",
+     "text": "1864",
+     "ar": 1864,
+     "ort": "Stentorpet, Sala",
+     "kalla": "Sala stadsförsamling, SE/ULA/11305/C/5"
+    }
+   ]
+  },
+  {
+   "id": "emma",
+   "namn": "Emma Charlotta Sjöberg",
+   "kon": "K",
+   "far": "johan-erik-sjoberg-1836",
+   "mor": "sara",
+   "makar": [],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hällby nr 1 ägdes av hennes bror Karl Johan Sjöberg, och deras mor bodde också på gården. Boken nämner en annan mor, Sara Sjöberg.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/5",
+     "sida": "år 1873, nr 79",
+     "bild": "A0012420_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0012420_00101",
+     "lasning": "Emma Charlotta, Dec 21, döpt 1874 Jan 1, 3:dje barnet. Torp. Jan Erik Sjöberg och Hu Greta Stina Andersdtr, Seglingsb. 206",
+     "styrker": "Födelse, föräldrar, hänvisning till husförhörslängd s. 206"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ramnäs, SE/ULA/11258/A I/14",
+     "sida": "sida 206",
+     "bild": "C0020042_00217",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020042_00217",
+     "lasning": "Smedstorp. Torp. Joh. Erik Sjöberg 1836 [28 eller 29]/1 Svedvi, gift 1864; Hu Greta Stina Andersdtr 42 [10 eller 12]/2 R; Son Carl Johan 65; Dr Anna Mathilda 68; Dtr Emma Charlotta 73 21/12 R",
+     "styrker": "Hushåll, födelsedata, födelsesocknar"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)",
+     "sida": "sida 101",
+     "bild": "00184528_00110",
+     "url": "https://sok.riksarkivet.se/bildvisning/00184528_00110",
+     "lasning": "Hällby nr 1: d. Emma Charlotta Sjöberg, 1873 21/12, Ramnäs, till Vesterås 1901",
+     "styrker": "Födelsedag, födelsesocken, modern i samma hushåll och flytten till Västerås"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "21 december 1873",
+     "ar": 1873,
+     "ort": "Smedstorp, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/C/5"
+    },
+    {
+     "typ": "bodde",
+     "text": "1873",
+     "ar": 1873,
+     "ort": "Smedstorp, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/A I/14"
+    },
+    {
+     "typ": "bodde",
+     "text": "1901",
+     "ar": 1901,
+     "ort": "Hällby, Västerfärnebo",
+     "kalla": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)"
+    },
+    {
+     "typ": "bodde",
+     "text": "från november 1901",
+     "ar": 1901,
+     "ort": "Västerås",
+     "kalla": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "johan-erik-sjoberg-1836",
+   "namn": "Johan Erik Sjöberg",
+   "kon": "M",
+   "far": "lars-sjoberg-1798",
+   "mor": "anna-matsdotter-1805",
+   "makar": [
+    "sara"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Hustrun står som änka från 1894.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/5",
+     "sida": "år 1873, nr 79",
+     "bild": "A0012420_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0012420_00101",
+     "lasning": "Emma Charlotta, Dec 21, döpt 1874 Jan 1, 3:dje barnet. Torp. Jan Erik Sjöberg och Hu Greta Stina Andersdtr, Seglingsb. 206",
+     "styrker": "Nämns som far när Emma Charlotta Sjöberg föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ramnäs, SE/ULA/11258/A I/14",
+     "sida": "sida 206",
+     "bild": "C0020042_00217",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020042_00217",
+     "lasning": "Smedstorp. Torp. Joh. Erik Sjöberg 1836 [28 eller 29]/1 Svedvi, gift 1864; Hu Greta Stina Andersdtr 42 [10 eller 12]/2 R; Son Carl Johan 65; Dr Anna Mathilda 68; Dtr Emma Charlotta 73 21/12 R",
+     "styrker": "Hushåll, födelsedata, födelsesocknar"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Svedvi, SE/ULA/11494/C/4",
+     "sida": "år 1836, nr 3",
+     "bild": "C0020521_00088",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020521_00088",
+     "lasning": "Johan Eric, Jan 28, Jan 31. Bonden Lars Sjöberg och dess Hustru Anna Matsdr i Fjellsta; f. 180",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Svedvi, SE/ULA/11494/A I/9",
+     "sida": "sida 180",
+     "bild": "C0020508_00195",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020508_00195",
+     "lasning": "Fjellsta, Ekeby rote. Bonden Lars Sjöberg 1798 18/3 Vestanfors, gift 1824, ankom 1832 från Skultuna; Hustrun Anna Matsdotter 1805 Romfartuna; barn Carl Gustaf 1825, Anders Petter 1827, Johanna Gustava 1831, alla Skultuna; Lars Herman 1833 och Johan Eric 28/1 1836 Svedvi",
+     "styrker": "Hushåll, födelsedata, födelsesocknar, vigselår"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)",
+     "sida": "sida 101",
+     "bild": "00184528_00110",
+     "url": "https://sok.riksarkivet.se/bildvisning/00184528_00110",
+     "lasning": "Hällby nr 1: Mor: Hbg. J. E. Sjöbergs Ea Margareta Kristina Andersdotter, 1842 10/2, Ramnäs, gift 1864, [änka] 1894",
+     "styrker": "Att hustrun blev änka 1894"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "28 januari 1836",
+     "ar": 1836,
+     "ort": "Fjällsta, Svedvi",
+     "kalla": "Svedvi, SE/ULA/11494/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "1864 med Greta Stina Andersdotter",
+     "ar": 1864,
+     "ort": "",
+     "kalla": "Ramnäs, SE/ULA/11258/A I/14"
+    },
+    {
+     "typ": "bodde",
+     "text": "1871",
+     "ar": 1871,
+     "ort": "Smedstorp, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/A I/14"
+    },
+    {
+     "typ": "död",
+     "text": "1894",
+     "ar": 1894,
+     "ort": "",
+     "kalla": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "sara",
+   "namn": "Greta Stina Andersdotter",
+   "kon": "K",
+   "far": "anders-olsson-trugsbo",
+   "mor": "anna-stina-olsdotter-trugsbo",
+   "makar": [
+    "johan-erik-sjoberg-1836"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Boken kallar Emmas mor Sara Sjöberg. I originalen heter hon Greta Stina eller Margareta Kristina Andersdotter och var gift Sjöberg. Hon var tvilling med Anna Brita och bodde som änka på Hällby hos sonen Karl Johan.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/5",
+     "sida": "år 1873, nr 79",
+     "bild": "A0012420_00101",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0012420_00101",
+     "lasning": "Emma Charlotta, Dec 21, döpt 1874 Jan 1, 3:dje barnet. Torp. Jan Erik Sjöberg och Hu Greta Stina Andersdtr, Seglingsb. 206",
+     "styrker": "Nämns som mor när Emma Charlotta Sjöberg föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ramnäs, SE/ULA/11258/A I/14",
+     "sida": "sida 206",
+     "bild": "C0020042_00217",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020042_00217",
+     "lasning": "Smedstorp. Torp. Joh. Erik Sjöberg 1836 [28 eller 29]/1 Svedvi, gift 1864; Hu Greta Stina Andersdtr 42 [10 eller 12]/2 R; Son Carl Johan 65; Dr Anna Mathilda 68; Dtr Emma Charlotta 73 21/12 R",
+     "styrker": "Hushåll, födelsedata, födelsesocknar"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/2",
+     "sida": "år 1842, nr 15 och 16",
+     "bild": "C0020050_00297",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020050_00297",
+     "lasning": "Gret. Stina och An. Brita, tvill., född 12 febr, döpt 13. Torp. A. Olsson och Hu An. Stina Olsdr i L. Trugsbo. Greta Stina nöddöpt af barnmorskan",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)",
+     "sida": "sida 101",
+     "bild": "00184528_00110",
+     "url": "https://sok.riksarkivet.se/bildvisning/00184528_00110",
+     "lasning": "Hällby nr 1: Mor: Hbg. J. E. Sjöbergs Ea Margareta Kristina Andersdotter, 1842 10/2, Ramnäs, gift 1864, [änka] 1894",
+     "styrker": "Fullständigt namn, och att Emma är hennes dotter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "12 februari 1842",
+     "ar": 1842,
+     "ort": "Lilla Trugsbo, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/C/2"
+    },
+    {
+     "typ": "gift",
+     "text": "1864 med Johan Erik Sjöberg",
+     "ar": 1864,
+     "ort": "",
+     "kalla": "Ramnäs, SE/ULA/11258/A I/14"
+    },
+    {
+     "typ": "bodde",
+     "text": "1871",
+     "ar": 1871,
+     "ort": "Smedstorp, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/A I/14"
+    },
+    {
+     "typ": "bodde",
+     "text": "1900 till 1911",
+     "ar": 1900,
+     "ort": "Hällby, Västerfärnebo",
+     "kalla": "Västerfärnebo, SE/ULA/11712/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "lars-sjoberg-1798",
+   "namn": "Lars Sjöberg",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-matsdotter-1805"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Kom till Fjällsta från Skultuna 1832.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Svedvi, SE/ULA/11494/A I/9",
+     "sida": "sida 180",
+     "bild": "C0020508_00195",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020508_00195",
+     "lasning": "Fjellsta, Ekeby rote. Bonden Lars Sjöberg 1798 18/3 Vestanfors, gift 1824, ankom 1832 från Skultuna; Hustrun Anna Matsdotter 1805 Romfartuna; barn Carl Gustaf 1825, Anders Petter 1827, Johanna Gustava 1831, alla Skultuna; Lars Herman 1833 och Johan Eric 28/1 1836 Svedvi",
+     "styrker": "Hushåll, födelsedata, födelsesocknar, vigselår"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Svedvi, SE/ULA/11494/C/4",
+     "sida": "år 1836, nr 3",
+     "bild": "C0020521_00088",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020521_00088",
+     "lasning": "Johan Eric, Jan 28, Jan 31. Bonden Lars Sjöberg och dess Hustru Anna Matsdr i Fjellsta; f. 180",
+     "styrker": "Nämns som far när Johan Erik Sjöberg föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "18 mars 1798",
+     "ar": 1798,
+     "ort": "Västanfors",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "gift",
+     "text": "1824 med Anna Matsdotter",
+     "ar": 1824,
+     "ort": "",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1825 till 1832",
+     "ar": 1825,
+     "ort": "Skultuna",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1832",
+     "ar": 1832,
+     "ort": "Fjällsta, Svedvi",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    }
+   ]
+  },
+  {
+   "id": "anna-matsdotter-1805",
+   "namn": "Anna Matsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "lars-sjoberg-1798"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Svedvi, SE/ULA/11494/A I/9",
+     "sida": "sida 180",
+     "bild": "C0020508_00195",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020508_00195",
+     "lasning": "Fjellsta, Ekeby rote. Bonden Lars Sjöberg 1798 18/3 Vestanfors, gift 1824, ankom 1832 från Skultuna; Hustrun Anna Matsdotter 1805 Romfartuna; barn Carl Gustaf 1825, Anders Petter 1827, Johanna Gustava 1831, alla Skultuna; Lars Herman 1833 och Johan Eric 28/1 1836 Svedvi",
+     "styrker": "Hushåll, födelsedata, födelsesocknar, vigselår"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Svedvi, SE/ULA/11494/C/4",
+     "sida": "år 1836, nr 3",
+     "bild": "C0020521_00088",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020521_00088",
+     "lasning": "Johan Eric, Jan 28, Jan 31. Bonden Lars Sjöberg och dess Hustru Anna Matsdr i Fjellsta; f. 180",
+     "styrker": "Nämns som mor när Johan Erik Sjöberg föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1805",
+     "ar": 1805,
+     "ort": "Romfartuna",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "gift",
+     "text": "1824 med Lars Sjöberg",
+     "ar": 1824,
+     "ort": "",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1825 till 1832",
+     "ar": 1825,
+     "ort": "Skultuna",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1832",
+     "ar": 1832,
+     "ort": "Fjällsta, Svedvi",
+     "kalla": "Svedvi, SE/ULA/11494/A I/9"
+    }
+   ]
+  },
+  {
+   "id": "anders-olsson-trugsbo",
+   "namn": "Anders Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-stina-olsdotter-trugsbo"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost, där förnamnet är förkortat till A.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/2",
+     "sida": "år 1842, nr 15 och 16",
+     "bild": "C0020050_00297",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020050_00297",
+     "lasning": "Gret. Stina och An. Brita, tvill., född 12 febr, döpt 13. Torp. A. Olsson och Hu An. Stina Olsdr i L. Trugsbo. Greta Stina nöddöpt af barnmorskan",
+     "styrker": "Nämns som far när Greta Stina Andersdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1842",
+     "ar": 1842,
+     "ort": "Lilla Trugsbo, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/C/2"
+    }
+   ]
+  },
+  {
+   "id": "anna-stina-olsdotter-trugsbo",
+   "namn": "Anna Stina Olsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-olsson-trugsbo"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bara känd från döttrarnas födelsepost.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ramnäs, SE/ULA/11258/C/2",
+     "sida": "år 1842, nr 15 och 16",
+     "bild": "C0020050_00297",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020050_00297",
+     "lasning": "Gret. Stina och An. Brita, tvill., född 12 febr, döpt 13. Torp. A. Olsson och Hu An. Stina Olsdr i L. Trugsbo. Greta Stina nöddöpt af barnmorskan",
+     "styrker": "Nämns som mor när Greta Stina Andersdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1842",
+     "ar": 1842,
+     "ort": "Lilla Trugsbo, Ramnäs",
+     "kalla": "Ramnäs, SE/ULA/11258/C/2"
+    }
+   ]
+  }
+ ],
+ "avvikelser": [
+  {
+   "titel": "Emma Sjöbergs mor",
+   "bok": "Sara Sjöberg (boken, s. 40).",
+   "motsagelse": "Födelseboken i Ramnäs har Greta Stina Andersdotter, gift med torparen Johan Erik Sjöberg. Emmas födelsedag, 21 december 1873, står även i Västerfärnebos församlingsbok 1901, där modern bor på samma gård.",
+   "person": "emma"
+  },
+  {
+   "titel": "Anders Anderssons födelseår",
+   "bok": "Född 1783 (boken, s. 40).",
+   "motsagelse": "Husförhörslängden har också 1783, men Björkstas födelsebok har ingen passande Anders det året. Närmast är en som föddes 30 januari 1782.",
+   "person": "anders-andersson"
+  }
+ ],
+ "steg": {
+  "eric-ersson-quistberga": "Kungsåras husförhörslängd omkring 1800 kan ge födelseåret.",
+  "anna-jansdotter-1759": "Födelseposten i Kärrbo är inte läst än.",
+  "anders-ersson-1755": "Minst tre bönder i Björksta hette så samtidigt, så födelseposten går inte att peka ut än.",
+  "pehr-soldat-vedby": "Soldatrullorna kan ge namnet.",
+  "anna-matsdotter-1753": "Födelseposten i Badelunda är inte läst än.",
+  "anders-gustaf-ramstrom": "Irstas husförhörslängd omkring 1817 är inte läst än.",
+  "anna-andersdotter-1784": "Irstas husförhörslängd omkring 1817 är inte läst än.",
+  "wisell-sala": "Sala stads husförhörslängd omkring 1864 är inte läst än.",
+  "josefina-augusta-sahlqvist-1839": "Sala stads husförhörslängd omkring 1864 är inte läst än.",
+  "lars-sjoberg-1798": "Ingen Lars finns på rätt dag i Västanfors födelsebok. Närmast är en som föddes 24 februari 1798.",
+  "anna-matsdotter-1805": "Födelseposten i Romfartuna är inte läst än.",
+  "anders-olsson-trugsbo": "Ramnäs husförhörslängd omkring 1842 är inte läst än.",
+  "anna-stina-olsdotter-trugsbo": "Ramnäs husförhörslängd omkring 1842 är inte läst än."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "gren": "E",
+ "titel": "Tillägg vid granskningen",
+ "personer": [
+  {
+   "id": "annie",
+   "namn": "Annie Susanna Björkman",
+   "kon": "K",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "makar": [],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Döpt till Anny Susanna.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Kolbäck, SE/ULA/10531/C/9",
+     "sida": "sida 104 (1903, nr 20)",
+     "bild": "00177267_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/00177267_00107",
+     "lasning": "Anny Susanna, April 10. P. U. Björkman fabr.arb., Sörstafors, 7.10 65; Josefina Augusta Visell 5.5 64; sida 244 i församlingsboken",
+     "styrker": "Födelsedag, ort och föräldrar"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "10 april 1903",
+     "ar": 1903,
+     "ort": "Sörstafors, Kolbäck",
+     "kalla": "Kolbäck, SE/ULA/10531/C/9"
+    }
+   ]
+  }
+ ],
+ "avvikelser": [],
+ "steg": {}
+}

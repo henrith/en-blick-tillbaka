@@ -1,0 +1,24 @@
+# Körs vid varje ändring: bygger sidan, letar efter fel och efter personer som kan vara i livet
+name: Kontroll
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  kontroll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Bygg och kontrollera släktens uppgifter
+        run: python3 verktyg/bygg.py
+      - name: Inget privat i repot
+        run: python3 verktyg/kontroll.py
+      - name: Koden går att läsa
+        run: node --check site/sida.js && node --check --input-type=module < site/kartan.js
+      - name: Prova lösenordsskyddet
+        run: npm ci --prefix webb && node verktyg/prov.mjs

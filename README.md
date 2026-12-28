@@ -1,0 +1,50 @@
+# En blick långt tillbaka
+
+En släktsida med träd, karta och källor, och forskningen bakom den. Den utgår från familjens bok om släkten Thunberg, Karlsson, Björkman och Hellman, och bygger vidare med fynd i Riksarkivets kyrkböcker. Just nu finns 88 döda personer här, den äldsta född omkring 1729.
+
+Repot är öppet för släkten att bygga vidare på. Det går att göra för hand eller med hjälp av ChatGPT, Claude eller någon annan AI.
+
+## Levande personer finns inte här
+
+Vem som helst på internet kan läsa det här repot. Därför innehåller det bara döda personer. Barn, barnbarn och andra levande släktingar finns på familjens egen sida, som har lösenord. I den öppna versionen står det "Mittpersonen" och "Maken" där de annars skulle stå.
+
+- Lägg aldrig in namn, födelseår eller annat om någon som kan vara i livet. Det gäller även i kommentarer, ärenden (issues) och ändringsförslag (pull requests).
+- Levande släktingar läggs i stället in på familjens sida, under "Fyll på trädet".
+
+## Så kan du hjälpa till
+
+- **Rätta eller lägga till en uppgift:** öppna ett ärende under fliken Issues och beskriv vad du vet och varifrån.
+- **Lägga till personer och källor:** ändra i `data/grenar/` och skicka ett ändringsförslag. Formatet beskrivs i [AGENTS.md](AGENTS.md).
+- **Ändra själva sidan:** koden finns i `site/`.
+
+Henri går igenom ändringsförslagen, slår ihop dem och lägger upp dem på familjens sida.
+
+## Se sidan på din egen dator
+
+Du behöver Python 3, som redan finns på de flesta datorer med Mac och Linux. Bygg sidan:
+
+```bash
+python3 verktyg/bygg.py
+```
+
+Starta den, och öppna sedan http://localhost:8347 i webbläsaren:
+
+```bash
+python3 -m http.server 8347 --directory site
+```
+
+## Vad som finns var
+
+| Mapp eller fil | Innehåll |
+|---|---|
+| `data/bok.json` | Uppgifterna ur familjens bok, med sidhänvisning |
+| `data/grenar/` | Fynden i arkiven, en fil per gren |
+| `data/socknar.json` | Lägen på kartan för socknar och byar |
+| `site/` | Själva sidan |
+| `verktyg/` | Skript som bygger och kontrollerar sidan |
+| `webb/` | Lösenordsskyddet på familjens webbadress |
+| `docs/METOD.md` | Källor, regler för beläggen och vad som återstår |
+
+## Kartan
+
+Kartan ritas med [MapLibre](https://maplibre.org), som är fri kod. Kartbilden kommer från [OpenStreetMap](https://www.openstreetmap.org/copyright) genom [OpenFreeMap](https://openfreemap.org).

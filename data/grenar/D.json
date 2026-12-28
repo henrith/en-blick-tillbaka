@@ -1,0 +1,1610 @@
+{
+ "gren": "D",
+ "titel": "Hellman och Hedesunda",
+ "personer": [
+  {
+   "id": "johan-hellman",
+   "namn": "Johan Edvard Hellman",
+   "kon": "M",
+   "far": "nils-hellman",
+   "mor": "christina-c",
+   "makar": [
+    "kristina-a"
+   ],
+   "yrke": "dräng, soldat och rallare",
+   "status": "belagt",
+   "anm": "Vigsel, dödsår och åren i Gästrikland finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ringarum, SE/VALA/00304/C/9 (1861-1870)",
+     "sida": "sida 41 nr 125(?)",
+     "bild": "A0007433_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0007433_00023",
+     "lasning": "27 dec. 1862, dop 31: Johan Edvard; Skr. Nils Johan Hellman, H. Christ. Cath. Olofsdr, Sörby eg. p. 141; modern 34 år",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)",
+     "sida": "sida 141",
+     "bild": "C0017645_00119",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017645_00119",
+     "lasning": "Evalund: Skräddar Nils Johan Hellman (fattig) 1822 25/1 Mogata; Hu Christina Cath. Olofsdr 28 8/4 Ring.; gift 5/2 58, 2:a gge; barn Carl Gustaf 8/10 61, Johan Edvard 27/12 62, Gustaf Henning 1/10 64, Carl Ferdinand 4/7 67",
+     "styrker": "Hushåll, födelsedatum, vigsel, barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "27 december 1862",
+     "ar": 1862,
+     "ort": "Evalund, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/9 (1861-1870)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1862",
+     "ar": 1862,
+     "ort": "Evalund, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)"
+    }
+   ]
+  },
+  {
+   "id": "nils-hellman",
+   "namn": "Nils Johan Hellman",
+   "kon": "M",
+   "far": "nils-hellman-1798",
+   "mor": "inga-nilsdotter-1791",
+   "makar": [
+    "christina-c"
+   ],
+   "yrke": "skräddare",
+   "status": "belagt",
+   "anm": "Vigseln 1858 var den andra för minst en av dem. Ringarums längd skriver 25 januari 1822, födelseboken 24 januari.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 252",
+     "bild": "C0017043_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00136",
+     "lasning": "24 [jan. 1822], dop 27: Nils Johan, Timanstorpet; Sockenskrädd. Nils Hällman och H. Inga Nilsdr i Timanstorpet; modern 30 år",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/3 (1817-1824)",
+     "sida": "sida 35",
+     "bild": "C0017025_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017025_00028",
+     "lasning": "Backstugan Timanstorpet: Sockenskr. Nils Hellman, Mogata 1798 6/9; hustru Inga Nilsdr, Mog. 1791 28/9; son Nils Johan 1822 24/1. Överst i samma backstuga (överstruket): Sven Hällman, Mogata 1769 30/4, [död] 1821, H. Stina Månsdotter, Ypinerum(?) 1773 13/7; längre ned Enk. Stina Månsd. och Joh. Gust. Hällman, Mogata 1804 12/3",
+     "styrker": "Hushåll, födelsedatum, släktband"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)",
+     "sida": "sida 141",
+     "bild": "C0017645_00119",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017645_00119",
+     "lasning": "Evalund: Skräddar Nils Johan Hellman (fattig) 1822 25/1 Mogata; Hu Christina Cath. Olofsdr 28 8/4 Ring.; gift 5/2 58, 2:a gge; barn Carl Gustaf 8/10 61, Johan Edvard 27/12 62, Gustaf Henning 1/10 64, Carl Ferdinand 4/7 67",
+     "styrker": "Hushåll, födelsedatum, vigsel, barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/4 (1825-1832)",
+     "sida": "sida 19",
+     "bild": "C0017026_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017026_00028",
+     "lasning": "Samma familj i nästa längd, med sonen Sven Gustaf 1829",
+     "styrker": "Hushåll"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "24 januari 1822",
+     "ar": 1822,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "5 februari 1858 med Christina Catharina Olovsdotter",
+     "ar": 1858,
+     "ort": "",
+     "kalla": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1822",
+     "ar": 1822,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1859",
+     "ar": 1859,
+     "ort": "Evalund, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)"
+    }
+   ]
+  },
+  {
+   "id": "christina-c",
+   "namn": "Christina Catharina Olovsdotter",
+   "kon": "K",
+   "far": "olof-andersson-narebo",
+   "mor": "anna-maja-persdotter-1791",
+   "makar": [
+    "nils-hellman"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Döpt till Stina Cajsa.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ringarum, SE/VALA/00304/C/6 (1800-1840)",
+     "sida": "sida 357",
+     "bild": "C0017676_00218",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017676_00218",
+     "lasning": "8 [april 1828], dop 10: Stina Cajsa i Göhlen(?); Torp. Olof Andersson, Narebo ägor, och H. Anna Maja Persdr; modern 37 år",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)",
+     "sida": "sida 141",
+     "bild": "C0017645_00119",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017645_00119",
+     "lasning": "Evalund: Skräddar Nils Johan Hellman (fattig) 1822 25/1 Mogata; Hu Christina Cath. Olofsdr 28 8/4 Ring.; gift 5/2 58, 2:a gge; barn Carl Gustaf 8/10 61, Johan Edvard 27/12 62, Gustaf Henning 1/10 64, Carl Ferdinand 4/7 67",
+     "styrker": "Hushåll, födelsedatum, vigsel, barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "8 april 1828",
+     "ar": 1828,
+     "ort": "Narebo, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    },
+    {
+     "typ": "gift",
+     "text": "5 februari 1858 med Nils Johan Hellman",
+     "ar": 1858,
+     "ort": "",
+     "kalla": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1859",
+     "ar": 1859,
+     "ort": "Evalund, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/A I/32 (1861-1871)"
+    }
+   ]
+  },
+  {
+   "id": "nils-hellman-1798",
+   "namn": "Nils Hellman",
+   "kon": "M",
+   "far": "sven-hellman-1769",
+   "mor": "stina-mansdotter-1773",
+   "makar": [
+    "inga-nilsdotter-1791"
+   ],
+   "yrke": "sockenskräddare",
+   "status": "belagt",
+   "anm": "Sockenskräddare. Fadern kallades Söderström när Nils föddes och Hellman några år senare.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 100",
+     "bild": "C0017043_00059",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00059",
+     "lasning": "6 [sept. 1798], dop 9: Nils; Båtsm. Sven Söderströms i Sandkullen o. Hust. Stina Månsdr son",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/3 (1817-1824)",
+     "sida": "sida 35",
+     "bild": "C0017025_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017025_00028",
+     "lasning": "Backstugan Timanstorpet: Sockenskr. Nils Hellman, Mogata 1798 6/9; hustru Inga Nilsdr, Mog. 1791 28/9; son Nils Johan 1822 24/1. Överst i samma backstuga (överstruket): Sven Hällman, Mogata 1769 30/4, [död] 1821, H. Stina Månsdotter, Ypinerum(?) 1773 13/7; längre ned Enk. Stina Månsd. och Joh. Gust. Hällman, Mogata 1804 12/3",
+     "styrker": "Hushåll, födelsedatum, släktband"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 313 nr 8",
+     "bild": "C0017043_00166",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00166",
+     "lasning": "26 okt. 1821: Niclas Hellman, skrädd., dräng i Dynghult; Inga Nilsdotter, piga derstädes",
+     "styrker": "Vigsel"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/4 (1825-1832)",
+     "sida": "sida 19",
+     "bild": "C0017026_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017026_00028",
+     "lasning": "Samma familj i nästa längd, med sonen Sven Gustaf 1829",
+     "styrker": "Hushåll"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 76",
+     "bild": "C0017023_00045",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00045",
+     "lasning": "Häckenstad: Båtsm. Sven Hellman, hust. Stina Månsdr, son Niclas 1798(?) Mog., son Johan Gustaf 1804",
+     "styrker": "Namnet Hellman i bruk omkring 1804-1808, hustru och söner"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "6 september 1798",
+     "ar": 1798,
+     "ort": "Sandkullen, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 oktober 1821 med Inga Nilsdotter",
+     "ar": 1821,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1798",
+     "ar": 1798,
+     "ort": "Sandkullen, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1804",
+     "ar": 1804,
+     "ort": "Häckenstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1819 till efter 1829",
+     "ar": 1819,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    }
+   ]
+  },
+  {
+   "id": "inga-nilsdotter-1791",
+   "namn": "Inga Nilsdotter",
+   "kon": "K",
+   "far": "nils-svensson-1757",
+   "mor": "catharina-persdotter-1769",
+   "makar": [
+    "nils-hellman-1798"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Att hon var gift med Nils Hellman är säkert. Länken till föräldrarna i Flämstad är trolig: år, socken och fadersnamn stämmer, men födelseboken har namnet Ingård och en annan dag i september.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/3 (1817-1824)",
+     "sida": "sida 35",
+     "bild": "C0017025_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017025_00028",
+     "lasning": "Backstugan Timanstorpet: Sockenskr. Nils Hellman, Mogata 1798 6/9; hustru Inga Nilsdr, Mog. 1791 28/9; son Nils Johan 1822 24/1. Överst i samma backstuga (överstruket): Sven Hällman, Mogata 1769 30/4, [död] 1821, H. Stina Månsdotter, Ypinerum(?) 1773 13/7; längre ned Enk. Stina Månsd. och Joh. Gust. Hällman, Mogata 1804 12/3",
+     "styrker": "Hushåll, födelsedatum, släktband"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 82",
+     "bild": "C0017043_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00050",
+     "lasning": "22 sept. 1791, dop 25: Ingård, Flämstad; Nils Svensson och Catharina Pehrsdr, modern 22 år",
+     "styrker": "Födelse, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 102",
+     "bild": "C0017023_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00058",
+     "lasning": "Flämstad: Nils Svensson =57 Mogata, [gift] 1788; h. Cajsa Persdr =69 [Börrum?]; son Sven =89; dotr Inga =91; do Asa Cajsa =95; do Stina Maja 1799; son Nils Petter(?) 1802; mod. enk. Ingrid Nilsdr =29 [Mogata]",
+     "styrker": "Hushåll, födelseår, vigselår, släktband i tre led"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 313 nr 8",
+     "bild": "C0017043_00166",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00166",
+     "lasning": "26 okt. 1821: Niclas Hellman, skrädd., dräng i Dynghult; Inga Nilsdotter, piga derstädes",
+     "styrker": "Vigsel"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/4 (1825-1832)",
+     "sida": "sida 19",
+     "bild": "C0017026_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017026_00028",
+     "lasning": "Samma familj i nästa längd, med sonen Sven Gustaf 1829",
+     "styrker": "Hushåll"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "22 september 1791",
+     "ar": 1791,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 oktober 1821 med Nils Hellman",
+     "ar": 1821,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1791",
+     "ar": 1791,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1819",
+     "ar": 1819,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    }
+   ]
+  },
+  {
+   "id": "sven-hellman-1769",
+   "namn": "Sven Hellman",
+   "kon": "M",
+   "far": "anders-andersson-kop",
+   "mor": "catharina-svensdotter-appelgarden",
+   "makar": [
+    "stina-mansdotter-1773"
+   ],
+   "yrke": "båtsman, senare extra rotekarl",
+   "status": "belagt",
+   "anm": "Hette först Sven Andersson och som båtsman Söderström. Namnet Hellman fick han troligen med båtsmanstjänsten för Hälla rote. Gift första gången 1789 med Maria Andersdotter från Navestad.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/3 (1817-1824)",
+     "sida": "sida 35",
+     "bild": "C0017025_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017025_00028",
+     "lasning": "Backstugan Timanstorpet: Sockenskr. Nils Hellman, Mogata 1798 6/9; hustru Inga Nilsdr, Mog. 1791 28/9; son Nils Johan 1822 24/1. Överst i samma backstuga (överstruket): Sven Hällman, Mogata 1769 30/4, [död] 1821, H. Stina Månsdotter, Ypinerum(?) 1773 13/7; längre ned Enk. Stina Månsd. och Joh. Gust. Hällman, Mogata 1804 12/3",
+     "styrker": "Hushåll, födelsedatum, släktband"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 479",
+     "bild": "C0017043_00249",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00249",
+     "lasning": "Sven Hellman, död 5 febr. 1821, begr. 11, Dynghults ägor, bröstfeber, 52 år. Levnadsbeskrivning: född 1769 i april, fader torp. Anders Andersson på Solberga ägor, moder Cajsa Svensdr; gift 1:o 1788 med Maja Månsdr, änkling 1794, gift 2:o 1795 med Stina Månsdr, 5 barn varav 2 söner lever; fördubblingsbåtsman 1788 för Dynghults rote, sedan Hälla",
+     "styrker": "Död, föräldrar, äktenskap, tjänst, namnskifte"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 33",
+     "bild": "C0017043_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00025",
+     "lasning": "30 mars 1769, dop 2 april: Anders Anderssons barn uti Kiöp, Sven",
+     "styrker": "Födelse, far, ort"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 288-289",
+     "bild": "C0017043_00154",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00154",
+     "lasning": "30 mars 1789: båtsman Sven Anderson Söderström och pig. Maria Andersdr ifr. Navestad (s. 288); 26 juni 1796: Sven Söderström med p. Stina Månsdr (s. 289)",
+     "styrker": "Båda vigslarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 76",
+     "bild": "C0017023_00045",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00045",
+     "lasning": "Häckenstad: Båtsm. Sven Hellman, hust. Stina Månsdr, son Niclas 1798(?) Mog., son Johan Gustaf 1804",
+     "styrker": "Namnet Hellman i bruk omkring 1804-1808, hustru och söner"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "30 mars 1769",
+     "ar": 1769,
+     "ort": "Köp, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "död",
+     "text": "5 februari 1821",
+     "ar": 1821,
+     "ort": "Dynghult, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 juni 1796 med Stina Månsdotter",
+     "ar": 1796,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1798",
+     "ar": 1798,
+     "ort": "Sandkullen, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1804",
+     "ar": 1804,
+     "ort": "Häckenstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1821",
+     "ar": 1821,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    }
+   ]
+  },
+  {
+   "id": "stina-mansdotter-1773",
+   "namn": "Stina Månsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sven-hellman-1769"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Födelsesocknen är svårläst, troligen Ringarum.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/3 (1817-1824)",
+     "sida": "sida 35",
+     "bild": "C0017025_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017025_00028",
+     "lasning": "Backstugan Timanstorpet: Sockenskr. Nils Hellman, Mogata 1798 6/9; hustru Inga Nilsdr, Mog. 1791 28/9; son Nils Johan 1822 24/1. Överst i samma backstuga (överstruket): Sven Hällman, Mogata 1769 30/4, [död] 1821, H. Stina Månsdotter, Ypinerum(?) 1773 13/7; längre ned Enk. Stina Månsd. och Joh. Gust. Hällman, Mogata 1804 12/3",
+     "styrker": "Hushåll, födelsedatum, släktband"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 288-289",
+     "bild": "C0017043_00154",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00154",
+     "lasning": "30 mars 1789: båtsman Sven Anderson Söderström och pig. Maria Andersdr ifr. Navestad (s. 288); 26 juni 1796: Sven Söderström med p. Stina Månsdr (s. 289)",
+     "styrker": "Båda vigslarna"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 479",
+     "bild": "C0017043_00249",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00249",
+     "lasning": "Sven Hellman, död 5 febr. 1821, begr. 11, Dynghults ägor, bröstfeber, 52 år. Levnadsbeskrivning: född 1769 i april, fader torp. Anders Andersson på Solberga ägor, moder Cajsa Svensdr; gift 1:o 1788 med Maja Månsdr, änkling 1794, gift 2:o 1795 med Stina Månsdr, 5 barn varav 2 söner lever; fördubblingsbåtsman 1788 för Dynghults rote, sedan Hälla",
+     "styrker": "Död, föräldrar, äktenskap, tjänst, namnskifte"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 76",
+     "bild": "C0017023_00045",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00045",
+     "lasning": "Häckenstad: Båtsm. Sven Hellman, hust. Stina Månsdr, son Niclas 1798(?) Mog., son Johan Gustaf 1804",
+     "styrker": "Namnet Hellman i bruk omkring 1804-1808, hustru och söner"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "13 juli 1773",
+     "ar": 1773,
+     "ort": "Ringarum",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 juni 1796 med Sven Hellman",
+     "ar": 1796,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1798",
+     "ar": 1798,
+     "ort": "Sandkullen, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "",
+     "ar": null,
+     "ort": "Timanstorpet, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
+    }
+   ]
+  },
+  {
+   "id": "olof-andersson-narebo",
+   "namn": "Olof Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-maja-persdotter-1791"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ringarum, SE/VALA/00304/C/6 (1800-1840)",
+     "sida": "sida 357",
+     "bild": "C0017676_00218",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017676_00218",
+     "lasning": "Torp. Olof Andersson, Narebo ägor",
+     "styrker": "Nämns som far när Christina Catharina Olovsdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1828",
+     "ar": 1828,
+     "ort": "Narebo, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    }
+   ]
+  },
+  {
+   "id": "anna-maja-persdotter-1791",
+   "namn": "Anna Maja Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-andersson-narebo"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost. Födelseåret är räknat från åldern 37 år 1828.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ringarum, SE/VALA/00304/C/6 (1800-1840)",
+     "sida": "sida 357",
+     "bild": "C0017676_00218",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017676_00218",
+     "lasning": "H. Anna Maja Persdr, 37 år",
+     "styrker": "Nämns som mor när Christina Catharina Olovsdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1791",
+     "ar": 1791,
+     "ort": "",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1828",
+     "ar": 1828,
+     "ort": "Narebo, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    }
+   ]
+  },
+  {
+   "id": "anders-andersson-kop",
+   "namn": "Anders Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "catharina-svensdotter-appelgarden"
+   ],
+   "yrke": "dräng, senare torpare",
+   "status": "belagt",
+   "anm": "Dräng i Köp vid vigseln, senare torpare under Solberga.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 279",
+     "bild": "C0017043_00149",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00149",
+     "lasning": "18(?) dec. 1768: drängen Anders Andersson i Kiöp med dess fästeqvinna Catharina Svensdr i Äppelgården",
+     "styrker": "Vigsel, hemorter"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 33",
+     "bild": "C0017043_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00025",
+     "lasning": "30 mars 1769, dop 2 april: Anders Anderssons barn uti Kiöp, Sven",
+     "styrker": "Nämns som far när Sven Hellman föddes"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 479",
+     "bild": "C0017043_00249",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00249",
+     "lasning": "Sven Hellman, död 5 febr. 1821, begr. 11, Dynghults ägor, bröstfeber, 52 år. Levnadsbeskrivning: född 1769 i april, fader torp. Anders Andersson på Solberga ägor, moder Cajsa Svensdr; gift 1:o 1788 med Maja Månsdr, änkling 1794, gift 2:o 1795 med Stina Månsdr, 5 barn varav 2 söner lever; fördubblingsbåtsman 1788 för Dynghults rote, sedan Hälla",
+     "styrker": "Död, föräldrar, äktenskap, tjänst, namnskifte"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "18 december 1768 (osäker läsning) med Catharina Svensdotter",
+     "ar": 1768,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1768 till 1769",
+     "ar": 1768,
+     "ort": "Köp, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "",
+     "ar": null,
+     "ort": "Solberga, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    }
+   ]
+  },
+  {
+   "id": "catharina-svensdotter-appelgarden",
+   "namn": "Catharina Svensdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-andersson-kop"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Kom från Äppelgården enligt vigselboken.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 279",
+     "bild": "C0017043_00149",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00149",
+     "lasning": "18(?) dec. 1768: drängen Anders Andersson i Kiöp med dess fästeqvinna Catharina Svensdr i Äppelgården",
+     "styrker": "Vigsel, hemorter"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 479",
+     "bild": "C0017043_00249",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00249",
+     "lasning": "Sven Hellman, död 5 febr. 1821, begr. 11, Dynghults ägor, bröstfeber, 52 år. Levnadsbeskrivning: född 1769 i april, fader torp. Anders Andersson på Solberga ägor, moder Cajsa Svensdr; gift 1:o 1788 med Maja Månsdr, änkling 1794, gift 2:o 1795 med Stina Månsdr, 5 barn varav 2 söner lever; fördubblingsbåtsman 1788 för Dynghults rote, sedan Hälla",
+     "styrker": "Död, föräldrar, äktenskap, tjänst, namnskifte"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "18 december 1768 (osäker läsning) med Anders Andersson",
+     "ar": 1768,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1768",
+     "ar": 1768,
+     "ort": "Äppelgården, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1768 till 1769",
+     "ar": 1768,
+     "ort": "Köp, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    }
+   ]
+  },
+  {
+   "id": "nils-svensson-1757",
+   "namn": "Nils Svensson",
+   "kon": "M",
+   "far": "sven-persson-flamstad",
+   "mor": "ingrid-nilsdotter-1729",
+   "makar": [
+    "catharina-persdotter-1769"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hans egna uppgifter är lästa i original. Att han var far till Inga är troligt men inte visat.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/1 (1693-1761)",
+     "sida": "sida 338",
+     "bild": "C0017042_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017042_00177",
+     "lasning": "Nills, Swen Persons och hust Ingård N[ilsdr, avskuret i kanten] barn i Flämsta föddes d 21 apr. [1757]; vittnen Måns Börjesson i Gottsten, Lars Olsson i Flämsta, dr. Bengt Bengtsson i Gottsten",
+     "styrker": "Nils Svenssons födelse, ort och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 102",
+     "bild": "C0017023_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00058",
+     "lasning": "Flämstad: Nils Svensson =57 Mogata, [gift] 1788; h. Cajsa Persdr =69 [Börrum?]; son Sven =89; dotr Inga =91; do Asa Cajsa =95; do Stina Maja 1799; son Nils Petter(?) 1802; mod. enk. Ingrid Nilsdr =29 [Mogata]",
+     "styrker": "Hushåll, födelseår, vigselår, släktband i tre led"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 288",
+     "bild": "C0017043_00154",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00154",
+     "lasning": "19 okt. 1788: drängen Nils Svensson ifrån Flämstad med p. Catharina Pehrsdr ifrån Dynghult",
+     "styrker": "Vigsel, hemorter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "21 april 1757",
+     "ar": 1757,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/1 (1693-1761)"
+    },
+    {
+     "typ": "gift",
+     "text": "19 oktober 1788 med Catharina Persdotter",
+     "ar": 1788,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1757 till efter 1802",
+     "ar": 1757,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    }
+   ]
+  },
+  {
+   "id": "catharina-persdotter-1769",
+   "namn": "Catharina Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "nils-svensson-1757"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Födelseåret stämmer med åldern 22 år 1791. Födelsesocknen är svårläst, kanske Börrum.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 288",
+     "bild": "C0017043_00154",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00154",
+     "lasning": "19 okt. 1788: drängen Nils Svensson ifrån Flämstad med p. Catharina Pehrsdr ifrån Dynghult",
+     "styrker": "Vigsel, hemorter"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 82",
+     "bild": "C0017043_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00050",
+     "lasning": "22 sept. 1791, dop 25: Ingård, Flämstad; Nils Svensson och Catharina Pehrsdr, modern 22 år",
+     "styrker": "Nämns som mor när Inga Nilsdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 102",
+     "bild": "C0017023_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00058",
+     "lasning": "Flämstad: Nils Svensson =57 Mogata, [gift] 1788; h. Cajsa Persdr =69 [Börrum?]; son Sven =89; dotr Inga =91; do Asa Cajsa =95; do Stina Maja 1799; son Nils Petter(?) 1802; mod. enk. Ingrid Nilsdr =29 [Mogata]",
+     "styrker": "Hushåll, födelseår, vigselår, släktband i tre led"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1769",
+     "ar": 1769,
+     "ort": "Börrum",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    },
+    {
+     "typ": "gift",
+     "text": "19 oktober 1788 med Nils Svensson",
+     "ar": 1788,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1788",
+     "ar": 1788,
+     "ort": "Dynghult, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1788 till efter 1802",
+     "ar": 1788,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    }
+   ]
+  },
+  {
+   "id": "sven-persson-flamstad",
+   "namn": "Sven Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ingrid-nilsdotter-1729"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Dog före 1799, då hustrun var änka.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/1 (1693-1761)",
+     "sida": "sida 117",
+     "bild": "C0017042_00067",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017042_00067",
+     "lasning": "16 p. Trin. 1753: wigdes dr. Swen Persson i Fläm[stad] med pigan Ingård Nilsdr i Gottsten",
+     "styrker": "Vigsel, båda hemorterna"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/1 (1693-1761)",
+     "sida": "sida 338",
+     "bild": "C0017042_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017042_00177",
+     "lasning": "Nills, Swen Persons och hust Ingård N[ilsdr, avskuret i kanten] barn i Flämsta föddes d 21 apr. [1757]; vittnen Måns Börjesson i Gottsten, Lars Olsson i Flämsta, dr. Bengt Bengtsson i Gottsten",
+     "styrker": "Nämns som far när Nils Svensson föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "hösten 1753 med Ingrid Nilsdotter",
+     "ar": 1753,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/1 (1693-1761)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1753",
+     "ar": 1753,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/1 (1693-1761)"
+    }
+   ]
+  },
+  {
+   "id": "ingrid-nilsdotter-1729",
+   "namn": "Ingrid Nilsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sven-persson-flamstad"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Skrivs Ingård i vigsel- och födelseboken och Ingrid i husförhörslängden.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mogata, SE/VALA/00250/C/1 (1693-1761)",
+     "sida": "sida 117",
+     "bild": "C0017042_00067",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017042_00067",
+     "lasning": "16 p. Trin. 1753: wigdes dr. Swen Persson i Fläm[stad] med pigan Ingård Nilsdr i Gottsten",
+     "styrker": "Vigsel, båda hemorterna"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mogata, SE/VALA/00250/C/1 (1693-1761)",
+     "sida": "sida 338",
+     "bild": "C0017042_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017042_00177",
+     "lasning": "Nills, Swen Persons och hust Ingård N[ilsdr, avskuret i kanten] barn i Flämsta föddes d 21 apr. [1757]; vittnen Måns Börjesson i Gottsten, Lars Olsson i Flämsta, dr. Bengt Bengtsson i Gottsten",
+     "styrker": "Nämns som mor när Nils Svensson föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mogata, SE/VALA/00250/A I/1 (1799-1808)",
+     "sida": "sida 102",
+     "bild": "C0017023_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00058",
+     "lasning": "Flämstad: Nils Svensson =57 Mogata, [gift] 1788; h. Cajsa Persdr =69 [Börrum?]; son Sven =89; dotr Inga =91; do Asa Cajsa =95; do Stina Maja 1799; son Nils Petter(?) 1802; mod. enk. Ingrid Nilsdr =29 [Mogata]",
+     "styrker": "Hushåll, födelseår, vigselår, släktband i tre led"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1729",
+     "ar": 1729,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    },
+    {
+     "typ": "gift",
+     "text": "hösten 1753 med Sven Persson",
+     "ar": 1753,
+     "ort": "Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/1 (1693-1761)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till 1753",
+     "ar": 1753,
+     "ort": "Gottsten, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/1 (1693-1761)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1753 till efter 1799",
+     "ar": 1753,
+     "ort": "Flämstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/A I/1 (1799-1808)"
+    }
+   ]
+  },
+  {
+   "id": "kristina-a",
+   "namn": "Kristina Andersdotter",
+   "kon": "K",
+   "far": "anders-olsson",
+   "mor": "stina-a",
+   "makar": [
+    "johan-hellman"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Döpt till Stina. Alla födda i Hedesunda 1866 är genomgångna, och ingen annan passar. Vigseln med Johan Hellman finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/7 (1862-1880)",
+     "sida": "år 1866 nr 122",
+     "bild": "A0008569_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008569_00049",
+     "lasning": "29 sept. 1866, dop 30: Stina; Anders Olsson och dess hu Stina Ersdotter i Sevalbo, modern 24 år; vittnen bl.a. bonden Anders Larsson och hu Brita Ersdotter i Sevalbo",
+     "styrker": "Födelse, föräldrar, ort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)",
+     "sida": "sida 765",
+     "bild": "C0031227_00276",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031227_00276",
+     "lasning": "Sevalbo: Fdt. Eric Olsson 1807 11/3; † H. Stina Nilsdotter 1810 26/12; Måg Anders Olsson 1832 24/4, gift 1865 26/12; H. Stina Ersdotter 1842 22/4; D. Stina 1866 29/9; D. Anna Lena 1869",
+     "styrker": "Hushåll i tre led, exakta födelsedatum, vigsel"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "29 september 1866",
+     "ar": 1866,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/7 (1862-1880)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1866 till efter 1869",
+     "ar": 1866,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    }
+   ]
+  },
+  {
+   "id": "anders-olsson",
+   "namn": "Anders Olsson",
+   "kon": "M",
+   "far": "olof-olsson-harmyra",
+   "mor": "lena-nilsdotter-1805",
+   "makar": [
+    "stina-a"
+   ],
+   "yrke": "bonde, fördelstagare",
+   "status": "belagt",
+   "anm": "Boken kallar byn Swalbo. Den heter Sevallbo och ligger i Hedesunda. Anders gifte in sig där.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1832 nr 30",
+     "bild": "C0031244_00076",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00076",
+     "lasning": "24 april 1832: Anders; bond. Olof Olsson i Harmyra, h:n Lena Nilsdotter, 27 år; faddrar bl.a. skogvakt. E. Lindqvist i Sevalbo och dess h. Karin Nilsdr",
+     "styrker": "Födelse, föräldrar, ort"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)",
+     "sida": "år 1865 nr 27",
+     "bild": "A0008577_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008577_00010",
+     "lasning": "26 dec. 1865: Bondesonen Anders Olsson i Harmyra 24/4 1832, Fördelstagaredottren Stina Ersdotter i Sevalbo 22/4 1842. Brudens fader, fördelstag. Eric Olsson i Sevalbo, personligen närvarande, biföll",
+     "styrker": "Vigsel, födelsedatum, brudens far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)",
+     "sida": "sida 765",
+     "bild": "C0031227_00276",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031227_00276",
+     "lasning": "Sevalbo: Fdt. Eric Olsson 1807 11/3; † H. Stina Nilsdotter 1810 26/12; Måg Anders Olsson 1832 24/4, gift 1865 26/12; H. Stina Ersdotter 1842 22/4; D. Stina 1866 29/9; D. Anna Lena 1869",
+     "styrker": "Hushåll i tre led, exakta födelsedatum, vigsel"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/7 (1862-1880)",
+     "sida": "år 1866 nr 122",
+     "bild": "A0008569_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008569_00049",
+     "lasning": "29 sept. 1866, dop 30: Stina; Anders Olsson och dess hu Stina Ersdotter i Sevalbo, modern 24 år; vittnen bl.a. bonden Anders Larsson och hu Brita Ersdotter i Sevalbo",
+     "styrker": "Nämns som far när Kristina Andersdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "24 april 1832",
+     "ar": 1832,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1865 med Stina Ersdotter",
+     "ar": 1865,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1832 till 1865",
+     "ar": 1832,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1865 till efter 1869",
+     "ar": 1865,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    }
+   ]
+  },
+  {
+   "id": "stina-a",
+   "namn": "Stina Ersdotter",
+   "kon": "K",
+   "far": "eric-olsson-1807",
+   "mor": "stina-nilsdotter-1810",
+   "makar": [
+    "anders-olsson"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Boken skriver Kristina Andersdotter. Originalen har Stina Ersdotter, dotter till Eric Olsson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1842 nr 33",
+     "bild": "C0031244_00145",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00145",
+     "lasning": "22 [april 1842], dop 24: Christina; torp. Eric Olsson i Sevalbo, hustru Stina Nilsdotter, 31 år",
+     "styrker": "Födelse, föräldrar, ort"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)",
+     "sida": "år 1865 nr 27",
+     "bild": "A0008577_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008577_00010",
+     "lasning": "26 dec. 1865: Bondesonen Anders Olsson i Harmyra 24/4 1832, Fördelstagaredottren Stina Ersdotter i Sevalbo 22/4 1842. Brudens fader, fördelstag. Eric Olsson i Sevalbo, personligen närvarande, biföll",
+     "styrker": "Vigsel, födelsedatum, brudens far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)",
+     "sida": "sida 765",
+     "bild": "C0031227_00276",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031227_00276",
+     "lasning": "Sevalbo: Fdt. Eric Olsson 1807 11/3; † H. Stina Nilsdotter 1810 26/12; Måg Anders Olsson 1832 24/4, gift 1865 26/12; H. Stina Ersdotter 1842 22/4; D. Stina 1866 29/9; D. Anna Lena 1869",
+     "styrker": "Hushåll i tre led, exakta födelsedatum, vigsel"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/7 (1862-1880)",
+     "sida": "år 1866 nr 122",
+     "bild": "A0008569_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008569_00049",
+     "lasning": "29 sept. 1866, dop 30: Stina; Anders Olsson och dess hu Stina Ersdotter i Sevalbo, modern 24 år; vittnen bl.a. bonden Anders Larsson och hu Brita Ersdotter i Sevalbo",
+     "styrker": "Nämns som mor när Kristina Andersdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "22 april 1842",
+     "ar": 1842,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1865 med Anders Olsson",
+     "ar": 1865,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1842 till efter 1869",
+     "ar": 1842,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    }
+   ]
+  },
+  {
+   "id": "eric-olsson-1807",
+   "namn": "Eric Olsson",
+   "kon": "M",
+   "far": "olof-andersson-harf",
+   "mor": "anna-andersdotter-harf",
+   "makar": [
+    "stina-nilsdotter-1810"
+   ],
+   "yrke": "torpare, fördelstagare",
+   "status": "belagt",
+   "anm": "Länken till föräldrarna i Harf är trolig: födelsedagen och fadersnamnet stämmer, men flytten till Sevallbo är inte läst.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)",
+     "sida": "sida 765",
+     "bild": "C0031227_00276",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031227_00276",
+     "lasning": "Sevalbo: Fdt. Eric Olsson 1807 11/3; † H. Stina Nilsdotter 1810 26/12; Måg Anders Olsson 1832 24/4, gift 1865 26/12; H. Stina Ersdotter 1842 22/4; D. Stina 1866 29/9; D. Anna Lena 1869",
+     "styrker": "Hushåll i tre led, exakta födelsedatum, vigsel"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1842 nr 33",
+     "bild": "C0031244_00145",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00145",
+     "lasning": "22 [april 1842], dop 24: Christina; torp. Eric Olsson i Sevalbo, hustru Stina Nilsdotter, 31 år",
+     "styrker": "Nämns som far när Stina Ersdotter föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)",
+     "sida": "år 1865 nr 27",
+     "bild": "A0008577_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008577_00010",
+     "lasning": "26 dec. 1865: Bondesonen Anders Olsson i Harmyra 24/4 1832, Fördelstagaredottren Stina Ersdotter i Sevalbo 22/4 1842. Brudens fader, fördelstag. Eric Olsson i Sevalbo, personligen närvarande, biföll",
+     "styrker": "Vigsel, födelsedatum, brudens far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1807 nr 17",
+     "bild": "C0031243_00198",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00198",
+     "lasning": "11 mars 1807, dop 15: Eric; nämndem. Ol. Andersson i Harf, hustru Anna Andersdr ibid., 38 år",
+     "styrker": "Födelse, föräldrar, ort"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "11 mars 1807",
+     "ar": 1807,
+     "ort": "Harf, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1842 till efter 1867",
+     "ar": 1842,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    }
+   ]
+  },
+  {
+   "id": "stina-nilsdotter-1810",
+   "namn": "Stina Nilsdotter",
+   "kon": "K",
+   "far": "nils-larsson-sevallbo",
+   "mor": "cecilia-persdotter-1767",
+   "makar": [
+    "eric-olsson-1807"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dödstiden är läst ur ett kors i längden för 1867 till 1871.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)",
+     "sida": "sida 765",
+     "bild": "C0031227_00276",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031227_00276",
+     "lasning": "Sevalbo: Fdt. Eric Olsson 1807 11/3; † H. Stina Nilsdotter 1810 26/12; Måg Anders Olsson 1832 24/4, gift 1865 26/12; H. Stina Ersdotter 1842 22/4; D. Stina 1866 29/9; D. Anna Lena 1869",
+     "styrker": "Hushåll i tre led, exakta födelsedatum, vigsel"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1810 nr 89",
+     "bild": "C0031243_00216",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00216",
+     "lasning": "26 dec. 1810, dop 28: Stina; Nils Larsson i Säfvallbo, hustru Cecilia(?) Pehrsdr ibid., 43 år; faddrar bl.a. And. Larsson och dess hustru Stina Lindgren i Säfvallbo",
+     "styrker": "Födelse, föräldrar, ort"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1842 nr 33",
+     "bild": "C0031244_00145",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00145",
+     "lasning": "22 [april 1842], dop 24: Christina; torp. Eric Olsson i Sevalbo, hustru Stina Nilsdotter, 31 år",
+     "styrker": "Nämns som mor när Stina Ersdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "26 december 1810",
+     "ar": 1810,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "död",
+     "text": "mellan 1867 och 1871",
+     "ar": null,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1810 till sin död",
+     "ar": 1810,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/22 b (1867-1871)"
+    }
+   ]
+  },
+  {
+   "id": "olof-olsson-harmyra",
+   "namn": "Olof Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "lena-nilsdotter-1805"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Känd från sonens födelsepost och vigsel.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1832 nr 30",
+     "bild": "C0031244_00076",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00076",
+     "lasning": "24 april 1832: Anders; bond. Olof Olsson i Harmyra, h:n Lena Nilsdotter, 27 år; faddrar bl.a. skogvakt. E. Lindqvist i Sevalbo och dess h. Karin Nilsdr",
+     "styrker": "Nämns som far när Anders Olsson föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hedesunda, SE/HLA/1010068/E I/1 (1862-1894)",
+     "sida": "år 1865 nr 27",
+     "bild": "A0008577_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008577_00010",
+     "lasning": "26 dec. 1865: Bondesonen Anders Olsson i Harmyra 24/4 1832, Fördelstagaredottren Stina Ersdotter i Sevalbo 22/4 1842. Brudens fader, fördelstag. Eric Olsson i Sevalbo, personligen närvarande, biföll",
+     "styrker": "Vigsel, födelsedatum, brudens far"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1832",
+     "ar": 1832,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    }
+   ]
+  },
+  {
+   "id": "lena-nilsdotter-1805",
+   "namn": "Lena Nilsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-olsson-harmyra"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Födelseåret är räknat från åldern 27 år 1832.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)",
+     "sida": "år 1832 nr 30",
+     "bild": "C0031244_00076",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00076",
+     "lasning": "24 april 1832: Anders; bond. Olof Olsson i Harmyra, h:n Lena Nilsdotter, 27 år; faddrar bl.a. skogvakt. E. Lindqvist i Sevalbo och dess h. Karin Nilsdr",
+     "styrker": "Nämns som mor när Anders Olsson föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1805",
+     "ar": 1805,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1832",
+     "ar": 1832,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    }
+   ]
+  },
+  {
+   "id": "nils-larsson-sevallbo",
+   "namn": "Nils Larsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "cecilia-persdotter-1767"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1810 nr 89",
+     "bild": "C0031243_00216",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00216",
+     "lasning": "26 dec. 1810, dop 28: Stina; Nils Larsson i Säfvallbo, hustru Cecilia(?) Pehrsdr ibid., 43 år; faddrar bl.a. And. Larsson och dess hustru Stina Lindgren i Säfvallbo",
+     "styrker": "Nämns som far när Stina Nilsdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1810",
+     "ar": 1810,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    }
+   ]
+  },
+  {
+   "id": "cecilia-persdotter-1767",
+   "namn": "Cecilia Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "nils-larsson-sevallbo"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Förnamnet är svårläst. Födelseåret är räknat från åldern 43 år 1810.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1810 nr 89",
+     "bild": "C0031243_00216",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00216",
+     "lasning": "26 dec. 1810, dop 28: Stina; Nils Larsson i Säfvallbo, hustru Cecilia(?) Pehrsdr ibid., 43 år; faddrar bl.a. And. Larsson och dess hustru Stina Lindgren i Säfvallbo",
+     "styrker": "Nämns som mor när Stina Nilsdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1767",
+     "ar": 1767,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1810",
+     "ar": 1810,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    }
+   ]
+  },
+  {
+   "id": "olof-andersson-harf",
+   "namn": "Olof Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-andersdotter-harf"
+   ],
+   "yrke": "nämndeman",
+   "status": "troligt",
+   "anm": "Trolig far till Eric Olsson. Var nämndeman.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1807 nr 17",
+     "bild": "C0031243_00198",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00198",
+     "lasning": "11 mars 1807, dop 15: Eric; nämndem. Ol. Andersson i Harf, hustru Anna Andersdr ibid., 38 år",
+     "styrker": "Nämns som far när Eric Olsson föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1807",
+     "ar": 1807,
+     "ort": "Harf, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    }
+   ]
+  },
+  {
+   "id": "anna-andersdotter-harf",
+   "namn": "Anna Andersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-andersson-harf"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Trolig mor till Eric Olsson. Födelseåret är räknat från åldern 38 år 1807.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)",
+     "sida": "år 1807 nr 17",
+     "bild": "C0031243_00198",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00198",
+     "lasning": "11 mars 1807, dop 15: Eric; nämndem. Ol. Andersson i Harf, hustru Anna Andersdr ibid., 38 år",
+     "styrker": "Nämns som mor när Eric Olsson föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1769",
+     "ar": 1769,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1807",
+     "ar": 1807,
+     "ort": "Harf, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    }
+   ]
+  }
+ ],
+ "avvikelser": [
+  {
+   "titel": "Kristinas mor",
+   "bok": "Kristina Andersdotter, född 1842 (boken, s. 37).",
+   "motsagelse": "Födelseböckerna 1842 och 1866, vigselboken 1865 och husförhörslängden har Stina Ersdotter, född 22 april 1842.",
+   "person": "stina-a"
+  },
+  {
+   "titel": "Byn Swalbo",
+   "bok": "Anders Olsson var bonde i Swalbo (boken, s. 37).",
+   "motsagelse": "Byn heter Sevallbo och ligger i Hedesunda. Han föddes i Harmyra i samma socken.",
+   "person": "anders-olsson"
+  }
+ ],
+ "steg": {
+  "stina-mansdotter-1773": "Finns inte bland Ringarums födda i juli 1773.",
+  "olof-andersson-narebo": "Ringarums husförhörslängd omkring 1828 är inte läst än.",
+  "anna-maja-persdotter-1791": "Ringarums husförhörslängd omkring 1828 är inte läst än.",
+  "anders-andersson-kop": "Namnet är vanligt och åldern okänd, så födelseposten går inte att peka ut än.",
+  "catharina-svensdotter-appelgarden": "Namnet är vanligt och åldern okänd, så födelseposten går inte att peka ut än.",
+  "catharina-persdotter-1769": "Födelseposten i Börrum är inte läst än.",
+  "sven-persson-flamstad": "Födelsen är inte hittad.",
+  "ingrid-nilsdotter-1729": "Dopen i Mogata 1728 och 1729 behöver läsas i förstoring.",
+  "olof-olsson-harmyra": "Föräldrarna är inte sökta än.",
+  "lena-nilsdotter-1805": "Föräldrarna är inte sökta än.",
+  "nils-larsson-sevallbo": "Vigseln i Hedesunda är inte läst än.",
+  "cecilia-persdotter-1767": "Vigseln i Hedesunda är inte läst än.",
+  "olof-andersson-harf": "En längd som visar flytten från Harf till Sevallbo skulle göra kopplingen säker.",
+  "anna-andersdotter-harf": "En längd som visar flytten från Harf till Sevallbo skulle göra kopplingen säker."
+ }
+}

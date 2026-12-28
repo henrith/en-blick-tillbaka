@@ -1,0 +1,1473 @@
+{
+ "personer": [
+  {
+   "id": "emil",
+   "namn": "Emil Valfrid Johannes Karlsson",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "drev egen bilverkstad",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "43",
+   "makar": [
+    "ester"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "12 oktober 1900",
+     "ar": 1900,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 43"
+    },
+    {
+     "typ": "gift",
+     "text": "14 december 1929 med Ester Hellman",
+     "ar": 1929,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 46"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1930 i Hedemora",
+     "ar": 1930,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 46"
+    },
+    {
+     "typ": "död",
+     "text": "det år han skulle ha fyllt 94, alltså omkring 1994",
+     "ar": 1994,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 50"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "ester",
+   "namn": "Ester Linnéa Hellman",
+   "kon": "K",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "44",
+   "makar": [
+    "emil"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "23 oktober 1904",
+     "ar": 1904,
+     "ort": "Gysinge, Österfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 44"
+    },
+    {
+     "typ": "bodde",
+     "text": "från omkring 1930 i Hedemora",
+     "ar": 1930,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 46"
+    },
+    {
+     "typ": "död",
+     "text": "87 år gammal, omkring 1991 eller 1992",
+     "ar": 1992,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 50"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "karl-emil",
+   "namn": "Karl Emil Ohlsson",
+   "kon": "M",
+   "far": "olaus",
+   "mor": "kajsa-helena",
+   "anm": "",
+   "yrke": "lantbrukare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "34",
+   "makar": [
+    "karolina"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1871",
+     "ar": 1871,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 31"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1913 på gården Foborg i Högsrum",
+     "ar": 1913,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    },
+    {
+     "typ": "död",
+     "text": "1932",
+     "ar": 1932,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "karolina",
+   "namn": "Hilda Karolina (Karin) Petersson",
+   "kon": "K",
+   "far": "nils-peter",
+   "mor": "christina-o",
+   "anm": "Hon och maken Karl Emil var kusiner. Därför leder två grenar till samma föräldrapar i Österhult.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "34",
+   "makar": [
+    "karl-emil"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1873",
+     "ar": 1873,
+     "ort": "Österhult, Mortorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1913 på gården Foborg i Högsrum",
+     "ar": 1913,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    },
+    {
+     "typ": "död",
+     "text": "mars 1952, nästan 79 år gammal",
+     "ar": 1952,
+     "ort": "Eskilstuna",
+     "lager": "bok",
+     "kalla": "Boken, s. 35 och 59"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "olaus",
+   "namn": "Olaus Ohlsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "Gift första gången med Anna Christina Jonsdotter.",
+   "yrke": "lantbrukare, kommunalfullmäktiges ordförande",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "31",
+   "makar": [
+    "kajsa-helena"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1817 på Backagården",
+     "ar": 1817,
+     "ort": "Igelösa, Voxtorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 31"
+    },
+    {
+     "typ": "bodde",
+     "text": "ägde gård med 40 tunnland jord",
+     "ar": 1871,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 31"
+    },
+    {
+     "typ": "död",
+     "text": "januari 1906",
+     "ar": 1906,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "kajsa-helena",
+   "namn": "Kajsa Helena Pettersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "Syster till Nils Peter Petersson enligt boken.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "31",
+   "makar": [
+    "olaus"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1833",
+     "ar": 1833,
+     "ort": "Österhult, Mortorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 32"
+    },
+    {
+     "typ": "bodde",
+     "text": "på gården i Trottorp",
+     "ar": 1871,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 31"
+    },
+    {
+     "typ": "död",
+     "text": "hösten 1912",
+     "ar": 1912,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "nils-peter",
+   "namn": "Nils Peter Petersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "Bror till Kajsa Helena Pettersdotter enligt boken.",
+   "yrke": "lantbrukare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "32",
+   "makar": [
+    "christina-o"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1829",
+     "ar": 1829,
+     "ort": "Österhult, Mortorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 32"
+    },
+    {
+     "typ": "bodde",
+     "text": "övertog gården i Österhult",
+     "ar": 1873,
+     "ort": "Österhult, Mortorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 32"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "christina-o",
+   "namn": "Christina Olsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "32",
+   "makar": [
+    "nils-peter"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1838",
+     "ar": 1838,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 32"
+    },
+    {
+     "typ": "bodde",
+     "text": "på gården i Österhult",
+     "ar": 1873,
+     "ort": "Österhult, Mortorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 32"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "johan-hellman",
+   "namn": "Johan Edvard Hellman",
+   "kon": "M",
+   "far": "nils-hellman",
+   "mor": "christina-c",
+   "anm": "",
+   "yrke": "rallare, förman, arrendator",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "kristina-a"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1862",
+     "ar": 1862,
+     "ort": "Gusum, Ringarum",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "dräng i Löten, Gusum, 1875 till 1880",
+     "ar": 1875,
+     "ort": "Gusum, Ringarum",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "soldat vid livregementet i Stockholm, tre år",
+     "ar": 1880,
+     "ort": "Stockholm",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "gift",
+     "text": "1890 med Kristina Andersdotter",
+     "ar": 1890,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "bodde",
+     "text": "arbetade vid sulfatfabriken i Gysinge",
+     "ar": 1890,
+     "ort": "Gysinge, Österfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "arrenderade i Lärkebo från 1905 och Laggarbo från 1918",
+     "ar": 1905,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "död",
+     "text": "1922",
+     "ar": 1922,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "kristina-a",
+   "namn": "Kristina Andersdotter",
+   "kon": "K",
+   "far": "anders-olsson",
+   "mor": "stina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "johan-hellman"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1866",
+     "ar": 1866,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Gysinge",
+     "ar": 1890,
+     "ort": "Gysinge, Österfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Lärkebo och Laggarbo",
+     "ar": 1905,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "död",
+     "text": "juldagen 1939, hos dottern Selma i Hagaström",
+     "ar": 1939,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 13"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "nils-hellman",
+   "namn": "Nils Johan Hellman",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "skräddare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "christina-c"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1822",
+     "ar": 1822,
+     "ort": "Mogata",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Evalund, Sörby ägor",
+     "ar": 1862,
+     "ort": "Gusum, Ringarum",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "christina-c",
+   "namn": "Christina Catharina Olovsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "nils-hellman"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1828",
+     "ar": 1828,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Evalund, Sörby ägor",
+     "ar": 1862,
+     "ort": "Gusum, Ringarum",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anders-olsson",
+   "namn": "Anders Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "Bonde i \"Swalbo\". Vilken by det är har vi inte kunnat avgöra än.",
+   "yrke": "bonde",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "stina-a"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "bonde i Swalbo",
+     "ar": 1866,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "stina-a",
+   "namn": "Kristina (Stina) Andersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [
+    "anders-olsson"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1842",
+     "ar": 1842,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "hos dottern på äldre dagar",
+     "ar": 1906,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "död",
+     "text": "1920",
+     "ar": 1920,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "herbert",
+   "namn": "Oskar Herbert Thunberg",
+   "kon": "M",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "trädgårdsmästare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "51",
+   "makar": [
+    "annie"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "15 mars 1901 på Hällby gård",
+     "ar": 1901,
+     "ort": "Hällby, Västerfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "gift",
+     "text": "1923 med Annie Björkman",
+     "ar": 1923,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": 1924,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "trädgårdsmästare på Tvetabergs herrgård, 1931 till 1938",
+     "ar": 1931,
+     "ort": "Tvetaberg, Tveta",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Folkärna från sommaren 1940",
+     "ar": 1940,
+     "ort": "Avesta",
+     "lager": "bok",
+     "kalla": "Boken, s. 53"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Högbo utanför Avesta från 1946",
+     "ar": 1946,
+     "ort": "Avesta",
+     "lager": "bok",
+     "kalla": "Boken, s. 53"
+    },
+    {
+     "typ": "död",
+     "text": "11 juli 1970 på Avesta lasarett",
+     "ar": 1970,
+     "ort": "Avesta",
+     "lager": "bok",
+     "kalla": "Boken, s. 54"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "annie",
+   "namn": "Annie Susanna Björkman",
+   "kon": "K",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "sömmerska",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "51",
+   "makar": [
+    "herbert"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "10 april 1903",
+     "ar": 1903,
+     "ort": "Sörstafors, Kolbäck",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås från 1918",
+     "ar": 1918,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "på Tvetaberg, 1931 till 1938",
+     "ar": 1931,
+     "ort": "Tvetaberg, Tveta",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Folkärna och Avesta från sommaren 1940",
+     "ar": 1940,
+     "ort": "Avesta",
+     "lager": "bok",
+     "kalla": "Boken, s. 53"
+    },
+    {
+     "typ": "död",
+     "text": "27 februari 1990 på Avesta lasarett",
+     "ar": 1990,
+     "ort": "Avesta",
+     "lager": "bok",
+     "kalla": "Boken, s. 54"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "oscar-edvin",
+   "namn": "Oscar Edvin Thunberg",
+   "kon": "M",
+   "far": "anders-fredrik",
+   "mor": "maria-sophia",
+   "anm": "",
+   "yrke": "målare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "emma"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1878",
+     "ar": 1878,
+     "ort": "Örserum, Västervik",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "målarlärling i Västerås från tonåren",
+     "ar": 1894,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "på Hällby gård när sonen Herbert föddes",
+     "ar": 1901,
+     "ort": "Hällby, Västerfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    },
+    {
+     "typ": "död",
+     "text": "december 1922, begravd på julafton",
+     "ar": 1922,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "emma",
+   "namn": "Emma Charlotta Sjöberg",
+   "kon": "K",
+   "far": null,
+   "mor": "sara",
+   "anm": "Boken nämner modern Sara Sjöberg men ingen far.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "oscar-edvin"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1873",
+     "ar": 1873,
+     "ort": "Ramnäs",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "på Hällby gård när sonen Herbert föddes",
+     "ar": 1901,
+     "ort": "Hällby, Västerfärnebo",
+     "lager": "bok",
+     "kalla": "Boken, s. 51"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "sara",
+   "namn": "Sara Sjöberg",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "i Ramnäs när dottern föddes",
+     "ar": 1873,
+     "ort": "Ramnäs",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anders-fredrik",
+   "namn": "Anders Fredrik Thunberg",
+   "kon": "M",
+   "far": "anders-thunberg",
+   "mor": "anna-caisa",
+   "anm": "Gift första gången med Maja Lena Carlsdotter. Boken anger 1839, när han själv var sex år, så det årtalet måste vara fel.",
+   "yrke": "statdräng",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "maria-sophia"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1833",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "statdräng i Ludvigsdal en tid",
+     "ar": 1860,
+     "ort": "Västervik",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "gift",
+     "text": "1876 med Maria Sophia Johansdotter",
+     "ar": 1876,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Törnsfall",
+     "ar": 1877,
+     "ort": "Törnsfall",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Örserum",
+     "ar": 1878,
+     "ort": "Örserum, Västervik",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "död",
+     "text": "omkring 1893, när sonen Oscar Edvin var 15 år",
+     "ar": 1893,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "maria-sophia",
+   "namn": "Maria Sophia Johansdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "anders-fredrik"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1853 i Gölpa",
+     "ar": 1853,
+     "ort": "Västrum",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Örserum",
+     "ar": 1878,
+     "ort": "Örserum, Västervik",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anders-thunberg",
+   "namn": "Anders Thunberg",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "dräng",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "anna-caisa"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1801 i Stockby, Fiskaretorpet",
+     "ar": 1801,
+     "ort": "Lofta",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "flyttade senare till Loftahammar",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anna-caisa",
+   "namn": "Anna Caisa Lomberg",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "piga",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "anders-thunberg"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "i Loftahammar när sonen föddes",
+     "ar": 1833,
+     "ort": "Loftahammar",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "per-ulrik",
+   "namn": "Per Ulrik Björkman",
+   "kon": "M",
+   "far": "johan-bjorkman",
+   "mor": "johanna-h",
+   "anm": "",
+   "yrke": "eldare, vaktmästare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [
+    "augusta"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1865",
+     "ar": 1865,
+     "ort": "Kungsåra",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "eldare vid pappersbruket i Sörstafors",
+     "ar": 1890,
+     "ort": "Sörstafors, Kolbäck",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås från 1918",
+     "ar": 1918,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "augusta",
+   "namn": "Augusta Josefina Wisell",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [
+    "per-ulrik"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "årtal saknas",
+     "ar": null,
+     "ort": "Sala",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Sörstafors",
+     "ar": 1890,
+     "ort": "Sörstafors, Kolbäck",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås från 1918",
+     "ar": 1918,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "död",
+     "text": "1941",
+     "ar": 1941,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "johan-bjorkman",
+   "namn": "Johan Björkman",
+   "kon": "M",
+   "far": "anders-andersson",
+   "mor": "johanna-p",
+   "anm": "Tog namnet Björkman efter födelseplatsen Björksta. Gift första gången med Anna Andersdotter Sandberg från Ängsö.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [
+    "johanna-h"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "årtal saknas",
+     "ar": null,
+     "ort": "Björksta",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "gift",
+     "text": "1863 med Johanna Gustava Hellsten",
+     "ar": 1863,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Kungsåra",
+     "ar": 1863,
+     "ort": "Kungsåra",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "död",
+     "text": "1868",
+     "ar": 1868,
+     "ort": "Kungsåra",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "johanna-h",
+   "namn": "Johanna Gustava Hellsten",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "piga på Darsta gård",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [
+    "johan-bjorkman"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1840",
+     "ar": 1840,
+     "ort": "Kungsåra",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    },
+    {
+     "typ": "bodde",
+     "text": "piga på Darsta gård",
+     "ar": 1863,
+     "ort": "Kungsåra",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anders-andersson",
+   "namn": "Anders Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "torpare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "johanna-p"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1783",
+     "ar": 1783,
+     "ort": "Björksta",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "torpare i Björksta",
+     "ar": 1810,
+     "ort": "Björksta",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "johanna-p",
+   "namn": "Johanna Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [
+    "anders-andersson"
+   ],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1786",
+     "ar": 1786,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Björksta",
+     "ar": 1810,
+     "ort": "Björksta",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  }
+ ],
+ "orter": {
+  "Trottorp, Halltorp": {
+   "lat": 56.5177,
+   "lon": 16.1194,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Högsrum, Halltorp": {
+   "lat": 56.498,
+   "lon": 16.1107,
+   "kalla": "TORA, Riksarkivet, Halltorps kyrkby"
+  },
+  "Igelösa, Voxtorp": {
+   "lat": 56.5277,
+   "lon": 16.1606,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Österhult, Mortorp": {
+   "lat": 56.6531,
+   "lon": 16.0292,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Eskilstuna": {
+   "lat": 59.3625,
+   "lon": 16.5132,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Hedemora": {
+   "lat": 60.2794,
+   "lon": 15.9872,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Avesta": {
+   "lat": 60.1479,
+   "lon": 16.1683,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Gysinge, Österfärnebo": {
+   "lat": 60.2884,
+   "lon": 16.8863,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Gävletrakten": {
+   "lat": 60.6642,
+   "lon": 17.07,
+   "kalla": "Wikidata, sockenläge för Valbo"
+  },
+  "Gusum, Ringarum": {
+   "lat": 58.2558,
+   "lon": 16.4912,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Mogata": {
+   "lat": 58.4515,
+   "lon": 16.4517,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Stockholm": {
+   "lat": 59.3251,
+   "lon": 18.0711,
+   "kalla": "allmän karta"
+  },
+  "Hällby, Västerfärnebo": {
+   "lat": 59.9376,
+   "lon": 16.2742,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Västerås": {
+   "lat": 59.6099,
+   "lon": 16.5448,
+   "kalla": "allmän karta"
+  },
+  "Tvetaberg, Tveta": {
+   "lat": 59.1584,
+   "lon": 17.6053,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Sörstafors, Kolbäck": {
+   "lat": 59.5828,
+   "lon": 16.2064,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Örserum, Västervik": {
+   "lat": 57.732,
+   "lon": 16.6483,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Västervik": {
+   "lat": 57.7585,
+   "lon": 16.6375,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Törnsfall": {
+   "lat": 57.8038,
+   "lon": 16.4656,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Loftahammar": {
+   "lat": 57.9075,
+   "lon": 16.6992,
+   "kalla": "Wikidata, sockenläge"
+  },
+  "Lofta": {
+   "lat": 57.9364,
+   "lon": 16.4633,
+   "kalla": "Wikidata, sockenläge"
+  },
+  "Västrum": {
+   "lat": 57.6639,
+   "lon": 16.5529,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Ramnäs": {
+   "lat": 59.7807,
+   "lon": 16.1896,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Kungsåra": {
+   "lat": 59.5956,
+   "lon": 16.7975,
+   "kalla": "Wikidata, sockenläge"
+  },
+  "Björksta": {
+   "lat": 59.6509,
+   "lon": 16.8301,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Sala": {
+   "lat": 59.9171,
+   "lon": 16.6028,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Halltorp": {
+   "lat": 56.498,
+   "lon": 16.1107,
+   "kalla": "TORA, Riksarkivet"
+  },
+  "Mortorp": {
+   "lat": 56.5867,
+   "lon": 16.0841,
+   "kalla": "TORA, Riksarkivet"
+  }
+ },
+ "avvikelser": [
+  {
+   "titel": "Anders Fredriks första vigsel",
+   "bok": "Gift 1839 med Maja Lena Carlsdotter (boken, s. 40).",
+   "motsagelse": "Han föddes 1833 enligt samma stycke och var alltså sex år. Rätt årtal ska sökas i vigselboken.",
+   "person": "anders-fredrik"
+  }
+ ]
+}

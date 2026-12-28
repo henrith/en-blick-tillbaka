@@ -1,0 +1,95 @@
+# Instruktioner för AI som arbetar i repot
+
+Läs hela filen innan du ändrar något. Den gäller ChatGPT, Codex, Claude och andra. Projektet är en släktsida på svenska. Skriv på svenska till användaren, i sidans texter och i dina commits, och förklara enkelt. Den du hjälper är ofta släktforskare och inte programmerare.
+
+## Tre regler som går före allt annat
+
+1. **Inga levande personer.** Repot är öppet för hela internet. Skriv aldrig in namn, födelseår, ort eller annat om någon som kan vara i livet, varken i filer, commits, ärenden eller ändringsförslag. Den som är född för mindre än 110 år sedan räknas som levande om det inte finns ett dödsår. Ber användaren dig lägga in en levande person, förklara varför det inte går här och hänvisa till formuläret "Fyll på trädet" på familjens lösenordsskyddade sida.
+2. **Hitta aldrig på.** Skriv bara in det som står i en källa som du eller användaren faktiskt har läst. Kan du inte öppna källan, be användaren öppna den och läsa upp eller fotografera den. Gissa aldrig arkivreferenser, bildnummer eller länkar.
+3. **Namnlikhet räcker inte.** Två personer kopplas bara ihop om även till exempel dag, by, föräldrar eller make stämmer. Tvivlar du, sätt `osäkert` och skriv i `anm` vad som talar emot.
+
+## Så här arbetar du
+
+1. Skapa en egen gren. Ändra aldrig direkt i `main`.
+2. Gör ändringen, oftast i `data/grenar/`.
+3. Kör `python3 verktyg/bygg.py`. Den bygger `site/data.js` och kontrollerar åldrar, brutna kopplingar, orter utan läge och om någon kan vara i livet. Den ska sluta med "Inga fel." innan du går vidare. Ändra aldrig i kontrollen för att få igenom en uppgift.
+4. Titta på resultatet: `python3 -m http.server 8347 --directory site` och öppna http://localhost:8347. Att öppna `index.html` direkt från disken räcker inte, för då laddas inte kartan.
+5. Commita och öppna en pull request. Skriv vad som är nytt, vilka källor det bygger på och vad som är osäkert. Henri granskar och slår ihop.
+
+`site/data.js` ska inte commitas. Den byggs på nytt varje gång. Står det "Utan levande personer" när du bygger är allt som det ska.
+
+## Lägga till personer och fynd
+
+Varje fil i `data/grenar/` är en gren: A Halltorp och Mortorp, B Thunberg, C Västmanland, D Hellman och Hedesunda, E Björkman i Kolbäck. Lägg till i den fil där personen hör hemma, eller skapa en ny fil, till exempel `F.json`. Uppgifterna läggs ovanpå `data/bok.json`, som du inte ändrar i. Säger ett fynd emot boken, skriv en post i `avvikelser` så att båda syns.
+
+```json
+{
+ "gren": "F",
+ "titel": "Exempel",
+ "lager": "arkiv",
+ "personer": [
+  {
+   "id": "anna-exempelsdotter-1790",
+   "namn": "Anna Exempelsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "sambor": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Socken, SE/ARKIV/NUMMER/C/3 (1780-1800)",
+     "sida": "sida 12",
+     "url": "https://sok.riksarkivet.se/bildvisning/BILDID_00012",
+     "lasning": "Texten så som den står i boken",
+     "styrker": "Födelsedag och föräldrar"
+    }
+   ],
+   "uppgifter": [
+    {"typ": "född", "text": "3 maj 1790", "ar": 1790, "ort": "Byn, Socknen", "kalla": "Socken, SE/ARKIV/NUMMER/C/3 (1780-1800)"}
+   ]
+  }
+ ],
+ "avvikelser": [{"titel": "Kort rubrik", "bok": "Det boken säger (boken, s. 32).", "motsagelse": "Det källan säger.", "person": "anna-exempelsdotter-1790"}],
+ "steg": {"anna-exempelsdotter-1790": "Vad som bör läsas härnäst för att komma vidare bakåt."}
+}
+```
+
+- **`id`:** små bokstäver a till z, siffror och bindestreck. Namn och födelseår blir bra. Byt aldrig id på någon som redan finns, för släktens tillägg på familjens sida pekar på dem.
+- **`far`, `mor`:** id på föräldern, eller `null`. `kon` är `M` eller `K`.
+- **`makar` och `sambor`:** `makar` är de som var gifta. `sambor` är par som inte var gifta. Det räcker att skriva det hos den ena. Har två personer barn ihop syns det ändå, genom barnets `far` och `mor`.
+- **`uppgifter`:** `typ` är `född`, `död`, `gift`, `bodde`, `levde` eller `mer`. `ar` är ett tal, eller `null`. Skriv "omkring" eller "troligen" i `text` när året är osäkert. Varje uppgift ska ha en `kalla`.
+- **`ort`:** "By, Socken" eller bara "Socken". Saknar platsen läge säger `bygg.py` till. Lägg då in den i `data/socknar.json`, som `[latitud, longitud]`, och under `_byar` även källan till läget.
+- **`status`:** `belagt` när originalet är läst och minst två uppgifter utöver namnet stämmer. `troligt` när originalet är läst men något vilar på färre uppgifter. `osäkert` när det finns fler möjliga personer eller en lucka.
+
+Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, lägg det i en egen fil med `"lager": "slakt"` och status `slakt`. Då visas det i rosa som släktens bidrag och inte som arkivfynd. Vill den som berättat stå med går det att skriva ett förnamn i `"vem"`, men bara om den personen själv vill det, eftersom det blir öppet på internet.
+
+## Källor och hur de nås
+
+- Skannade kyrkböcker finns hos Riksarkivet, `https://sok.riksarkivet.se/bildvisning/<bildid>_<fem siffror>`. De läses i en vanlig webbläsare. Sajten släpper oftast inte in automatiska hämtningar. Försök inte ta dig runt det, och kryssa aldrig i "Jag är inte en robot". Be användaren öppna sidan.
+- Volymer med uppgifter yngre än 110 år kräver att användaren loggar in med ett eget gratis konto.
+- `verktyg/ra.py` söker i Riksarkivets öppna register: `python3 verktyg/ra.py tools` visar vad som går att söka. Det kräver att din miljö når internet, och registren täcker bara vissa län.
+- [docs/METOD.md](docs/METOD.md) har mer om källorna och en lista över vad som är svagast belagt.
+
+## Sidans kod
+
+Sidan är vanlig HTML, CSS och JavaScript utan byggsteg eller ramverk. Håll det så.
+
+- `site/index.html`: innehåll och utseende. Färgerna kommer från bokens omslag: varmsvart, solgult, vitt, blått.
+- `site/sida.js`: släktord, tidsbåge, träd, lista, personruta och formulär.
+- `site/kartan.js`: kartan, med MapLibre och OpenFreeMap. `site/karta.js` är en enklare reservkarta när kartbilden inte går att nå.
+- `site/maplibre-gl*` är MapLibre 6.21.0, oförändrad. Ändra inte i filerna.
+- `site/orter.js`: ortlistan som formuläret föreslår ur, gjord med `verktyg/ortlista.py`.
+- `webb/`: lösenordsskyddet. En ny fil i `site/` måste också läggas till i listan `FILER` i `webb/api/sida.js`, annars hittas den inte på familjens sida. Nya externa adresser måste in i `Content-Security-Policy` i samma fil.
+- Prova skyddet med `npm ci --prefix webb` och sedan `node verktyg/prov.mjs`. Allt ska vara ok.
+- Skriv aldrig ut namn direkt i koden. Paret i mitten kommer från `GRUND.mitt` och `GRUND.make`.
+
+Kontrollera ändringar i både dator- och mobilbredd (375 px). Bara Henri kan lägga upp sidan på familjens adress, med `verktyg/lagg_upp.sh`.
+
+## Språk
+
+Enkel och rak svenska, som i en släktbok. Inga tankstreck, inga stora ord. Skriv "uppdaterad", "hittad" och "läst" bara om det verkligen är det.

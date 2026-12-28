@@ -1,0 +1,28 @@
+{
+ "_om": "Socknarnas läge. Byar utan eget läge visas på kartan vid sin socken. Källa: Wikidata, utom där annat står.",
+ "Ringarum": [58.3333, 16.4489],
+ "Hedesunda": [60.3789, 17.0189],
+ "Irsta": [59.5986, 16.7058],
+ "Kärrbo": [59.5544, 16.7544],
+ "Romfartuna": [59.7306, 16.5583],
+ "Skultuna": [59.6994, 16.4281],
+ "Stora Tuna": [60.4519, 15.4753],
+ "Voxtorp": [56.5383, 16.1425],
+ "Badelunda": [59.6406, 16.6281],
+ "Börrum": [58.3456, 16.5983],
+ "Västanfors": [59.9878, 15.8061],
+ "Svedvi": [59.5914, 16.2719],
+ "Västra Ed": [58.0131, 16.4758],
+ "Östra Ed": [58.0283, 16.6692],
+ "_byar": {
+  "Runtorp, Mortorp": [56.6084, 15.9681, "Wikidata"],
+  "Harmyra, Hedesunda": [60.2969, 17.1303, "Wikidata"],
+  "Sevallbo, Hedesunda": [60.3136, 17.1103, "TORA, Riksarkivet"],
+  "Kungsby, Kungsåra": [59.5942, 16.8007, "Wikidata, Kungsbyn"],
+  "Ändesta, Kungsåra": [59.6027, 16.795, "TORA, Riksarkivet"],
+  "Målhammar, Björksta": [59.6007, 16.8879, "TORA, Riksarkivet"],
+  "Fjällsta, Svedvi": [59.5989, 16.2806, "TORA, Riksarkivet"],
+  "Smedstorp, Ramnäs": [59.8207, 16.1414, "TORA, Riksarkivet, Seglingsberg"],
+  "Gölpan, Västrum": [57.6353, 16.5906, "TORA, Riksarkivet"]
+ }
+}

@@ -1,0 +1,1532 @@
+{
+ "gren": "A",
+ "titel": "Södra Kalmar län",
+ "personer": [
+  {
+   "id": "karl-emil",
+   "namn": "Karl Emil Ohlsson",
+   "kon": "M",
+   "far": "olaus",
+   "mor": "kajsa-helena",
+   "makar": [
+    "karolina"
+   ],
+   "yrke": "lantbrukare",
+   "status": "belagt",
+   "anm": "Födelseboken har 11 november 1871, husförhörslängderna 11 oktober. Födelseboken gäller. Han och Karolina var kusiner: hans mor och hennes far var syskon.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Halltorp, SE/VALA/00123/C/6 (1861-1886)",
+     "sida": "sida 75",
+     "bild": "A0008659_00040",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0008659_00040",
+     "lasning": "nr 40: Nov. 11, döpt Nov 17, Carl Emil, Bond Olaus Olsson, Kajsa Lena Petersdtr, Trottorp, p. 127",
+     "styrker": "Födelsedatum, ort, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)",
+     "sida": "sida 127",
+     "bild": "C0027290_00125",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027290_00125",
+     "lasning": "Trottorp nr 1: Bonden Olaus Olsson 1817 27/9 Woxtorp; Hustr. Kajsa Lena Petersdr 1833 27/6 Mortorp; vigda 21/10 1858; barn bl.a. Carl Emil 1871 11/10",
+     "styrker": "Föräldrar, födelseförsamlingar, vigseldatum, barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "11 november 1871",
+     "ar": 1871,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/C/6 (1861-1886)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1871",
+     "ar": 1871,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    }
+   ]
+  },
+  {
+   "id": "karolina",
+   "namn": "Hilda Karolina (Karin) Petersson",
+   "kon": "K",
+   "far": "nils-peter",
+   "mor": "christina-o",
+   "makar": [
+    "karl-emil"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Döpt till Hilda Carolina. Hon och Karl Emil var kusiner: hennes far och hans mor var syskon.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/5 (1861-1879)",
+     "sida": "",
+     "bild": "A0015234_00074",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0015234_00074",
+     "lasning": "nr 43: f. 25 juli 1873, döpt 2 aug, Bond Pet. Petersson & Christina Olsdtr, Österhult 1, p. 318",
+     "styrker": "Födelsedatum, ort, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)",
+     "sida": "sida 318",
+     "bild": "C0028229_00304",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028229_00304",
+     "lasning": "Österhult nr 1: Bond. Peter Petersson 29 18/1 Mortorp, gift 62 30/12(?); Hustru Christina Olsdtr 38 13/1 Woxtorp, inflyttad från Woxtorp; barn Pehr Olof Victor 63 15/9, Carl Johan 65 31/10, Elise Marie 67, Amanda Christina 69 28/10, Ida Sofia 71 27/10, Hilda Carolina 73 25/7, Sture Fabian(?) 77 5/5, död",
+     "styrker": "Hushållet, födelsedata, barnen"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "25 juli 1873",
+     "ar": 1873,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/5 (1861-1879)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1873",
+     "ar": 1873,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)"
+    }
+   ]
+  },
+  {
+   "id": "olaus",
+   "namn": "Olaus Ohlsson",
+   "kon": "M",
+   "far": "olof-jonsson-1784",
+   "mor": "elin-jonsdotter-1793",
+   "makar": [
+    "kajsa-helena"
+   ],
+   "yrke": "hemmansägare",
+   "status": "belagt",
+   "anm": "Gift första gången med Anna Christina Jonsdotter, enligt boken. Födelseboken nämner Igelösa men inte Backagården. En annan Olaus föddes samma månad i grannbyn Broby, men hans far hette Jonas Olsson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 98",
+     "bild": "C0029169_00060",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00060",
+     "lasning": "f. 29 sept 1817, döpt 5 okt: [Bond]en Olof Jonsson med Hustrun Elin 24 [år] Jons Dotter i Igellösa Son",
+     "styrker": "Födelsedatum, ort, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)",
+     "sida": "sida 127",
+     "bild": "C0027290_00125",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027290_00125",
+     "lasning": "Trottorp nr 1: Bonden Olaus Olsson 1817 27/9 Woxtorp; Hustr. Kajsa Lena Petersdr 1833 27/6 Mortorp; vigda 21/10 1858; barn bl.a. Carl Emil 1871 11/10",
+     "styrker": "Föräldrar, födelseförsamlingar, vigseldatum, barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/10 (1871-1880)",
+     "sida": "sida 127",
+     "bild": "C0027291_00133",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027291_00133",
+     "lasning": "Eger Olaus Olsson 1817 29/9 Woxtorp; Kajsa Lena Petersdtr 1833 27/6 Mortorp; 58 21/10",
+     "styrker": "Föräldrar, födelseförsamlingar, vigseldatum, barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 332",
+     "bild": "C0027286_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
+     "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
+     "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "29 september 1817",
+     "ar": 1817,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "21 oktober 1858 med Kajsa Helena Pettersdotter",
+     "ar": 1858,
+     "ort": "",
+     "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1817",
+     "ar": 1817,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1861",
+     "ar": 1861,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    }
+   ]
+  },
+  {
+   "id": "kajsa-helena",
+   "namn": "Kajsa Helena Pettersdotter",
+   "kon": "K",
+   "far": "peter-persson-1793",
+   "mor": "maria-olsdotter-1799",
+   "makar": [
+    "olaus"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Skrivs Cajsa Lena i originalen. Födelseboken och Mortorps längd har 27 maj 1833, Halltorps längder 27 juni.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 491",
+     "bild": "C0028236_00257",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00257",
+     "lasning": "nr 34: d. 27 [maj 1833] föddes Bonden Peter Perssons och hans hf. Maria Ols dtr i Österhult Dotter, döptes d. 2 Junii",
+     "styrker": "Födelsedatum, ort, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)",
+     "sida": "sida 69",
+     "bild": "C0028225_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028225_00086",
+     "lasning": "Österhult: Peter Petersson 1793, H. Maria Olsdtr 1799, barn Johanna 1825 16/2, Johan 1826 18/12, Peter 1829 18/1, Christina 1831 11/2, Cajsa Lena 1833 27/5, Sophia 1835, August 1838",
+     "styrker": "Att Peter (Nils Peter) och Cajsa Lena är helsyskon"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)",
+     "sida": "sida 86",
+     "bild": "C0028227_00098",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
+     "lasning": "Bond Peter Pehrsson, Mortorp 1793 20/6(?); Hust. Maria Olsdoter, Do 1799 12/1(?); Cajsa Lena överstruken, till Halltorp 1858; sonen Peter 1829 18/1 Bond från 1860",
+     "styrker": "Familjen samlad, flytten till Halltorp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)",
+     "sida": "sida 127",
+     "bild": "C0027290_00125",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027290_00125",
+     "lasning": "Trottorp nr 1: Bonden Olaus Olsson 1817 27/9 Woxtorp; Hustr. Kajsa Lena Petersdr 1833 27/6 Mortorp; vigda 21/10 1858; barn bl.a. Carl Emil 1871 11/10",
+     "styrker": "Föräldrar, födelseförsamlingar, vigseldatum, barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "27 maj 1833",
+     "ar": 1833,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "21 oktober 1858 med Olaus Ohlsson",
+     "ar": 1858,
+     "ort": "",
+     "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1833 till 1858",
+     "ar": 1833,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1861",
+     "ar": 1861,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    }
+   ]
+  },
+  {
+   "id": "nils-peter",
+   "namn": "Nils Peter Petersson",
+   "kon": "M",
+   "far": "peter-persson-1793",
+   "mor": "maria-olsdotter-1799",
+   "makar": [
+    "christina-o"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Kallas bara Peter eller Petter i de original som är lästa. Namnet Nils finns bara i boken.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 412",
+     "bild": "C0028236_00217",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00217",
+     "lasning": "nr 3: d. 18 föddes, d. 25 döptes [jan 1829] Bonden Petter Peterssons i Österhult och hustru Maria Olsdtrs ... Peter",
+     "styrker": "Födelsedatum, ort, föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)",
+     "sida": "sida 69",
+     "bild": "C0028225_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028225_00086",
+     "lasning": "Österhult: Peter Petersson 1793, H. Maria Olsdtr 1799, barn Johanna 1825 16/2, Johan 1826 18/12, Peter 1829 18/1, Christina 1831 11/2, Cajsa Lena 1833 27/5, Sophia 1835, August 1838",
+     "styrker": "Att Peter (Nils Peter) och Cajsa Lena är helsyskon"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)",
+     "sida": "sida 86",
+     "bild": "C0028227_00098",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
+     "lasning": "Bond Peter Pehrsson, Mortorp 1793 20/6(?); Hust. Maria Olsdoter, Do 1799 12/1(?); Cajsa Lena överstruken, till Halltorp 1858; sonen Peter 1829 18/1 Bond från 1860",
+     "styrker": "Familjen samlad, flytten till Halltorp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)",
+     "sida": "sida 318",
+     "bild": "C0028229_00304",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028229_00304",
+     "lasning": "Österhult nr 1: Bond. Peter Petersson 29 18/1 Mortorp, gift 62 30/12(?); Hustru Christina Olsdtr 38 13/1 Woxtorp, inflyttad från Woxtorp; barn Pehr Olof Victor 63 15/9, Carl Johan 65 31/10, Elise Marie 67, Amanda Christina 69 28/10, Ida Sofia 71 27/10, Hilda Carolina 73 25/7, Sture Fabian(?) 77 5/5, död",
+     "styrker": "Hushållet, födelsedata, barnen"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "18 januari 1829",
+     "ar": 1829,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "30 december 1862 med Christina Olsdotter",
+     "ar": 1862,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1829 till 1877",
+     "ar": 1829,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)"
+    }
+   ]
+  },
+  {
+   "id": "christina-o",
+   "namn": "Christina Olsdotter",
+   "kon": "K",
+   "far": "olof-petersson-1798",
+   "mor": "stina-thoresdotter-1809",
+   "makar": [
+    "nils-peter"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Voxtorps längd skriver 1828, men dagen, namnet och syskonen stämmer med födelseboken 1838.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)",
+     "sida": "sida 318",
+     "bild": "C0028229_00304",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028229_00304",
+     "lasning": "Österhult nr 1: Bond. Peter Petersson 29 18/1 Mortorp, gift 62 30/12(?); Hustru Christina Olsdtr 38 13/1 Woxtorp, inflyttad från Woxtorp; barn Pehr Olof Victor 63 15/9, Carl Johan 65 31/10, Elise Marie 67, Amanda Christina 69 28/10, Ida Sofia 71 27/10, Hilda Carolina 73 25/7, Sture Fabian(?) 77 5/5, död",
+     "styrker": "Hushållet, födelsedata, barnen"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 183",
+     "bild": "C0029169_00106",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00106",
+     "lasning": "f. 13 jan 1838, döpt 21 jan: Bonden Olof Peterssons i Nanntorp och dess Hustru Stina Thoresdotters dotter, Modren 28 år",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)",
+     "sida": "sida 243",
+     "bild": "C0029159_00139",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029159_00139",
+     "lasning": "Nanntorp nr 3: Bonden Olof Petersson 1798 6/8; Hustr. Stina Thorsdr 1809 23/4 (23 eller 29); barn Nils Peter 182[8](?), Johan 1831 12/6, Helena 1835, Kristina 13/1, Thore 1840",
+     "styrker": "Hushållet och födelsedata"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "13 januari 1838",
+     "ar": 1838,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "30 december 1862 med Nils Peter Petersson",
+     "ar": 1862,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1838",
+     "ar": 1838,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1863 till 1877",
+     "ar": 1863,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)"
+    }
+   ]
+  },
+  {
+   "id": "peter-persson-1793",
+   "namn": "Peter Persson",
+   "kon": "M",
+   "far": "pehr-nilsson-runtorp",
+   "mor": "ingrid-olofsdotter-1760",
+   "makar": [
+    "maria-olsdotter-1799"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Skrivs även Petersson. Kopplingen till föräldrarna vilar på att han bodde i Runtorp nr 3 tillsammans med änkan Ingrid, född 1760. En annan Peter Persson från Runtorp, född 1791, är utesluten.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 485",
+     "bild": "C0028235_00263",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00263",
+     "lasning": "d. 9 [juni 1793] Föddes Bonden Pehr Nilssons och dess hust. Ingrid Olofs dotters barn i Runtorp, döpt d. 16, Kallades Peter",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 45",
+     "bild": "C0028236_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00029",
+     "lasning": "1823 nr 12, d. 4 [nov]: Vigdes Drängen och tillträdande Hemmansbrukaren Peter Persson uti Runtorp med Pigan Maria Olsdtr uti Österhult",
+     "styrker": "Vigsel, patronymikon Persson, och att maken kom från Runtorp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)",
+     "sida": "sida 69",
+     "bild": "C0028225_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028225_00086",
+     "lasning": "Österhult: Peter Petersson 1793, H. Maria Olsdtr 1799, barn Johanna 1825 16/2, Johan 1826 18/12, Peter 1829 18/1, Christina 1831 11/2, Cajsa Lena 1833 27/5, Sophia 1835, August 1838",
+     "styrker": "Att Peter (Nils Peter) och Cajsa Lena är helsyskon"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)",
+     "sida": "sida 86",
+     "bild": "C0028227_00098",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
+     "lasning": "Bond Peter Pehrsson, Mortorp 1793 20/6(?); Hust. Maria Olsdoter, Do 1799 12/1(?); Cajsa Lena överstruken, till Halltorp 1858; sonen Peter 1829 18/1 Bond från 1860",
+     "styrker": "Familjen samlad, flytten till Halltorp"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 466",
+     "bild": "C0028235_00254",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00254",
+     "lasning": "d. 3 [nov 1791] Bonden Peter Håkanssons och hust. Elin Jons dotters barn i Runtorp, döpt d. 6, kallades Peter, modern 24",
+     "styrker": "Utesluter den andre Peter Persson i Runtorp på födelsedatum"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)",
+     "sida": "sida 8",
+     "bild": "C0028224_00067",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00067",
+     "lasning": "Runtorp No 3: Bond. Nils Pehrsson 1787, Hust. Cajsa 1796; Dr. Petter Pehrson 9/8 1793; Und. Enk. Ingrid 1760",
+     "styrker": "Drängen Peter Pehrsson f. 1793 på samma gård som undantagsänkan Ingrid f. 1760 och bonden Nils Pehrsson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "9 juni 1793",
+     "ar": 1793,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "4 november 1823 med Maria Olsdotter",
+     "ar": 1823,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1793 till 1823",
+     "ar": 1793,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1825 till 1860",
+     "ar": 1825,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)"
+    }
+   ]
+  },
+  {
+   "id": "maria-olsdotter-1799",
+   "namn": "Maria Olsdotter",
+   "kon": "K",
+   "far": "olof-nilsson-osterhult",
+   "mor": "stina-olofsdotter-1778",
+   "makar": [
+    "peter-persson-1793"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Längderna har en annan dag i januari 1799, men år, by och föräldrar stämmer.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 80",
+     "bild": "C0028236_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00048",
+     "lasning": "d. 6 [jan 1799] Föddes Bonden Olof Nilssons och dess hust. Stina Olofs dotters barn i Österhult, döpt d. 13 och kallades Maria",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 45",
+     "bild": "C0028236_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00029",
+     "lasning": "1823 nr 12, d. 4 [nov]: Vigdes Drängen och tillträdande Hemmansbrukaren Peter Persson uti Runtorp med Pigan Maria Olsdtr uti Österhult",
+     "styrker": "Vigsel, patronymikon Persson, och att maken kom från Runtorp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)",
+     "sida": "sida 69",
+     "bild": "C0028225_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028225_00086",
+     "lasning": "Österhult: Peter Petersson 1793, H. Maria Olsdtr 1799, barn Johanna 1825 16/2, Johan 1826 18/12, Peter 1829 18/1, Christina 1831 11/2, Cajsa Lena 1833 27/5, Sophia 1835, August 1838",
+     "styrker": "Att Peter (Nils Peter) och Cajsa Lena är helsyskon"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)",
+     "sida": "sida 86",
+     "bild": "C0028227_00098",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
+     "lasning": "Bond Peter Pehrsson, Mortorp 1793 20/6(?); Hust. Maria Olsdoter, Do 1799 12/1(?); Cajsa Lena överstruken, till Halltorp 1858; sonen Peter 1829 18/1 Bond från 1860",
+     "styrker": "Familjen samlad, flytten till Halltorp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)",
+     "sida": "sida 318",
+     "bild": "C0028229_00304",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028229_00304",
+     "lasning": "Österhult nr 1: Bond. Peter Petersson 29 18/1 Mortorp, gift 62 30/12(?); Hustru Christina Olsdtr 38 13/1 Woxtorp, inflyttad från Woxtorp; barn Pehr Olof Victor 63 15/9, Carl Johan 65 31/10, Elise Marie 67, Amanda Christina 69 28/10, Ida Sofia 71 27/10, Hilda Carolina 73 25/7, Sture Fabian(?) 77 5/5, död",
+     "styrker": "Hushållet, födelsedata, barnen"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "6 januari 1799",
+     "ar": 1799,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "4 november 1823 med Peter Persson",
+     "ar": 1823,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1799 till 1877",
+     "ar": 1799,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/5 (1830-1839)"
+    }
+   ]
+  },
+  {
+   "id": "olof-nilsson-osterhult",
+   "namn": "Olof Nilsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "stina-olofsdotter-1778"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Dog före 1851, då hustrun var änka.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 80",
+     "bild": "C0028236_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00048",
+     "lasning": "Bonden Olof Nilssons och dess hust. Stina Olofs dotters barn i Österhult",
+     "styrker": "Nämns som far när Maria Olsdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1799",
+     "ar": 1799,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    }
+   ]
+  },
+  {
+   "id": "stina-olofsdotter-1778",
+   "namn": "Stina Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-nilsson-osterhult"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Var 72 år när hon dog i maj 1851, så födelseåret är 1778 eller 1779.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 80",
+     "bild": "C0028236_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00048",
+     "lasning": "modern 20 år i januari 1799",
+     "styrker": "Nämns som mor när Maria Olsdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)",
+     "sida": "sida 86",
+     "bild": "C0028227_00098",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
+     "lasning": "Undantags Enk. Stina Olsdoter, Mortorp 1778(?) 20/3(?), död den 18 maji 1851, 72",
+     "styrker": "Död, ålder, födelsesocken, boende på dotterns gård"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1778",
+     "ar": 1778,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)"
+    },
+    {
+     "typ": "död",
+     "text": "18 maj 1851",
+     "ar": 1851,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1799 till 1851",
+     "ar": 1799,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)"
+    }
+   ]
+  },
+  {
+   "id": "pehr-nilsson-runtorp",
+   "namn": "Pehr Nilsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ingrid-olofsdotter-1760"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Dog före 1814, då hustrun var änka.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 485",
+     "bild": "C0028235_00263",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00263",
+     "lasning": "Bonden Pehr Nilssons och dess hust. Ingrid Olofs dotters barn i Runtorp",
+     "styrker": "Nämns som far när Peter Persson föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1793",
+     "ar": 1793,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "ingrid-olofsdotter-1760",
+   "namn": "Ingrid Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "pehr-nilsson-runtorp"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bodde kvar i Runtorp som änka på undantag 1810 till 1814.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 485",
+     "bild": "C0028235_00263",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00263",
+     "lasning": "modern 33 år i juni 1793",
+     "styrker": "Nämns som mor när Peter Persson föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)",
+     "sida": "sida 8",
+     "bild": "C0028224_00067",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00067",
+     "lasning": "Runtorp No 3: Bond. Nils Pehrsson 1787, Hust. Cajsa 1796; Dr. Petter Pehrson 9/8 1793; Und. Enk. Ingrid 1760",
+     "styrker": "Drängen Peter Pehrsson f. 1793 på samma gård som undantagsänkan Ingrid f. 1760 och bonden Nils Pehrsson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1760",
+     "ar": 1760,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1793 till 1814",
+     "ar": 1793,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    }
+   ]
+  },
+  {
+   "id": "olof-jonsson-1784",
+   "namn": "Olof Jonsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "elin-jonsdotter-1793"
+   ],
+   "yrke": "bonde, ålderman",
+   "status": "belagt",
+   "anm": "Gift första gången med Brita Nilsdotter, som dog 15 januari 1815. Hade en son, Johan, i det äktenskapet.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 98",
+     "bild": "C0029169_00060",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00060",
+     "lasning": "[Bond]en Olof Jonsson ... i Igellösa",
+     "styrker": "Nämns som far när Olaus Ohlsson föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 332",
+     "bild": "C0027286_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
+     "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
+     "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 321",
+     "bild": "C0027286_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00171",
+     "lasning": "Broby nr 4: Olof Jonsson 1784 25/7, första hustrun Brita Nilsdr 1784 4/9 död 15 jan 1815, sedan Elin Jonsd. 1793 30/1; Johan 1814 8/2; 1816 bor i Igellösa på hemmanet Nr 1",
+     "styrker": "Två äktenskap och flytten till Igelösa"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 343",
+     "bild": "C0029169_00188",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00188",
+     "lasning": "1816 maj 23 nr 2: Bonden och Enkomannen Olof Jon[sson] i Broby med Pigan Elin Jons Dott[er] i Igellösa. Skola bo i Broby",
+     "styrker": "Vigsel, att Olof var änkling, hemorter"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 201",
+     "bild": "C0028236_00108",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00108",
+     "lasning": "1814 nr 9: d. 8 [feb] föddes Bond. i Meltorp Olof Jonssons och Hustru Brita Nils dotters Barn",
+     "styrker": "Sonen Johan i första äktenskapet, och att Olof bodde i Meltorp i Mortorp"
+    },
+    {
+     "typ": "Inflyttningslängd",
+     "ref": "Halltorp, SE/VALA/00123/B I/1 (1812-1838)",
+     "sida": "sida 15",
+     "bild": "C0027294_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027294_00014",
+     "lasning": "1814 nr 4: Olof Jonsson från Mortorp tillika med hustru och Sonen Jo[han], skola bo i Broby",
+     "styrker": "Flytten från Mortorp"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "25 juli 1784",
+     "ar": 1784,
+     "ort": "",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "gift",
+     "text": "23 maj 1816 med Elin Jonsdotter",
+     "ar": 1816,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1814",
+     "ar": 1814,
+     "ort": "Meltorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1814 till 1816",
+     "ar": 1814,
+     "ort": "Broby, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1816 till 1838",
+     "ar": 1816,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    }
+   ]
+  },
+  {
+   "id": "elin-jonsdotter-1793",
+   "namn": "Elin Jonsdotter",
+   "kon": "K",
+   "far": "jon-jonsson-1744",
+   "mor": "brita-olofsdotter-1766",
+   "makar": [
+    "olof-jonsson-1784"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Inte samma person som Elin Jonsdotter i Runtorp, född 1767.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 98",
+     "bild": "C0029169_00060",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00060",
+     "lasning": "Hustrun Elin 24 [år] Jons Dotter",
+     "styrker": "Nämns som mor när Olaus Ohlsson föddes"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 41",
+     "bild": "C0029169_00031",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00031",
+     "lasning": "f. 30 jan 1793, döpt 3 feb: Ålderman Jonas Jönssons och Hustru Brita [27] Olofs dotter i S. Igellösa dotter Elin",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 332",
+     "bild": "C0027286_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
+     "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
+     "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 343",
+     "bild": "C0029169_00188",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00188",
+     "lasning": "1816 maj 23 nr 2: Bonden och Enkomannen Olof Jon[sson] i Broby med Pigan Elin Jons Dott[er] i Igellösa. Skola bo i Broby",
+     "styrker": "Vigsel, att Olof var änkling, hemorter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "30 januari 1793",
+     "ar": 1793,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "23 maj 1816 med Olof Jonsson",
+     "ar": 1816,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1793 till 1838",
+     "ar": 1793,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    }
+   ]
+  },
+  {
+   "id": "olof-petersson-1798",
+   "namn": "Olof Petersson",
+   "kon": "M",
+   "far": "pehr-hakansson-1764",
+   "mor": "elin-jonsdotter-1767",
+   "makar": [
+    "stina-thoresdotter-1809"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Skrivs även Persson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 77",
+     "bild": "C0028236_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00046",
+     "lasning": "d. 6 [aug 1798] Föddes Bonden Pehr Håkanssons och dess hust. Elin Jonsdoters barn i Runtorp, döpt d. 12 och kallades Olof, modern 30",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 47",
+     "bild": "C0028223_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00053",
+     "lasning": "Runtorp, åldrar 1805: Bonden Peter Håkansson 41, Hustrun Elin 38, Håkan 18, Nils 16, Peter 13, Jon 11, Johannes 9, Olof 7, Stina 2, Maria 0",
+     "styrker": "Olof i föräldrarnas hushåll, ungefärliga födelseår"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 348",
+     "bild": "C0029169_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00191",
+     "lasning": "1827 nov 22 nr 4: Drängen Olof Petersson ifrån Runtorp i Mortorp Socken och Pig. Stina Thores Dotter i Nanntorp der de skola bo",
+     "styrker": "Vigsel, makens och hustruns hemort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)",
+     "sida": "sida 243",
+     "bild": "C0029159_00139",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029159_00139",
+     "lasning": "Nanntorp nr 3: Bonden Olof Petersson 1798 6/8; Hustr. Stina Thorsdr 1809 23/4 (23 eller 29); barn Nils Peter 182[8](?), Johan 1831 12/6, Helena 1835, Kristina 13/1, Thore 1840",
+     "styrker": "Hushållet och födelsedata"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "6 augusti 1798",
+     "ar": 1798,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "gift",
+     "text": "22 november 1827 med Stina Thoresdotter",
+     "ar": 1827,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1798 till 1827",
+     "ar": 1798,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1827 till 1840",
+     "ar": 1827,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)"
+    }
+   ]
+  },
+  {
+   "id": "stina-thoresdotter-1809",
+   "namn": "Stina Thoresdotter",
+   "kon": "K",
+   "far": "thore-olofsson-nanntorp",
+   "mor": "kjerstin-jansdotter-1777",
+   "makar": [
+    "olof-petersson-1798"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Gifte sig vid 18 års ålder med Olof, som flyttade till hennes hemby.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 79",
+     "bild": "C0029169_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00050",
+     "lasning": "f. 23 april 1809, döpt 30: Bonden Thore Olofssons med Hustru Kjerstin Jansdotter [32 år] i Nantorp Dotter, i marginalen Stina",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 348",
+     "bild": "C0029169_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00191",
+     "lasning": "1827 nov 22 nr 4: Drängen Olof Petersson ifrån Runtorp i Mortorp Socken och Pig. Stina Thores Dotter i Nanntorp der de skola bo",
+     "styrker": "Vigsel, makens och hustruns hemort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)",
+     "sida": "sida 243",
+     "bild": "C0029159_00139",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029159_00139",
+     "lasning": "Nanntorp nr 3: Bonden Olof Petersson 1798 6/8; Hustr. Stina Thorsdr 1809 23/4 (23 eller 29); barn Nils Peter 182[8](?), Johan 1831 12/6, Helena 1835, Kristina 13/1, Thore 1840",
+     "styrker": "Hushållet och födelsedata"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "23 april 1809",
+     "ar": 1809,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "22 november 1827 med Olof Petersson",
+     "ar": 1827,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1809 till 1840",
+     "ar": 1809,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/3 (1825-1840)"
+    }
+   ]
+  },
+  {
+   "id": "pehr-hakansson-1764",
+   "namn": "Pehr Håkansson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "elin-jonsdotter-1767"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Skrivs även Peter. Kom till gården som måg hos Jon Persson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 77",
+     "bild": "C0028236_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00046",
+     "lasning": "d. 6 [aug 1798] Föddes Bonden Pehr Håkanssons och dess hust. Elin Jonsdoters barn i Runtorp, döpt d. 12 och kallades Olof, modern 30",
+     "styrker": "Nämns som far när Olof Petersson föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 47",
+     "bild": "C0028223_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00053",
+     "lasning": "Runtorp, åldrar 1805: Bonden Peter Håkansson 41, Hustrun Elin 38, Håkan 18, Nils 16, Peter 13, Jon 11, Johannes 9, Olof 7, Stina 2, Maria 0",
+     "styrker": "Olof i föräldrarnas hushåll, ungefärliga födelseår"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 466",
+     "bild": "C0028235_00254",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00254",
+     "lasning": "d. 3 [nov 1791] Bonden Peter Håkanssons och hust. Elin Jons dotters barn i Runtorp, döpt d. 6, kallades Peter, modern 24",
+     "styrker": "Utesluter den andre Peter Persson i Runtorp på födelsedatum"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 16",
+     "bild": "C0028222_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00028",
+     "lasning": "Runtorps by 1785: Jon Persson 52 (52 eller 56) Bondeman, inhyses; Hust. Sissela 43; dott. Elin 18 (struken), dott. Stina 12. Bredvid: Mågen Petter Håkansson, Bonde, 23, hustr. Elin Jonsdotter 19, sonen Håkan 4, son Nils 2",
+     "styrker": "Att Pehr Håkansson är måg till Jon Persson och Sissela, alltså att Elin är deras dotter"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)",
+     "sida": "sida 9",
+     "bild": "C0028224_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00068",
+     "lasning": "Runtorp No 4: Bond. Peter Håkansson 1764, Hust. Elin 1767, Son Nils 1789, Olof 6/8 1798, Stina, Maria, Anders, Jon 1794; Und. Enkan Cissilia 1744",
+     "styrker": "Födelseår, Olofs födelsedatum, och änkan Sissela kvar på gården"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1764",
+     "ar": 1764,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1785 till 1814",
+     "ar": 1785,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    }
+   ]
+  },
+  {
+   "id": "elin-jonsdotter-1767",
+   "namn": "Elin Jonsdotter",
+   "kon": "K",
+   "far": "jon-persson-1730",
+   "mor": "sissela-1743",
+   "makar": [
+    "pehr-hakansson-1764"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hennes far syns genom att Pehr Håkansson kallas måg i längden som börjar 1785.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 77",
+     "bild": "C0028236_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00046",
+     "lasning": "d. 6 [aug 1798] Föddes Bonden Pehr Håkanssons och dess hust. Elin Jonsdoters barn i Runtorp, döpt d. 12 och kallades Olof, modern 30",
+     "styrker": "Nämns som mor när Olof Petersson föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 47",
+     "bild": "C0028223_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00053",
+     "lasning": "Runtorp, åldrar 1805: Bonden Peter Håkansson 41, Hustrun Elin 38, Håkan 18, Nils 16, Peter 13, Jon 11, Johannes 9, Olof 7, Stina 2, Maria 0",
+     "styrker": "Olof i föräldrarnas hushåll, ungefärliga födelseår"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 466",
+     "bild": "C0028235_00254",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00254",
+     "lasning": "d. 3 [nov 1791] Bonden Peter Håkanssons och hust. Elin Jons dotters barn i Runtorp, döpt d. 6, kallades Peter, modern 24",
+     "styrker": "Utesluter den andre Peter Persson i Runtorp på födelsedatum"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 16",
+     "bild": "C0028222_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00028",
+     "lasning": "Runtorps by 1785: Jon Persson 52 (52 eller 56) Bondeman, inhyses; Hust. Sissela 43; dott. Elin 18 (struken), dott. Stina 12. Bredvid: Mågen Petter Håkansson, Bonde, 23, hustr. Elin Jonsdotter 19, sonen Håkan 4, son Nils 2",
+     "styrker": "Att Pehr Håkansson är måg till Jon Persson och Sissela, alltså att Elin är deras dotter"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)",
+     "sida": "sida 9",
+     "bild": "C0028224_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00068",
+     "lasning": "Runtorp No 4: Bond. Peter Håkansson 1764, Hust. Elin 1767, Son Nils 1789, Olof 6/8 1798, Stina, Maria, Anders, Jon 1794; Und. Enkan Cissilia 1744",
+     "styrker": "Födelseår, Olofs födelsedatum, och änkan Sissela kvar på gården"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1767",
+     "ar": 1767,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1785 till 1814",
+     "ar": 1785,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    }
+   ]
+  },
+  {
+   "id": "thore-olofsson-nanntorp",
+   "namn": "Thore Olofsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "kjerstin-jansdotter-1777"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 79",
+     "bild": "C0029169_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00050",
+     "lasning": "f. 23 april 1809, döpt 30: Bonden Thore Olofssons med Hustru Kjerstin Jansdotter [32 år] i Nantorp Dotter, i marginalen Stina",
+     "styrker": "Nämns som far när Stina Thoresdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1809",
+     "ar": 1809,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    }
+   ]
+  },
+  {
+   "id": "kjerstin-jansdotter-1777",
+   "namn": "Kjerstin Jansdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "thore-olofsson-nanntorp"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bara känd från dotterns födelsepost. Födelseåret är räknat från åldern 32 år 1809.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 79",
+     "bild": "C0029169_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00050",
+     "lasning": "f. 23 april 1809, döpt 30: Bonden Thore Olofssons med Hustru Kjerstin Jansdotter [32 år] i Nantorp Dotter, i marginalen Stina",
+     "styrker": "Nämns som mor när Stina Thoresdotter föddes"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1777",
+     "ar": 1777,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1809",
+     "ar": 1809,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    }
+   ]
+  },
+  {
+   "id": "jon-jonsson-1744",
+   "namn": "Jon Jönsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "brita-olofsdotter-1766"
+   ],
+   "yrke": "bonde, ålderman",
+   "status": "belagt",
+   "anm": "Födelseåret är svårläst, 1744 eller 1747.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 41",
+     "bild": "C0029169_00031",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00031",
+     "lasning": "f. 30 jan 1793, döpt 3 feb: Ålderman Jonas Jönssons och Hustru Brita [27] Olofs dotter i S. Igellösa dotter Elin",
+     "styrker": "Nämns som far när Elin Jonsdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 332",
+     "bild": "C0027286_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
+     "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
+     "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1744",
+     "ar": 1744,
+     "ort": "",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "död",
+     "text": "januari 1818",
+     "ar": 1818,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1793 till 1818",
+     "ar": 1793,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    }
+   ]
+  },
+  {
+   "id": "brita-olofsdotter-1766",
+   "namn": "Brita Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jon-jonsson-1744"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Åldern 27 år i födelseboken 1793 stämmer med längdens födelseår.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 41",
+     "bild": "C0029169_00031",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00031",
+     "lasning": "f. 30 jan 1793, döpt 3 feb: Ålderman Jonas Jönssons och Hustru Brita [27] Olofs dotter i S. Igellösa dotter Elin",
+     "styrker": "Nämns som mor när Elin Jonsdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 332",
+     "bild": "C0027286_00177",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
+     "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
+     "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1766",
+     "ar": 1766,
+     "ort": "",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1793 till 1818",
+     "ar": 1793,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    }
+   ]
+  },
+  {
+   "id": "jon-persson-1730",
+   "namn": "Jon Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sissela-1743"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Åldern i längden läses som 52 eller 56 år, vilket ger ett födelseår mellan 1729 och 1733. Dog före 1814.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 16",
+     "bild": "C0028222_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00028",
+     "lasning": "Runtorps by 1785: Jon Persson 52 (52 eller 56) Bondeman, inhyses; Hust. Sissela 43; dott. Elin 18 (struken), dott. Stina 12. Bredvid: Mågen Petter Håkansson, Bonde, 23, hustr. Elin Jonsdotter 19, sonen Håkan 4, son Nils 2",
+     "styrker": "Att Pehr Håkansson är måg till Jon Persson och Sissela, alltså att Elin är deras dotter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1730",
+     "ar": 1730,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1785 till 1792",
+     "ar": 1785,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    }
+   ]
+  },
+  {
+   "id": "sissela-1743",
+   "namn": "Sissela",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jon-persson-1730"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Att hon är Elins mor, och inte styvmor, bygger bara på åldrarna. Efternamnet är inte läst.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 16",
+     "bild": "C0028222_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00028",
+     "lasning": "Runtorps by 1785: Jon Persson 52 (52 eller 56) Bondeman, inhyses; Hust. Sissela 43; dott. Elin 18 (struken), dott. Stina 12. Bredvid: Mågen Petter Håkansson, Bonde, 23, hustr. Elin Jonsdotter 19, sonen Håkan 4, son Nils 2",
+     "styrker": "Att Pehr Håkansson är måg till Jon Persson och Sissela, alltså att Elin är deras dotter"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)",
+     "sida": "sida 9",
+     "bild": "C0028224_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00068",
+     "lasning": "Runtorp No 4: Bond. Peter Håkansson 1764, Hust. Elin 1767, Son Nils 1789, Olof 6/8 1798, Stina, Maria, Anders, Jon 1794; Und. Enkan Cissilia 1744",
+     "styrker": "Födelseår, Olofs födelsedatum, och änkan Sissela kvar på gården"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1743",
+     "ar": 1743,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1785 till 1814",
+     "ar": 1785,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    }
+   ]
+  }
+ ],
+ "avvikelser": [
+  {
+   "titel": "Nils Peters förnamn",
+   "bok": "Heter Nils Peter (boken, s. 32).",
+   "motsagelse": "Kallas bara Peter eller Petter i födelseboken 1829 och i fyra husförhörslängder.",
+   "person": "nils-peter"
+  }
+ ],
+ "steg": {
+  "olof-jonsson-1784": "Födelseposten finns varken i Voxtorp, Mortorp eller Arby. Halltorp, Ljungby och Hagby står på tur.",
+  "olof-nilsson-osterhult": "Vigseln, troligen 1798, är inte läst än.",
+  "stina-olofsdotter-1778": "Ingen födelsepost i Mortorp i mars 1778. Vigseln, troligen 1798, är inte läst än.",
+  "pehr-nilsson-runtorp": "Vigsel och föräldrar är inte sökta än.",
+  "ingrid-olofsdotter-1760": "Vigsel och föräldrar är inte sökta än.",
+  "pehr-hakansson-1764": "Föräldrarna är inte sökta än.",
+  "jon-persson-1730": "Vigseln i Mortorp på 1760-talet är inte läst än.",
+  "sissela-1743": "Vigseln i Mortorp på 1760-talet är inte läst än.",
+  "thore-olofsson-nanntorp": "Vigseln finns inte i Voxtorp 1792 till 1806. Åren därefter återstår.",
+  "kjerstin-jansdotter-1777": "Vigseln finns inte i Voxtorp 1792 till 1806. Åren därefter återstår.",
+  "jon-jonsson-1744": "Dödsnotisen i januari 1818 kan ge ålder och födelseår.",
+  "brita-olofsdotter-1766": "Ingen Brita i Voxtorps födelsebok januari till november 1766."
+ }
+}
