@@ -227,8 +227,8 @@ document.addEventListener("click", e => {
   const h = k => e.target.closest(`[data-${k}]`), b = h("bidra"), rad = e.target.closest("form.snabb"); let k;
   if (k = h("stalle")) visaStalle(k.dataset.stalle);
   else if (k = h("pakarta")) visaPaKartan(k.dataset.pakarta);
-  else if (k = h("mitt")) { $("ruta").close(); satMitt(k.dataset.mitt); $("tradram").scrollIntoView({behavior:"smooth", block:"center"}); }
-  else if (b) { $("ruta").close(); $("mer").open = true; $("b-person").value = b.dataset.bidra; visaFalt(); $("mer").scrollIntoView({behavior:"smooth"}); $("b-text").focus({preventScroll:true}); }
+  else if (k = h("mitt")) { $("ruta").close(); const behavior = lamnaStor($("tradram")); satMitt(k.dataset.mitt); $("tradram").scrollIntoView({behavior, block:"center"}); }
+  else if (b) { $("ruta").close(); const behavior = lamnaStor(); $("mer").open = true; $("b-person").value = b.dataset.bidra; visaFalt(); $("mer").scrollIntoView({behavior}); $("b-text").focus({preventScroll:true}); }
   else if (k = h("bort")) angraKnapp(k, k.dataset.bort, true);
   else if (k = h("angra")) angraKnapp(k, k.dataset.angra);
   else if (k = h("tillbaka")) laggTillbaka(k);
@@ -239,6 +239,7 @@ document.addEventListener("click", e => {
   else if (h("anda") && rad) sparaRad(rad, true);
   else if (k = h("peka")) peka(k.closest("form"), k.dataset.peka, k.dataset.vem);
   else if (k = h("visa")) visaITradet(k.dataset.visa);
+  else if (k = h("stor")) oppnaStor(k.dataset.stor);
   else if ((k = h("id")) && !drog) { if ($("stalle").open) $("stalle").close(); visa(k.dataset.id); }
 });
 document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("svg [data-id]")) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent("click", {bubbles:true})); } });
@@ -277,10 +278,11 @@ $("platsval").onclick = e => { const b = e.target.closest("[data-platsval]"); if
 // ---------- Tidsbågen: anorna ovanför mittpersonen, de yngre nedanför ----------
 // Det går att dra och zooma i bågen. zoom är förstoringen, vyX och vyY är mitten av det som visas (0 till 1 av hela bilden).
 // Text, prickar och streck växer mycket långsammare än bågen (e nedan), så det får plats fler namn ju närmare man går.
+const iStor = id => $("storbox").contains($(id)); // visas bågen eller trädet i helskärm just nu?
 let zoom = 1, vyX = .5, vyY = .5, bas = null, drog = false; // drog: musen eller fingret flyttade något, så det är inget klick
 let MAXZOOM = 7, hog = 1; // hog: på telefon blir rutan högre när man har zoomat in
 const ritaVy = () => { // flyttar bara utsnittet, ritar inte om
-  if (!bas) return; const ny = bas.smal && zoom > 1.001 ? Math.max(1, 1.3 * bas.w / bas.h) : 1;
+  if (!bas) return; const ny = bas.smal && !bas.stor && zoom > 1.001 ? Math.max(1, 1.3 * bas.w / bas.h) : 1;
   if (ny !== hog) { if (ny === 1) vyX = vyY = .5; else vyY += (ny - hog) / 2 / zoom; hog = ny; } // överkanten står still när höjden ändras
   const w = bas.w / zoom, h = bas.h * hog / zoom; $("bage").style.height = bas.px * hog + "px";
   // Hela vägen ut går det att dra en bit åt varje håll, inzoomad ända till kanten
@@ -290,11 +292,11 @@ const ritaVy = () => { // flyttar bara utsnittet, ritar inte om
   $("bagram").classList.toggle("nara", !hela); $("b-allt").hidden = hela; $("b-ut").disabled = zoom < 1.001; $("b-in").disabled = zoom > MAXZOOM - .01;
 };
 const ritaBage = () => {
-  const svg = $("bage"), W = svg.clientWidth, smal = W < 640;
+  const svg = $("bage"), W = svg.clientWidth, A = iStor("bagram") ? $("storbox").clientHeight : 0, smal = W < 640 || (A && A < 480); // A: höjden att fylla i helskärm
   if (!W) return;
   const e1 = zoom ** -.82, e = e1 * (smal ? .8 : 1), pk = e * (smal ? .72 : 1), namnut = !smal || zoom > 1.6, fokus = svg.contains(document.activeElement) && document.activeElement.matches(":focus-visible") ? document.activeElement.dataset.id : null;
   const f = n => n.toFixed(2), aldst = Math.min(...alla.map(p => fodd(p) || 9999)), ytterst = Math.min(1750, Math.floor((aldst - 15) / 50) * 50);
-  const R = Math.min(W / 2 - (smal ? 8 : 16), 560), cx = W / 2, cy = R + 14, djupast = id => { const b = barnTill(id); return b.length ? 1 + Math.max(...b.map(x => djupast(x.id))) : 0; }, led = Math.max(1, djupast(MITT)), ry = n => smal ? 14 + 39 * n : 24 + 61 * n, H = cy + ry(led) + (smal ? 14 : 88), r0 = smal ? 30 : 50;
+  const djupast = id => { const b = barnTill(id); return b.length ? 1 + Math.max(...b.map(x => djupast(x.id))) : 0; }, led = Math.max(1, djupast(MITT)), ry = n => smal ? 14 + 39 * n : 24 + 61 * n, under = ry(led) + (smal ? 14 : 88), R = Math.min(W / 2 - (smal ? 8 : 16), A ? Math.max(smal ? 110 : 240, A - under - (smal ? 20 : 70)) : 560), cx = W / 2, cy = R + 14, H = cy + under, r0 = smal ? 30 : 50;
   const rad = ar => r0 + (1935 - ar) / (1935 - ytterst) * (R - r0), pt = (a, r) => [cx + r * Math.cos(a), cy - r * Math.sin(a)];
   let s = "", noder = [];
   for (let ar = 1900; ar >= ytterst; ar -= 50) {
@@ -337,7 +339,9 @@ const ritaBage = () => {
   // Utsnittet när inget är förstorat: så mycket plats de längsta namnen behöver utanför bågen
   let ox = 0, oy = 0;
   if (!smal) for (const n of valjNamn(1)) { const langd = radie(n) + 13 + (kortnamn(n).length + (fodd(n.p) ? 5 : 0)) * 6.4; ox = Math.max(ox, langd * Math.abs(Math.cos(n.a)) - W / 2); oy = Math.max(oy, langd * Math.sin(n.a) - cy + 6); }
-  bas = {x: -ox, y: -oy, w: W + 2 * ox, h: H + oy, px: (H + oy) * W / (W + 2 * ox), smal}; MAXZOOM = smal ? 14 : 7;
+  bas = {x: -ox, y: -oy, w: W + 2 * ox, h: H + oy, px: (H + oy) * W / (W + 2 * ox), smal, stor:!!A, cx, cy, R, fyll:A / (H + oy)};
+  if (A) { const s = Math.max(bas.w / W, bas.h / A), w = W * s, h = A * s; Object.assign(bas, {x:bas.x - (w - bas.w) / 2, y:bas.y - (h - bas.h) / 2, w, h, px:A}); } // fyll hela rutan, med bågen i mitten
+  MAXZOOM = smal ? 14 : 7;
   const medNamn = namnut ? valjNamn(e) : new Set(), inre = new Map();
   // Inzoomad: skriv ut även dem som står mitt på en gren, där det finns en lucka. Rutnätet håller reda på vad som är upptaget.
   if (zoom > 1.6) {
@@ -392,8 +396,8 @@ const styrZoom = (el, v) => { let pa = false, senast = 0, g0 = 1;
   el.addEventListener("pointermove", e => { if (e.pointerType === "mouse" && (e.movementX || e.movementY)) pa = true; }); el.addEventListener("pointerleave", () => pa = false);
   addEventListener("scroll", () => pa = false, {passive:true});
   el.addEventListener("wheel", e => {
-    const nyper = e.ctrlKey || e.metaKey, ut = e.deltaY > 0; if (!nyper && !pa) return v.forbi?.(e);
-    if (!nyper && ut && v.ute()) { if (performance.now() - senast < 250) { senast = performance.now(); e.preventDefault(); } return; }
+    const nyper = e.ctrlKey || e.metaKey, ut = e.deltaY > 0; if (!nyper && !pa && !el.closest("#stor")) return v.forbi?.(e); // i helskärm finns ingen sida att bläddra
+    if (!nyper && ut && v.ute()) { if (el.closest("#stor") || performance.now() - senast < 250) { senast = performance.now(); e.preventDefault(); } return; }
     e.preventDefault(); senast = performance.now(); const d = Math.max(-60, Math.min(60, e.deltaY * (e.deltaMode ? 20 : 1)));
     v.till(v.nu() * Math.exp(-d * (nyper ? .012 : .0045)), ...plats(e));
   }, {passive:false});
@@ -411,7 +415,7 @@ const styrZoom = (el, v) => { let pa = false, senast = 0, g0 = 1;
       fingrar.set(e.pointerId, [e.clientX, e.clientY]); const [a, b] = [...fingrar.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; drog = true;
       if (nyp) { vyX -= (m[0] - nyp.m[0]) / r.width / zoom; vyY -= (m[1] - nyp.m[1]) / r.height / zoom * hog; zoomaTill(zoom * l / nyp.l, (m[0] - r.left) / r.width, (m[1] - r.top) / r.height); } nyp = {l, m}; return;
     }
-    if (e.pointerType !== "mouse" && zoom < 1.001) return; // ett finger bläddrar sidan tills man har zoomat in
+    if (e.pointerType !== "mouse" && zoom < 1.001 && !iStor("bagram")) return; // ett finger bläddrar sidan tills man har zoomat in
     if (!drog && Math.hypot(e.clientX - start[0], e.clientY - start[1]) < 5) return;
     if (!drog) { drog = true; svg.classList.add("drar"); try { svg.setPointerCapture(e.pointerId); } catch {} }
     vyX -= (e.clientX - f[0]) / r.width / zoom; vyY -= (e.clientY - f[1]) / r.height / zoom * hog; fingrar.set(e.pointerId, [e.clientX, e.clientY]); ritaVy();
@@ -492,14 +496,15 @@ const ritaTrad = () => {
 const tradruta = () => [$("tradram").offsetWidth - 2, $("tradram").offsetHeight - 2]; // utan ramen
 const helSkala = () => { const [w, h] = tradruta(); return Math.max(.01, Math.min(1, (w - 2 * RX) / tradW, (h - 2 * RY) / tradH)); };
 const rulla = (x, y) => { const r = $("tradram"), [w, h] = tradruta(), inom = (v, max) => Math.max(0, Math.min(max, v)); rull = [inom(x, tradW * skala + 2 * kant[0] - w), inom(y, tradH * skala + 2 * kant[1] - h)]; r.scrollTo(...rull); };
+let tradmatt = null; const nyttMatt = () => zoomaTrad(helt ? 0 : skala, .5, .5, .5, .5, tradmatt); // rutan har bytt storlek: samma plats i trädet ska vara mitt i bild
 // Punkten i trädet som låg vid (fx, fy) i rutan hamnar vid (px, py). Allt räknas från 0 till 1.
-const zoomaTrad = (ny, px = .5, py = .5, fx = px, fy = py) => {
+const zoomaTrad = (ny, px = .5, py = .5, fx = px, fy = py, matt = tradruta()) => { // matt: hur stor rutan var när den rullades dit den står
   const r = $("tradram"), [w, h] = tradruta(), hel = helSkala(), nu = [r.scrollLeft, r.scrollTop].map((v, i) => Math.abs(v - rull[i]) < 1 ? rull[i] : v);
-  const x = (nu[0] + fx * w - kant[0]) / skala, y = (nu[1] + fy * h - kant[1]) / skala; skala = Math.max(hel, Math.min(MAXSKALA, ny)); helt = skala < hel * 1.001;
+  const x = (nu[0] + fx * matt[0] - kant[0]) / skala, y = (nu[1] + fy * matt[1] - kant[1]) / skala; skala = Math.max(hel, Math.min(MAXSKALA, ny)); helt = skala < hel * 1.001;
   const W = Math.max(w, tradW * skala + 2 * RX), H = Math.max(h, tradH * skala + 2 * RY); kant = [(W - tradW * skala) / 2, (H - tradH * skala) / 2];
   Object.assign($("tradyta").style, {width: W + "px", height: H + "px"}); Object.assign($("trad").style, {width: tradW + "px", height: tradH + "px", transform: `translate(${kant[0]}px,${kant[1]}px) scale(${skala})`});
   rulla(x * skala + kant[0] - px * w, y * skala + kant[1] - py * h);
-  $("t-allt").hidden = helt; $("t-ut").disabled = helt; $("t-in").disabled = skala > MAXSKALA - .001;
+  tradmatt = [w, h]; $("t-allt").hidden = helt; $("t-ut").disabled = helt; $("t-in").disabled = skala > MAXSKALA - .001;
 };
 const glidTrad = (ny, px, py) => { const fran = skala, till = Math.max(helSkala(), Math.min(MAXSKALA, ny)); glida(m => zoomaTrad(fran * (till / fran) ** m, px, py)); };
 const tillKort = k => { const [w, h] = tradruta(); rulla((k.offsetLeft + k.offsetWidth / 2) * skala + kant[0] - w / 2, (k.offsetTop + k.offsetHeight / 2) * skala + kant[1] - h / 2); };
@@ -507,12 +512,12 @@ const centrera = () => tillKort(document.querySelector(".k.mitt"));
 const satMitt = id => { mitt = id; ritaTrad(); centrera(); };
 // Visar en viss person, och byter mittperson bara om personen inte redan syns
 const visaITradet = id => {
-  const p = P[id]; if (!p) return; vem = "alla"; allt(); const kortet = () => document.querySelector(`.k[data-id="${CSS.escape(id)}"]`);
+  const p = P[id]; if (!p) return; $("ruta").close(); const behavior = lamnaStor($("tradram")); vem = "alla"; allt(); const kortet = () => document.querySelector(`.k[data-id="${CSS.escape(id)}"]`);
   if (!kortet() && !p.levande && anorna.includes(p)) satMitt(id);
   if (!kortet()) satMitt([p.far, p.mor, partners(id)[0], barnTill(id)[0]?.id].find(x => x && P[x]) || id);
   if (!kortet()) satMitt(id);
   if (skala < .7) zoomaTrad(1); // så att kortet går att läsa
-  const k = kortet(), r = $("tradram"); tillKort(k); r.scrollIntoView({behavior:"smooth", block:"center"}); k.focus({preventScroll:true});
+  const k = kortet(), r = $("tradram"); tillKort(k); r.scrollIntoView({behavior, block:"center"}); k.focus({preventScroll:true});
 };
 $("tillbaka").onclick = () => satMitt(MITT);
 $("raka").checked = raka; $("raka").onchange = e => { raka = e.target.checked; try { localStorage.setItem("raka", raka ? "1" : "0"); } catch {} ritaTrad(); centrera(); };
@@ -530,8 +535,27 @@ $("trad").addEventListener("click", e => { const u = e.target.closest("[data-upp
     const [a, b] = e.touches, R = r.getBoundingClientRect(), l = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), m = [((a.clientX + b.clientX) / 2 - R.left) / R.width, ((a.clientY + b.clientY) / 2 - R.top) / R.height];
     if (nyp) zoomaTrad(skala * l / nyp.l, ...m, ...nyp.m); nyp = {l, m}; }, {passive:false});
   for (const h of ["touchend", "touchcancel"]) r.addEventListener(h, () => nyp = null);
-  let bredd = innerWidth; addEventListener("resize", () => { if (innerWidth !== bredd || helt) { bredd = innerWidth; zoomaTrad(helt ? 0 : skala); } });
+  let bredd = innerWidth; addEventListener("resize", () => { if (innerWidth !== bredd || helt) { bredd = innerWidth; nyttMatt(); } });
 }
+
+// ---------- Helskärm ----------
+// Bågen eller trädet flyttas in i dialogen #stor, och hem igen när den stängs. Det är samma element hela tiden, så zoom, klick och filter fungerar likadant där.
+const STOR = {bagram:["vem", "Tidsbågen i helskärm"], tradbox:["tradval", "Släktträdet i helskärm"]};
+let bagvy = null, flyttat = null; // [elementet, platshållaren som står kvar på sidan] för det som är flyttat
+const flyttaVy = flytta => { // det i trädet som är mitt i bild före flytten är mitt i bild efteråt
+  glidnr++; const r = $("tradram"), [w, h] = tradruta(), mx = (r.scrollLeft + w / 2 - kant[0]) / skala, my = (r.scrollTop + h / 2 - kant[1]) / skala;
+  flytta(); ritaBage();
+  zoomaTrad(helt ? 0 : skala); const [w2, h2] = tradruta(); rulla(mx * skala + kant[0] - w2 / 2, my * skala + kant[1] - h2 / 2);
+};
+const oppnaStor = id => { if (flyttat) return; const [val, namn] = STOR[id]; $("stor").setAttribute("aria-label", namn); $("stor").showModal();
+  // Bågen: samma plats är mitt i bild som på sidan. På en telefon som hålls upprätt börjar den lite inzoomad, annars blir den inte större än den var.
+  bagvy = [zoom, vyX, vyY]; const b = zoom > 1.001 && [(bas.x + vyX * bas.w - bas.cx) / bas.R, (bas.y + vyY * bas.h - bas.cy) / bas.R];
+  flyttaVy(() => flyttat = [[$(id), $("storbox")], [$(val), $("storval")]].map(([el, mal]) => { const plats = document.createElement("div"); plats.style.cssText = `height:${el.offsetHeight}px;margin:${getComputedStyle(el).margin};grid-area:${getComputedStyle(el).gridArea}`; el.replaceWith(plats); mal.append(el); return [el, plats]; }));
+  if (iStor("bagram")) { if (b) { vyX = (bas.cx + b[0] * bas.R - bas.x) / bas.w; vyY = (bas.cy + b[1] * bas.R - bas.y) / bas.h; } else { vyX = vyY = .5; if (bas.smal && bas.fyll > 1.3) zoom = Math.min(2.2, bas.fyll * .85); } ritaBage(); }
+  $("stor-stang").focus({preventScroll:true}); };
+const stangStor = () => { if (!flyttat) return; const l = flyttat; flyttat = null; [zoom, vyX, vyY] = bagvy; flyttaVy(() => l.forEach(([el, plats]) => plats.replaceWith(el))); [zoom, vyX, vyY] = bagvy; ritaVy(); $("stor").close(); l[0][0].querySelector(".storknapp").focus({preventScroll:true}); }; // bågen på sidan står kvar som den var
+const lamnaStor = mal => { if (!flyttat || mal && $("stor").contains(mal)) return "smooth"; stangStor(); return "auto"; }; // när något annat på sidan ska visas. Svaret är hur sidan ska rulla dit: direkt om helskärmen täckte den.
+$("stor-stang").onclick = stangStor; $("stor").addEventListener("cancel", e => { if (e.target === $("stor")) { e.preventDefault(); stangStor(); } }); $("stor").addEventListener("close", () => { if (!$("stor").open) stangStor(); }); // händelsen kan komma sent, när vyn redan är öppnad igen
 
 // ---------- Kartan (själva kartmotorn finns i kartan.js) ----------
 const OMR = {"Hela släkten":null, "Kalmar":[15.7, 56.3, 16.6, 56.85], "Tjust och Östergötland":[15.7, 57.5, 17.2, 58.65], "Västmanland":[15.65, 59.35, 17.2, 60.05], "Dalarna och Gästrikland":[15.25, 59.95, 17.6, 60.85], "Stockholm":[17.5, 59.1, 18.5, 59.75], "Skåne":[12.4, 55.3, 14.1, 56.3], "Hela Sverige":[10.6, 55.2, 24.2, 69.1], "Hela världen":[-120, -45, 150, 70]};
@@ -563,8 +587,8 @@ const ritaKvar = () => {
   $("orter").innerHTML = PLATSER.map(s => `<li><button class="ort" data-ort="${esc(s.namn)}">${esc(s.namn)}</button>${platslank(s, "läs mer")}<div class="liten">${esc(platsort(s))}</div></li>`).join("");
 };
 const visaPaKartan = id => {
-  const s = PLATSER.find(s => s.id === id); if (!s) return; $("stalle").close(); $("ruta").close(); kval = "kvar"; valtAr = null; ritaKarta();
-  $("karta").scrollIntoView({block:"center", behavior:"smooth"}); if (kartan) kartan.flyg(s.namn); else flygTill = s.namn; // kartan kanske inte är laddad än
+  const s = PLATSER.find(s => s.id === id); if (!s) return; $("stalle").close(); $("ruta").close(); const behavior = lamnaStor(); kval = "kvar"; valtAr = null; ritaKarta();
+  $("karta").scrollIntoView({block:"center", behavior}); if (kartan) kartan.flyg(s.namn); else flygTill = s.namn; // kartan kanske inte är laddad än
 };
 const ritaKarta = () => {
   $("artal").max = Math.ceil(Math.max(...alla.flatMap(p => p.uppgifter.map(u => u.ar || 0))) / 5) * 5; $("artal").value = valtAr ?? 1640; // reglaget slutar vid den senaste uppgiften
@@ -908,7 +932,7 @@ const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(
 allt();
 try { const s = JSON.parse(localStorage.getItem("bidrag") || "{}"); falt.forEach(f => { if (s[f] != null && s[f] !== "") $(f).value = s[f]; }); if ($("b-person").selectedIndex < 0) $("b-person").value = ""; if ($("b-till").selectedIndex < 0) $("b-till").value = ""; visaFalt(); } catch {}
 centrera();
-const ro = new ResizeObserver(() => { ritaBage(); }); ro.observe($("start"));
+const ro = new ResizeObserver(() => { ritaBage(); if (iStor("tradram")) nyttMatt(); }); ro.observe($("start")); ro.observe($("storbox"));
 
 // ---------- Menyn: visar var på sidan man är ----------
 const menylankar = [...document.querySelectorAll('#meny a[href^="#"]')], rad = $("rad");
