@@ -100,6 +100,8 @@ svg [role=button]{cursor:pointer}svg [role=button]:focus-visible{outline:none}sv
 .maplibregl-popup-content button[data-id]{display:block;width:100%;min-height:40px;padding:5px 0;background:none;border:0;border-top:1px solid var(--linje);text-align:left;font-weight:400;font-size:16px}.maplibregl-popup-content button[data-id]:hover{color:var(--guld)}
 .maplibregl-popup-content button span{display:block;font-size:14.5px;line-height:1.4;font-weight:300;color:var(--dov)}.maplibregl-popup-content button .bor{color:var(--ink);font-weight:400}.maplibregl-popup-content button .saknas{color:var(--ros)}
 .maplibregl-popup-content p{margin:0 0 8px;font-size:15.5px;line-height:1.4}.maplibregl-popup-content .platslank{display:block;min-height:40px;text-align:left;font-size:16px}
+.maplibregl-cooperative-gesture-screen{opacity:0} /* tipset om två fingrar ska inte blinka till när kartan laddas */
+.maplibregl-popup{z-index:3} /* över zoomknapparna, som annars täcker namnet på en telefon */
 .maplibregl-popup-close-button{width:36px;height:36px;font-size:22px;color:var(--ink)}
 .maplibregl-popup-anchor-bottom .maplibregl-popup-tip{border-top-color:#fff!important}.maplibregl-popup-anchor-top .maplibregl-popup-tip{border-bottom-color:#fff!important}.maplibregl-popup-anchor-left .maplibregl-popup-tip{border-right-color:#fff!important}.maplibregl-popup-anchor-right .maplibregl-popup-tip{border-left-color:#fff!important}
 .maplibregl-ctrl-group button{width:40px!important;height:40px!important}
