@@ -68,7 +68,10 @@ const barnTill = id => D.personer.filter(b => b.far === id || b.mor === id).sort
 const partners = id => [...new Set([...barnTill(id).map(b => b.far === id ? b.mor : b.far), ...P[id].makar, ...P[id].sambor])].filter(x => x && P[x]);
 const gifta = (a, b) => P[a].makar.includes(b), sambor = (a, b) => P[a].sambor.includes(b);
 const parord = (a, b) => gifta(a, b) ? "gift med" : sambor(a, b) ? "partner till" : "har barn med";
-const fornamn = p => p.namn.split(/[ ,]/)[0];
+const fornamn = p => p.tilltal || p.namn.split(/[ ,]/)[0]; // tilltalsnamnet är frivilligt. Utan det används det första namnet.
+// Hela namnet med tilltalsnamnet understruket, om det är känt och ingår i namnet
+const namnHtml = (p, namn = p.namn) => { const i = p.tilltal ? (" " + namn + " ").search(new RegExp("[ (]" + p.tilltal.replace(/[\\^$.*+?()[\]{}|\/]/g, "\\$&") + "[ ),]", "iu")) : -1; return i < 0 ? esc(namn) : `${esc(namn.slice(0, i))}<u>${esc(namn.slice(i, i + p.tilltal.length))}</u>${esc(namn.slice(i + p.tilltal.length))}`; };
+const kallad = p => p.tilltal && !namnHtml(p).includes("<u>") ? `kallad ${p.tilltal}` : ""; // smeknamn som inte ingår i namnet
 const enligt = (p, man, kvinna, annars) => p.kon === "M" ? man : p.kon === "K" ? kvinna : annars;
 const lagg = (id, o, g) => { (S[id] ??= []).includes(o) || S[id].push(o); GEN[id] ??= g; }; // generation: plus = äldre, minus = yngre
 const raknaSlakt = () => {
@@ -101,12 +104,13 @@ const heltal = (v, a, b) => { v = Math.round(Number(v)); return v >= a && v <= b
 const lagen = (v, m) => v != null && v !== "" && Math.abs(v) <= m ? Number(v) : null;
 const tid = d => new Date(d), datum = d => tid(d).toLocaleDateString("sv-SE", {day:"numeric", month:"long", ...(tid(d).getFullYear() === new Date().getFullYear() ? {} : {year:"numeric"})});
 const rensa = t => { const x = (k, n) => String(t[k] ?? "").trim().slice(0, n), la = Number(t.lat), lo = Number(t.lon), lage = t.lat != null && t.lon != null && Math.abs(la) <= 90 && Math.abs(lo) <= 180;
-  return {id:x("id", 60), slag:t.slag === "person" ? "person" : "uppgift", person:x("person", 60), namn:x("namn", 120), kon:["M", "K"].includes(t.kon) ? t.kon : "", rel:x("rel", 12), till:x("till", 60), andra:x("andra", 60),
-    fodd:heltal(t.fodd, 1400, 2100), dod:heltal(t.dod, 1400, 2100), ort:x("ort", 80), lat:lage ? la : null, lon:lage ? lo : null, bor:x("bor", 80), borlat:t.bor && lagen(t.borlat, 90), borlon:t.bor && lagen(t.borlon, 180), tom:x("tom", 40).split(",").filter(f => ["fodd", "ort", "bor"].includes(f)), text:x("text", 4000), kalla:x("kalla", 300), av:x("av", 80), skapad:x("skapad", 40), borttagen:x("borttagen", 40), borttagenAv:x("borttagenAv", 80), aterstalld:x("aterstalld", 40), aterstalldAv:x("aterstalldAv", 80)}; };
+  return {id:x("id", 60), slag:t.slag === "person" ? "person" : "uppgift", person:x("person", 60), namn:x("namn", 120), tilltal:x("tilltal", 40), kon:["M", "K"].includes(t.kon) ? t.kon : "", rel:x("rel", 12), till:x("till", 60), andra:x("andra", 60),
+    fodd:heltal(t.fodd, 1400, 2100), dod:heltal(t.dod, 1400, 2100), ort:x("ort", 80), lat:lage ? la : null, lon:lage ? lo : null, bor:x("bor", 80), borlat:t.bor && lagen(t.borlat, 90), borlon:t.bor && lagen(t.borlon, 180), tom:x("tom", 40).split(",").filter(f => ["tilltal", "fodd", "ort", "bor"].includes(f)), text:x("text", 4000), kalla:x("kalla", 300), av:x("av", 80), skapad:x("skapad", 40), borttagen:x("borttagen", 40), borttagenAv:x("borttagenAv", 80), aterstalld:x("aterstalld", 40), aterstalldAv:x("aterstalldAv", 80)}; };
 // För den som lever gäller det senaste som släkten har skrivit, fält för fält. Det äldre finns kvar i ändringsloggen.
 const samla = p => {
-  const g = {}; for (const t of p.tt) for (const f of ["namn", "fodd", "ort", "bor"]) if (t[f] || t.tom.includes(f)) g[f] = t;
+  const g = {}; for (const t of p.tt) for (const f of ["namn", "tilltal", "fodd", "ort", "bor"]) if (t[f] || t.tom.includes(f)) g[f] = t;
   const u = t => ({lager:"slakt", vem:t.av || "Släkting", kalla:t.kalla, tid:t.id});
+  if (g.tilltal) p.tilltal = g.tilltal.tilltal;
   if (!p.levande) { if (g.bor?.bor) p.uppgifter.push({typ:"bodde", text:"i " + g.bor.bor, ar:null, ort:g.bor.bor, ...u(g.bor)}); return; }
   if (g.namn) p.namn = g.namn.namn;
   const bok = p.uppgifter.find(x => x.typ === "född" && x.lager !== "slakt"), rader = [];
@@ -150,7 +154,7 @@ const fyllRuta = () => {
   const id = p.id, nara = (r, x) => x && P[x] ? `<button class="knapp" data-id="${esc(x)}">${r}: ${esc(P[x].namn)}${p.lankbok?.includes(r.toLowerCase()) ? " (enligt boken)" : ""}</button>` : "";
   const ordn = {"född":0, bor:1, gift:2, bodde:2, levde:2, "död":3, mer:4};
   const fakta = [...p.uppgifter].sort((a, b) => ordn[a.typ] - ordn[b.typ] || (a.ar || 0) - (b.ar || 0));
-  $("r-topp").innerHTML = `<h2 id="r-namn">${esc(p.namn)}</h2><p class="liten">${esc(slakt(p))}${p.yrke ? ", " + esc(p.yrke) : ""}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}`;
+  $("r-topp").innerHTML = `<h2 id="r-namn">${namnHtml(p)}</h2><p class="liten">${esc([slakt(p), p.yrke, kallad(p)].filter(Boolean).join(", "))}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}`;
   $("r-nya").innerHTML = nyknappar(p, kanNy(p)) + `<button type="button" class="ny-k" data-bidra="${esc(id)}">${p.levande ? "Berättelse, källa eller dödsår" : "Fyll i mer om " + esc(fornamn(p))}</button>`;
   $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${esc(uppText(u))}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.levande && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
     ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.levande || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
@@ -179,7 +183,7 @@ document.addEventListener("click", e => {
   else if ((k = h("id")) && !drog) visa(k.dataset.id);
 });
 document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("svg [data-id]")) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent("click", {bubbles:true})); } });
-$("stang").onclick = () => $("ruta").close(); $("ruta").addEventListener("close", () => { sparaAlla($("r")); lagUndan($("r")); iRutan = null; });
+$("stang").onclick = () => $("ruta").close(); $("ruta").addEventListener("close", () => { if ($("ruta").open) return; sparaAlla($("r")); lagUndan($("r")); iRutan = null; });
 $("ruta").onclick = e => { if (e.target === $("ruta")) $("ruta").close(); };
 
 // ---------- Tidsbågen: anorna ovanför mittpersonen, de yngre nedanför ----------
@@ -234,7 +238,7 @@ const ritaBage = () => {
     noder.push({p:b, a:v, r:r2, barn:egna, etikett:egna.length > 0 || n === 1}); if (egna.length) yngre(b.id, n + 1, v); else k++; } };
   yngre(MITT, 1, 0);
   // Namnen skrivs ut längst ut på varje gren, men bara där de får plats. De äldsta går först, och hela namn före dem där bara förnamnet är känt. De andra syns när man zoomar in eller pekar på pricken.
-  const kortnamn = n => { const d = n.p.namn.replace(/ \(.*?\)/, "").replace(/(\S+ \S+) i .+$/, "$1").split(" "); return d.length > 2 && d[1] !== "i" ? d[0] + " " + d.at(-1) : d.join(" "); };
+  const kortnamn = n => { const d = n.p.namn.replace(/ \(.*?\)/, "").replace(/(\S+ \S+) i .+$/, "$1").split(" "); if (n.p.tilltal) d[0] = n.p.tilltal; return d.length > 2 && d[1] !== "i" ? d[0] + " " + d.at(-1) : d.join(" "); };
   const radie = n => n.r ?? rad(n.ar), barafornamn = n => !n.p.levande && / i |^\S+$/.test(kortnamn(n)), lov2 = noder.filter(n => !n.barn.length).sort((a, b) => barafornamn(a) - barafornamn(b) || radie(b) - radie(a));
   const valjNamn = e => { const med = new Set(), plats = []; for (const n of lov2) {
     const fran = radie(n) + 13 * e, till = fran + (kortnamn(n).length + (fodd(n.p) ? 5 : 0)) * 6.6 * e;
@@ -282,27 +286,36 @@ const ritaBage = () => {
 // Zooma kring en punkt på skärmen (px, py räknat från bildens övre vänstra hörn, 0 till 1), så att det man pekar på står still
 let bildruta = 0; const ritaSnart = () => { bildruta ||= requestAnimationFrame(() => { bildruta = 0; ritaBage(); }); };
 const zoomaTill = (ny, px = .5, py = .5) => { ny = Math.max(1, Math.min(MAXZOOM, ny)); const d = 1 / zoom - 1 / ny; vyX += (px - .5) * d; vyY += (py - .5) * d * hog; if (ny === 1 && zoom > 1) vyX = vyY = .5; zoom = ny; ritaSnart(); };
-const glid = (ny, px, py) => { // mjuk zoom för knappar och dubbelklick
-  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return zoomaTill(ny, px, py);
-  const fran = zoom, t0 = performance.now(), x0 = vyX, y0 = vyY; ny = Math.max(1, Math.min(MAXZOOM, ny));
-  const steg = t => { const k = Math.min(1, (t - t0) / 220), m = k * (2 - k); if (ny === 1) { zoom = fran ** (1 - m); vyX = x0 + (.5 - x0) * m; vyY = y0 + (.5 - y0) * m; ritaBage(); } else zoomaTill(fran * (ny / fran) ** m, px, py); if (k < 1) requestAnimationFrame(steg); };
+// Mjuk rörelse för knappar och dubbelklick, i både bågen och trädet. f får ett tal som går från 0 till 1.
+let glidnr = 0; const glida = f => {
+  const nr = ++glidnr, t0 = performance.now(); if (matchMedia("(prefers-reduced-motion:reduce)").matches) return f(1);
+  const steg = t => { if (nr !== glidnr) return; const k = Math.max(0, Math.min(1, (t - t0) / 220)); f(k * (2 - k)); if (k < 1) requestAnimationFrame(steg); };
   requestAnimationFrame(steg);
 };
-{ const svg = $("bage"), fingrar = new Map(); let pa = false, senast = 0, nyp = null, start = null;
-  const plats = e => { const r = svg.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
-  $("b-in").onclick = () => glid(zoom * 1.7); $("b-ut").onclick = () => glid(zoom / 1.7); $("b-allt").onclick = () => { glid(1); $("b-in").focus({preventScroll:true}); };
-  // Mushjulet zoomar först när musen har rört sig över bågen, så att den som bara bläddrar förbi inte fastnar. Längst ut bläddrar hjulet sidan som vanligt.
-  svg.addEventListener("pointermove", e => { if (e.pointerType === "mouse" && (e.movementX || e.movementY)) pa = true; }); svg.addEventListener("pointerleave", () => pa = false);
+const glid = (ny, px, py) => {
+  const fran = zoom, x0 = vyX, y0 = vyY; ny = Math.max(1, Math.min(MAXZOOM, ny));
+  glida(m => { if (ny === 1) { zoom = fran ** (1 - m); vyX = x0 + (.5 - x0) * m; vyY = y0 + (.5 - y0) * m; ritaBage(); } else zoomaTill(fran * (ny / fran) ** m, px, py); });
+};
+// Mushjul, styrplatta och dubbelklick fungerar likadant i bågen och trädet.
+// v: nu() är zoomen, ute() om allt redan syns, till() och glid() zoomar kring en punkt i rutan (0 till 1), fingrar() om fingrar på skärmen redan styr
+const styrZoom = (el, v) => { let pa = false, senast = 0, g0 = 1;
+  const plats = e => { const r = el.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+  // Mushjulet zoomar först när musen har rört sig över rutan, så att den som bara bläddrar förbi inte fastnar. Längst ut bläddrar hjulet sidan som vanligt.
+  el.addEventListener("pointermove", e => { if (e.pointerType === "mouse" && (e.movementX || e.movementY)) pa = true; }); el.addEventListener("pointerleave", () => pa = false);
   addEventListener("scroll", () => pa = false, {passive:true});
-  svg.addEventListener("wheel", e => {
-    const nyper = e.ctrlKey || e.metaKey, ut = e.deltaY > 0; if (!nyper && !pa) return;
-    if (!nyper && ut && zoom < 1.001) { if (performance.now() - senast < 250) { senast = performance.now(); e.preventDefault(); } return; }
+  el.addEventListener("wheel", e => {
+    const nyper = e.ctrlKey || e.metaKey, ut = e.deltaY > 0; if (!nyper && !pa) return v.forbi?.(e);
+    if (!nyper && ut && v.ute()) { if (performance.now() - senast < 250) { senast = performance.now(); e.preventDefault(); } return; }
     e.preventDefault(); senast = performance.now(); const d = Math.max(-60, Math.min(60, e.deltaY * (e.deltaMode ? 20 : 1)));
-    zoomaTill(zoom * Math.exp(-d * (nyper ? .012 : .0045)), ...plats(e));
+    v.till(v.nu() * Math.exp(-d * (nyper ? .012 : .0045)), ...plats(e));
   }, {passive:false});
   // Safari på Mac skickar egna händelser när man nyper på styrplattan
-  let g0 = 1; svg.addEventListener("gesturestart", e => { e.preventDefault(); g0 = zoom; }); svg.addEventListener("gesturechange", e => { e.preventDefault(); if (!fingrar.size) zoomaTill(g0 * e.scale, ...plats(e)); });
-  svg.addEventListener("dblclick", e => { if (!e.target.closest("[data-id]")) glid(zoom * 2, ...plats(e)); });
+  el.addEventListener("gesturestart", e => { e.preventDefault(); g0 = v.nu(); }); el.addEventListener("gesturechange", e => { e.preventDefault(); if (!v.fingrar()) v.till(g0 * e.scale, ...plats(e)); });
+  el.addEventListener("dblclick", e => { if (!e.target.closest("[data-id],[data-upp]")) v.glid(v.nu() * 2, ...plats(e)); });
+};
+{ const svg = $("bage"), fingrar = new Map(); let nyp = null, start = null;
+  $("b-in").onclick = () => glid(zoom * 1.7); $("b-ut").onclick = () => glid(zoom / 1.7); $("b-allt").onclick = () => { glid(1); $("b-in").disabled = false; $("b-in").focus({preventScroll:true}); };
+  styrZoom(svg, {nu: () => zoom, ute: () => zoom < 1.001, till: zoomaTill, glid, fingrar: () => fingrar.size});
   svg.addEventListener("pointerdown", e => { if (e.pointerType === "mouse" && e.button) return; if (!fingrar.size) drog = false; fingrar.set(e.pointerId, [e.clientX, e.clientY]); start = [e.clientX, e.clientY]; nyp = null; });
   addEventListener("pointermove", e => {
     const f = fingrar.get(e.pointerId); if (!f) return; const r = svg.getBoundingClientRect();
@@ -334,6 +347,8 @@ const ritaFilter = () => {
 $("vem").onclick = e => { const b = e.target.closest("[data-vem]"); if (b) { vem = b.dataset.vem; allt(); $("vem").querySelector(`[data-vem=${vem}]`).focus({preventScroll:true}); } };
 
 // ---------- Trädet: ett timglas med en person i mitten ----------
+// Trädets zoom: skala är förstoringen, kant var trädet börjar i rutan, rull hur långt rutan är rullad (med decimaler, webbläsaren avrundar). helt: hela trädet syns.
+const RX = 8, RY = 60, MAXSKALA = 2; let kant = [0, 0], rull = [0, 0], helt = false; // RX, RY: luft runt trädet, så att knapparna aldrig skymmer ett kort
 let skala = 1, tradW = 0, tradH = 0, mitt = MITT, raka = (() => { try { return localStorage.getItem("raka") === "1"; } catch { return false; } })(); // raka: visa bara raka led, utan syskon
 // Så många led bakåt som visas på en gång. 99 är alla. De yttersta korten får en knapp som går vidare uppåt.
 let led = (() => { try { return [2, 3, 4, 6, 99].find(n => n === +localStorage.getItem("led")) || 3; } catch { return 3; } })();
@@ -380,10 +395,25 @@ const ritaTrad = () => {
   tradW = xmax - xmin + B + 2 * M; tradH = (gmax - gmin) * (H + GY) + H + 2 * M + 12;
   $("trad").innerHTML = `<svg width="${tradW}" height="${tradH}">${str.map(f => f(K)).join("")}</svg>` + kort.map(({p, x, g, sido}) => {
     const upp = !p.levande && [p.far, p.mor].some(q => P[q] && !inne.has(q)) ? anorTill(p.id).size : 0, dold = !upp && [p.far, p.mor].some(q => P[q] && !inne.has(q)), rad2 = p.levande ? [slakt(p), levnad(p)].filter(Boolean).join(", ") : kortrad(p), rad3 = !p.levande ? "" : bor(p) ? borrad(p) : "", fler = barnTill(p.id).filter(b => !inne.has(b.id)).length, not = dold ? "har en egen gren" : fler ? `${fler} barn till` : "";
-    return `<button class="k ${p.id === mitt ? "mitt" : p.levande && !p.lager.includes("slakt") ? "levande" : p.lager.join(" ")}${sido ? " sido" : ""} ${synlig(p) ? "" : "dim"}" data-id="${esc(p.id)}" style="left:${x + K.x}px;top:${K.y(g)}px"><b>${esc(p.namn.replace(", född", " f."))}</b>${p.levande ? "" : marke(p.status)}<span>${esc(rad2)}${rad3 ? "<br>" + esc(rad3) : ""}${p.levande && !(fodd(p) && bor(p)) ? `<br><i>+ fyll i ${fodd(p) ? "bostadsort" : bor(p) ? "födelseår" : "uppgifter"}</i>` : ""}${not ? "<br>" + not : ""}</span></button>${upp ? `<button class="upp" data-upp="${esc(p.id)}" style="left:${x + K.x}px;top:${K.y(g) - 26}px" aria-label="Visa ${upp} anor till ${esc(p.namn)}">${upp} ${upp === 1 ? "ana" : "anor"} till ↑</button>` : ""}`; }).join("");
-  $("mittval").textContent = P[mitt].namn; $("tillbaka").hidden = mitt === MITT; zooma(skala);
+    return `<button class="k ${p.id === mitt ? "mitt" : p.levande && !p.lager.includes("slakt") ? "levande" : p.lager.join(" ")}${sido ? " sido" : ""} ${synlig(p) ? "" : "dim"}" data-id="${esc(p.id)}" style="left:${x + K.x}px;top:${K.y(g)}px"><b>${namnHtml(p, p.namn.replace(", född", " f."))}</b>${p.levande ? "" : marke(p.status)}<span>${esc(rad2)}${rad3 ? "<br>" + esc(rad3) : ""}${p.levande && !(fodd(p) && bor(p)) ? `<br><i>+ fyll i ${fodd(p) ? "bostadsort" : bor(p) ? "födelseår" : "uppgifter"}</i>` : ""}${not ? "<br>" + not : ""}</span></button>${upp ? `<button class="upp" data-upp="${esc(p.id)}" style="left:${x + K.x}px;top:${K.y(g) - 26}px" aria-label="Visa ${upp} anor till ${esc(p.namn)}">${upp} ${upp === 1 ? "ana" : "anor"} till ↑</button>` : ""}`; }).join("");
+  $("mittval").textContent = P[mitt].namn; $("tillbaka").hidden = mitt === MITT;
+  $("tradram").style.setProperty("--th", tradH + 2 * RY + 2 + "px"); zoomaTrad(helt ? 0 : skala);
 };
-const centrera = () => { const k = document.querySelector(".k.mitt"), r = $("tradram"); r.scrollTo((k.offsetLeft + k.offsetWidth / 2) * skala - r.clientWidth / 2, (k.offsetTop + k.offsetHeight / 2) * skala - r.clientHeight / 2); };
+const tradruta = () => [$("tradram").offsetWidth - 2, $("tradram").offsetHeight - 2]; // utan ramen
+const helSkala = () => { const [w, h] = tradruta(); return Math.max(.01, Math.min(1, (w - 2 * RX) / tradW, (h - 2 * RY) / tradH)); };
+const rulla = (x, y) => { const r = $("tradram"), [w, h] = tradruta(), inom = (v, max) => Math.max(0, Math.min(max, v)); rull = [inom(x, tradW * skala + 2 * kant[0] - w), inom(y, tradH * skala + 2 * kant[1] - h)]; r.scrollTo(...rull); };
+// Punkten i trädet som låg vid (fx, fy) i rutan hamnar vid (px, py). Allt räknas från 0 till 1.
+const zoomaTrad = (ny, px = .5, py = .5, fx = px, fy = py) => {
+  const r = $("tradram"), [w, h] = tradruta(), hel = helSkala(), nu = [r.scrollLeft, r.scrollTop].map((v, i) => Math.abs(v - rull[i]) < 1 ? rull[i] : v);
+  const x = (nu[0] + fx * w - kant[0]) / skala, y = (nu[1] + fy * h - kant[1]) / skala; skala = Math.max(hel, Math.min(MAXSKALA, ny)); helt = skala < hel * 1.001;
+  const W = Math.max(w, tradW * skala + 2 * RX), H = Math.max(h, tradH * skala + 2 * RY); kant = [(W - tradW * skala) / 2, (H - tradH * skala) / 2];
+  Object.assign($("tradyta").style, {width: W + "px", height: H + "px"}); Object.assign($("trad").style, {width: tradW + "px", height: tradH + "px", transform: `translate(${kant[0]}px,${kant[1]}px) scale(${skala})`});
+  rulla(x * skala + kant[0] - px * w, y * skala + kant[1] - py * h);
+  $("t-allt").hidden = helt; $("t-ut").disabled = helt; $("t-in").disabled = skala > MAXSKALA - .001;
+};
+const glidTrad = (ny, px, py) => { const fran = skala, till = Math.max(helSkala(), Math.min(MAXSKALA, ny)); glida(m => zoomaTrad(fran * (till / fran) ** m, px, py)); };
+const tillKort = k => { const [w, h] = tradruta(); rulla((k.offsetLeft + k.offsetWidth / 2) * skala + kant[0] - w / 2, (k.offsetTop + k.offsetHeight / 2) * skala + kant[1] - h / 2); };
+const centrera = () => tillKort(document.querySelector(".k.mitt"));
 const satMitt = id => { mitt = id; ritaTrad(); centrera(); };
 // Visar en viss person, och byter mittperson bara om personen inte redan syns
 const visaITradet = id => {
@@ -391,20 +421,26 @@ const visaITradet = id => {
   if (!kortet() && !p.levande && anorna.includes(p)) satMitt(id);
   if (!kortet()) satMitt([p.far, p.mor, partners(id)[0], barnTill(id)[0]?.id].find(x => x && P[x]) || id);
   if (!kortet()) satMitt(id);
-  const k = kortet(), r = $("tradram"); r.scrollTo((k.offsetLeft + 86) * skala - r.clientWidth / 2, (k.offsetTop + 46) * skala - r.clientHeight / 2); r.scrollIntoView({behavior:"smooth", block:"center"}); k.focus({preventScroll:true});
+  if (skala < .7) zoomaTrad(1); // så att kortet går att läsa
+  const k = kortet(), r = $("tradram"); tillKort(k); r.scrollIntoView({behavior:"smooth", block:"center"}); k.focus({preventScroll:true});
 };
 $("tillbaka").onclick = () => satMitt(MITT);
-const zooma = (s, minst = Math.min(.2, skala)) => { skala = Math.max(minst, Math.min(1.3, s)); const t = $("trad"); t.style.transform = `scale(${skala})`; t.style.width = tradW + "px"; t.style.height = tradH + "px"; t.style.marginRight = tradW * (skala - 1) + "px"; t.style.marginBottom = tradH * (skala - 1) + "px"; };
 $("raka").checked = raka; $("raka").onchange = e => { raka = e.target.checked; try { localStorage.setItem("raka", raka ? "1" : "0"); } catch {} ritaTrad(); centrera(); };
 $("led").value = led; $("led").onchange = e => { led = +e.target.value; try { localStorage.setItem("led", led); } catch {} ritaTrad(); centrera(); };
 $("trad").addEventListener("click", e => { const u = e.target.closest("[data-upp]"); if (u && !drog) { e.stopPropagation(); satMitt(u.dataset.upp); document.querySelector(".k.mitt").focus({preventScroll:true}); } });
-$("mindre").onclick = () => { zooma(skala - .15); centrera(); }; $("storre").onclick = () => { zooma(skala + .15); centrera(); };
-$("helt").onclick = () => { zooma(Math.min($("tradram").clientWidth / tradW, 1), .01); $("tradram").scrollTo(0, 0); };
-{ // dra med musen
-  const r = $("tradram"); let s = null;
+{ // Dra med musen, zooma med hjulet, styrplattan, knapparna eller två fingrar. Ett finger bläddrar som vanligt, så att det går att komma förbi trädet på telefonen.
+  const r = $("tradram"); let s = null, nyp = null;
+  $("t-in").onclick = () => glidTrad(skala * 1.7); $("t-ut").onclick = () => glidTrad(skala / 1.7); $("t-allt").onclick = () => { glidTrad(0); $("t-in").disabled = false; $("t-in").focus({preventScroll:true}); };
+  styrZoom(r, {nu: () => skala, ute: () => helt, till: zoomaTrad, glid: glidTrad, fingrar: () => nyp, forbi: e => { if (e.cancelable && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); scrollBy(0, e.deltaY * (e.deltaMode ? 20 : 1)); } }});
   r.addEventListener("pointerdown", e => { drog = false; if (e.pointerType === "mouse" && e.button === 0) s = [e.clientX, e.clientY, r.scrollLeft, r.scrollTop]; });
-  addEventListener("pointermove", e => { if (!s) return; const dx = e.clientX - s[0], dy = e.clientY - s[1]; if (Math.abs(dx) + Math.abs(dy) > 5) drog = true; if (drog) r.scrollTo(s[2] - dx, s[3] - dy); });
-  addEventListener("pointerup", () => { s = null; setTimeout(() => drog = false, 0); });
+  addEventListener("pointermove", e => { if (!s) return; const dx = e.clientX - s[0], dy = e.clientY - s[1]; if (!drog && Math.hypot(dx, dy) < 5) return; if (!drog) { drog = true; r.classList.add("drar"); try { r.setPointerCapture(e.pointerId); } catch {} } rulla(s[2] - dx, s[3] - dy); });
+  const slapp = () => { if (!s) return; s = null; r.classList.remove("drar"); setTimeout(() => drog = false, 0); }; addEventListener("pointerup", slapp); addEventListener("pointercancel", slapp);
+  r.addEventListener("touchstart", e => { nyp = null; if (e.touches.length > 1 && e.cancelable) e.preventDefault(); }, {passive:false});
+  r.addEventListener("touchmove", e => { if (e.touches.length !== 2) return; if (e.cancelable) e.preventDefault();
+    const [a, b] = e.touches, R = r.getBoundingClientRect(), l = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), m = [((a.clientX + b.clientX) / 2 - R.left) / R.width, ((a.clientY + b.clientY) / 2 - R.top) / R.height];
+    if (nyp) zoomaTrad(skala * l / nyp.l, ...m, ...nyp.m); nyp = {l, m}; }, {passive:false});
+  for (const h of ["touchend", "touchcancel"]) r.addEventListener(h, () => nyp = null);
+  let bredd = innerWidth; addEventListener("resize", () => { if (innerWidth !== bredd || helt) { bredd = innerWidth; zoomaTrad(helt ? 0 : skala); } });
 }
 
 // ---------- Kartan (själva kartmotorn finns i kartan.js) ----------
@@ -474,8 +510,8 @@ $("forkl").innerHTML = Object.entries(NIVA).map(([k, v]) => `<li class="m">${mar
 const ordning = p => GEN[p.id] > 0 ? GEN[p.id] : GEN[p.id] === 0 ? 0 : 100 - GEN[p.id];
 const ritaLista = () => {
   const q = $("sok").value.trim().toLowerCase(), n = $("niva").value;
-  const r = alla.filter(p => synlig(p) && (!n || (!p.levande && p.status === n)) && (!q || [p.namn, p.anm, p.yrke, slakt(p), ...p.uppgifter.flatMap(u => [u.text, u.ort])].join(" ").toLowerCase().includes(q))).sort((a, b) => ordning(a) - ordning(b));
-  $("lista").innerHTML = r.map(p => { const f = upp(p, "född"); return `<tr><td data-l="Person"><button data-id="${esc(p.id)}">${esc(p.namn)}</button></td><td data-l="Släktskap">${esc(slakt(p))}</td><td data-l="Född">${p.levande ? esc(foddrad(p).replace(/^född /, "") || "inte ifyllt") : f ? esc(uppText(f)) : esc(p.uppgifter.find(u => u.typ === "levde" && u.text.startsWith("född"))?.text.replace(/^född /, "") || "okänt")}${borrad(p) ? "<br>" + esc(borrad(p)) : ""}</td><td data-l="Säkerhet">${nivaHtml(p)}</td><td data-l="Hittad av">${p.lager.map(l => `<span class="prick" style="--f:${FARG[l]}">${esc(VEM[l])}</span>`).join("")}</td></tr>`; }).join("");
+  const r = alla.filter(p => synlig(p) && (!n || (!p.levande && p.status === n)) && (!q || [p.namn, p.tilltal, p.anm, p.yrke, slakt(p), ...p.uppgifter.flatMap(u => [u.text, u.ort])].join(" ").toLowerCase().includes(q))).sort((a, b) => ordning(a) - ordning(b));
+  $("lista").innerHTML = r.map(p => { const f = upp(p, "född"); return `<tr><td data-l="Person"><button data-id="${esc(p.id)}">${namnHtml(p)}</button></td><td data-l="Släktskap">${esc(slakt(p))}</td><td data-l="Född">${p.levande ? esc(foddrad(p).replace(/^född /, "") || "inte ifyllt") : f ? esc(uppText(f)) : esc(p.uppgifter.find(u => u.typ === "levde" && u.text.startsWith("född"))?.text.replace(/^född /, "") || "okänt")}${borrad(p) ? "<br>" + esc(borrad(p)) : ""}</td><td data-l="Säkerhet">${nivaHtml(p)}</td><td data-l="Hittad av">${p.lager.map(l => `<span class="prick" style="--f:${FARG[l]}">${esc(VEM[l])}</span>`).join("")}</td></tr>`; }).join("");
   $("antal").textContent = r.length ? `${r.length} av ${alla.length} personer.` : "Inga personer stämmer med sökningen.";
 };
 $("sok").oninput = ritaLista; $("niva").onchange = ritaLista;
@@ -535,8 +571,8 @@ const laggTillbaka = async k => { k.disabled = true; try { await iKo(() => lager
 let loggAntal = 12;
 const ritaLogg = () => {
   const T = [...tillagg, ...borttagna].map(rensa), galler = T.filter(t => !t.borttagen).sort((a, b) => a.skapad < b.skapad ? -1 : 1), mal = t => t.slag === "person" ? t.id : t.person, har = (t, f) => !!t[f] || t.tom.includes(f);
-  const namnet = id => P[id]?.namn || T.find(t => t.id === id)?.namn || "någon som inte finns i trädet nu", ORDF = {namn:"heter", fodd:"född", ort:"född i", bor:"bor i", dod:"död"};
-  const grund = (id, f) => { const p = GRUND.personer.find(q => q.id === id), r = p?.uppgifter.find(u => u.typ === "född"); return !p || f === "bor" || f === "dod" ? "" : f === "namn" ? p.namn : f === "fodd" ? r?.ar || "" : r && !r.hem ? r.ort || "" : ""; };
+  const namnet = id => P[id]?.namn || T.find(t => t.id === id)?.namn || "någon som inte finns i trädet nu", ORDF = {namn:"heter", tilltal:"kallas", fodd:"född", ort:"född i", bor:"bor i", dod:"död"};
+  const grund = (id, f) => { const p = GRUND.personer.find(q => q.id === id), r = p?.uppgifter.find(u => u.typ === "född"); return !p || f === "bor" || f === "dod" ? "" : f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? r?.ar || "" : r && !r.hem ? r.ort || "" : ""; };
   const fore = (t, f) => { if (t.slag === "person" || !P[t.person]?.levande) return ""; const q = galler.findLast(x => x.id !== t.id && mal(x) === t.person && x.skapad < t.skapad && har(x, f)); return q ? q[f] || "" : grund(t.person, f); };
   const nar = t => [t.skapad, t.borttagen, t.aterstalld].sort().at(-1), stund = d => `${datum(d)} ${tid(d).toLocaleTimeString("sv-SE", {hour:"2-digit", minute:"2-digit"})}`;
   T.sort((a, b) => nar(a) < nar(b) ? 1 : -1);
@@ -579,7 +615,7 @@ let pek = null, pekVald = null;
 const visaPek = (t, vald) => { ortText = t; if (vald) plats = null; else $("pekhem").append($("pekdel")); pekVald = vald || (l => { plats = l; pekText(); }); $("pekdel").hidden = false; pekText(); pek ??= import("./kartan.js").then(k => k.pekkarta({el:$("pekkarta"), natet:NATET, start:OMR["Hela Sverige"], vald:l => pekVald(l)})).catch(fel => { console.error(fel); $("pekkarta").hidden = true; }); if (!plats) pek.then(k => k?.rensa()); };
 const pekText = () => $("pektext").textContent = plats ? `${ortText} är utmärkt på kartan.` : `Jag hittar inte ${ortText} säkert. Zooma in och klicka på kartan där orten ligger, ${$("pekhem").contains($("pekdel")) ? "eller spara utan läge" : "så sparas läget"}.`;
 
-const falt = ["b-person", "b-ny", "b-kon", "b-rel", "b-till", "b-fodd", "b-ort", "b-dod", "b-text", "b-kalla"];
+const falt = ["b-person", "b-ny", "b-tilltal", "b-kon", "b-rel", "b-till", "b-fodd", "b-ort", "b-dod", "b-text", "b-kalla"];
 const minns = () => { try { localStorage.setItem("bidrag", JSON.stringify(Object.fromEntries(falt.map(f => [f, $(f).value])))); } catch {} };
 const REL = {barn:"barn till", foralder:"förälder till", gift:"gift med", partner:"partner till (inte gifta)", syskon:"syskon till"};
 // Sådant som ser ut som skrivfel. Trycker man en gång till sparas det ändå.
@@ -596,21 +632,21 @@ const stopp = (t, ar = {fodd:v("b-fodd"), dod:v("b-dod")}) => { const q = P[t.ti
   if (t.slag === "person") { if (!t.namn) return "Skriv ett namn."; if (!q) return "Välj vem i trädet personen hör ihop med.";
     if (t.rel === "syskon" && !q.far && !q.mor) return `${q.namn} har inga föräldrar i trädet än. Lägg till en förälder först, sedan syskonet.`;
     if (t.rel === "foralder" && ((t.kon === "M" && q.far) || (t.kon === "K" && q.mor) || (q.far && q.mor))) return `${q.namn} har redan ${t.kon === "M" ? "en far" : t.kon === "K" ? "en mor" : "två föräldrar"} i trädet.`; }
-  else if (!t.fodd && !t.ort && !t.dod && !t.text) return "Fyll i minst en uppgift.";
+  else if (!t.tilltal && !t.fodd && !t.ort && !t.dod && !t.text) return "Fyll i minst en uppgift.";
   for (const [f, n] of [["fodd", "Födelseåret"], ["dod", "Dödsåret"]]) if (ar[f] && !/^(1[4-9]|20)\d\d$/.test(ar[f])) return `${n} ska vara ett årtal med fyra siffror.`;
   return ""; };
-const skickatext = t => [`BIDRAG TILL SLÄKTSIDAN`, `Från: ${t.av || "(inget namn)"}`, t.slag === "person" ? `Ny person: ${t.namn}, ${REL[t.rel]} ${P[t.till].namn} [${t.till}]` : `Gäller: ${P[t.person].namn} [${t.person}]`, t.fodd && `Född: ${t.fodd}`, t.ort && `Födelseort: ${t.ort}`, t.dod && `Död: ${t.dod}`, t.text && `Mer: ${t.text}`, t.kalla && `Källa: ${t.kalla}`].filter(Boolean).join("\n");
+const skickatext = t => [`BIDRAG TILL SLÄKTSIDAN`, `Från: ${t.av || "(inget namn)"}`, t.slag === "person" ? `Ny person: ${t.namn}, ${REL[t.rel]} ${P[t.till].namn} [${t.till}]` : `Gäller: ${P[t.person].namn} [${t.person}]`, t.tilltal && `Tilltalsnamn: ${t.tilltal}`, t.fodd && `Född: ${t.fodd}`, t.ort && `Födelseort: ${t.ort}`, t.dod && `Död: ${t.dod}`, t.text && `Mer: ${t.text}`, t.kalla && `Källa: ${t.kalla}`].filter(Boolean).join("\n");
 $("form").addEventListener("input", () => { minns(); bekraftat = ""; });
 $("form").addEventListener("submit", async e => {
   e.preventDefault(); $("utkast").hidden = true; const ny = !v("b-person"), o = hittaOrt(v("b-ort"));
-  const t = nyPost({slag:ny ? "person" : "uppgift", person:v("b-person"), namn:ny ? v("b-ny") : "", kon:ny ? v("b-kon") : "", rel:ny ? v("b-rel") : "", till:ny ? v("b-till") : "", andra:ny && v("b-rel") === "barn" ? v("b-andra") : "", fodd:v("b-fodd"), dod:v("b-dod"), ort:o ? o.namn : v("b-ort"), lat:o?.lat ?? plats?.lat, lon:o?.lon ?? plats?.lon, text:v("b-text"), kalla:v("b-kalla")}), id = t.id;
+  const t = nyPost({slag:ny ? "person" : "uppgift", person:v("b-person"), namn:ny ? v("b-ny") : "", tilltal:v("b-tilltal"), kon:ny ? v("b-kon") : "", rel:ny ? v("b-rel") : "", till:ny ? v("b-till") : "", andra:ny && v("b-rel") === "barn" ? v("b-andra") : "", fodd:v("b-fodd"), dod:v("b-dod"), ort:o ? o.namn : v("b-ort"), lat:o?.lat ?? plats?.lat, lon:o?.lon ?? plats?.lon, text:v("b-text"), kalla:v("b-kalla")}), id = t.id;
   const s = stopp(t); if (s) { $("status").textContent = s; return; }
   const fr = undra(t) || (t.ort && t.lat == null ? `${t.ort} finns inte med läge i ortlistan. Peka ut den på kartan ovanför, eller spara utan läge.` : ""); if (t.ort && t.lat == null) visaPek(t.ort); if (fr && bekraftat !== fr) { bekraftat = fr; $("status").textContent = fr + (undra(t) ? " Stämmer det?" : "") + " Tryck en gång till så sparas det ändå."; return; }
   $("b-spara").disabled = true; $("status").textContent = "Sparar.";
   try {
     await sparaTillagg(t);
     const vis = ny ? id : t.person, namn = ny ? t.namn : P[vis].namn;
-    ["b-ny", "b-fodd", "b-ort", "b-dod", "b-text"].forEach(f => $(f).value = ""); plats = null; $("pekdel").hidden = true; bekraftat = ""; minns(); visaFalt();
+    ["b-ny", "b-tilltal", "b-fodd", "b-ort", "b-dod", "b-text"].forEach(f => $(f).value = ""); plats = null; $("pekdel").hidden = true; bekraftat = ""; minns(); visaFalt();
     $("status").innerHTML = `Sparat. ${esc(namn)} ${ny ? "finns nu i trädet" : "är uppdaterad"}${t.ort && ORT[t.ort] ? " och på kartan" : ""}. <button type="button" class="tyst" data-visa="${esc(vis)}">Visa i trädet</button> <button type="button" class="tyst" data-angra="${esc(id)}">Ångra</button>`;
   } catch (fel) { // texten blir kvar i formuläret, och går att skicka på annat sätt
     $("status").innerHTML = felText(fel); if (fel?.utloggad) return; $("utkast").textContent = skickatext(t); $("utkast").hidden = false;
@@ -618,11 +654,11 @@ $("form").addEventListener("submit", async e => {
 });
 
 // ---------- Snabb ifyllning av levande: år, födelseort och bostadsort på en rad ----------
-const varde = (p, f) => f === "namn" ? p.namn : f === "fodd" ? String(fodd(p) ?? "") : f === "ort" ? saker(p) : bor(p);
+const varde = (p, f) => f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? String(fodd(p) ?? "") : f === "ort" ? saker(p) : bor(p);
 const klar = p => fodd(p) && saker(p) && bor(p);
 const orts = (n, t) => `<label class="of">${t}<input name="${n}" list="b-orter" autocomplete="off" maxlength="80" placeholder="ort"><span class="forslag" data-f="${n}"></span></label>`;
 const snabbrad = (p, ruta) => `<form class="snabb snabbdel${ruta ? " iruta" : ""}" data-snabb="${esc(p.id)}" novalidate aria-label="${esc(p.namn)}">
-  ${ruta ? '<label class="nm">Namn<input name="namn" autocomplete="off" maxlength="120"></label>' : `<div class="vem"><button type="button" data-id="${esc(p.id)}">${esc(p.namn)}</button><span>${esc(slakt(p))}</span></div>`}
+  ${ruta ? '<label class="nm">Namn<input name="namn" autocomplete="off" maxlength="120"></label><label class="nm">Tilltalsnamn, om det inte är det första<input name="tilltal" autocomplete="off" maxlength="40"></label>' : `<div class="vem"><button type="button" data-id="${esc(p.id)}">${esc(p.namn)}</button><span>${esc(slakt(p))}</span></div>`}
   <label class="ar-f">Född<input name="fodd" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="år"></label>${orts("ort", "Födelseort")}${orts("bor", "Bor nu")}
   <div class="slot">${ruta ? "" : `<span class="nya">${nyknappar(p, ["barn", "partner"])}</span>`}<span class="kortb" role="status"></span><button class="spar">Spara</button></div>
   <p class="langb" role="status" hidden></p>${ruta && !mittNamn() ? '<label class="nm">Vad heter du? Så ser släkten vem som fyllde i.<input class="mittnamn" autocomplete="name" maxlength="80"></label>' : ""}</form>`;
@@ -645,7 +681,7 @@ const sparaRad = async (fm, anda) => {
   if (b.namn === "") return sag(id, "", "Namnet kan inte vara tomt.");
   if (b.fodd && !(/^\d{4}$/.test(b.fodd) && +b.fodd >= 1900 && +b.fodd <= new Date().getFullYear())) return sag(id, "", "Skriv födelseåret med fyra siffror, till exempel 1994.");
   const fr = b.fodd && !anda && undraAr(p, +b.fodd); if (fr) return sag(id, "", `${fr} <button type="button" data-anda="1">Spara ändå</button>`);
-  const t = nyPost({slag:"uppgift", person:id, namn:b.namn, fodd:b.fodd, ...medLage("ort", b.ort), ...medLage("bor", b.bor), tom:["fodd", "ort", "bor"].filter(f => b[f] === "").join()});
+  const t = nyPost({slag:"uppgift", person:id, namn:b.namn, tilltal:b.tilltal, fodd:b.fodd, ...medLage("ort", b.ort), ...medLage("bor", b.bor), tom:["tilltal", "fodd", "ort", "bor"].filter(f => b[f] === "").join()});
   const fran = l.map(i => i.dataset.fran); l.forEach(i => i.dataset.fran = i.value.trim()); fm.dataset.vantar = +(fm.dataset.vantar || 0) + 1; visaForslag(fm); sag(id, "Sparar …");
   try { await sparaTillagg(t); fm.dataset.vantar--; uppdateraRad(fm); sag(id, `Sparat. <button type="button" data-angra="${t.id}">Ångra</button>`); }
   catch (fel) { console.error(fel); fm.dataset.vantar--; l.forEach((i, n) => i.dataset.fran = fran[n]); visaForslag(fm); sag(id, "", felText(fel)); }

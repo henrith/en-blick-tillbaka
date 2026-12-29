@@ -61,6 +61,7 @@ Varje fil i `data/grenar/` är en gren: A Halltorp och Mortorp, B Thunberg, C V�
 ```
 
 - **`id`:** små bokstäver a till z, siffror och bindestreck. Namn och födelseår blir bra. Byt aldrig id på någon som redan finns, för släktens tillägg på familjens sida pekar på dem.
+- **`tilltal`:** frivilligt. Namnet som personen kallades i vardagen, till exempel `"tilltal": "Herbert"` för Oskar Herbert Thunberg. Skriv det bara när det är känt, och inte om det är det första namnet. Det syns i tidsbågen och i löpande text, och stryks under i hela namnet.
 - **`far`, `mor`:** id på föräldern, eller `null`. `kon` är `M` eller `K`.
 - **`makar` och `sambor`:** `makar` är de som var gifta. `sambor` är par som inte var gifta. Det räcker att skriva det hos den ena. Har två personer barn ihop syns det ändå, genom barnets `far` och `mor`.
 - **`uppgifter`:** `typ` är `född`, `död`, `gift`, `bodde`, `levde` eller `mer`. `ar` är ett tal, eller `null`. Skriv "omkring" eller "troligen" i `text` när året är osäkert. Varje uppgift ska ha en `kalla`.

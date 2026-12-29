@@ -66,6 +66,7 @@ for fil in filer:
         p["uppgifter"] += [dict(u, lager=lager, **({"vem": vem} if vem else {})) for u in q.get("uppgifter", [])]
         if lager not in p["lager"]: p["lager"].append(lager)
         if q.get("yrke"): p["yrke"] = p["yrke"] or q["yrke"]
+        if q.get("tilltal"): p["tilltal"] = q["tilltal"]          # frivilligt: namnet som personen kallades i vardagen
         if q.get("anm"): p["anm"] = q["anm"]
     for a in d.get("avvikelser", []):
         AVV = [b for b in AVV if (b["titel"], b["person"]) != (a["titel"], a["person"])] + [a]
@@ -128,6 +129,7 @@ for p in P.values():
     if "arkiv" in p["lager"] and not p["kallor"]: fel.append(f"{p['id']}: arkivfynd utan källa")
     for k in p["kallor"]:
         if not k.get("ref"): fel.append(f"{p['id']}: en källa saknar ref")
+    if "tilltal" in p and not (isinstance(p["tilltal"], str) and 0 < len(p["tilltal"].strip()) <= 40): fel.append(f"{p['id']}: tilltal ska vara ett namn på högst 40 tecken, eller utelämnas")
     if p["status"] == "belagt" and not p["kallor"]: fel.append(f"{p['id']}: belagt men utan läst original")
 for vad, lista in (("steg", STEG), ("stopp", STOPP)):
     for i in lista:

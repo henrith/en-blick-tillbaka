@@ -146,6 +146,7 @@
   {
    "id": "karolina",
    "namn": "Hilda Karolina (Karin) Petersson",
+   "tilltal": "Karin",
    "kon": "K",
    "far": "nils-peter",
    "mor": "christina-o",
@@ -633,6 +634,7 @@
   {
    "id": "herbert",
    "namn": "Oskar Herbert Thunberg",
+   "tilltal": "Herbert",
    "kon": "M",
    "far": "oscar-edvin",
    "mor": "emma",
@@ -2418,6 +2420,7 @@
   {
    "id": "allan",
    "namn": "Per Allan Björkman",
+   "tilltal": "Allan",
    "kon": "M",
    "far": "per-ulrik",
    "mor": "augusta",

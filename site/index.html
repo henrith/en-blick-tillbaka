@@ -38,6 +38,7 @@ small,.liten{font-size:14px;color:var(--dov)}
 @media(min-width:900px){#start .in{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);grid-template-rows:auto 1fr;gap:18px 34px;align-items:start}#bagram{grid-column:2;grid-row:1/3}}
 .hoger dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.hoger div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.hoger dt{font-size:15px;line-height:1.25;color:var(--dov)}.hoger dd{margin:0;font-size:34px;line-height:1.05;font-weight:300}
 @media(max-width:899px){.hoger dl{margin:14px 0}}
+u{text-decoration-thickness:1px;text-underline-offset:3px}
 svg text{font-family:"Source Sans 3",system-ui,sans-serif;fill:var(--ink)}
 svg [role=button]{cursor:pointer}svg [role=button]:focus-visible{outline:none}svg [role=button]:focus-visible circle{stroke:var(--vit);stroke-width:calc(3px*var(--e,1))}
 
@@ -57,8 +58,9 @@ svg [role=button]{cursor:pointer}svg [role=button]:focus-visible{outline:none}sv
 .forkl{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 18px;padding:0;list-style:none;font-size:15px;color:var(--dov)}
 
 /* Trädet */
-#tradram{overflow:auto;max-height:min(82vh,900px);border:1px solid var(--linje);background:var(--djup);cursor:grab;overscroll-behavior-x:contain}
-#trad{position:relative;transform-origin:0 0}
+#tradbox{position:relative}#tradram{overflow:auto;height:min(82vh,900px,var(--th,900px));border:1px solid var(--linje);background:var(--djup);cursor:grab;overscroll-behavior-x:contain;touch-action:pan-x pan-y;user-select:none;-webkit-user-select:none}#tradram.drar,#tradram.drar button{cursor:grabbing}
+#tradyta{position:relative;overflow:hidden}#trad{position:absolute;left:0;top:0;transform-origin:0 0}
+#tradbox .bagknappar{right:14px;bottom:8px;top:auto}
 #trad svg{position:absolute;inset:0;pointer-events:none}
 .k{position:absolute;width:172px;height:92px;padding:7px 10px;text-align:left;background:var(--bg);border:1.5px solid var(--linje);border-radius:2px;line-height:1.25;display:grid;grid-template-columns:1fr 14px;gap:0 6px;align-content:center;transition:opacity .15s}
 .k b{font-weight:400;font-size:15px;line-height:1.18}.k span{font-size:13px;line-height:1.2;color:var(--dov);grid-column:1/3;margin-top:3px}
@@ -202,11 +204,12 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 <main>
 <section id="trad-del" class="band"><div class="in">
   <h2>Släktträdet</h2>
-  <p><span data-namn="mitt">Mittpersonen</span> står i mitten med <span data-namn="make">maken</span> bredvid sig. Ovanför dem finns anorna, under dem barn och barnbarn. Syskonen står bredvid, både deras egna och föräldrarnas, i lite svagare färg. Kryssa i <b>Visa bara raka led</b> så försvinner syskonen och trädet blir lättare att läsa. Trädet visar tre led bakåt från början. Knappen ovanför ett kort, till exempel <b>12 anor till</b>, går vidare uppåt, och under <b>Led bakåt</b> går det att visa fler på en gång. Dubbelt streck mellan två personer betyder gifta, enkelt streck att de är ett par utan att vara gifta eller har barn ihop. Klicka på ett namn för uppgifter och källor, eller för att sätta någon annan i mitten. Dubbel ram betyder att arkivet eller släkten har kompletterat bokens uppgift. Där det står <span style="color:var(--ros)">+ fyll i</span> saknas något, och det går att skriva in direkt.</p>
+  <p><span data-namn="mitt">Mittpersonen</span> står i mitten med <span data-namn="make">maken</span> bredvid sig. Ovanför dem finns anorna, under dem barn och barnbarn. Syskonen står bredvid, både deras egna och föräldrarnas, i lite svagare färg. Kryssa i <b>Visa bara raka led</b> så försvinner syskonen och trädet blir lättare att läsa. Trädet visar tre led bakåt från början. Knappen ovanför ett kort, till exempel <b>12 anor till</b>, går vidare uppåt, och under <b>Led bakåt</b> går det att visa fler på en gång. Dubbelt streck mellan två personer betyder gifta, enkelt streck att de är ett par utan att vara gifta eller har barn ihop. Dra i trädet för att flytta dig och zooma med mushjulet, två fingrar eller knapparna, precis som i bågen. Klicka på ett namn för uppgifter och källor, eller för att sätta någon annan i mitten. Dubbel ram betyder att arkivet eller släkten har kompletterat bokens uppgift. Där det står <span style="color:var(--ros)">+ fyll i</span> saknas något, och det går att skriva in direkt.</p>
   <ul class="forkl" id="forkl"></ul>
-  <div class="knappar"><label class="kryss"><input type="checkbox" id="raka">Visa bara raka led</label><label class="kryss">Led bakåt <select id="led"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option><option value="99">alla</option></select></label><button class="knapp" id="mindre">Mindre</button><button class="knapp" id="storre">Större</button><button class="knapp" id="helt">Få plats i rutan</button><button class="knapp" id="tillbaka" hidden>Tillbaka till <span data-namn="mitt">mittpersonen</span></button><span class="liten" style="align-self:center">I mitten: <span id="mittval"></span></span></div>
+  <div class="knappar"><label class="kryss"><input type="checkbox" id="raka">Visa bara raka led</label><label class="kryss">Led bakåt <select id="led"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="6">6</option><option value="99">alla</option></select></label><button class="knapp" id="tillbaka" hidden>Tillbaka till <span data-namn="mitt">mittpersonen</span></button><span class="liten" style="align-self:center">I mitten: <span id="mittval"></span></span></div>
 </div>
-<div class="in"><div id="tradram" tabindex="0" aria-label="Släktträd, går att rulla åt alla håll"><div id="trad"></div></div></div></section>
+<div class="in"><div id="tradbox"><div id="tradram" tabindex="0" aria-label="Släktträd. Går att dra och zooma, och att rulla med piltangenterna."><div id="tradyta"><div id="trad"></div></div></div>
+  <div class="bagknappar"><button id="t-allt">Visa allt</button><button id="t-ut" aria-label="Zooma ut i trädet">−</button><button id="t-in" aria-label="Zooma in i trädet">+</button></div></div></div></section>
 
 <section id="bidra" class="band"><div class="in">
   <h2>Fyll på trädet</h2>
@@ -221,6 +224,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
   <form id="form" novalidate>
     <label class="hel">Vem gäller det?<select id="b-person"></select></label>
     <label class="ny">Personens namn<input id="b-ny" autocomplete="off" maxlength="120"></label>
+    <label>Tilltalsnamn, om det inte är det första<input id="b-tilltal" autocomplete="off" maxlength="40" placeholder="Bara om du vet"></label>
     <label class="ny">Kön<select id="b-kon"><option value="K">Kvinna</option><option value="M">Man</option><option value="">Vill inte ange</option></select></label>
     <label class="ny">Hur hör personen ihop med släkten?<select id="b-rel"><option value="barn">Barn till</option><option value="foralder">Förälder till</option><option value="gift">Gift med</option><option value="partner">Partner till, inte gifta</option><option value="syskon">Syskon till</option></select></label>
     <label class="ny">Vem i trädet?<select id="b-till"></select></label>
