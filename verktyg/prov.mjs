@@ -14,7 +14,7 @@ const g = (v, h = {}, m = {}) => fetch(H + v, { headers: h, redirect: "manual", 
 const post = (v, body, h = {}) => g(v, {}, { method: "POST", body, headers: h });
 const form = l => new URLSearchParams({ losenord: l }).toString(), F = { "Content-Type": "application/x-www-form-urlencoded", ...O };
 try {
-  for (const v of ["/", "/index.html", "/data.js", "/sida.js", "/karta.js", "/kartan.js", "/maplibre-gl.mjs", "/orter.js", "/skyddat/data.js", "/api/tillagg", "/api/sida?vag=data.js", "/api/sida?vag=api/tillagg", "/lib/las.js", "/package.json", "/../skyddat/data.js", "/%2e%2e/skyddat/data.js", "/tillagg.json", "/?vag=data.js"]) {
+  for (const v of ["/", "/index.html", "/forska.html", "/data.js", "/sida.js", "/karta.js", "/kartan.js", "/maplibre-gl.mjs", "/orter.js", "/skyddat/data.js", "/api/tillagg", "/api/sida?vag=data.js", "/api/sida?vag=api/tillagg", "/lib/las.js", "/package.json", "/../skyddat/data.js", "/%2e%2e/skyddat/data.js", "/tillagg.json", "/?vag=data.js"]) {
     const r = await g(v), t = await r.text(); koll("utan lösen " + v, r.status === 401 && !NAMN.test(t), r.status + " " + t.slice(0, 80));
     const u = await fetch("http://localhost:8352" + v), tt = await u.text(); koll("utan inställning " + v, u.status === 503 && !NAMN.test(tt), u.status);
   }
@@ -23,7 +23,7 @@ try {
   const inne = await post("/logga-in", form("  Prov  prov PROV "), F), sk = inne.headers.get("set-cookie") || ""; koll("rätt lösenord", inne.status === 303 && inne.headers.get("location") === "/" && /HttpOnly; Secure; SameSite=Lax/.test(sk), inne.status + sk);
   const K = sk.split(";")[0], C = { Cookie: K }, J = { ...C, ...O, "Content-Type": "application/json" };
   for (const d of [K.slice(0, -1) + (K.endsWith("0") ? "1" : "0"), K.replace(/=\d/, "=9"), "__Host-slakt=", "__Host-slakt=1.2", "__Host-slakt=9999999999999."]) koll("falsk kaka " + d.slice(0, 24), (await g("/data.js", { Cookie: d })).status === 401);
-  for (const [v, re] of [["/", /En blick/], ["/data.js", /SLAKT/], ["/sida.js", /laddaIn/], ["/karta.js", /KARTA/], ["/kartan.js", /slaktkarta/], ["/maplibre-gl.mjs", /MapLibre/], ["/maplibre-gl-worker.mjs", /MapLibre/], ["/maplibre-gl.css", /maplibregl-map/], ["/orter.js", /ORTLISTA/]]) { const r = await g(v, C); koll("inne " + v, r.status === 200 && re.test(await r.text()), r.status); }
+  for (const [v, re] of [["/", /En blick/], ["/forska.html", /Kopiera prompten/], ["/forska.js", /clipboard/], ["/data.js", /SLAKT/], ["/sida.js", /laddaIn/], ["/karta.js", /KARTA/], ["/kartan.js", /slaktkarta/], ["/maplibre-gl.mjs", /MapLibre/], ["/maplibre-gl-worker.mjs", /MapLibre/], ["/maplibre-gl.css", /maplibregl-map/], ["/orter.js", /ORTLISTA/]]) { const r = await g(v, C); koll("inne " + v, r.status === 200 && re.test(await r.text()), r.status); }
   const d1 = await g("/data.js", C), et = d1.headers.get("etag"); koll("304 inne", (await g("/data.js", { ...C, "If-None-Match": et })).status === 304); koll("304 kräver inloggning", (await g("/data.js", { "If-None-Match": et })).status === 401);
   for (const v of ["/skyddat/data.js", "/package.json", "/constructor", "/__proto__", "/../package.json"]) koll("okänd fil " + v, (await g(v, C)).status === 404);
   const sp = (id, data, h = J) => post("/api/tillagg", JSON.stringify({ id, data }), h);

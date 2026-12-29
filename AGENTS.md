@@ -81,6 +81,7 @@ Sidan är vanlig HTML, CSS och JavaScript utan byggsteg eller ramverk. Håll det
 
 - `site/index.html`: innehåll och utseende. Färgerna kommer från bokens omslag: varmsvart, solgult, vitt, blått.
 - `site/sida.js`: släktord, tidsbåge, träd, lista, personruta, ifyllning och ändringslogg. Det släkten fyller i sparas som en rad händelser, och det senaste gäller. Ett ångrat tillägg märks som borttaget men raderas aldrig, så att det går att lägga tillbaka.
+- `site/forska.html`: hur släkten forskar vidare med en AI, och prompterna att kopiera. Ändras arbetssättet här i filen, ändra även där.
 - `site/kartan.js`: kartan, med MapLibre och OpenFreeMap. `site/karta.js` är en enklare reservkarta när kartbilden inte går att nå.
 - `site/maplibre-gl*` är MapLibre 6.21.0, oförändrad. Ändra inte i filerna.
 - `site/orter.js`: ortlistan som formuläret föreslår ur, gjord med `verktyg/ortlista.py`.

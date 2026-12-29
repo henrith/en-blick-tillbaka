@@ -22,7 +22,7 @@ Vem som helst på internet kan läsa det här repot. Därför innehåller det ba
 1. Skaffa ett gratis konto på GitHub och logga in.
 2. Tryck på **Fork** högst upp på den här sidan. Då får du en egen kopia som du kan ändra i utan att något här går sönder.
 3. Koppla din AI till GitHub och ge den tillgång till din kopia.
-4. Be den läsa `AGENTS.md` först och berätta sedan vad du vill lägga till.
+4. Be den läsa `AGENTS.md` först och berätta sedan vad du vill lägga till. En färdig prompt att kopiera finns på familjens sida under "Forska vidare", och i filen `site/forska.html`.
 5. När du är nöjd: öppna din kopia på GitHub och välj **Contribute** och **Open pull request**. Då kommer förslaget hit.
 
 Har det gått en tid sedan sist, tryck på **Sync fork** i din kopia innan du börjar, så att du har det senaste.

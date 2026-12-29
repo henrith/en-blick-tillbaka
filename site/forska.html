@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Forska vidare</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italianno&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap">
+<style>
+/* Samma färger och typsnitt som i index.html */
+:root{color-scheme:dark;--bg:#231f20;--djup:#1a1718;--yta:#302b2c;--ink:#f4eee4;--dov:#c2b8ab;--linje:#5a5250;--guld:#f6d55c;--vit:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.6 "Source Sans 3","Myriad Pro",system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2{font-family:Italianno,"Apple Chancery","Snell Roundhand",cursive;font-weight:400;color:var(--guld);margin:0;text-wrap:balance}
+h1{font-size:clamp(64px,7.4vw,92px);line-height:.9}
+h2{font-size:clamp(44px,5vw,58px);line-height:1;margin-bottom:12px}
+p{margin:0 0 14px}b{font-weight:600}
+a{color:var(--guld);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--guld);outline-offset:3px}
+.in{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+header,section,footer{padding:clamp(30px,4vw,52px) 0}
+header{padding-bottom:10px}
+.djup{background:var(--djup)}
+.bak{display:inline-block;padding:9px 0;margin-bottom:14px;font-weight:400}
+.val{margin:0;border-top:1px solid var(--linje)}
+.val div{border-bottom:1px solid var(--linje);padding:16px 0}
+.val dt{font-weight:600}.val dd{margin:0}
+.gul{background:var(--guld);color:#1a1718;font-weight:400}.gul h2{color:#1a1718}.gul p:last-child{margin:0}
+ol{margin:0 0 18px;padding-left:1.5em}li{margin-bottom:12px;padding-left:4px}li::marker{font-weight:600;color:var(--guld)}
+ul{margin:8px 0 0;padding-left:1.1em}ul li{margin-bottom:6px}
+.prompt{border:1px solid var(--linje);background:var(--yta);border-radius:3px;margin:20px 0 14px}
+.prompt div{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--linje)}
+.prompt pre{margin:0;padding:16px;font:inherit;font-size:16px;line-height:1.55;white-space:pre-wrap;max-height:420px;overflow:auto}
+button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;border-radius:3px;background:var(--guld);color:#1a1718;cursor:pointer}
+small{font-size:15px;color:var(--dov)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="bak" href="index.html">Till släktsidan</a>
+  <h1>Forska vidare</h1>
+  <p>För dig som vill leta i arkiven med hjälp av en AI, eller ändra på själva sidan.</p>
+</div></header>
+<main>
+<section style="padding-top:20px"><div class="in">
+  <h2>Vilken väg passar dig?</h2>
+  <dl class="val">
+    <div><dt>Du vill fylla i något du redan vet</dt><dd>Gör det direkt på släktsidan, under <a href="index.html#bidra">Fyll på trädet</a>. Det gäller både levande och döda. Du behöver varken AI eller GitHub.</dd></div>
+    <div><dt>Du vill ta reda på mer, och har en vanlig AI</dt><dd>Gå till <a href="#gratis">Forska med en gratis AI</a>. Det du hittar fyller du i på släktsidan.</dd></div>
+    <div><dt>Du vill lägga in mycket på en gång, eller ändra på sidan</dt><dd>Gå till <a href="#github">Bygg vidare på GitHub</a>. Det kräver oftast en AI som du betalar för.</dd></div>
+  </dl>
+  <p style="margin-top:18px">Under <a href="index.html#fragor">Det vi inte vet än</a> finns en lista över var linjerna tar slut och vad som behöver läsas härnäst.</p>
+</div></section>
+
+<section class="gul"><div class="in">
+  <h2>GitHub är öppet för alla</h2>
+  <p>Släktsidan har lösenord, men det har inte GitHub. Där finns bara döda personer.</p>
+  <p>Skriv aldrig in något där om någon som kan vara i livet. Lämna aldrig ut släktsidans lösenord, varken på GitHub eller till en AI. Användarnamnet du väljer på GitHub syns också för alla.</p>
+</div></section>
+
+<section id="gratis"><div class="in">
+  <h2>Forska med en gratis AI</h2>
+  <ol>
+    <li>Kopiera prompten, alltså den färdiga instruktionen, här nedanför.</li>
+    <li>Klistra in den i ChatGPT, Claude eller den AI du brukar använda. Svara på det den frågar.</li>
+    <li>Öppna kyrkböckerna själv när den ber om det. Riksarkivet släpper sällan in en AI, men du kan ta en skärmbild och ge den till din AI.</li>
+    <li>Jämför själv med bilden. En AI läser ofta fel i gamla handstilar.</li>
+    <li>Fyll i det ni kommit fram till under <a href="index.html#bidra">Fyll på trädet</a>. Rutorna för dödsår, källa och berättelse ligger längst ner i den delen.</li>
+  </ol>
+  <div class="prompt"><div><button data-kopiera="p-gratis">Kopiera prompten</button><span role="status"></span></div>
+<pre id="p-gratis" tabindex="0">Du ska hjälpa mig att forska om min släkt. Jag är inte van vid släktforskning, så förklara enkelt och på svenska, och ta ett steg i taget.
+
+Släktens uppgifter om döda personer finns öppet på https://github.com/henrith/en-blick-tillbaka i filen data/bok.json och i mappen data/grenar. Arbetssättet beskrivs i docs/METOD.md. Läs dem om du kan. Kan du inte öppna dem, säg det direkt och fråga mig om det du behöver veta.
+
+Tre saker är viktigast. Hitta aldrig på uppgifter, källor eller länkar. Koppla aldrig ihop två personer bara för att de har samma namn, utan leta efter fler saker som stämmer, till exempel födelsedag, by, föräldrar eller make. Och säg tydligt vad som är säkert och vad som är en gissning.
+
+Kyrkböckerna finns på https://sok.riksarkivet.se. Kan du inte öppna en sida där, berätta exakt vad jag ska leta efter, så öppnar jag den och ger dig en bild. Skriv först av det som står, ord för ord, och markera det du inte kan läsa. Tolka det sedan.
+
+När vi har hittat något, sammanfatta det så att jag kan fylla i det på släktens egen sida. Skriv en rad för varje sak: namn, hur personen hör ihop med någon som redan finns i trädet, födelseår, födelseort, dödsår, källa på högst 300 tecken och en berättelse på högst 4000 tecken. Utelämna det vi inte vet.
+
+Börja med att fråga mig vem eller vilken gren jag vill veta mer om, och vad jag redan har hemma i form av papper, brev eller minnen.</pre></div>
+</div></section>
+
+<section id="github" class="djup"><div class="in">
+  <h2>Bygg vidare på GitHub</h2>
+  <p>GitHub är en webbplats där sidans filer ligger och där varje ändring sparas. Du arbetar i en egen kopia, så inget du gör kan förstöra originalet. När du är klar skickar du ett förslag. Henri tittar på alla förslag, vem de än kommer från, innan de syns på släktsidan.</p>
+  <ol>
+    <li>Skaffa ett gratis konto på <a href="https://github.com/signup" target="_blank" rel="noopener">GitHub</a>.</li>
+    <li>Öppna <a href="https://github.com/henrith/en-blick-tillbaka" target="_blank" rel="noopener">släktens filer</a>, tryck på <b>Fork</b> uppe till höger och sedan på <b>Create fork</b>. Nu har du en egen kopia.</li>
+    <li>Koppla din AI till GitHub och ge den tillgång till just den kopian.
+      <ul>
+        <li>ChatGPT: starta en chatt, välj <b>Work in</b> och <b>Cloud</b>, och lägg till din kopia. Det ingår inte i Free eller Go. <a href="https://learn.chatgpt.com/docs/cloud" target="_blank" rel="noopener">OpenAI:s instruktioner</a></li>
+        <li>Claude: öppna <a href="https://claude.ai/code" target="_blank" rel="noopener">claude.ai/code</a> och koppla GitHub där. Det ingår inte i gratisversionen. <a href="https://code.claude.com/docs/en/claude-code-on-the-web" target="_blank" rel="noopener">Anthropics instruktioner</a></li>
+      </ul></li>
+    <li>Kopiera prompten här nedanför, klistra in den och berätta vad du vill göra.</li>
+    <li>Be AI:n skicka förslaget när du är nöjd. Kan den inte det, öppna din kopia på GitHub och välj <b>Contribute</b> och sedan <b>Open pull request</b>. Kontrollera att förslaget går till <b>henrith/en-blick-tillbaka</b>.</li>
+    <li>Säg till Henri att det finns något att titta på.</li>
+  </ol>
+  <p>Nästa gång börjar du med att trycka på <b>Sync fork</b> och <b>Update branch</b> i din kopia, så att du har det senaste.</p>
+  <div class="prompt"><div><button data-kopiera="p-github">Kopiera prompten</button><span role="status"></span></div>
+<pre id="p-github" tabindex="0">Du ska hjälpa mig att bygga vidare på vår släktsida. Originalet finns på https://github.com/henrith/en-blick-tillbaka och jag har en egen kopia (fork) på mitt GitHub-konto. Arbeta i min kopia. Jag är inte programmerare, så förklara enkelt och på svenska, och ta ett steg i taget.
+
+Börja med att läsa AGENTS.md, README.md och docs/METOD.md i repot. Följ reglerna i AGENTS.md hela tiden. Kontrollera också att min kopia har det senaste från originalet, och säg till om jag behöver trycka på "Sync fork" på GitHub.
+
+Tre saker är viktigast. Repot är öppet för hela internet, så lägg aldrig in något om personer som kan vara i livet, även om jag ber om det. Hitta aldrig på uppgifter, källor eller länkar. Och koppla aldrig ihop två personer bara för att de har samma namn.
+
+När jag berättar något om släkten ska du först fråga varifrån jag vet det och hur säkert det är. Visa mig sedan vad du tänker lägga in, i vanlig text, och vänta på mitt ja innan du ändrar i filerna. Det jag minns eller har på papper hemma läggs in som släktens bidrag, inte som arkivfynd.
+
+Efter varje ändring kör du python3 verktyg/bygg.py. Den ska sluta med "Inga fel." innan du sparar något på GitHub. Hjälp mig sedan att skicka ändringen som en pull request till henrith/en-blick-tillbaka, så att Henri kan titta på den.
+
+Om du bara kan läsa repot och inte ändra i det, säg det direkt. Skriv då i stället en färdig text som jag kan klistra in som ett ärende under Issues i originalet.
+
+Börja nu med att kort berätta vad som finns i repot, vilka grenar som är svagast belagda och vad jag skulle kunna hjälpa till med.</pre></div>
+  <p><small>Vad som ingår i olika abonnemang kontrollerades i december 2026. Knapparna kan ha bytt namn sedan dess.</small></p>
+</div></section>
+</main>
+<footer><div class="in"><a href="index.html">Till släktsidan</a></div></footer>
+<script src="forska.js"></script>
+</body>
+</html>
