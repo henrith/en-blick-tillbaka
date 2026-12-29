@@ -13,9 +13,9 @@ const blob = {
 let lagring = blob;
 export const bytLagring = l => { lagring = l; }; // för prov på den egna datorn
 
-const TEXT = { namn: 120, tilltal: 40, kon: 1, rel: 12, till: 60, andra: 60, person: 60, ort: 80, bor: 80, tom: 40, text: 4000, kalla: 300, av: 80 }, TAL = { fodd: [1400, 2100], dod: [1400, 2100], lat: [-90, 90], lon: [-180, 180], borlat: [-90, 90], borlon: [-180, 180] };
+const TEXT = { namn: 120, tilltal: 40, kon: 1, rel: 12, till: 60, andra: 60, person: 60, fdag: 5, ddag: 5, ort: 80, bor: 80, tom: 40, text: 4000, kalla: 300, av: 80 }, TAL = { fodd: [1400, 2100], dod: [1400, 2100], lat: [-90, 90], lon: [-180, 180], borlat: [-90, 90], borlon: [-180, 180] };
 export const rensa = t => {
-  const ut = { slag: t?.slag === "person" ? "person" : "uppgift" };
+  const ut = { slag: ["person", "relation"].includes(t?.slag) ? t.slag : "uppgift" };
   for (const [k, n] of Object.entries(TEXT)) if (typeof t?.[k] === "string" && t[k].trim()) ut[k] = t[k].trim().slice(0, n);
   for (const [k, [a, b]] of Object.entries(TAL)) if (typeof t?.[k] === "number" && t[k] >= a && t[k] <= b) ut[k] = t[k];
   return ut;

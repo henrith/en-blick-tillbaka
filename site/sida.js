@@ -29,6 +29,25 @@ const bor = p => p.uppgifter.find(u => u.typ === "bor")?.ort || "";
 // Bara en riktig födelseort, inte orten där boken säger att familjen bodde då
 const saker = p => p.uppgifter.findLast(u => u.typ === "född" && u.ort && !u.hem)?.ort || "";
 const fodd = p => upp(p, "född")?.ar, dod = p => upp(p, "död")?.ar;
+// Hela datum. I släktens tillägg ligger dagen i fdag, som "05-03", bredvid året i fodd. För den som har dött finns ddag och dod.
+const MANAD = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"];
+const dag = u => { const m = u?.text.match(/(\d{1,2}) (januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december)\)? (\d{4})/i); return m ? {ar:+m[3], man:MANAD.indexOf(m[2].toLowerCase()), dag:+m[1]} : null; };
+const DAGF = {fodd:"fdag", dod:"ddag"}, fullt = (t, f = "fodd") => { const d = t[DAGF[f]]; return !t[f] ? "" : d ? `${+d.slice(3)} ${MANAD[d.slice(0, 2) - 1]} ${t[f]}` : String(t[f]); };
+const datumtext = (u, kort) => { const d = dag(u); return d ? `${d.dag} ${kort ? MANAD[d.man].slice(0, 3) : MANAD[d.man]} ${d.ar}` : String(u?.ar ?? ""); };
+// Förstår ett årtal eller ett datum på de sätt man brukar skriva det: 1994, 3 maj 1994, 3/5 1994, 1994-05-03, 19940503. Står året redan i rutan räcker "3 maj".
+const tolkaDatum = (s, kant) => {
+  s = s.trim().toLowerCase().replace(/^född /, "").replace(/^den /, ""); let m, ar, man, d;
+  if (/^\d{4}$/.test(s)) return {ar:+s, fdag:""};
+  if ((m = s.match(/^(\d{4})(\d\d)(\d\d)$/)) && m[2] > 0 && m[2] < 13) [ar, man, d] = m.slice(1).map(Number);
+  else if (m = s.match(/^(\d\d)(\d\d)(\d{4})$/)) [d, man, ar] = m.slice(1).map(Number);
+  else if (m = s.match(/^(\d{4})[-/. ]+(\d{1,2})[-/. ]+(\d{1,2})$/)) [ar, man, d] = m.slice(1).map(Number);
+  else if (m = s.match(/^(\d{1,2})[-/. ]+(\d{1,2})(?:[-/., ]+(\d{4}))?$/)) [d, man, ar] = [+m[1], +m[2], +(m[3] || kant)];
+  else if (m = s.match(/^(\d{1,2})(?::?[ae])?[-. ]*([a-z]{3,})[-., ]*(\d{4})?$/)) [d, man, ar] = [+m[1], MANAD.findIndex(x => x.startsWith(m[2])) + 1, +(m[3] || kant)];
+  const t = new Date(Date.UTC(ar, man - 1, d)); if (!ar || !man || t.getUTCMonth() !== man - 1 || t.getUTCDate() !== d) return null;
+  return {ar, fdag:`${String(man).padStart(2, "0")}-${String(d).padStart(2, "0")}`};
+};
+const framtid = f => f.ar > new Date().getFullYear() || !!f.fdag && new Date(`${f.ar}-${f.fdag}T00:00`) > new Date();
+const DATUMHJALP = "Skriv ett årtal, till exempel 1994, eller ett datum, till exempel 3 maj 1994.";
 // Platsen på kartan: byar utan eget läge visas vid sin socken
 const kart = u => !u ? "" : ORT[u.ort] ? u.ort : ORT[u.karta] ? u.karta : "";
 const fodplats = p => kart(upp(p, "född")) || kart(p.uppgifter.findLast(u => u.typ === "född" && kart(u)));
@@ -44,7 +63,7 @@ const kortrad = p => {
 };
 // Född och bor, för den som lever. Med en ort som "har" blir det "född här" och "bor här" (rutan på kartan).
 const foddrad = (p, har) => {
-  const r = p.uppgifter.filter(u => u.typ === "född"), o = r.findLast(u => u.ort), f = fodd(p), i = o && har && kart(o) === har;
+  const r = p.uppgifter.filter(u => u.typ === "född"), o = r.findLast(u => u.ort), f = datumtext(upp(p, "född")), i = o && har && kart(o) === har;
   if (!f && !o) return ""; if (o?.hem) return [f ? `född ${f}` : "", i ? "familjen bodde här då" : har ? "" : `familjen bodde då i ${o.ort.split(",")[0]}`].filter(Boolean).join(", ");
   return (i ? ["född här", f] : ["född", f, o ? `i ${o.ort.split(",")[0]}` : ""]).filter(Boolean).join(" ");
 };
@@ -82,15 +101,19 @@ const uppHtml = u => {
 const PAR = {FF:"farfar", FM:"farmor", MF:"morfar", MM:"mormor", F:"far", M:"mor"};
 const ord = v => { const d = v.match(/../g) || []; if (v.length % 2) d.push(v.at(-1)); return d.map((x, i) => PAR[x] + (i < d.length - 1 ? "s" : "")).join(" "); };
 const barnTill = id => D.personer.filter(b => b.far === id || b.mor === id).sort((a, b) => (fodd(a) || 9999) - (fodd(b) || 9999));
-// Alla par: de som har barn ihop, de som är gifta och de som är ett par utan att vara gifta
-const partners = id => [...new Set([...barnTill(id).map(b => b.far === id ? b.mor : b.far), ...P[id].makar, ...P[id].sambor])].filter(x => x && P[x]);
-const gifta = (a, b) => P[a].makar.includes(b), sambor = (a, b) => P[a].sambor.includes(b);
-const parord = (a, b) => gifta(a, b) ? "gift med" : sambor(a, b) ? "partner till" : "har barn med";
+// Alla par: de som har barn ihop, de som är gifta, de som är ett par utan att vara gifta och de som är skilda
+const partners = id => [...new Set([...barnTill(id).map(b => b.far === id ? b.mor : b.far), ...P[id].makar, ...P[id].sambor, ...P[id].skilda])].filter(x => x && P[x]);
+const gifta = (a, b) => P[a].makar.includes(b), sambor = (a, b) => P[a].sambor.includes(b), skilda = (a, b) => P[a].skilda.includes(b);
+const parord = (a, b) => gifta(a, b) ? "gift med" : sambor(a, b) ? "partner till" : skilda(a, b) ? "skild från" : "har barn med";
+const PARLISTA = {gift:"makar", partner:"sambor", skild:"skilda", ingen:""}, PARORD = {gift:"gifta", partner:"ett par, inte gifta", skild:"skilda", ingen:"inte längre ett par"};
+const parlage = (a, b) => gifta(a, b) ? "gift" : sambor(a, b) ? "partner" : skilda(a, b) ? "skild" : "ingen";
+const satPar = (p, q, rel) => { for (const [a, b] of [[p, q], [q, p]]) { for (const l of ["makar", "sambor", "skilda"]) a[l] = a[l].filter(x => x !== b.id); if (PARLISTA[rel]) a[PARLISTA[rel]].push(b.id); } };
 const fornamn = p => p.tilltal || p.namn.split(/[ ,]/)[0]; // tilltalsnamnet är frivilligt. Utan det används det första namnet.
 // Hela namnet med tilltalsnamnet understruket, om det är känt och ingår i namnet
 const namnHtml = (p, namn = p.namn) => { const i = p.tilltal ? (" " + namn + " ").search(new RegExp("[ (]" + p.tilltal.replace(/[\\^$.*+?()[\]{}|\/]/g, "\\$&") + "[ ),]", "iu")) : -1; return i < 0 ? esc(namn) : `${esc(namn.slice(0, i))}<u>${esc(namn.slice(i, i + p.tilltal.length))}</u>${esc(namn.slice(i + p.tilltal.length))}`; };
 const kallad = p => p.tilltal && !namnHtml(p).includes("<u>") ? `kallad ${p.tilltal}` : ""; // smeknamn som inte ingår i namnet
 const enligt = (p, man, kvinna, annars) => p.kon === "M" ? man : p.kon === "K" ? kvinna : annars;
+const genitiv = n => n + (/[sxz]$/i.test(n) ? "" : "s");
 const lagg = (id, o, g) => { (S[id] ??= []).includes(o) || S[id].push(o); GEN[id] ??= g; }; // generation: plus = äldre, minus = yngre
 const raknaSlakt = () => {
   S = {}; GEN = {}; ANOR = new Set(); const vagar = [];
@@ -99,7 +122,7 @@ const raknaSlakt = () => {
     const w = v + enligt(b, "S", "D", "B"), t = {S:"son", D:"dotter", B:"barn"};
     lagg(b.id, w.length === 1 ? t[w] : w.length === 2 ? (w.includes("B") ? "barnbarn" : t[w[0]] + t[w[1]]) : "barnbarns" + "barns".repeat(w.length - 3) + "barn", g - 1);
     for (const m of partners(b.id)) { const egna = barnTill(m).map(fornamn);
-      lagg(m, gifta(m, b.id) && w.length === 1 ? enligt(P[m], "svärson", "svärdotter", `gift med ${fornamn(b)}`) : gifta(m, b.id) || sambor(m, b.id) ? `${parord(m, b.id)} ${fornamn(b)}` : `${enligt(P[m], "far", "mor", "förälder")} till ${egna.join(" och ")}`, g - 1);
+      lagg(m, gifta(m, b.id) && w.length === 1 ? enligt(P[m], "svärson", "svärdotter", `gift med ${fornamn(b)}`) : gifta(m, b.id) || sambor(m, b.id) || !egna.length ? `${parord(m, b.id)} ${fornamn(b)}` : `${enligt(P[m], "far", "mor", "förälder")} till ${egna.length > 2 ? `${genitiv(fornamn(b))} barn` : egna.join(" och ")}`, g - 1);
       uppat(m, "", `${w.length === 1 && P[m].kon === "K" ? "svärdottern " : ""}${fornamn(P[m])}s `, g - 1); }
     nedat(b.id, w, g - 1); } };
   lagg(MITT, "mitten av trädet", 0); lagg(MAKE, enligt(P[MAKE], "make", "maka", "partner"), 0); uppat(MITT, "", "", 0, true); uppat(MAKE, "", `${fornamn(P[MAKE])}s `, 0, true); nedat(MITT, "", 0);
@@ -122,40 +145,44 @@ const heltal = (v, a, b) => { v = Math.round(Number(v)); return v >= a && v <= b
 const lagen = (v, m) => v != null && v !== "" && Math.abs(v) <= m ? Number(v) : null;
 const tid = d => new Date(d), datum = d => tid(d).toLocaleDateString("sv-SE", {day:"numeric", month:"long", ...(tid(d).getFullYear() === new Date().getFullYear() ? {} : {year:"numeric"})});
 const rensa = t => { const x = (k, n) => String(t[k] ?? "").trim().slice(0, n), la = Number(t.lat), lo = Number(t.lon), lage = t.lat != null && t.lon != null && Math.abs(la) <= 90 && Math.abs(lo) <= 180;
-  return {id:x("id", 60), slag:t.slag === "person" ? "person" : "uppgift", person:x("person", 60), namn:x("namn", 120), tilltal:x("tilltal", 40), kon:["M", "K"].includes(t.kon) ? t.kon : "", rel:x("rel", 12), till:x("till", 60), andra:x("andra", 60),
-    fodd:heltal(t.fodd, 1400, 2100), dod:heltal(t.dod, 1400, 2100), ort:x("ort", 80), lat:lage ? la : null, lon:lage ? lo : null, bor:x("bor", 80), borlat:t.bor && lagen(t.borlat, 90), borlon:t.bor && lagen(t.borlon, 180), tom:x("tom", 40).split(",").filter(f => ["tilltal", "fodd", "ort", "bor"].includes(f)), text:x("text", 4000), kalla:x("kalla", 300), av:x("av", 80), skapad:x("skapad", 40), borttagen:x("borttagen", 40), borttagenAv:x("borttagenAv", 80), aterstalld:x("aterstalld", 40), aterstalldAv:x("aterstalldAv", 80)}; };
-// För den som lever gäller det senaste som släkten har skrivit, fält för fält. Det äldre finns kvar i ändringsloggen.
+  return {id:x("id", 60), slag:["person", "relation"].includes(t.slag) ? t.slag : "uppgift", person:x("person", 60), namn:x("namn", 120), tilltal:x("tilltal", 40), kon:["M", "K"].includes(t.kon) ? t.kon : "", rel:x("rel", 12), till:x("till", 60), andra:x("andra", 60),
+    fodd:heltal(t.fodd, 1400, 2100), fdag:t.fodd && /^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(t.fdag) ? t.fdag : "", dod:heltal(t.dod, 1400, 2100), ddag:t.dod && /^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(t.ddag) ? t.ddag : "", ort:x("ort", 80), lat:lage ? la : null, lon:lage ? lo : null, bor:x("bor", 80), borlat:t.bor && lagen(t.borlat, 90), borlon:t.bor && lagen(t.borlon, 180), tom:x("tom", 40).split(",").filter(f => ["tilltal", "fodd", "ort", "bor", "dod"].includes(f)), text:x("text", 4000), kalla:x("kalla", 300), av:x("av", 80), skapad:x("skapad", 40), borttagen:x("borttagen", 40), borttagenAv:x("borttagenAv", 80), aterstalld:x("aterstalld", 40), aterstalldAv:x("aterstalldAv", 80)}; };
+// För den som är född i vår tid (nutid) gäller det senaste som släkten har skrivit, fält för fält. Det äldre finns kvar i ändringsloggen.
 const samla = p => {
-  const g = {}; for (const t of p.tt) for (const f of ["namn", "tilltal", "fodd", "ort", "bor"]) if (t[f] || t.tom.includes(f)) g[f] = t;
+  const g = {}; for (const t of p.tt) for (const f of ["namn", "tilltal", "fodd", "ort", "bor", "dod"]) if (t[f] || t.tom.includes(f)) g[f] = t;
   const u = t => ({lager:"slakt", vem:t.av || "Släkting", kalla:t.kalla, tid:t.id});
   if (g.tilltal) p.tilltal = g.tilltal.tilltal;
-  if (!p.levande) { if (g.bor?.bor) p.uppgifter.push({typ:"bodde", text:"i " + g.bor.bor, ar:null, ort:g.bor.bor, ...u(g.bor)}); return; }
+  if (!p.nutid) { if (g.bor?.bor) p.uppgifter.push({typ:"bodde", text:"i " + g.bor.bor, ar:null, ort:g.bor.bor, ...u(g.bor)}); return; }
   if (g.namn) p.namn = g.namn.namn;
   const bok = p.uppgifter.find(x => x.typ === "född" && x.lager !== "slakt"), rader = [];
   if (bok) rader.push({...bok, ...(g.fodd ? {text:"", ar:null} : {}), ...(g.ort ? {ort:"", karta:"", hem:false} : {})});
-  const rad = (t, ar, ort) => rader.push({typ:"född", text:ar ? String(ar) : "", ar, ort, ...u(t)});
+  const rad = (t, ar, ort) => rader.push({typ:"född", text:ar ? fullt(t) : "", ar, ort, ...u(t)});
   if (g.fodd && g.fodd === g.ort) rad(g.fodd, g.fodd.fodd, g.fodd.ort); else { if (g.fodd) rad(g.fodd, g.fodd.fodd, ""); if (g.ort) rad(g.ort, null, g.ort.ort); }
-  p.uppgifter = [...p.uppgifter.filter(x => x.typ !== "född"), ...rader.filter(r => r.ar || r.ort)];
-  if (g.bor?.bor) p.uppgifter.push({typ:"bor", text:"", ar:tid(g.bor.skapad).getFullYear() || null, ort:g.bor.bor, ...u(g.bor), kalla:[g.bor.kalla, `ifyllt ${datum(g.bor.skapad)}`].filter(Boolean).join(", ")});
+  p.uppgifter = [...p.uppgifter.filter(x => x.typ !== "född" && !(x.typ === "död" && x.lager === "slakt")), ...rader.filter(r => r.ar || r.ort)];
+  if (g.dod?.dod) p.uppgifter.push({typ:"död", text:fullt(g.dod, "dod"), ar:g.dod.dod, ort:"", ...u(g.dod)});
+  p.levande = !dod(p);
+  if (g.bor?.bor && !p.levande) p.uppgifter.push({typ:"bodde", text:"", ar:null, ort:g.bor.bor, ...u(g.bor)});
+  else if (g.bor?.bor) p.uppgifter.push({typ:"bor", text:"", ar:tid(g.bor.skapad).getFullYear() || null, ort:g.bor.bor, ...u(g.bor), kalla:[g.bor.kalla, `ifyllt ${datum(g.bor.skapad)}`].filter(Boolean).join(", ")});
 };
 const laddaIn = () => {
-  D = {...GRUND, personer:GRUND.personer.map(p => ({...p, lager:[...p.lager], makar:[...p.makar], sambor:[...p.sambor], uppgifter:[...p.uppgifter], tt:null}))};
+  D = {...GRUND, personer:GRUND.personer.map(p => ({...p, lager:[...p.lager], makar:[...p.makar], sambor:[...p.sambor], skilda:[], uppgifter:[...p.uppgifter], tt:null, nutid:p.levande}))};
   ORT = Object.assign(Object.create(null), GRUND.orter, {Sverige:{lat:59.6, lon:15.4}}); P = Object.assign(Object.create(null), Object.fromEntries(D.personer.map(p => [p.id, p]))); // tomma från början, så att inskrivna ord som "constructor" inte ställer till det
   const T = tillagg.map(rensa).sort((a, b) => a.skapad < b.skapad ? -1 : 1), nya = T.filter(t => t.slag === "person" && t.namn && !P[t.id]);
-  for (const t of nya) D.personer.push(P[t.id] = {id:t.id, namn:t.namn, kon:t.kon, far:null, mor:null, levande:true, anm:"", yrke:"", status:"slakt", lager:["slakt"], makar:[], sambor:[], kallor:[], uppgifter:[], ny:t.id});
+  for (const t of nya) D.personer.push(P[t.id] = {id:t.id, namn:t.namn, kon:t.kon, far:null, mor:null, levande:true, anm:"", yrke:"", status:"slakt", lager:["slakt"], makar:[], sambor:[], skilda:[], kallor:[], uppgifter:[], ny:t.id, nutid:true});
   const foralder = (b, f) => { const plats = f.kon === "M" ? "far" : f.kon === "K" ? "mor" : !b.far ? "far" : "mor"; if (!b[plats]) b[plats] = f.id; };
   const gor = {barn:(p, q, t) => { foralder(p, q); if (P[t.andra] && t.andra !== q.id) foralder(p, P[t.andra]); }, foralder:(p, q) => foralder(q, p), gift:(p, q) => { p.makar.push(q.id); q.makar.push(p.id); }, partner:(p, q) => { p.sambor.push(q.id); q.sambor.push(p.id); }, syskon:(p, q) => { p.far = q.far; p.mor = q.mor; }};
   for (const sista of [false, true]) for (const t of nya) if ((t.rel === "syskon") === sista && P[t.till]) gor[t.rel]?.(P[t.id], P[t.till], t);
-  for (const t of T) { const p = P[t.slag === "person" ? t.id : t.person]; if (!p) continue;
+  for (const t of T) { const p = P[t.person], q = P[t.till]; if (t.slag !== "relation" || !p || !q || p === q || !Object.hasOwn(PARLISTA, t.rel)) continue; satPar(p, q, t.rel); if (t.rel !== "ingen") for (const x of [p, q]) if (!x.lager.includes("slakt")) x.lager.push("slakt"); }
+  for (const t of T) { const p = P[t.slag === "person" ? t.id : t.person]; if (!p || t.slag === "relation") continue;
     const u = {lager:"slakt", vem:t.av || "Släkting", kalla:t.kalla, tid:t.id}; if (!p.lager.includes("slakt")) p.lager.push("slakt");
     (p.tt ??= []).push(t);
-    if (t.fodd || t.ort) p.uppgifter.push({typ:"född", text:t.fodd ? String(t.fodd) : "årtal saknas", ar:t.fodd, ort:t.ort, ...u});
-    if (t.dod) p.uppgifter.push({typ:"död", text:String(t.dod), ar:t.dod, ort:"", ...u});
+    if (t.fodd || t.ort) p.uppgifter.push({typ:"född", text:fullt(t) || "årtal saknas", ar:t.fodd, ort:t.ort, ...u});
+    if (t.dod) p.uppgifter.push({typ:"död", text:fullt(t, "dod"), ar:t.dod, ort:"", ...u});
     if (t.text) p.uppgifter.push({typ:"mer", text:t.text, ar:null, ort:"", ...u});
     for (const [o, lat, lon] of [[t.ort, t.lat, t.lon], [t.bor, t.borlat, t.borlon]]) if (o && lat != null && lon != null && !GRUND.orter[o]) ORT[o] = {lat, lon, kalla:"Angivet av släkten"}; }
   // Lever personen? Dödsår eller hög ålder avgör. Saknas år uppskattas det från den släkting personen lades till hos.
-  for (const p of D.personer) if (p.levande && dod(p)) p.levande = false;
-  for (const t of nya) { const p = P[t.id], q = P[t.till], f = fodd(p) ?? (q && fodd(q) ? fodd(q) + (t.rel === "barn" ? 30 : t.rel === "foralder" ? -30 : 0) : null); if (p.levande) p.levande = f ? f >= 1926 : q ? q.levande : true; }
+  for (const t of nya) { const p = P[t.id], q = P[t.till], f = fodd(p) ?? (q && fodd(q) ? fodd(q) + (t.rel === "barn" ? 30 : t.rel === "foralder" ? -30 : 0) : null); p.nutid = f ? f >= 1926 : q ? q.nutid : true; }
+  for (const p of D.personer) p.levande = p.nutid && !dod(p);
   for (const p of D.personer) if (p.tt) samla(p);
   raknaSlakt(); alla = D.personer.filter(p => S[p.id]); anorna = alla.filter(p => ANOR.has(p.id) && !p.levande);
 };
@@ -173,16 +200,26 @@ const fyllRuta = () => {
   const ordn = {"född":0, bor:1, gift:2, bodde:2, levde:2, "död":3, mer:4};
   const fakta = [...p.uppgifter].sort((a, b) => ordn[a.typ] - ordn[b.typ] || (a.ar || 0) - (b.ar || 0));
   $("r-topp").innerHTML = `<h2 id="r-namn">${namnHtml(p)}</h2><p class="liten">${esc([slakt(p), p.yrke, kallad(p)].filter(Boolean).join(", "))}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}`;
-  $("r-nya").innerHTML = nyknappar(p, kanNy(p)) + `<button type="button" class="ny-k" data-bidra="${esc(id)}">${p.levande ? "Berättelse, källa eller dödsår" : "Fyll i mer om " + esc(fornamn(p))}</button>`;
-  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${uppHtml(u)}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.levande && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
-    ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.levande || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
-    <h3>Närmast</h3><div class="slakten">${nara("Far", p.far)}${nara("Mor", p.mor)}${partners(id).map(m => nara(gifta(id, m) ? "Gift med" : sambor(id, m) ? "Partner" : "Har barn med", m)).join("")}${barnTill(id).map(b => nara("Barn", b.id)).join("")}<button class="knapp" data-mitt="${esc(id)}">Sätt ${esc(fornamn(p))} i mitten av trädet</button>${p.ny ? `<button class="knapp snabbdel" data-bort="${esc(p.ny)}">Ta bort ${esc(fornamn(p))}</button>` : ""}</div><p class="liten" id="r-status" role="status"></p>`;
+  $("r-nya").innerHTML = parrader(p) + nyknappar(p, kanNy(p)) + (p.levande ? `<button type="button" class="ny-k" data-dodfalt="1">+ Dödsdatum</button>` : "") + `<button type="button" class="ny-k" data-bidra="${esc(id)}">${p.nutid ? "Berättelse eller källa" : "Fyll i mer om " + esc(fornamn(p))}</button>`;
+  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${uppHtml(u)}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.nutid && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
+    ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.nutid || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
+    <h3>Närmast</h3><div class="slakten">${nara("Far", p.far)}${nara("Mor", p.mor)}${partners(id).map(m => nara(gifta(id, m) ? "Gift med" : sambor(id, m) ? "Partner" : skilda(id, m) ? "Skild från" : "Har barn med", m)).join("")}${barnTill(id).map(b => nara("Barn", b.id)).join("")}<button class="knapp" data-mitt="${esc(id)}">Sätt ${esc(fornamn(p))} i mitten av trädet</button>${p.ny ? `<button class="knapp snabbdel" data-bort="${esc(p.ny)}">Ta bort ${esc(fornamn(p))}</button>` : ""}</div><p class="liten" id="r-status" role="status"></p>`;
+  const fm = $("r").querySelector("form.snabb"); // den som har fått ett dödsdatum behöver andra rutor, och tvärtom om det tas bort
+  if (fm && fm.dataset.lever !== String(p.levande) && !fm.classList.contains("smutsig")) { const f = fm.contains(document.activeElement) && document.activeElement.name; lagUndan(fm); fm.outerHTML = snabbrad(p, true); if (f) $("r").querySelector("form.snabb").elements[f]?.focus({preventScroll:true}); visaBesked(id); }
   $("r").querySelectorAll("form.snabb").forEach(uppdateraRad);
 };
+// En rad för varje partner, där det går att ändra om de är gifta, skilda eller inte längre ett par
+let parsvar = null;
+const parrader = p => { const l = partners(p.id).filter(m => p.nutid || P[m].nutid), barn = m => barnTill(p.id).some(b => b.far === m || b.mor === m);
+  return !l.length && parsvar?.id !== p.id ? "" : `<div class="par">${l.map(m => { const nu = parlage(p.id, m); return `<label>${esc(P[m].namn)}<select data-par="${esc(m)}">${[["gift", "Gifta"], ["partner", "Ett par, inte gifta"], ["skild", "Skilda"], ["ingen", barn(m) ? "Inte ett par, har barn ihop" : "Ta bort som partner"]].map(([k, t]) => `<option value="${k}" ${k === nu ? "selected" : ""}>${t}</option>`).join("")}</select></label>`; }).join("")}<p role="status">${parsvar?.id === p.id ? parsvar.html : ""}</p></div>`; };
+document.addEventListener("change", async e => { const s = e.target.closest?.("[data-par]"), p = P[iRutan], q = s && P[s.dataset.par]; if (!p || !q) return;
+  const visaSvar = html => { parsvar = {id:p.id, html}; if (iRutan === p.id) fyllRuta(); }, t = nyPost({slag:"relation", person:p.id, till:q.id, rel:s.value}); s.disabled = true;
+  try { await sparaTillagg(t); visaSvar(`${t.rel === "ingen" ? `${esc(fornamn(p))} och ${esc(fornamn(q))} är inte längre ett par${S[q.id] ? "" : `, och ${esc(fornamn(q))} syns inte i trädet`}.` : "Sparat."} <button type="button" data-angra="${t.id}">Ångra</button>`); if (iRutan === p.id) $("r-nya").querySelector(`[data-par="${CSS.escape(q.id)}"]`)?.focus({preventScroll:true}); }
+  catch (fel) { console.error(fel); visaSvar(felText(fel)); } });
 const visa = id => {
   const p = P[id]; if (!p) return;
-  sparaAlla($("r")); lagUndan($("r")); iRutan = id;
-  $("r").innerHTML = `<div id="r-topp"></div>${p.levande ? snabbrad(p, true) : ""}<div id="r-nya" class="nya snabbdel"></div><div data-plats="${esc(id)}"></div><div id="r-rest"></div>`; fyllRuta(); visaBesked(id);
+  sparaAlla($("r")); lagUndan($("r")); iRutan = id; parsvar = null;
+  $("r").innerHTML = `<div id="r-topp"></div>${p.nutid ? snabbrad(p, true) : ""}<div id="r-nya" class="nya snabbdel"></div><div data-plats="${esc(id)}"></div><div id="r-rest"></div>`; fyllRuta(); visaBesked(id);
   if (!$("ruta").open) $("ruta").showModal();
   $("ruta").scrollTop = 0;
 };
@@ -197,6 +234,8 @@ document.addEventListener("click", e => {
   else if (k = h("tillbaka")) laggTillbaka(k);
   else if (k = h("ny")) oppnaNy(k);
   else if (k = h("fyll")) { rad.elements[k.dataset.fyll].value = k.dataset.varde; sparaRad(rad); }
+  else if (k = h("dagval")) oppnaDag(k);
+  else if (h("dodfalt")) oppnaDod();
   else if (h("anda") && rad) sparaRad(rad, true);
   else if (k = h("peka")) peka(k.closest("form"), k.dataset.peka, k.dataset.vem);
   else if (k = h("visa")) visaITradet(k.dataset.visa);
@@ -392,8 +431,10 @@ const ritaTal = () => {
 const ritaFilter = () => {
   const n = k => k === "alla" ? alla.length : alla.filter(p => p.lager.includes(k)).length;
   $("vem").innerHTML = ["alla", "bok", "arkiv", "slakt"].map(k => `<button data-vem="${k}" aria-pressed="${vem === k}" style="${k === "alla" ? "" : "--f:" + FARG[k]}"><i></i>${k === "alla" ? "Alla" : VEM[k]} ${n(k)}</button>`).join("");
+  const l = $("vemlista").lastElementChild; l.innerHTML = ["alla", "bok", "arkiv", "slakt"].map(k => `<option value="${k}">${k === "alla" ? "Alla" : esc(VEM[k])} ${n(k)}</option>`).join(""); l.value = vem; $("vemlista").style.setProperty("--f", vem === "alla" ? "var(--ink)" : FARG[vem]);
 };
-$("vem").onclick = e => { const b = e.target.closest("[data-vem]"); if (b) { vem = b.dataset.vem; allt(); $("vem").querySelector(`[data-vem=${vem}]`).focus({preventScroll:true}); } };
+$("vem").onclick = e => { const b = e.target.closest("[data-vem]"); if (b) { vem = b.dataset.vem; listAntal = LISTSTART; allt(); $("vem").querySelector(`[data-vem=${vem}]`).focus({preventScroll:true}); } };
+$("vemlista").lastElementChild.onchange = e => { vem = e.target.value; listAntal = LISTSTART; allt(); }; // samma val i menyn, när knapparna har rullat ur bild
 
 // ---------- Trädet: ett timglas med en person i mitten ----------
 // Trädets zoom: skala är förstoringen, kant var trädet börjar i rutan, rull hur långt rutan är rullad (med decimaler, webbläsaren avrundar). helt: hela trädet syns.
@@ -422,8 +463,8 @@ const ritaTrad = () => {
   const lagg = (bl, x0) => {
     const xr = x0 + (bl.w - bl.egen) / 2, X = {}; bl.rad.forEach((id, i) => X[id] = satt(id, xr + i * (B + GP), bl.g));
     let x = x0 + (bl.w - bl.bw) / 2; const px = X[bl.id];
-    bl.rad.slice(1).forEach((_, i) => { const a = X[bl.rad[i]] + B, par = [bl.rad[i], bl.rad[i + 1]], gift = par.includes(bl.id) && gifta(...par); // dubbelt streck för gifta, enkelt för andra par
-      str.push(o => (gift ? [-2.5, 2.5] : [0]).map(d => `<path d="M${a + o.x} ${o.y(bl.g) + H / 2 + d}h${GP}" stroke="var(--dov)" stroke-width="1.5"/>`).join("")); });
+    bl.rad.slice(1).forEach((_, i) => { const a = X[bl.rad[i]] + B, par = [bl.rad[i], bl.rad[i + 1]], gift = par.includes(bl.id) && gifta(...par), skild = par.includes(bl.id) && skilda(...par); // dubbelt streck för gifta, prickat för skilda, enkelt för andra par
+      str.push(o => (gift ? [-2.5, 2.5] : [0]).map(d => `<path d="M${a + o.x} ${o.y(bl.g) + H / 2 + d}h${GP}" stroke="var(--dov)" stroke-width="${skild ? 2 : 1.5}" ${skild ? 'stroke-dasharray="2 4"' : ""}/>`).join("")); });
     for (const o of bl.barn) { const kx = lagg(o.bl, x) + B / 2, ux = o.m ? (X[o.m] < px ? X[o.m] + B + GP / 2 : X[o.m] - GP / 2) : px + B / 2, dy = o.m && bl.rad.indexOf(o.m) > bl.rad.indexOf(bl.id) && bl.rad.length > 2 ? 10 : 0;
       str.push(k => `<path class="${synlig(o.b) ? "" : "dim"}" d="M${ux + k.x} ${k.y(bl.g) + (o.m ? H / 2 : H)}V${k.y(bl.g) + H + GY / 2 - dy}H${kx + k.x}V${k.y(bl.g - 1)}" fill="none" stroke="${farg(o.b)}" stroke-width="1.5" opacity=".8"/>`); x += o.bl.w + GX * 2; }
     return px;
@@ -568,17 +609,40 @@ $("artal").oninput = e => { const v = +e.target.value; valtAr = v <= 1640 ? null
 $("niva").innerHTML = `<option value="">Alla säkerheter</option>` + Object.entries(NIVA).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
 $("forkl").innerHTML = Object.entries(NIVA).map(([k, v]) => `<li class="m">${marke(k)}${v}</li>`).join("");
 const ordning = p => GEN[p.id] > 0 ? GEN[p.id] : GEN[p.id] === 0 ? 0 : 100 - GEN[p.id];
+const LISTSTART = 40; let listAntal = LISTSTART;
 const ritaLista = () => {
   const q = $("sok").value.trim().toLowerCase(), n = $("niva").value;
   const r = alla.filter(p => synlig(p) && (!n || (!p.levande && p.status === n)) && (!q || [p.namn, p.tilltal, p.anm, p.yrke, slakt(p), ...p.uppgifter.flatMap(u => [u.text, u.ort])].join(" ").toLowerCase().includes(q))).sort((a, b) => ordning(a) - ordning(b));
-  $("lista").innerHTML = r.map(p => { const f = upp(p, "född"); return `<tr><td data-l="Person"><button data-id="${esc(p.id)}">${namnHtml(p)}</button></td><td data-l="Släktskap">${esc(slakt(p))}</td><td data-l="Född">${p.levande ? esc(foddrad(p).replace(/^född /, "") || "inte ifyllt") : f ? esc(uppText(f)) : esc(p.uppgifter.find(u => u.typ === "levde" && u.text.startsWith("född"))?.text.replace(/^född /, "") || "okänt")}${borrad(p) ? "<br>" + esc(borrad(p)) : ""}</td><td data-l="Säkerhet">${nivaHtml(p)}</td><td data-l="Hittad av">${p.lager.map(l => `<span class="prick" style="--f:${FARG[l]}">${esc(VEM[l])}</span>`).join("")}</td></tr>`; }).join("");
-  $("antal").textContent = r.length ? `${r.length} av ${alla.length} personer.` : "Inga personer stämmer med sökningen.";
+  $("lista").innerHTML = r.slice(0, listAntal).map(p => { const f = upp(p, "född"); return `<tr><td data-l="Person"><button data-id="${esc(p.id)}">${namnHtml(p)}</button></td><td data-l="Släktskap">${esc(slakt(p))}</td><td data-l="Född">${p.levande ? esc(foddrad(p).replace(/^född /, "") || "inte ifyllt") : f ? esc(uppText(f)) : esc(p.uppgifter.find(u => u.typ === "levde" && u.text.startsWith("född"))?.text.replace(/^född /, "") || "okänt")}${borrad(p) ? "<br>" + esc(borrad(p)) : ""}</td><td data-l="Säkerhet">${nivaHtml(p)}</td><td data-l="Hittad av">${p.lager.map(l => `<span class="prick" style="--f:${FARG[l]}">${esc(VEM[l])}</span>`).join("")}</td></tr>`; }).join("");
+  const kvar = r.length - listAntal; $("antal").textContent = !r.length ? "Inga personer stämmer med sökningen." : kvar > 0 ? `Visar ${listAntal} av ${r.length} personer.` : `${r.length} av ${alla.length} personer.`;
+  $("lista-fler").hidden = kvar <= 0; $("lista-fler").firstElementChild.hidden = kvar <= 50;
 };
-$("sok").oninput = ritaLista; $("niva").onchange = ritaLista;
+$("sok").oninput = $("niva").onchange = () => { listAntal = LISTSTART; ritaLista(); };
+$("lista-fler").onclick = e => { const b = e.target.closest("[data-fler]"); if (!b) return; const n = listAntal; listAntal += +b.dataset.fler; ritaLista(); $("lista").rows[n]?.querySelector("button").focus({preventScroll:true}); };
 
 // ---------- Frågorna ----------
 $("avvik").innerHTML = D.avvikelser.map(a => `<div class="fraga">${a.titel ? `<h3>${esc(a.titel)}</h3>` : ""}${a.bok ? `<p>${esc(a.bok)}</p>` : ""}<p>${esc(a.motsagelse)}</p>${a.person && P[a.person] ? `<button class="knapp" data-id="${esc(a.person)}">Visa ${esc(P[a.person].namn)}</button>` : ""}</div>`).join("") || "<p>Inga just nu.</p>";
-const ritaSlut = () => $("slut").innerHTML = anorna.filter(p => !p.far && !p.mor).sort((a, b) => (fodd(a) ?? 2000) - (fodd(b) ?? 2000)).map(p => `<div class="fraga rad"><button class="lank" data-id="${esc(p.id)}">${esc(p.namn)}</button><p class="liten">${esc([slakt(p), p.levande ? "" : kortrad(p)].filter(Boolean).join(", "))}${D.steg[p.id] ? ". " + esc(D.steg[p.id]) : ""}</p></div>`).join("");
+// Långa listor visar början och en knapp för resten
+const helaListor = new Set(), korta = (id, antal) => { const l = [...$(id).children]; if (helaListor.has(id) || l.length < antal + 4) return; l.slice(antal).forEach(x => x.hidden = true); $(id).insertAdjacentHTML("beforeend", `<button type="button" class="knapp" data-hela="${id}">Visa alla ${l.length}</button>`); };
+$("fragor").addEventListener("click", e => { const b = e.target.closest("[data-hela]"); if (!b) return; const l = $(b.dataset.hela), n = [...l.children].find(x => x.hidden); helaListor.add(b.dataset.hela); b.remove(); for (const x of l.children) x.hidden = false; n?.querySelector("button")?.focus({preventScroll:true}); });
+korta("avvik", 6);
+const ritaSlut = () => { $("slut").innerHTML = anorna.filter(p => !p.far && !p.mor).sort((a, b) => (fodd(a) ?? 2000) - (fodd(b) ?? 2000)).map(p => `<div class="fraga rad"><button class="lank" data-id="${esc(p.id)}">${esc(p.namn)}</button><p class="liten">${esc([slakt(p), p.levande ? "" : kortrad(p)].filter(Boolean).join(", "))}${D.steg[p.id] ? ". " + esc(D.steg[p.id]) : ""}</p></div>`).join(""), korta("slut", 12); };
+
+// ---------- Avsnitt som går att fälla ihop ----------
+const VIK = [...document.querySelectorAll(".vik")].map(s => s.id), vikta = {las() { try { return JSON.parse(sessionStorage.getItem("oppna") || "[]"); } catch { return []; } }, spara() { try { sessionStorage.setItem("oppna", JSON.stringify(VIK.filter(i => $(i).classList.contains("oppen")))); } catch {} }}; // minns till fliken stängs
+const vik = (id, oppen) => { const s = $(id); if (s.classList.contains("oppen") === oppen) return; s.classList.toggle("oppen", oppen); s.querySelector(".vikrub").setAttribute("aria-expanded", oppen); $(id + "-in").hidden = !oppen; if (oppen && id === "siffror") window.ritaSiffror?.(); vikta.spara(); };
+const oppnaMal = hash => { let id = ""; try { id = decodeURIComponent(hash.slice(1)); } catch {} if (VIK.includes(id)) vik(id, true); return id; };
+document.addEventListener("click", e => {
+  const r = e.target.closest(".vikrub"), u = e.target.closest(".vikupp"), a = e.target.closest('a[href^="#"]'), s = (r || u)?.closest(".vik");
+  if (r) vik(s.id, !s.classList.contains("oppen")); else if (u) { vik(s.id, false); s.scrollIntoView({block:"start"}); s.querySelector(".vikrub").focus({preventScroll:true}); } else if (a) oppnaMal(a.hash); // öppnas innan webbläsaren hoppar dit
+});
+addEventListener("hashchange", () => oppnaMal(location.hash));
+const ritaVik = () => {
+  $("platser-rad").textContent = `${PLATSER.length} gårdar, byar, kyrkor och bruk där det finns något att se från släktens tid.`;
+  $("siffror-rad").textContent = "Så gamla blev de, flest barn, rekordboken, vem som levde när och vem du delar födelsedag med.";
+  $("kallor-rad").textContent = `Alla ${alla.length} personer i en lista att söka i, med källa till varje uppgift.`;
+  $("fragor-rad").textContent = `${D.avvikelser.length} uppgifter som säger emot varandra, och ${anorna.filter(p => !p.far && !p.mor).length} linjer där spåret tar slut just nu.`;
+};
 
 // ---------- Var tilläggen sparas ----------
 // Allt som rör lagringen finns i det här blocket, så att siten kan flyttas till en egen adress utan att resten ändras.
@@ -622,7 +686,7 @@ const angraKnapp = async (k, id, fraga) => {
   const n = P[id] ? hanger(id) : 0, fm = k.closest("form.snabb"), ruta = $("r").contains(k), stat = k.closest("#status, #ny-status");
   if ((n || (fraga && P[id])) && !k.dataset.fraga) { k.dataset.fraga = 1; k.textContent = n ? `${n} ${n === 1 ? "ändring" : "ändringar"} till hör ihop med ${fornamn(P[id])}. Tryck igen` : "Tryck igen för att ta bort"; return; }
   k.disabled = true;
-  try { await iKo(() => lager.bort(id)); if (fm) sag(fm.dataset.snabb, "Ångrat."); else if (stat) stat.textContent = "Ångrat."; else if (ruta && $("r-status")) $("r-status").textContent = "Borttaget. Det går att lägga tillbaka under Ändringar."; }
+  try { await iKo(() => lager.bort(id)); if (fm) sag(fm.dataset.snabb, "Ångrat."); else if (k.closest(".par")) { parsvar = {id:iRutan, html:"Ångrat."}; fyllRuta(); } else if (stat) stat.textContent = "Ångrat."; else if (ruta && $("r-status")) $("r-status").textContent = "Borttaget. Det går att lägga tillbaka under Ändringar."; }
   catch (fel) { k.disabled = false; (stat || (ruta && $("r-status")) || $("logg-status")).innerHTML = felText(fel); }
 };
 const laggTillbaka = async k => { k.disabled = true; try { await iKo(() => lager.tillbaka(k.dataset.tillbaka)); $("logg-status").textContent = "Tillbakalagt."; } catch (fel) { k.disabled = false; $("logg-status").innerHTML = felText(fel); } };
@@ -632,16 +696,18 @@ let loggAntal = 12;
 const ritaLogg = () => {
   const T = [...tillagg, ...borttagna].map(rensa), galler = T.filter(t => !t.borttagen).sort((a, b) => a.skapad < b.skapad ? -1 : 1), mal = t => t.slag === "person" ? t.id : t.person, har = (t, f) => !!t[f] || t.tom.includes(f);
   const namnet = id => P[id]?.namn || T.find(t => t.id === id)?.namn || "någon som inte finns i trädet nu", ORDF = {namn:"heter", tilltal:"kallas", fodd:"född", ort:"född i", bor:"bor i", dod:"död"};
-  const grund = (id, f) => { const p = GRUND.personer.find(q => q.id === id), r = p?.uppgifter.find(u => u.typ === "född"); return !p || f === "bor" || f === "dod" ? "" : f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? r?.ar || "" : r && !r.hem ? r.ort || "" : ""; };
-  const fore = (t, f) => { if (t.slag === "person" || !P[t.person]?.levande) return ""; const q = galler.findLast(x => x.id !== t.id && mal(x) === t.person && x.skapad < t.skapad && har(x, f)); return q ? q[f] || "" : grund(t.person, f); };
+  const grund = (id, f) => { const p = GRUND.personer.find(q => q.id === id), r = p?.uppgifter.find(u => u.typ === "född"); return !p || f === "bor" || f === "dod" ? "" : f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? datumtext(r) : r && !r.hem ? r.ort || "" : ""; };
+  const visat = (t, f) => DAGF[f] ? fullt(t, f) : t[f] || "";
+  const fore = (t, f) => { if (t.slag === "person" || !P[t.person]?.nutid) return ""; const q = galler.findLast(x => x.id !== t.id && mal(x) === t.person && x.skapad < t.skapad && har(x, f)); return q ? visat(q, f) : grund(t.person, f); };
   const nar = t => [t.skapad, t.borttagen, t.aterstalld].sort().at(-1), stund = d => `${datum(d)} ${tid(d).toLocaleTimeString("sv-SE", {hour:"2-digit", minute:"2-digit"})}`;
   T.sort((a, b) => nar(a) < nar(b) ? 1 : -1);
   $("logg").innerHTML = T.slice(0, loggAntal).map(t => {
-    const id = mal(t), falt = Object.keys(ORDF).filter(f => har(t, f) && !(f === "namn" && t.slag === "person"));
-    const delar = falt.map(f => { const a = String(fore(t, f)), b = String(t[f] || ""); return a && a === b && (f === "ort" ? t.lat : f === "bor" ? t.borlat : null) != null ? `${esc(b)} utmärkt på kartan` : `${ORDF[f]} ${a && a !== b ? `<s>${esc(a)}</s> → ` : ""}${b ? `<b>${esc(b)}</b>` : "tomt"}`; });
+    const id = mal(t), relation = t.slag === "relation", falt = relation ? [] : Object.keys(ORDF).filter(f => har(t, f) && !(f === "namn" && t.slag === "person"));
+    const delar = falt.map(f => { const a = String(fore(t, f)), b = String(visat(t, f)); return a && a === b && (f === "ort" ? t.lat : f === "bor" ? t.borlat : null) != null ? `${esc(b)} utmärkt på kartan` : `${ORDF[f]} ${a && a !== b ? `<s>${esc(a)}</s> → ` : ""}${b ? `<b>${esc(b)}</b>` : "tomt"}`; });
+    if (relation) delar.push(`<b>${esc(PARORD[t.rel] || "")}</b>`);
     if (t.text) delar.push(`berättelse: ${esc(t.text.length > 140 ? t.text.slice(0, 140) + " …" : t.text)}`);
-    const senare = !t.borttagen && t.slag !== "person" && falt.length && !t.text && falt.every(f => galler.some(x => x.id !== t.id && mal(x) === id && x.skapad > t.skapad && har(x, f)));
-    return `<li class="${t.borttagen ? "angrad" : ""}"><div><p>${P[id] ? `<button class="lank" data-id="${esc(id)}">${esc(namnet(id))}</button>` : `<b>${esc(namnet(id))}</b>`}${t.slag === "person" ? "" : ":"} ${t.slag === "person" ? `lades till som ${(REL[t.rel] || "släkt till").replace(" (inte gifta)", "")} ${esc(namnet(t.till))}${delar.length ? ", " : ""}` : ""}${delar.join(", ")}</p>
+    const senare = !t.borttagen && t.slag !== "person" && falt.length && !t.text && falt.every(f => galler.some(x => x.id !== t.id && mal(x) === id && x.skapad > t.skapad && har(x, f))) || relation && galler.some(x => x.slag === "relation" && x.skapad > t.skapad && [x.person, x.till].sort().join() === [t.person, t.till].sort().join());
+    return `<li class="${t.borttagen ? "angrad" : ""}"><div><p>${P[id] ? `<button class="lank" data-id="${esc(id)}">${esc(namnet(id))}</button>` : `<b>${esc(namnet(id))}</b>`}${relation ? ` och ${esc(namnet(t.till))}` : ""}${t.slag === "person" ? "" : ":"} ${t.slag === "person" ? `lades till som ${(REL[t.rel] || "släkt till").replace(" (inte gifta)", "")} ${esc(namnet(t.till))}${delar.length ? ", " : ""}` : ""}${delar.join(", ")}</p>
       <p class="liten">${esc(t.av || "Släkting")}, ${stund(t.skapad)}${t.borttagen ? `. Ångrat av ${esc(t.borttagenAv || "Släkting")}, ${stund(t.borttagen)}` : t.aterstalld ? `. Tillbakalagt av ${esc(t.aterstalldAv || "Släkting")}, ${stund(t.aterstalld)}` : ""}${senare ? ". Ändrat igen senare" : ""}</p></div>
       <button class="knapp" data-${t.borttagen ? "tillbaka" : "angra"}="${esc(t.id)}">${t.borttagen ? "Lägg tillbaka" : "Ångra"}</button></li>`; }).join("") || "<li><p>Inga ändringar än. Så fort någon fyller i något syns det här.</p></li>";
   $("logg-fler").hidden = T.length <= loggAntal;
@@ -681,25 +747,25 @@ const REL = {barn:"barn till", foralder:"förälder till", gift:"gift med", part
 // Sådant som ser ut som skrivfel. Trycker man en gång till sparas det ändå.
 const undra = t => {
   const q = P[t.till], f = t.fodd, namn = t.namn || P[t.person]?.namn;
+  if (t.dod && framtid({ar:t.dod, fdag:t.ddag})) return "Dödsdatumet ligger i framtiden.";
   if (f && t.dod && t.dod < f) return "Dödsåret är före födelseåret.";
-  if (f && f > new Date().getFullYear()) return "Födelseåret ligger i framtiden.";
+  if (f && framtid({ar:f, fdag:t.fdag})) return "Födelsedagen ligger i framtiden.";
   if (t.slag !== "person") return "";
   if (alla.some(p => p.namn.toLowerCase() === t.namn.toLowerCase() && (!f || !fodd(p) || fodd(p) === f))) return `Det finns redan en ${t.namn} i trädet.`;
   if (f && fodd(q)) { const d = t.rel === "barn" ? f - fodd(q) : t.rel === "foralder" ? fodd(q) - f : 30; if (d < 14 || d > 75) return `${t.rel === "barn" ? fornamn(q) : namn} skulle ha varit ${d} år när ${t.rel === "barn" ? namn : fornamn(q)} föddes.`; }
   return "";
 };
-const stopp = (t, ar = {fodd:v("b-fodd"), dod:v("b-dod")}) => { const q = P[t.till];
+const stopp = (t, ar = {fodd:v("b-fodd"), dod:v("b-dod")}) => { const q = P[t.till]; if (ar.fodd && !t.fodd || ar.dod && !t.dod) return DATUMHJALP;
   if (t.slag === "person") { if (!t.namn) return "Skriv ett namn."; if (!q) return "Välj vem i trädet personen hör ihop med.";
     if (t.rel === "syskon" && !q.far && !q.mor) return `${q.namn} har inga föräldrar i trädet än. Lägg till en förälder först, sedan syskonet.`;
     if (t.rel === "foralder" && ((t.kon === "M" && q.far) || (t.kon === "K" && q.mor) || (q.far && q.mor))) return `${q.namn} har redan ${t.kon === "M" ? "en far" : t.kon === "K" ? "en mor" : "två föräldrar"} i trädet.`; }
   else if (!t.tilltal && !t.fodd && !t.ort && !t.dod && !t.text) return "Fyll i minst en uppgift.";
-  for (const [f, n] of [["fodd", "Födelseåret"], ["dod", "Dödsåret"]]) if (ar[f] && !/^(1[4-9]|20)\d\d$/.test(ar[f])) return `${n} ska vara ett årtal med fyra siffror.`;
   return ""; };
-const skickatext = t => [`BIDRAG TILL SLÄKTSIDAN`, `Från: ${t.av || "(inget namn)"}`, t.slag === "person" ? `Ny person: ${t.namn}, ${REL[t.rel]} ${P[t.till].namn} [${t.till}]` : `Gäller: ${P[t.person].namn} [${t.person}]`, t.tilltal && `Tilltalsnamn: ${t.tilltal}`, t.fodd && `Född: ${t.fodd}`, t.ort && `Födelseort: ${t.ort}`, t.dod && `Död: ${t.dod}`, t.text && `Mer: ${t.text}`, t.kalla && `Källa: ${t.kalla}`].filter(Boolean).join("\n");
+const skickatext = t => [`BIDRAG TILL SLÄKTSIDAN`, `Från: ${t.av || "(inget namn)"}`, t.slag === "person" ? `Ny person: ${t.namn}, ${REL[t.rel]} ${P[t.till].namn} [${t.till}]` : `Gäller: ${P[t.person].namn} [${t.person}]`, t.tilltal && `Tilltalsnamn: ${t.tilltal}`, t.fodd && `Född: ${fullt(t)}`, t.ort && `Födelseort: ${t.ort}`, t.dod && `Död: ${fullt(t, "dod")}`, t.text && `Mer: ${t.text}`, t.kalla && `Källa: ${t.kalla}`].filter(Boolean).join("\n");
 $("form").addEventListener("input", () => { minns(); bekraftat = ""; });
 $("form").addEventListener("submit", async e => {
-  e.preventDefault(); $("utkast").hidden = true; const ny = !v("b-person"), o = hittaOrt(v("b-ort"));
-  const t = nyPost({slag:ny ? "person" : "uppgift", person:v("b-person"), namn:ny ? v("b-ny") : "", tilltal:v("b-tilltal"), kon:ny ? v("b-kon") : "", rel:ny ? v("b-rel") : "", till:ny ? v("b-till") : "", andra:ny && v("b-rel") === "barn" ? v("b-andra") : "", fodd:v("b-fodd"), dod:v("b-dod"), ort:o ? o.namn : v("b-ort"), lat:o?.lat ?? plats?.lat, lon:o?.lon ?? plats?.lon, text:v("b-text"), kalla:v("b-kalla")}), id = t.id;
+  e.preventDefault(); $("utkast").hidden = true; const ny = !v("b-person"), o = hittaOrt(v("b-ort")), q = P[v("b-person")], f = tolkaDatum(v("b-fodd"), q && fodd(q)), d = tolkaDatum(v("b-dod"), q && dod(q));
+  const t = nyPost({slag:ny ? "person" : "uppgift", person:v("b-person"), namn:ny ? v("b-ny") : "", tilltal:v("b-tilltal"), kon:ny ? v("b-kon") : "", rel:ny ? v("b-rel") : "", till:ny ? v("b-till") : "", andra:ny && v("b-rel") === "barn" ? v("b-andra") : "", fodd:f?.ar, fdag:f?.fdag, dod:d?.ar, ddag:d?.fdag, ort:o ? o.namn : v("b-ort"), lat:o?.lat ?? plats?.lat, lon:o?.lon ?? plats?.lon, text:v("b-text"), kalla:v("b-kalla")}), id = t.id;
   const s = stopp(t); if (s) { $("status").textContent = s; return; }
   const fr = undra(t) || (t.ort && t.lat == null ? `${t.ort} finns inte med läge i ortlistan. Peka ut den på kartan ovanför, eller spara utan läge.` : ""); if (t.ort && t.lat == null) visaPek(t.ort); if (fr && bekraftat !== fr) { bekraftat = fr; $("status").textContent = fr + (undra(t) ? " Stämmer det?" : "") + " Tryck en gång till så sparas det ändå."; return; }
   $("b-spara").disabled = true; $("status").textContent = "Sparar.";
@@ -714,18 +780,27 @@ $("form").addEventListener("submit", async e => {
 });
 
 // ---------- Snabb ifyllning av levande: år, födelseort och bostadsort på en rad ----------
-const varde = (p, f) => f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? String(fodd(p) ?? "") : f === "ort" ? saker(p) : bor(p);
+const varde = (p, f) => f === "dod" ? datumtext(upp(p, "död"), true) : f === "namn" ? p.namn : f === "tilltal" ? p.tilltal || "" : f === "fodd" ? datumtext(upp(p, "född"), true) : f === "ort" ? saker(p) : bor(p);
 const klar = p => fodd(p) && saker(p) && bor(p);
 const orts = (n, t) => `<label class="of">${t}<input name="${n}" list="b-orter" autocomplete="off" maxlength="80" placeholder="ort"><span class="forslag" data-f="${n}"></span></label>`;
-const snabbrad = (p, ruta) => `<form class="snabb snabbdel${ruta ? " iruta" : ""}" data-snabb="${esc(p.id)}" novalidate aria-label="${esc(p.namn)}">
+// Född: ett fält för både årtal och datum. När bara året står där syns en liten knapp som tar fram dag och månad.
+const datumfalt = (namn, rubrik) => `<label class="ar-f">${rubrik}<input name="${namn}" inputmode="numeric" autocomplete="off" maxlength="24" placeholder="år/datum"><span class="forslag" data-dagplats></span></label>`, foddfalt = datumfalt("fodd", "Född"), dodfalt = datumfalt("dod", "Död");
+const visaDag = fm => { for (const e of fm.querySelectorAll("[data-dagplats]")) { const i = e.parentNode.querySelector("input"), h = /^\d{4}$/.test(i.value.trim()) ? '<button type="button" data-dagval="1" aria-label="Lägg till dag och månad">+ dag</button>' : ""; if (e.innerHTML !== h) e.innerHTML = h; } };
+const oppnaDag = k => { const fm = k.closest("form"), falt = k.closest(".ar-f"), i = falt.querySelector("input"), d = fm.querySelector(".dagval"); d?.remove(); if (d?.dataset.falt === i.name) return;
+  falt.insertAdjacentHTML("afterend", `<div class="dagval" data-falt="${i.name}" data-ar="${esc(i.value.trim())}"><select aria-label="Dag"><option value="">dag</option>${Array.from({length:31}, (_, n) => `<option>${n + 1}</option>`).join("")}</select><select aria-label="Månad"><option value="">månad</option>${MANAD.map(m => `<option>${m}</option>`).join("")}</select></div>`);
+  fm.querySelector(".dagval select").focus(); };
+document.addEventListener("change", e => { const dv = e.target.closest?.(".dagval"); if (!dv) return; const [d, m] = [...dv.children].map(s => s.value), i = dv.closest("form").elements[dv.dataset.falt]; if (d && m) { i.value = `${d} ${m.slice(0, 3)} ${dv.dataset.ar}`; i.dispatchEvent(new Event("input", {bubbles:true})); } });
+// Dödsdatum tas fram med en knapp på kortet, så att rutan inte står där för alla som lever
+const oppnaDod = () => { const fm = $("r").querySelector("form.snabb"); if (!fm.elements.dod) { fm.querySelector(".slot").insertAdjacentHTML("beforebegin", dodfalt); uppdateraRad(fm); } fm.elements.dod.focus(); };
+const snabbrad = (p, ruta) => `<form class="snabb snabbdel${ruta ? " iruta" : ""}" data-snabb="${esc(p.id)}" data-lever="${p.levande}" novalidate aria-label="${esc(p.namn)}">
   ${ruta ? '<label class="nm">Namn<input name="namn" autocomplete="off" maxlength="120"></label><label class="nm">Tilltalsnamn, om det inte är det första<input name="tilltal" autocomplete="off" maxlength="40"></label>' : `<div class="vem"><button type="button" data-id="${esc(p.id)}">${esc(p.namn)}</button><span>${esc(slakt(p))}</span></div>`}
-  <label class="ar-f">Född<input name="fodd" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="år"></label>${orts("ort", "Födelseort")}${orts("bor", "Bor nu")}
+  ${foddfalt}${orts("ort", "Födelseort")}${p.levande ? orts("bor", "Bor nu") : dodfalt}
   <div class="slot">${ruta ? "" : `<span class="nya">${nyknappar(p, ["barn", "partner"])}</span>`}<span class="kortb" role="status"></span><button class="spar">Spara</button></div>
   <p class="langb" role="status" hidden></p>${ruta && !mittNamn() ? '<label class="nm">Vad heter du? Så ser släkten vem som fyllde i.<input class="mittnamn" autocomplete="name" maxlength="80"></label>' : ""}</form>`;
 const andrad = i => i.value.trim() !== (i.dataset.fran ?? ""), falten = fm => [...fm.querySelectorAll("input[name]")];
 // Under orten: ett förslag ur boken när rutan är tom, eller en knapp för att peka ut en ort som kartan inte känner till
-const visaForslag = fm => { const p = P[fm.dataset.snabb]; fm.classList.toggle("smutsig", falten(fm).some(andrad));
-  for (const e of fm.querySelectorAll(".forslag")) { const f = e.dataset.f, i = fm.elements[f], w = i.value.trim(), o = w ? "" : f === "ort" ? p.uppgifter.find(u => u.hem)?.ort : p.uppgifter.filter(u => u.typ === "bodde" && u.ort).sort((a, b) => (b.ar || 0) - (a.ar || 0))[0]?.ort;
+const visaForslag = fm => { const p = P[fm.dataset.snabb]; fm.classList.toggle("smutsig", falten(fm).some(andrad)); visaDag(fm);
+  for (const e of fm.querySelectorAll(".forslag[data-f]")) { const f = e.dataset.f, i = fm.elements[f], w = i.value.trim(), o = w ? "" : f === "ort" ? p.uppgifter.find(u => u.hem)?.ort : p.uppgifter.filter(u => u.typ === "bodde" && u.ort).sort((a, b) => (b.ar || 0) - (a.ar || 0))[0]?.ort;
     const h = o ? `<button type="button" data-fyll="${f}" data-varde="${esc(o)}" aria-label="${f === "ort" ? "Född i" : "Bor i"} ${esc(o)}, tryck för att fylla i">${esc(o.split(",")[0])}?</button>` : w && !andrad(i) && !+fm.dataset.vantar && !ORT[w] ? `<button type="button" data-peka="${f}" data-vem="${esc(p.id)}">Peka ut på kartan</button>` : ""; if (e.innerHTML !== h) e.innerHTML = h; } };
 // Uppdaterar en rad utan att röra det någon håller på att skriva
 const uppdateraRad = fm => { const p = P[fm.dataset.snabb]; if (!p) return; if (!+fm.dataset.vantar) for (const i of falten(fm)) if (i.dataset.fran === undefined || !andrad(i)) { const w = varde(p, i.name); if (i.value !== w) i.value = w; i.dataset.fran = w; } visaForslag(fm); };
@@ -739,11 +814,17 @@ const sparaRad = async (fm, anda) => {
   const id = fm.dataset.snabb, p = P[id], l = falten(fm).filter(andrad); if (!p || !l.length || lager.lage === "kopia") return;
   const b = Object.fromEntries(l.map(i => [i.name, i.value.trim()]));
   if (b.namn === "") return sag(id, "", "Namnet kan inte vara tomt.");
-  if (b.fodd && !(/^\d{4}$/.test(b.fodd) && +b.fodd >= 1900 && +b.fodd <= new Date().getFullYear())) return sag(id, "", "Skriv födelseåret med fyra siffror, till exempel 1994.");
-  const fr = b.fodd && !anda && undraAr(p, +b.fodd); if (fr) return sag(id, "", `${fr} <button type="button" data-anda="1">Spara ändå</button>`);
-  const t = nyPost({slag:"uppgift", person:id, namn:b.namn, tilltal:b.tilltal, fodd:b.fodd, ...medLage("ort", b.ort), ...medLage("bor", b.bor), tom:["tilltal", "fodd", "ort", "bor"].filter(f => b[f] === "").join()});
+  const f = b.fodd ? tolkaDatum(b.fodd, fodd(p)) : null;
+  if (b.fodd && !(f?.ar >= 1900)) return sag(id, "", DATUMHJALP);
+  if (f && framtid(f)) return sag(id, "", "Födelsedagen ligger i framtiden.");
+  const d = b.dod ? tolkaDatum(b.dod, dod(p)) : null, fods = f?.ar ?? fodd(p);
+  if (b.dod && !(d?.ar >= 1900)) return sag(id, "", DATUMHJALP);
+  if (d && framtid(d)) return sag(id, "", "Dödsdatumet ligger i framtiden.");
+  if (d && fods && d.ar < fods) return sag(id, "", "Dödsåret är före födelseåret.");
+  const fr = f && f.ar !== fodd(p) && !anda && undraAr(p, f.ar); if (fr) return sag(id, "", `${fr} <button type="button" data-anda="1">Spara ändå</button>`);
+  const t = nyPost({slag:"uppgift", person:id, namn:b.namn, tilltal:b.tilltal, fodd:f?.ar, fdag:f?.fdag, dod:d?.ar, ddag:d?.fdag, ...medLage("ort", b.ort), ...medLage("bor", b.bor), tom:["tilltal", "fodd", "ort", "bor", "dod"].filter(f => b[f] === "").join()});
   const fran = l.map(i => i.dataset.fran); l.forEach(i => i.dataset.fran = i.value.trim()); fm.dataset.vantar = +(fm.dataset.vantar || 0) + 1; visaForslag(fm); sag(id, "Sparar …");
-  try { await sparaTillagg(t); fm.dataset.vantar--; uppdateraRad(fm); sag(id, `Sparat. <button type="button" data-angra="${t.id}">Ångra</button>`); }
+  try { await sparaTillagg(t); fm.dataset.vantar--; if (t.fdag || t.ddag) fm.querySelector(".dagval")?.remove(); uppdateraRad(fm); sag(id, `Sparat. <button type="button" data-angra="${t.id}">Ångra</button>`); }
   catch (fel) { console.error(fel); fm.dataset.vantar--; l.forEach((i, n) => i.dataset.fran = fran[n]); visaForslag(fm); sag(id, "", felText(fel)); }
 };
 const sparaAlla = el => el.querySelectorAll("form.snabb.smutsig").forEach(fm => sparaRad(fm));
@@ -769,19 +850,19 @@ const oppnaNy = k => {
     <label>Kön<select name="kon"><option value="">Vill inte ange</option><option value="K">Kvinna</option><option value="M">Man</option></select></label>
     ${pa.length ? `<label>Andra föräldern<select name="andra">${pa.map(x => `<option value="${esc(x)}">${esc(P[x].namn)}</option>`).join("")}<option value="">Någon annan, eller vet inte</option></select></label>` : ""}
     ${rel === "partner" ? '<label>Är de gifta?<select name="gift"><option value="">Nej, eller vet inte</option><option value="1">Ja</option></select></label>' : ""}
-    <label class="ar-f">Född<input name="fodd" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="år"></label>${orts("ort", "Födelseort")}${orts("bor", "Bor nu")}
-    ${rel === "foralder" || !p.levande ? '<label class="ar-f">Död<input name="dod" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="år"></label>' : ""}
+    ${foddfalt}${orts("ort", "Födelseort")}${orts("bor", "Bor nu")}
+    ${rel === "foralder" || !p.levande ? dodfalt : ""}
     <div class="slot"><button class="spar">Lägg till</button><button type="button" class="stang-ny">Stäng</button></div><p id="ny-status" class="langb" role="status"></p>`;
   plats.append(nyform); nyform.elements.namn.focus();
 };
-nyform.addEventListener("input", () => nyform.dataset.fragat = "");
+nyform.addEventListener("input", () => { nyform.dataset.fragat = ""; visaDag(nyform); });
 nyform.addEventListener("click", e => { if (e.target.closest(".stang-ny")) { lagUndan(nyform); nyform.remove(); } });
 nyform.addEventListener("submit", async e => {
-  e.preventDefault(); const w = n => nyform.elements[n]?.value.trim() || "", {rel, till} = nyform.dataset, s = x => $("ny-status").innerHTML = x, ar = {fodd:w("fodd"), dod:w("dod")};
-  const t = nyPost({slag:"person", namn:w("namn"), kon:w("kon"), rel:rel === "partner" && w("gift") ? "gift" : rel, till, andra:w("andra"), ...ar, ...medLage("ort", w("ort")), ...medLage("bor", w("bor"))});
+  e.preventDefault(); const w = n => nyform.elements[n]?.value.trim() || "", {rel, till} = nyform.dataset, s = x => $("ny-status").innerHTML = x, ar = {fodd:w("fodd"), dod:w("dod")}, f = tolkaDatum(ar.fodd), d = tolkaDatum(ar.dod);
+  const t = nyPost({slag:"person", namn:w("namn"), kon:w("kon"), rel:rel === "partner" && w("gift") ? "gift" : rel, till, andra:w("andra"), fodd:f?.ar, fdag:f?.fdag, dod:d?.ar, ddag:d?.fdag, ...medLage("ort", w("ort")), ...medLage("bor", w("bor"))});
   const fel = stopp(t, ar); if (fel) return s(esc(fel)); const fr = undra(t); if (fr && nyform.dataset.fragat !== fr) { nyform.dataset.fragat = fr; return s(`${esc(fr)} Stämmer det? Tryck på Lägg till en gång till.`); }
   const k = nyform.querySelector(".spar"); k.disabled = true; s("Sparar …");
-  try { await sparaTillagg(t); for (const i of nyform.querySelectorAll("input")) i.value = ""; nyform.elements.kon.value = ""; nyform.dataset.fragat = "";
+  try { await sparaTillagg(t); for (const i of nyform.querySelectorAll("input")) i.value = ""; nyform.querySelector(".dagval")?.remove(); visaDag(nyform); nyform.elements.kon.value = ""; nyform.dataset.fragat = "";
     s(`${esc(t.namn)} finns nu i trädet. <button type="button" data-visa="${t.id}">Visa i trädet</button> <button type="button" data-angra="${t.id}">Ångra</button> ${pekfraga(t, t.id)} ${rel === "barn" || rel === "syskon" ? "Fyll i nästa, eller stäng." : ""}`); if (matchMedia("(pointer:fine)").matches) nyform.elements.namn.focus(); }
   catch (f) { console.error(f); s(felText(f)); } finally { k.disabled = false; }
 });
@@ -793,8 +874,8 @@ const familjer = () => {
   const folj = (id, l) => { if (l.has(id)) return; l.add(id); for (const m of partners(id)) { l.add(m); upp2(m, l); } for (const b of barnTill(id)) folj(b.id, l); };
   const ta = (id, namn, l) => { const f = lev(l).filter(x => !tagna.has(x)); f.forEach(x => tagna.add(x)); if (f.length) g.push({id, namn, folk:f}); };
   ta("mitten", `${fornamn(P[MITT])} och ${fornamn(P[MAKE])}`, [MITT, MAKE]);
-  for (const b of barnTill(MITT)) { const l = new Set(), n = fornamn(b); folj(b.id, l); ta(b.id, `${n}${/[sxz]$/i.test(n) ? "" : "s"} familj`, l); }
-  for (const m of [MITT, MAKE]) { const l = new Set(), n = fornamn(P[m]); for (const b of D.personer) if (b.id !== m && ["far", "mor"].some(r => P[m][r] && b[r] === P[m][r])) folj(b.id, l); ta("syskon-" + m, `${n}${/[sxz]$/i.test(n) ? "" : "s"} syskon`, l); }
+  for (const b of barnTill(MITT)) { const l = new Set(), n = fornamn(b); folj(b.id, l); ta(b.id, `${genitiv(n)} familj`, l); }
+  for (const m of [MITT, MAKE]) { const l = new Set(), n = fornamn(P[m]); for (const b of D.personer) if (b.id !== m && ["far", "mor"].some(r => P[m][r] && b[r] === P[m][r])) folj(b.id, l); ta("syskon-" + m, `${genitiv(n)} syskon`, l); }
   ta("andra", "Övriga släkten", alla.map(p => p.id)); return g;
 };
 let radNyckel = ""; const oppnaFam = new Set((() => { try { return JSON.parse(localStorage.getItem("familjer") || "[]"); } catch { return []; } })());
@@ -823,11 +904,36 @@ $("datum").textContent = "Uppdaterad " + new Date(D.uppdaterad + "T12:00").toLoc
 if (PRIVATA_NAMN) for (const [k, n] of [["mitt", fornamn(P[MITT])], ["mitthel", P[MITT].namn.split(",")[0]], ["make", fornamn(P[MAKE])], ["bok", GRUND.boktitel]]) document.querySelectorAll(`[data-namn=${k}]`).forEach(e => e.textContent = n);
 
 // ---------- Rita allt ----------
-const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); window.ritaSiffror?.(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
+const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); window.ritaSiffror?.(); ritaVik(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
 allt();
 try { const s = JSON.parse(localStorage.getItem("bidrag") || "{}"); falt.forEach(f => { if (s[f] != null && s[f] !== "") $(f).value = s[f]; }); if ($("b-person").selectedIndex < 0) $("b-person").value = ""; if ($("b-till").selectedIndex < 0) $("b-till").value = ""; visaFalt(); } catch {}
 centrera();
 const ro = new ResizeObserver(() => { ritaBage(); }); ro.observe($("start"));
+
+// ---------- Menyn: visar var på sidan man är ----------
+const menylankar = [...document.querySelectorAll('#meny a[href^="#"]')], rad = $("rad");
+let hoppat = null, stod = null, stodUr = 0; // det man klickade på i menyn gäller tills man rullar vidare själv
+const varArJag = () => {
+  const bar = rad.offsetHeight, max = document.documentElement.scrollHeight - innerHeight, slut = Math.max(0, Math.min(1, 1 - (max - scrollY) / innerHeight)); // läsraden sjunker mot slutet av sidan, så att även de sista korta avsnitten blir valda
+  const linje = bar + 60 + (innerHeight - bar - 60) * slut * slut; let nu = menylankar[0];
+  for (const a of menylankar) { const s = $(a.hash.slice(1)); if (s && !s.hidden && s.getBoundingClientRect().top <= linje) nu = a; }
+  if (hoppat) nu = hoppat;
+  if (nu.hasAttribute("aria-current")) return;
+  document.querySelectorAll("#rad a[aria-current]").forEach(a => a.removeAttribute("aria-current"));
+  document.querySelectorAll(`#rad a[href="${nu.hash}"]`).forEach(a => a.setAttribute("aria-current", "true"));
+  $("harar").textContent = nu.textContent; $("menyknapp").setAttribute("aria-label", `Meny. Du är vid ${nu.textContent}`); rad.classList.toggle("inne", nu.hash !== "#start");
+};
+let malat = 0; const spana = () => { malat ||= requestAnimationFrame(() => { malat = 0; varArJag(); }); };
+addEventListener("scroll", () => { if (hoppat && stod !== null && Math.abs(scrollY - stod) > 30) hoppat = stod = null; if (hoppat) { clearTimeout(stodUr); stodUr = setTimeout(() => stod = scrollY, 160); } spana(); }, {passive:true});
+new ResizeObserver(spana).observe(document.body);
+const meny = oppen => { rad.classList.toggle("meny", oppen); $("menyknapp").setAttribute("aria-expanded", oppen); };
+$("menyknapp").onclick = () => meny(!rad.classList.contains("meny"));
+document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (a) { hoppat = menylankar.find(m => m.hash === a.hash) || null; stod = null; clearTimeout(stodUr); stodUr = setTimeout(() => stod = scrollY, 400); spana(); } if (!e.target.closest("#menyknapp")) meny(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && rad.classList.contains("meny")) { meny(false); $("menyknapp").focus(); } });
+vikta.las().filter(i => VIK.includes(i)).forEach(i => vik(i, true));
+if (location.hash) { const id = oppnaMal(location.hash); if (VIK.includes(id)) $(id).scrollIntoView(); }
+varArJag();
+
 // Det som siffror.js behöver härifrån. nu() ger trädet som det ser ut just nu, med släktens tillägg.
-window.SLAKTVERK = {$, esc, GRUND, MITT, MAKE, PLATSER, upp, fodd, dod, fodort, fodplats, kart, nar, levnad, sista, folkVid, antalLed, platslank, barnTill, fornamn, enligt, visa, nu:() => ({P, ORT, ANOR, alla})};
+window.SLAKTVERK = {$, esc, MANAD, dag, GRUND, MITT, MAKE, PLATSER, upp, fodd, dod, fodort, fodplats, kart, nar, levnad, sista, folkVid, antalLed, platslank, barnTill, fornamn, enligt, visa, nu:() => ({P, ORT, ANOR, alla})};
 }

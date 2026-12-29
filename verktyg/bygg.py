@@ -109,10 +109,10 @@ def ett(p, t):
     a = [u for u in p["uppgifter"] if u["typ"] == t and u.get("ar")]
     return next((u["ar"] for u in a if u["lager"] == "arkiv"), a[0]["ar"] if a else None)
 for p in P.values():
-    if p["levande"]:   # för dem behålls bara födelseår och orter, aldrig datum
+    if p["levande"]:   # för dem behålls bara födelsedatum och orter
         p.update(uppgifter=[u for u in p["uppgifter"] if u["typ"] in ("född", "bodde")], kallor=[], anm="", yrke="")
         for u in p["uppgifter"]:
-            if u["typ"] == "född" and not re.fullmatch(r"(19|20)\d\d", u["text"]): stopp(f"{p['id']} har mer än ett födelseår: {u['text']}")
+            if u["typ"] == "född" and not re.fullmatch(r"(\d{1,2} [a-z]+ )?(19|20)\d\d", u["text"]): stopp(f"{p['id']} har mer än ett födelsedatum: {u['text']}")
     elif not any(u["typ"] == "död" for u in p["uppgifter"]) and p["id"] not in {q["id"] for q in priv.get("personer", [])}:
         barn = [ett(b, "född") for b in P.values() if p["id"] in (b["far"], b["mor"]) and ett(b, "född")]
         ar = ett(p, "född") or min([u["ar"] for u in p["uppgifter"] if u.get("ar")] + barn, default=None)   # utan födelseår: äldsta uppgiften, eller äldsta barnet

@@ -2,9 +2,8 @@
 // Funktionerna kommer från sida.js, som måste laddas först.
 "use strict";
 {
-const {$, esc, GRUND, MITT, MAKE, PLATSER, upp, fodd, dod, fodort, fodplats, kart, nar, levnad, sista, folkVid, antalLed, platslank, barnTill, fornamn, enligt, visa, nu} = window.SLAKTVERK;
+const {$, esc, MANAD, dag, GRUND, MITT, MAKE, PLATSER, upp, fodd, dod, fodort, fodplats, kart, nar, levnad, sista, folkVid, antalLed, platslank, barnTill, fornamn, enligt, visa, nu} = window.SLAKTVERK;
 let P, ORT, ANOR, alla; // hämtas på nytt varje gång siffrorna ritas
-const MANAD = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"];
 const NU = new Date().getFullYear(), HALV = 50;
 const snitt = l => l.reduce((a, b) => a + b, 0) / l.length;
 const tal = (x, d = 1) => x.toLocaleString("sv-SE", {maximumFractionDigits:d});
@@ -16,7 +15,6 @@ const rakneord = n => ["noll", "en", "två", "tre", "fyra", "fem", "sex", "sju",
 const uppraknat = l => l.length < 2 ? l.join("") : `${l.slice(0, -1).join(", ")} och ${l.at(-1)}`;
 
 // ---------- Datum och ålder ----------
-const dag = u => { const m = u?.text.match(/(\d{1,2}) (januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december)\)? (\d{4})/i); return m ? {ar:+m[3], man:MANAD.indexOf(m[2].toLowerCase()), dag:+m[1]} : null; };
 const fulla = (a, b) => b.ar - a.ar - (b.man < a.man || (b.man === a.man && b.dag < a.dag) ? 1 : 0); // hela år mellan två datum
 const decimal = d => d.ar + (d.man + (d.dag - .5) / 31) / 12;
 const spann = u => { const d = dag(u), tva = u.text.match(/(\d{4}) eller (\d{4})/); return d ? [decimal(d), decimal(d)] : tva ? [+tva[1], +tva[2] + .99] : [u.ar, u.ar + .99]; }; // bara ett årtal: någon gång under året
@@ -227,7 +225,7 @@ const ritaLed = rutor => {
 // ---------- 10. Samma födelsedag ----------
 let fdag = [new Date().getMonth(), new Date().getDate()];
 const ritaFdag = () => {
-  const l = alla.filter(p => !p.levande).map(p => { const u = p.uppgifter.find(u => u.typ === "född" && dag(u) && !/^(döpt|troligen)/i.test(u.text)); return u ? {p, d:dag(u)} : null; }).filter(Boolean), nr = (m, d) => Math.round((Date.UTC(2000, m, d) - Date.UTC(2000, 0, 1)) / 864e5), jag = nr(...fdag), skillnad = x => { const s = nr(x.d.man, x.d.dag) - jag; return ((s + 183 + 366) % 366) - 183; };
+  const l = alla.map(p => { const u = p.uppgifter.find(u => u.typ === "född" && dag(u) && !/^(döpt|troligen)/i.test(u.text)); return u ? {p, d:dag(u)} : null; }).filter(Boolean), nr = (m, d) => Math.round((Date.UTC(2000, m, d) - Date.UTC(2000, 0, 1)) / 864e5), jag = nr(...fdag), skillnad = x => { const s = nr(x.d.man, x.d.dag) - jag; return ((s + 183 + 366) % 366) - 183; };
   const samma = l.filter(x => skillnad(x) === 0), nara = [...l].sort((a, b) => Math.abs(skillnad(a)) - Math.abs(skillnad(b))).filter(x => skillnad(x)), visa1 = x => `${knapp(x.p)}, född ${x.d.dag} ${MANAD[x.d.man]} ${x.d.ar}`;
   $("sf-fdag-svar").innerHTML = samma.length ? `Med ${uppraknat(samma.map(x => `${knapp(x.p)} (född ${x.d.ar})`))}.` : `Ingen av de ${l.length} med känd födelsedag har just den. Närmast är ${visa1(nara[0])}, och sedan ${visa1(nara[1])}.`;
 };
@@ -238,7 +236,7 @@ $("sf-dag").onchange = e => { fdag[1] = +e.target.value; ritaFdag(); };
 fyllDagar();
 
 // ---------- Allt ----------
-const rita = () => { ({P, ORT, ANOR, alla} = nu()); const rutor = platserITradet(), {topp} = ritaAlder(), par = ritaBarn(); ritaRekord(topp, par, rutor); ritaNar(); ritaBrollop(); ritaNamn(); ritaFlytt(); ritaKedja(); ritaLed(rutor); ritaFdag(); };
+const rita = () => { if ($("siffror-in").hidden) return; ({P, ORT, ANOR, alla} = nu()); const rutor = platserITradet(), {topp} = ritaAlder(), par = ritaBarn(); ritaRekord(topp, par, rutor); ritaNar(); ritaBrollop(); ritaNamn(); ritaFlytt(); ritaKedja(); ritaLed(rutor); ritaFdag(); };
 $("siffror").addEventListener("toggle", e => { const d = e.target; if (d.open && TABELL[d.id] && !d.querySelector("table")) d.insertAdjacentHTML("beforeend", TABELL[d.id]()); }, true);
 window.ritaSiffror = rita; rita();
 let forra = $("siffror").clientWidth, ur = 0; new ResizeObserver(() => { const b = $("siffror").clientWidth; if (b === forra) return; forra = b; clearTimeout(ur); ur = setTimeout(rita, 120); }).observe($("siffror"));
