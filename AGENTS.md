@@ -70,6 +70,33 @@ Varje fil i `data/grenar/` är en gren: A Halltorp och Mortorp, B Thunberg, C V�
 
 Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, lägg det i en egen fil med `"lager": "slakt"` och status `slakt`. Då visas det i rosa som släktens bidrag och inte som arkivfynd. Vill den som berättat stå med går det att skriva ett förnamn i `"vem"`, men bara om den personen själv vill det, eftersom det blir öppet på internet.
 
+## Platser som finns kvar
+
+`data/platser.json` samlar gårdar, byar, kyrkor och bruk där släkten levde och där det finns något att se i dag. De får ett hus på kartan, blir understrukna i personrutan och listas under Platser. En plats ser ut så här:
+
+```json
+{
+ "id": "exempelby", "namn": "Exempelby", "typ": "by", "omrade": "Västmanland",
+ "orter": ["Exempelby, Socknen"], "socken": "",
+ "lat": 59.6, "lon": 16.5, "lagekalla": "Riksantikvarieämbetet",
+ "aldst": "nämns 1539",
+ "finns": "Vad som står kvar och går att se i dag.",
+ "historia": "Det som är värt att veta om platsen.",
+ "familjen": "Vad släkten gjorde här och när.",
+ "besok": "utifrån", "besoktext": "Hur man hittar dit.",
+ "status": "troligt", "osakert": "Vad som inte är visat.",
+ "kallor": [{"titel": "Sidans namn, utgivare", "url": "https://...", "styrker": "Vad källan visar"}]
+}
+```
+
+- **`typ`:** `kyrka`, `gård`, `by`, `torp`, `bruk`, `herrgård`, `gruva`, `ruin` eller `annat`.
+- **`orter`:** orterna så som de står i trädet. En kyrka har i stället sin socken i `socken`, och får då med alla som levde i socknen.
+- **`tips`:** `true` på de platser som är mest värda att börja med. De visas först under Platser. Håll dem till ett dussin.
+- **`egetlage`:** skriv `false` när platsen ligger i närheten av orten men inte är själva orten, till exempel bruket där någon arbetade. Då flyttas inte ortens markering på kartan.
+- **`besok`:** `öppet` när allmänheten är välkommen, `utifrån` när det är någons hem eller du inte vet, `platsen` när bara läget är kvar.
+- **`status`:** `belagt` när en pålitlig källa visar att huset eller miljön finns kvar och är från släktens tid. `troligt` när byn eller gården finns kvar men husens ålder inte är visad. `osäkert` när läget eller kopplingen är en gissning. Skriv då alltid i `osakert` vad som saknas.
+- Skriv aldrig vem som äger, bor på eller driver platsen i dag, och länka inte till privatpersoners sidor eller bostadsannonser.
+
 ## Källor och hur de nås
 
 - Skannade kyrkböcker finns hos Riksarkivet, `https://sok.riksarkivet.se/bildvisning/<bildid>_<fem siffror>`. De läses i en vanlig webbläsare. Sajten släpper oftast inte in automatiska hämtningar. Försök inte ta dig runt det, och kryssa aldrig i "Jag är inte en robot". Be användaren öppna sidan.

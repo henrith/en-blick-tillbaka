@@ -93,11 +93,13 @@ svg [role=button]{cursor:pointer}svg [role=button]:focus-visible{outline:none}sv
 .ortm::before{content:"";position:absolute;inset:50% auto auto 50%;width:max(100%,40px);height:max(100%,40px);transform:translate(-50%,-50%);border-radius:50%}
 .ortm:hover{background:#fff;z-index:3}.ortm:focus-visible{outline:3px solid #fff;outline-offset:4px;z-index:3}
 .ortn{position:absolute;white-space:nowrap;font-size:15px;line-height:20px;color:#fff;text-shadow:0 0 3px #1a1718,0 0 3px #1a1718,0 0 5px #1a1718,0 1px 6px #1a1718;pointer-events:none}
+.ortn{font-weight:400}.ortn.fet{font-weight:600}.ortm.kvar::after{content:"";position:absolute;top:-10px;right:-10px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 1 11.5h3.2V22h15.6V11.5H23z' fill='%23fff' stroke='%231a1718' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M10 22v-6h4v6z' fill='%231a1718'/%3E%3C/svg%3E") center/contain no-repeat}.ortm.hus{display:grid;place-items:center}
 .ortn.h{left:calc(100% + 6px);top:50%;transform:translateY(-50%)}.ortn.v{right:calc(100% + 6px);top:50%;transform:translateY(-50%)}.ortn.o{bottom:calc(100% + 3px);left:50%;transform:translateX(-50%)}.ortn.u{top:calc(100% + 3px);left:50%;transform:translateX(-50%)}
 .maplibregl-popup-content{background:var(--bg)!important;color:var(--ink);border:3px solid var(--vit);border-radius:0!important;padding:12px 14px!important;max-height:320px;overflow:auto}
 .maplibregl-popup-content h3{color:var(--guld);padding-right:28px}
 .maplibregl-popup-content button[data-id]{display:block;width:100%;min-height:40px;padding:5px 0;background:none;border:0;border-top:1px solid var(--linje);text-align:left;font-weight:400;font-size:16px}.maplibregl-popup-content button[data-id]:hover{color:var(--guld)}
 .maplibregl-popup-content button span{display:block;font-size:14.5px;line-height:1.4;font-weight:300;color:var(--dov)}.maplibregl-popup-content button .bor{color:var(--ink);font-weight:400}.maplibregl-popup-content button .saknas{color:var(--ros)}
+.maplibregl-popup-content p{margin:0 0 8px;font-size:15.5px;line-height:1.4}.maplibregl-popup-content .platslank{display:block;min-height:40px;text-align:left;font-size:16px}
 .maplibregl-popup-close-button{width:36px;height:36px;font-size:22px;color:var(--ink)}
 .maplibregl-popup-anchor-bottom .maplibregl-popup-tip{border-top-color:#fff!important}.maplibregl-popup-anchor-top .maplibregl-popup-tip{border-bottom-color:#fff!important}.maplibregl-popup-anchor-left .maplibregl-popup-tip{border-right-color:#fff!important}.maplibregl-popup-anchor-right .maplibregl-popup-tip{border-left-color:#fff!important}
 .maplibregl-ctrl-group button{width:40px!important;height:40px!important}
@@ -108,6 +110,14 @@ svg [role=button]{cursor:pointer}svg [role=button]:focus-visible{outline:none}sv
 #orter .folk{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15.5px}#orter .folk button:hover{color:var(--guld)}
 input[type=range]{width:100%;accent-color:var(--guld);height:32px}
 .ar{font-size:40px;font-weight:300;line-height:1}
+
+/* Platser som finns kvar */
+.platslank{background:none;border:0;padding:0;font-weight:600;text-align:left;text-decoration:underline;text-decoration-color:var(--guld);text-decoration-thickness:1.5px;text-underline-offset:3px}.platslank:hover{color:var(--guld)}
+.fakta .platslank{font-weight:400;min-height:24px}#orter .platslank{font-size:15px;margin-left:10px}
+#platslista h3{margin:30px 0 10px;color:var(--guld)}
+#platslista>ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 34px}
+#platslista>ul>li{border-top:1px solid var(--linje);padding:14px 0 18px}#platslista>ul>li>.platslank{font-size:20px;line-height:1.3;min-height:32px}#platslista p{margin:4px 0 0}#platslista .forkl{margin:8px 0 0;gap:4px 18px}
+#stalle .knapp{display:inline-flex;align-items:center;text-decoration:none;color:inherit}#stalle .knapp:hover{color:var(--guld)}#stalle summary{padding:10px 0;cursor:pointer;color:var(--guld)}
 
 /* Lista */
 .sok{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
@@ -171,9 +181,9 @@ form.snabb #pekdel,.nyform #pekdel{grid-column:1/-1;margin-top:8px}
 dialog{width:min(680px,calc(100vw - 24px));max-height:min(88vh,900px);overflow:auto;background:var(--bg);color:var(--ink);border:4px solid var(--vit);outline:1px solid var(--vit);outline-offset:3px;padding:24px clamp(18px,4vw,34px) 28px}
 dialog::backdrop{background:rgb(10 8 9/.72)}
 dialog h2{font-family:inherit;font-weight:300;font-size:30px;line-height:1.15;padding-right:52px}
-#ruta h3{margin-top:22px;color:var(--dov);font-size:15px}
+#ruta h3,#stalle h3{margin-top:22px;color:var(--dov);font-size:15px}
 .maplibregl-ctrl button{border-radius:4px}
-#stang{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1}
+#stang,#st-stang{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1}
 .fakta{list-style:none;margin:0;padding:0}.fakta li{display:grid;grid-template-columns:64px 1fr;gap:2px 12px;border-top:1px solid var(--linje);padding:8px 0}.fakta .t{color:var(--dov)}
 .fakta .kalla{grid-column:2;font-size:14px;color:var(--dov)}
 .kort{border-left:0;border-top:1px solid var(--linje);padding:10px 0}.kort q{font-style:italic}
@@ -198,7 +208,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 
 <div id="rad"><div class="in">
   <div id="vem" role="group" aria-label="Visa vem som har hittat uppgifterna"></div>
-  <nav aria-label="Avsnitt"><a class="gor" href="#bidra">Fyll i</a><a href="#trad-del">Träd</a><a href="#karta-del">Karta</a><a href="#kallor">Källor</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
+  <nav aria-label="Avsnitt"><a class="gor" href="#bidra">Fyll i</a><a href="#trad-del">Träd</a><a href="#karta-del">Karta</a><a href="#platser">Platser</a><a href="#kallor">Källor</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
 </div></div>
 
 <main>
@@ -245,7 +255,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 <section id="karta-del" class="band djup"><div class="in">
   <h2>Var de bodde och bor</h2>
   <div class="knappar" id="kartval" role="group" aria-label="Vad kartan visar"></div>
-  <p>Siffran i en markör är antalet personer på orten. Klicka på den för att se vilka de är, eller för att zooma in där flera orter ligger tätt. Linjerna går från en förälders födelseplats till barnets. Dra i reglaget för att se var släkten fanns ett visst år.</p>
+  <p>Siffran i en markör är antalet personer på orten. Klicka på den för att se vilka de är, eller för att zooma in där flera orter ligger tätt. Ett litet hus och fet stil betyder att något från släktens tid finns kvar att se där. Linjerna går från en förälders födelseplats till barnets. Dra i reglaget för att se var släkten fanns ett visst år.</p>
   <div class="knappar" id="omraden"></div>
   <div id="kartdel">
     <div id="karta" role="region" aria-label="Karta med släktens orter"><p class="karttext">Kartan laddas.</p></div>
@@ -256,6 +266,13 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
       <ul id="orter"></ul>
     </div>
   </div>
+</div></section>
+
+<section id="platser" class="band" hidden><div class="in">
+  <h2>Platser som finns kvar</h2>
+  <p>Gårdar, byar, kyrkor och bruk där släkten levde och där det finns något att se i dag. De har ett hus på kartan, och namnen är understrukna i rutan om varje person. Märket säger hur säkert det är att platsen finns kvar och att det är rätt plats. Många gårdar är någons hem, så titta från vägen om det inte står att de är öppna.</p>
+  <div class="knappar" id="platsval" role="group" aria-label="Vilka platser som visas"></div>
+  <div id="platslista"></div>
 </div></section>
 
 <section id="kallor" class="band"><div class="in">
@@ -280,6 +297,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 </main>
 <footer><div class="in"><p class="liten">För personer som kan vara i livet visas bara namn, födelseår, födelseort och bostadsort, och det som släkten själv har skrivit in. <span id="synk" role="status"></span> Kyrkböckerna finns hos Riksarkivet. Platslägen kommer främst från TORA, Riksarkivets register över medeltida bebyggelse, och från Wikidata. Kartbilden bygger på OpenStreetMap och kommer från OpenFreeMap. <span id="datum"></span></p><form id="ut" method="post" action="/logga-ut" hidden><button class="lank">Logga ut</button></form></div></footer>
 
+<dialog id="stalle" aria-labelledby="st-namn"><button id="st-stang" aria-label="Stäng">×</button><div id="st"></div></dialog>
 <dialog id="ruta" aria-labelledby="r-namn"><button id="stang" aria-label="Stäng">×</button><div id="r"></div></dialog>
 
 <datalist id="b-orter"></datalist>

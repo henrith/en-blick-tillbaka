@@ -60,6 +60,24 @@ const uppText = u => {
   return [u.text, ort].filter(Boolean).join(", ") + ca;
 };
 
+// ---------- Platser som finns kvar ----------
+// Gårdar, kyrkor och annat i data/platser.json där släkten levde och som går att se än i dag
+const PLATSER = GRUND.platser || [], PLATSTYP = {kyrka:"Kyrka", "gård":"Gård", by:"By", torp:"Torp", bruk:"Bruk", "herrgård":"Herrgård", gruva:"Gruva", ruin:"Ruin", annat:"Plats"};
+const PLATSNIVA = {belagt:"Belagt", troligt:"Troligt", "osäkert":"Osäkert"}, BESOK = {"öppet":"Öppet för besök", "utifrån":"Går att se från vägen", platsen:"Bara platsen är kvar"};
+const sista = o => o.split(", ").at(-1), kartort = o => ORT[o] ? o : sista(o);
+const platserVid = ort => PLATSER.filter(s => s.socken === ort || s.orter.some(o => kartort(o) === ort)); // platserna bakom en markör på kartan
+const folkVid = s => alla.filter(p => !p.levande).map(p => ({p, u:p.uppgifter.filter(u => u.ort && (s.orter.includes(u.ort) || s.socken === sista(u.ort)))})).filter(x => x.u.length).map(x => ({...x, ar:Math.min(...x.u.map(u => u.ar || 9999))})).sort((a, b) => a.ar - b.ar);
+const antalLed = folk => { const ids = new Set(folk.map(x => x.p.id)), m = {}, f = id => m[id] ??= 1 + Math.max(0, ...[P[id].far, P[id].mor].filter(i => ids.has(i)).map(f)); return Math.max(0, ...[...ids].map(f)); };
+const platslank = (s, t = s.namn) => `<button type="button" class="platslank" data-stalle="${esc(s.id)}">${esc(t)}</button>`;
+// Samma text som uppText, men med länk på gården och på socknen när något finns kvar där
+const uppHtml = u => {
+  const t = uppText(u), sn = sista(u.ort || ""), by = u.ort && sn !== u.ort ? u.ort.slice(0, -sn.length - 2) : "", kyrka = PLATSER.find(s => s.socken === sn);
+  const hitta = (ord, s, sist) => { const m = ord && s ? [...t.matchAll(new RegExp(`(?<!\\p{L})${ord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\p{L})`, "giu"))].at(sist ? -1 : 0) : null; return m ? {fran:m.index, till:m.index + m[0].length, s} : null; };
+  const l = [hitta(by, PLATSER.find(s => s.orter.includes(u.ort))), hitta(sn, kyrka || (by ? null : PLATSER.find(s => s.orter.includes(sn))), true)].filter(Boolean).sort((a, b) => a.fran - b.fran);
+  let ut = "", n = 0; for (const x of l) if (x.fran >= n) { ut += esc(t.slice(n, x.fran)) + platslank(x.s, t.slice(x.fran, x.till)); n = x.till; }
+  return ut + esc(t.slice(n));
+};
+
 // ---------- Släktskap, räknat från mittpersonen ----------
 const PAR = {FF:"farfar", FM:"farmor", MF:"morfar", MM:"mormor", F:"far", M:"mor"};
 const ord = v => { const d = v.match(/../g) || []; if (v.length % 2) d.push(v.at(-1)); return d.map((x, i) => PAR[x] + (i < d.length - 1 ? "s" : "")).join(" "); };
@@ -156,7 +174,7 @@ const fyllRuta = () => {
   const fakta = [...p.uppgifter].sort((a, b) => ordn[a.typ] - ordn[b.typ] || (a.ar || 0) - (b.ar || 0));
   $("r-topp").innerHTML = `<h2 id="r-namn">${namnHtml(p)}</h2><p class="liten">${esc([slakt(p), p.yrke, kallad(p)].filter(Boolean).join(", "))}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}`;
   $("r-nya").innerHTML = nyknappar(p, kanNy(p)) + `<button type="button" class="ny-k" data-bidra="${esc(id)}">${p.levande ? "Berättelse, källa eller dödsår" : "Fyll i mer om " + esc(fornamn(p))}</button>`;
-  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${esc(uppText(u))}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.levande && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
+  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${uppHtml(u)}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.levande && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
     ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.levande || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
     <h3>Närmast</h3><div class="slakten">${nara("Far", p.far)}${nara("Mor", p.mor)}${partners(id).map(m => nara(gifta(id, m) ? "Gift med" : sambor(id, m) ? "Partner" : "Har barn med", m)).join("")}${barnTill(id).map(b => nara("Barn", b.id)).join("")}<button class="knapp" data-mitt="${esc(id)}">Sätt ${esc(fornamn(p))} i mitten av trädet</button>${p.ny ? `<button class="knapp snabbdel" data-bort="${esc(p.ny)}">Ta bort ${esc(fornamn(p))}</button>` : ""}</div><p class="liten" id="r-status" role="status"></p>`;
   $("r").querySelectorAll("form.snabb").forEach(uppdateraRad);
@@ -170,7 +188,9 @@ const visa = id => {
 };
 document.addEventListener("click", e => {
   const h = k => e.target.closest(`[data-${k}]`), b = h("bidra"), rad = e.target.closest("form.snabb"); let k;
-  if (k = h("mitt")) { $("ruta").close(); satMitt(k.dataset.mitt); $("tradram").scrollIntoView({behavior:"smooth", block:"center"}); }
+  if (k = h("stalle")) visaStalle(k.dataset.stalle);
+  else if (k = h("pakarta")) visaPaKartan(k.dataset.pakarta);
+  else if (k = h("mitt")) { $("ruta").close(); satMitt(k.dataset.mitt); $("tradram").scrollIntoView({behavior:"smooth", block:"center"}); }
   else if (b) { $("ruta").close(); $("mer").open = true; $("b-person").value = b.dataset.bidra; visaFalt(); $("mer").scrollIntoView({behavior:"smooth"}); $("b-text").focus({preventScroll:true}); }
   else if (k = h("bort")) angraKnapp(k, k.dataset.bort, true);
   else if (k = h("angra")) angraKnapp(k, k.dataset.angra);
@@ -180,11 +200,40 @@ document.addEventListener("click", e => {
   else if (h("anda") && rad) sparaRad(rad, true);
   else if (k = h("peka")) peka(k.closest("form"), k.dataset.peka, k.dataset.vem);
   else if (k = h("visa")) visaITradet(k.dataset.visa);
-  else if ((k = h("id")) && !drog) visa(k.dataset.id);
+  else if ((k = h("id")) && !drog) { if ($("stalle").open) $("stalle").close(); visa(k.dataset.id); }
 });
 document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("svg [data-id]")) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent("click", {bubbles:true})); } });
 $("stang").onclick = () => $("ruta").close(); $("ruta").addEventListener("close", () => { if ($("ruta").open) return; sparaAlla($("r")); lagUndan($("r")); iRutan = null; });
 $("ruta").onclick = e => { if (e.target === $("ruta")) $("ruta").close(); };
+
+// ---------- Rutan och listan för platser som finns kvar ----------
+let platsval = "tips";
+const platsrad = (s, folk) => { const ar = folk.flatMap(x => x.u.map(u => u.ar)).filter(Boolean), a = Math.min(...ar), b = Math.max(...ar), led = antalLed(folk);
+  return [folk.length ? `${folk.length} ${folk.length === 1 ? "person" : "personer"} ur släkten` : "", ar.length ? (a === b ? String(a) : `${a}–${b}`) : "", led > 1 ? `${led} led` : ""].filter(Boolean).join(", "); };
+const platsmarken = s => `<ul class="forkl"><li class="m">${marke(s.status)}${PLATSNIVA[s.status]}</li><li>${BESOK[s.besok]}</li></ul>`;
+const platsort = s => { const sn = s.socken || sista(s.orter[0] || ""), n = s.namn.toLowerCase().includes(sn.toLowerCase()); return `${PLATSTYP[s.typ]}${sn && !n ? ` i ${sn}` : ""}${s.aldst ? `, ${s.aldst}` : ""}`; };
+const visaStalle = id => {
+  const s = PLATSER.find(s => s.id === id); if (!s) return; const folk = folkVid(s), sn = s.socken || sista(s.orter[0] || ""), fler = PLATSER.filter(x => x !== s && sn && (x.socken || sista(x.orter[0] || "")) === sn);
+  const personer = folk.map(({p, ar}) => `<button class="knapp" data-id="${esc(p.id)}">${esc(p.namn)}${ar < 9999 ? `, ${ar}` : ""}</button>`).join("");
+  $("st").innerHTML = `<h2 id="st-namn">${esc(s.namn)}</h2><p class="liten">${esc(platsort(s))}</p>${platsmarken(s)}
+    <h3>Det som finns kvar</h3><p>${esc(s.finns)}</p>${s.historia ? `<h3>Historia</h3><p>${esc(s.historia)}</p>` : ""}
+    <h3>Släkten här</h3><p>${esc(s.familjen)}</p>${folk.length > 8 ? `<details><summary>${esc(platsrad(s, folk))}</summary><div class="slakten">${personer}</div></details>` : `<div class="slakten">${personer}</div>`}
+    <h3>Åka dit</h3><p>${esc(s.besoktext || BESOK[s.besok] + ".")}</p><div class="slakten"><button class="knapp" data-pakarta="${esc(s.id)}">Visa på kartan</button><a class="knapp" href="https://www.google.com/maps/search/?api=1&amp;query=${+s.lat},${+s.lon}" target="_blank" rel="noopener noreferrer">Öppna i Google Maps</a></div>
+    ${s.osakert ? `<h3>Det som inte är säkert</h3><p>${esc(s.osakert)}</p>` : ""}${fler.length ? `<h3>Mer i ${esc(sn)}</h3><div class="slakten">${fler.map(x => `<button class="knapp" data-stalle="${esc(x.id)}">${esc(x.namn)}</button>`).join("")}</div>` : ""}
+    <h3>Källor</h3>${s.kallor.map(k => `<div class="kort"><a href="${esc(/^https:\/\//.test(k.url) ? k.url : "#")}" target="_blank" rel="noopener noreferrer">${esc(k.titel)}</a>${k.styrker ? `<div class="liten">${esc(k.styrker)}</div>` : ""}</div>`).join("")}`;
+  if (!$("stalle").open) $("stalle").showModal(); $("stalle").scrollTop = 0;
+};
+$("st-stang").onclick = () => $("stalle").close(); $("stalle").onclick = e => { if (e.target === $("stalle")) $("stalle").close(); };
+const ritaPlatser = () => {
+  $("platser").hidden = !PLATSER.length; document.querySelectorAll('nav a[href="#platser"]').forEach(a => a.hidden = !PLATSER.length); if (!PLATSER.length) return;
+  // Knapparna väljer vilka platser som visas. "Börja här" är de platser som har "tips": true i data/platser.json.
+  const VAL = [["tips", "Börja här", s => s.tips], ["alla", "Alla", () => true], ["gardar", "Gårdar, byar och bruk", s => s.typ !== "kyrka"], ["kyrkor", "Kyrkor", s => s.typ === "kyrka"], ["oppna", "Öppna för besök", s => s.besok === "öppet"]].map(([k, t, f]) => ({k, t, lista:PLATSER.filter(f)})).filter(v => v.lista.length);
+  const val = VAL.find(v => v.k === platsval) || VAL[0], visas = val.lista, tips = val.k === "tips";
+  $("platsval").innerHTML = VAL.map(v => `<button class="knapp" data-platsval="${v.k}" aria-pressed="${v === val}">${v.t}, ${v.lista.length}</button>`).join("");
+  const kort = lista => `<ul>${lista.map(s => { const folk = folkVid(s); return {s, folk, led:antalLed(folk)}; }).sort((a, b) => tips ? 0 : b.led - a.led || b.folk.length - a.folk.length).map(({s, folk}) => `<li>${platslank(s)}<p class="liten">${esc(platsort(s))}${tips ? `. ${esc(s.omrade)}` : ""}</p><p>${esc(s.finns)}</p><p class="liten">${esc(platsrad(s, folk))}</p>${platsmarken(s)}</li>`).join("")}</ul>`;
+  $("platslista").innerHTML = tips ? kort(visas) : [...new Set(visas.map(s => s.omrade))].map(o => `<h3>${esc(o)}</h3>${kort(visas.filter(s => s.omrade === o))}`).join("");
+};
+$("platsval").onclick = e => { const b = e.target.closest("[data-platsval]"); if (!b) return; platsval = b.dataset.platsval; ritaPlatser(); $("platsval").querySelector("[aria-pressed=true]").focus({preventScroll:true}); };
 
 // ---------- Tidsbågen: anorna ovanför mittpersonen, de yngre nedanför ----------
 // Det går att dra och zooma i bågen. zoom är förstoringen, vyX och vyY är mitten av det som visas (0 till 1 av hela bilden).
@@ -446,9 +495,9 @@ $("trad").addEventListener("click", e => { const u = e.target.closest("[data-upp
 // ---------- Kartan (själva kartmotorn finns i kartan.js) ----------
 const OMR = {"Hela släkten":null, "Kalmar":[15.7, 56.3, 16.6, 56.85], "Tjust och Östergötland":[15.7, 57.5, 17.2, 58.65], "Västmanland":[15.65, 59.35, 17.2, 60.05], "Dalarna och Gästrikland":[15.25, 59.95, 17.6, 60.85], "Stockholm":[17.5, 59.1, 18.5, 59.75], "Skåne":[12.4, 55.3, 14.1, 56.3], "Hela Sverige":[10.6, 55.2, 24.2, 69.1], "Hela världen":[-120, -45, 150, 70]};
 const NATET = !window.claude?.use; // den privata kopian i Claude får inte hämta kartbilden utifrån
-const langtBort = o => { const l = ORT[o]; return l.lon < 4 || l.lon > 32 || l.lat < 54 || l.lat > 72; };
-const KVAL = {alla:"Alla uppgifter", "född":"Var de föddes", bor:"Var de bor nu"};
-let valtAr = null, kval = "alla", kartan = null, kartdata = {orter:[], band:[]};
+const langtBort = o => { const l = ORT[o]; return !!l && (l.lon < 4 || l.lon > 32 || l.lat < 54 || l.lat > 72); };
+const KVAL = {alla:"Alla uppgifter", "född":"Var de föddes", bor:"Var de bor nu", ...(PLATSER.length ? {kvar:"Det som finns kvar"} : {})};
+let valtAr = null, kval = "alla", kartan = null, flygTill = "", kartdata = {orter:[], band:[]};
 // Vilka fanns på varje ort? Utan år: alla. Med år: senast kända ort före året.
 const folkPa = () => {
   const o = {};
@@ -466,38 +515,49 @@ const folkPa = () => {
   return o;
 };
 const hemma = () => kartdata.orter.filter(o => !langtBort(o.namn));
+// Kartan med bara platserna som finns kvar, på sina egna lägen
+const ritaKvar = () => {
+  kartdata = {band:[], orter:PLATSER.map(s => ({namn:s.namn, lat:s.lat, lon:s.lon, folk:[s.id], farg:"#f4eee4", hus:true, kvar:true}))}; kartan?.visa(kartdata);
+  $("arhjalp").innerHTML = `${PLATSER.length} platser där släkten levde och där något finns kvar att se. <a href="#platser">Läs om dem i listan</a>`; $("utanfor").innerHTML = "";
+  $("orter").innerHTML = PLATSER.map(s => `<li><button class="ort" data-ort="${esc(s.namn)}">${esc(s.namn)}</button>${platslank(s, "läs mer")}<div class="liten">${esc(platsort(s))}</div></li>`).join("");
+};
+const visaPaKartan = id => {
+  const s = PLATSER.find(s => s.id === id); if (!s) return; $("stalle").close(); $("ruta").close(); kval = "kvar"; valtAr = null; ritaKarta();
+  $("karta").scrollIntoView({block:"center", behavior:"smooth"}); if (kartan) kartan.flyg(s.namn); else flygTill = s.namn; // kartan kanske inte är laddad än
+};
 const ritaKarta = () => {
   $("artal").max = Math.ceil(Math.max(...alla.flatMap(p => p.uppgifter.map(u => u.ar || 0))) / 5) * 5; $("artal").value = valtAr ?? 1640; // reglaget slutar vid den senaste uppgiften
   const folk = Object.entries(folkPa()).sort((a, b) => b[1].length - a[1].length), band = [], forst = l => ["bok", "arkiv", "slakt"].find(x => l.has(x));
   if (valtAr === null && kval !== "bor") for (const p of alla) for (const f of [p.far, p.mor]) {
     const u = fodplats(p), v = P[f] && fodplats(P[f]); if (u && v && u !== v && synlig(p) && synlig(P[f])) { const farg = HEX[forst(new Set(p.lager))]; if (!band.some(b => b.fran === v && b.till === u && b.farg === farg)) band.push({fran:v, till:u, farg}); }
   }
-  kartdata = {band, orter:folk.map(([o, f]) => { const la = new Set(f.flatMap(p => p.uppgifter.filter(u => kart(u) === o && (kval === "alla" || u.typ === kval)).map(u => u.lager))); return {namn:o, lat:ORT[o].lat, lon:ORT[o].lon, folk:f.map(p => p.id), farg:HEX[forst(la)], ring:la.has("bok") && la.has("arkiv")}; })};
+  kartdata = {band, orter:folk.map(([o, f]) => { const la = new Set(f.flatMap(p => p.uppgifter.filter(u => kart(u) === o && (kval === "alla" || u.typ === kval)).map(u => u.lager))); return {namn:o, lat:ORT[o].lat, lon:ORT[o].lon, folk:f.map(p => p.id), farg:HEX[forst(la)], ring:la.has("bok") && la.has("arkiv"), kvar:platserVid(o).length > 0}; })};
   kartan?.visa(kartdata);
-  $("kartval").innerHTML = Object.entries(KVAL).map(([k, t]) => `<button class="knapp" data-kval="${k}" aria-pressed="${k === kval}">${t}</button>`).join(""); $("arval").hidden = kval !== "alla";
+  $("kartval").innerHTML = Object.entries(KVAL).map(([k, t]) => `<button class="knapp" data-kval="${k}" aria-pressed="${k === kval}">${t}</button>`).join(""); $("arval").hidden = kval !== "alla"; if (kval === "kvar") { ritaKvar(); return; }
   $("artext").textContent = valtAr === null ? "Alla år" : "År " + valtAr;
   $("arhjalp").innerHTML = kval === "bor" ? (folk.length ? `${new Set(folk.flatMap(([, f]) => f)).size} av ${alla.filter(p => p.levande).length} levande har en bostadsort på kartan.` : "Ingen har fyllt i var de bor än.") + ' <a class="snabbdel" href="#bidra">Fyll i fler</a>' : valtAr === null ? `${folk.length} orter. Byar utan känt läge visas vid sin socken.` : folk.length ? "Senast kända ort för dem som levde då. Mellan uppgifterna vet vi inte om de flyttade, och en del boendeår är uppskattade." : "Ingen känd person i trädet har en ort så tidigt.";
   const bort = folk.map(([o]) => o).filter(langtBort); $("utanfor").innerHTML = bort.length ? "Längre bort: " + bort.map(o => `<button class="lank" data-ort="${esc(o)}">${esc(o)}</button>`).join(", ") : "";
-  $("orter").innerHTML = folk.map(([o, f]) => `<li><button class="ort" data-ort="${esc(o)}">${esc(o)}</button><div class="folk">${f.map(p => `<button data-id="${esc(p.id)}">${esc(p.namn)}</button>`).join("")}</div></li>`).join("");
+  $("orter").innerHTML = folk.map(([o, f]) => `<li><button class="ort" data-ort="${esc(o)}">${esc(o)}</button>${platserVid(o).slice(0, 3).map(s => platslank(s)).join("")}<div class="folk">${f.map(p => `<button data-id="${esc(p.id)}">${esc(p.namn)}</button>`).join("")}</div></li>`).join("");
 };
 // Texten i rutan som öppnas vid en ort
 const HAR = {"född":"född här", bodde:"bodde här", levde:"levde här", gift:"gift här", "död":"dog här"};
-const ortruta = o => { const f = kartdata.orter.find(x => x.namn === o), har = p => p.uppgifter.some(u => u.typ === "bor" && kart(u) === o);
+const ortruta = o => { if (kval === "kvar") { const s = PLATSER.find(s => s.namn === o); return `<h3>${esc(s.namn)}</h3><p>${esc(s.finns)}</p>${platslank(s, "Läs mer om platsen")}`; }
+  const f = kartdata.orter.find(x => x.namn === o), har = p => p.uppgifter.some(u => u.typ === "bor" && kart(u) === o);
   const rad = p => { const r = (t, k = "") => t ? `<span${k ? ` class="${k}"` : ""}>${esc(t)}</span>` : "";
     if (!p.levande) return r(levnad(p)) + r([...new Set(p.uppgifter.filter(u => kart(u) === o).map(u => HAR[u.typ]).filter(Boolean))].join(", "));
     const bodde = p.uppgifter.filter(u => u.typ === "bodde" && kart(u) === o).map(u => u.ar).filter(Boolean);
     return r(slakt(p)) + r(foddrad(p, o) || "födelseår: fyll i", foddrad(p) ? "" : "saknas") + (!har(p) && bodde.length ? r(`bodde här ${bodde.join(" och ")}`) : "") + r(borrad(p, o) || "bor: fyll i", bor(p) ? "bor" : "saknas"); };
-  return `<h3>${esc(o)}</h3>${f.folk.map(i => P[i]).sort((a, b) => har(b) - har(a)).map(p => `<button data-id="${esc(p.id)}">${esc(p.namn)}${rad(p)}</button>`).join("")}`; };
+  return `<h3>${esc(o)}</h3>${platserVid(o).map(s => `<p>Finns kvar: ${platslank(s)}</p>`).join("")}${f.folk.map(i => P[i]).sort((a, b) => har(b) - har(a)).map(p => `<button data-id="${esc(p.id)}">${esc(p.namn)}${rad(p)}</button>`).join("")}`; };
 const utanKarta = fel => { console.error(fel); $("karta").innerHTML = '<p class="karttext">Kartan går inte att visa i den här webbläsaren. Alla orter och personer finns i listan intill.</p>'; };
 const startaKarta = async () => {
   const {slaktkarta} = await import("./kartan.js"), l = hemma(), g = k => l.map(o => o[k]); $("karta").textContent = "";
-  kartan = await slaktkarta({el:$("karta"), natet:NATET, personer:ortruta, start:l.length ? [Math.min(...g("lon")), Math.min(...g("lat")), Math.max(...g("lon")), Math.max(...g("lat"))] : OMR["Hela Sverige"]}); kartan.visa(kartdata);
+  kartan = await slaktkarta({el:$("karta"), natet:NATET, personer:ortruta, start:l.length ? [Math.min(...g("lon")), Math.min(...g("lat")), Math.max(...g("lon")), Math.max(...g("lat"))] : OMR["Hela Sverige"]}); kartan.visa(kartdata); if (flygTill) { kartan.flyg(flygTill); flygTill = ""; }
 };
 // Kartan är stor att ladda, så den hämtas först när man närmar sig den
 const kartvakt = new IntersectionObserver(l => { if (l.some(e => e.isIntersecting)) { kartvakt.disconnect(); startaKarta().catch(utanKarta); } }, {rootMargin:"900px"}); kartvakt.observe($("karta"));
 $("omraden").innerHTML = Object.keys(OMR).map(o => `<button class="knapp" data-omr="${o}">${o}</button>`).join("");
 $("karta-del").addEventListener("click", e => {
-  const k = e.target.closest("[data-kval]"); if (k) { kval = k.dataset.kval; valtAr = null; ritaKarta(); $("kartval").querySelector(`[data-kval=${kval}]`).focus({preventScroll:true}); if (kval === "bor" && kartdata.orter.length) kartan?.ram(hemma().length ? hemma() : kartdata.orter); return; }
+  const k = e.target.closest("[data-kval]"); if (k) { kval = k.dataset.kval; valtAr = null; ritaKarta(); $("kartval").querySelector(`[data-kval=${kval}]`).focus({preventScroll:true}); if (["bor", "kvar"].includes(kval) && kartdata.orter.length) kartan?.ram(hemma().length ? hemma() : kartdata.orter); return; }
   const b = e.target.closest("[data-omr]"), o = e.target.closest("[data-ort]"); if (!kartan || !(b || o)) return;
   if (b) OMR[b.dataset.omr] ? kartan.till(OMR[b.dataset.omr]) : kartan.ram(hemma()); else kartan.flyg(o.dataset.ort);
   if (o && innerWidth <= 820) $("karta").scrollIntoView({block:"center", behavior:"smooth"});
@@ -763,7 +823,7 @@ $("datum").textContent = "Uppdaterad " + new Date(D.uppdaterad + "T12:00").toLoc
 if (PRIVATA_NAMN) for (const [k, n] of [["mitt", fornamn(P[MITT])], ["mitthel", P[MITT].namn.split(",")[0]], ["make", fornamn(P[MAKE])], ["bok", GRUND.boktitel]]) document.querySelectorAll(`[data-namn=${k}]`).forEach(e => e.textContent = n);
 
 // ---------- Rita allt ----------
-const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
+const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
 allt();
 try { const s = JSON.parse(localStorage.getItem("bidrag") || "{}"); falt.forEach(f => { if (s[f] != null && s[f] !== "") $(f).value = s[f]; }); if ($("b-person").selectedIndex < 0) $("b-person").value = ""; if ($("b-till").selectedIndex < 0) $("b-till").value = ""; visaFalt(); } catch {}
 centrera();

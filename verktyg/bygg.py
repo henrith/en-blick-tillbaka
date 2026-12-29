@@ -35,6 +35,12 @@ s = las(ROT / "data/socknar.json")
 for n, (la, lo, k) in s["_byar"].items(): ORT.setdefault(n, dict(lat=la, lon=lo, kalla=k))
 SOCKEN = {n: dict(lat=v[0], lon=v[1], kalla="Wikidata, sockenläge") for n, v in s.items() if n[0] != "_"}
 
+# Platser som finns kvar att se i dag. Gårdar och byar i listan får sitt eget läge på kartan.
+PLATSER = las(ROT / "data/platser.json")["platser"] if (ROT / "data/platser.json").exists() else []
+for q in PLATSER:
+    if q.get("typ") not in ("kyrka", "annat") and q.get("status") != "osäkert" and q.get("egetlage", True):
+        for o in q.get("orter", []): ORT.setdefault(o, dict(lat=q["lat"], lon=q["lon"], kalla=q.get("lagekalla", "")))
+
 # ---------- 2. Fynden läggs ovanpå boken ----------
 NYTT_NAMN = {"sara", "stina-a"}               # här ger arkivet ett annat namn än boken
 STATUS = {"belagt", "troligt", "osäkert", "slakt"}
@@ -137,13 +143,29 @@ for vad, lista in (("steg", STEG), ("stopp", STOPP)):
 for a in AVV:
     if a["person"] and a["person"] not in P: fel.append(f"fråga: {a['person']} saknas")
 
+orter = {u["ort"] for p in P.values() if not p["levande"] for u in p["uppgifter"] if u.get("ort")}; sett = set()
+for q in PLATSER:
+    i = q.get("id", ""); vad = f"data/platser.json, {i or q.get('namn')}"
+    if not re.fullmatch(r"[a-z0-9-]{2,60}", i) or i in sett: fel.append(f"{vad}: id saknas, är dubbelt eller har otillåtna tecken")
+    sett.add(i)
+    for k in ("namn", "omrade", "finns", "familjen"):
+        if not q.get(k): fel.append(f"{vad}: {k} saknas")
+    if q.get("typ") not in ("kyrka", "gård", "by", "torp", "bruk", "herrgård", "gruva", "ruin", "annat"): fel.append(f"{vad}: typen {q.get('typ')} finns inte")
+    if q.get("status") not in ("belagt", "troligt", "osäkert"): fel.append(f"{vad}: status {q.get('status')} finns inte")
+    if q.get("besok") not in ("öppet", "utifrån", "platsen"): fel.append(f"{vad}: besok ska vara öppet, utifrån eller platsen")
+    if q.get("status") != "belagt" and not q.get("osakert"): fel.append(f"{vad}: skriv i osakert vad som inte är visat")
+    if not (55 < q.get("lat", 0) < 70 and 10 < q.get("lon", 0) < 25): fel.append(f"{vad}: läget ligger inte i Sverige")
+    if not q.get("kallor") or any(not k.get("titel") or not k.get("url", "").startswith("https://") for k in q["kallor"]): fel.append(f"{vad}: varje plats ska ha minst en källa med titel och en adress som börjar med https")
+    fel += [f"{vad}: ingen i trädet har orten {o}" for o in q.get("orter", []) if o not in orter]
+    if q.get("socken") and not any(o.split(", ")[-1] == q["socken"] for o in orter): fel.append(f"{vad}: ingen i trädet har socknen {q['socken']}")
+
 # ---------- 6. Skriv filen ----------
-ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
+ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, platser=PLATSER, steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
 text = json.dumps(ut, ensure_ascii=False, indent=0).replace("<", "\\u003c")
 if priv["boktitel"] != "Boken": text = re.sub(r"\b[Bb]oken, s\.", priv["boktitel"] + ", s.", text)
 (ROT / "site/data.js").write_text("window.SLAKT=" + text + ";\n", encoding="utf-8")
 n = lambda t: sum(t in p["lager"] for p in P.values())
-print(f"{len(P)} personer: boken {n('bok')}, arkiv {n('arkiv')}, släkten {n('slakt')}, varav nya {len(set(P)-BOK)}. {len(ORT)} orter.")
+print(f"{len(P)} personer: boken {n('bok')}, arkiv {n('arkiv')}, släkten {n('slakt')}, varav nya {len(set(P)-BOK)}. {len(ORT)} orter, {len(PLATSER)} platser som finns kvar.")
 print("Med de levande ur data/privat." if PRIVAT.exists() else "Utan levande personer (data/privat saknas, och så ska det vara i det öppna repot).")
 print("\n".join("FEL " + f for f in fel) or "Inga fel.")
 sys.exit(1 if fel else 0)

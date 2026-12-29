@@ -1,0 +1,2135 @@
+{
+ "platser": [
+  {
+   "id": "hagby-kyrka",
+   "namn": "Hagby kyrka",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Hagby",
+   "lat": 56.5546,
+   "lon": 16.1767,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1200",
+   "finns": "Den runda stenkyrkan står kvar, med ett krucifix från medeltiden och rester av väggmålningar från 1300-talets början. På kyrkogården finns klockstapeln från 1693 och en liten vitkalkad stenbod från medeltiden.",
+   "historia": "Kyrkan byggdes i tre våningar och skulle också kunna försvaras. Mittornet och valven revs på 1660-talet och ersattes av ett platt trätak, så rummet såg annorlunda ut på släktens tid än när kyrkan var ny. På en karta från 1759 har kyrkogården samma form som i dag. Predikstol, läktare och annan inredning togs bort vid renoveringen som blev klar 2016.",
+   "familjen": "Fyra led gifte sig i Hagby: Karin Jonsdotter och Jon Amundsson 1703, Elin Olofsdotter och Nils Persson 1716, Brita Jonsdotter och Per Månsson 1737, Brita Persdotter och Olof Persson 1763. För Brita Olofsdotter och Jon Jönsson lyste det här 1788.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger vid den gamla landsvägen mellan Kalmar och Karlskrona. Kolla öppettiderna hos Södermöre pastorat. Voxtorps kyrka, också rund, ligger knappt 3 km bort.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till Hagby, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Historia om Hagby kyrka, Södermöre pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/sodermore/historia-om-hagby-kyrka",
+     "styrker": "byggtid, våningar, målningar, krucifix och renoveringen 2016"
+    },
+    {
+     "titel": "Hagby kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/hagby.pdf",
+     "styrker": "klockstapeln 1693, stenboden, kartan 1759 och taket på 1660-talet"
+    },
+    {
+     "titel": "Hagby kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442681",
+     "styrker": "läget"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "sodra-hagby",
+   "namn": "Södra Hagby",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Södra Hagby, Hagby"
+   ],
+   "lat": 56.5555,
+   "lon": 16.1812,
+   "lagekalla": "OpenStreetMap, bynamnet Södra Hagby i Kalmar kommun",
+   "aldst": "känd från 1366",
+   "finns": "Byn finns kvar runt rundkyrkan, nu som ett litet samhälle med hus av olika ålder. Det som säkert är från släktens tid är kyrkan, klockstapeln och stenboden på kyrkogården.",
+   "historia": "Vid mitten av 1500-talet hade byn elva gårdar. På släktens tid låg gårdarna tätt samlade med kyrkan i mitten. Vid laga skiftet flyttades gårdar ut längs landsvägen, och Södra och Norra Hagby växte ihop.",
+   "familjen": "Tre led här på 1700-talet. Brita Jonsdotter och Per Månsson bodde i byn från 1737 till 1757, Brita Persdotter föddes här 1746 och Brita Olofsdotter 1766.",
+   "besok": "utifrån",
+   "besoktext": "Gå från kyrkan och ut i byn. Husen är privata hem.",
+   "status": "troligt",
+   "osakert": "Vilken gård släkten hade är inte känt, och ingen källa visar att något bostadshus i byn är från 1700-talet.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Kalmar kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_11",
+     "styrker": "område 70: första belägg 1366, elva gårdar, klungby runt kyrkan och skiftet"
+    }
+   ]
+  },
+  {
+   "id": "norra-hagby",
+   "namn": "Norra Hagby",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Norra Hagby, Hagby"
+   ],
+   "lat": 56.573,
+   "lon": 16.1809,
+   "lagekalla": "OpenStreetMap, bynamnet Norra Hagby i Kalmar kommun",
+   "aldst": "känd från 1366",
+   "finns": "Byn finns kvar längs vägen omkring 2 km norr om Hagby kyrka. Husen är av olika ålder.",
+   "historia": "Vid mitten av 1500-talet hade byn nio gårdar. På släktens tid låg de på rad som en radby. Vid laga skiftet spreds gårdarna ut längs landsvägen.",
+   "familjen": "Jon Amundsson bodde här från 1717 till 1737. Brita Jonsdotter föddes här 1717, och Karin Jonsdotter dog här 1757, 86 år gammal.",
+   "besok": "utifrån",
+   "besoktext": "Åk igenom på byvägen. Husen är privata hem.",
+   "status": "troligt",
+   "osakert": "Vilken gård släkten hade är inte känt, och ingen källa visar att något hus är från 1700-talet.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Kalmar kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_11",
+     "styrker": "område 70: första belägg 1366, nio gårdar, radby före skiftet"
+    }
+   ]
+  },
+  {
+   "id": "voxtorps-kyrka",
+   "namn": "Voxtorps kyrka",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Voxtorp",
+   "lat": 56.5384,
+   "lon": 16.1426,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1240",
+   "finns": "Den runda stenkyrkan står kvar, med kor från 1300-talet och tre träfigurer från medeltiden: Olof, Petrus och Laurentius. Klockstapeln har vindflöjlar med årtalet 1730.",
+   "historia": "Valvet rasade på 1660-talet och ersattes av ett platt tak, som satt där under hela släktens tid. Kupolen med målningar är från slutet av 1800-talet. Bänkar och orgel förstördes av ett blixtnedslag 1958, så inredningen är yngre än så. År 1821 delades muren runt kyrkogården i 28 lotter som hemmansägarna skulle sköta, och på kyrkogården ligger familjer från bland annat Igelösa samlade.",
+   "familjen": "Gertrud Olofsdotter och Jöns Jonsson gifte sig i Voxtorp 1743, Ingrid Nilsdotter och Olof Toresson 1753. Kyrkan var sockenkyrka för gårdarna i Igelösa och Nanntorp.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger fritt i åkerlandskapet i östra delen av Voxtorp. Kolla öppettiderna hos Södermöre pastorat.",
+   "status": "belagt",
+   "osakert": "Klockstapelns ålder är okänd, bara flöjlarna är daterade. Den äldsta gravvården på kyrkogården är från 1829, så släktens gravar från 1700-talet går inte att peka ut.",
+   "kallor": [
+    {
+     "titel": "Historia om Voxtorp kyrka, Södermöre pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/sodermore/historia-om-voxtorp-kyrka",
+     "styrker": "byggtid, figurerna, taket på 1660-talet och åsknedslaget 1958"
+    },
+    {
+     "titel": "Voxtorps kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/voxtorp.pdf",
+     "styrker": "omkring 1240, vindflöjlarna 1730, muren 1821 och gravarna"
+    },
+    {
+     "titel": "Voxtorps kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442708",
+     "styrker": "läget"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "igelosa",
+   "namn": "Igelösa",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Igelösa, Voxtorp"
+   ],
+   "lat": 56.5287,
+   "lon": 16.1734,
+   "lagekalla": "OpenStreetMap, bynamnet Igelösa i Kalmar kommun",
+   "aldst": "känd från 1377",
+   "finns": "Byn finns kvar med många välbevarade bostadshus, de äldsta från tidigt 1800-tal, och en väderkvarn. På åsen genom byns marker ligger gravfält från förhistorisk tid.",
+   "historia": "På 1500-talet hade byn tio gårdar. Bostadshusen är parstugor och salsbyggnader från tidigt 1800-tal till tidigt 1900-tal, så något av dem kan ha stått här när de sista i släkten bodde i byn. Mot havet finns strandängar som ännu betades på 1990-talet.",
+   "familjen": "Fem led från 1716 till 1838, från Nils Persson och Elin Olofsdotter till Olaus Ohlsson, som föddes på Backagården 1817. Gertrud Olofsdotter och Jon Jönsson bodde också på Backegården.",
+   "besok": "utifrån",
+   "besoktext": "Byn ligger omkring 2 km sydost om Voxtorps kyrka. Husen är privata hem, så titta från byvägen.",
+   "status": "troligt",
+   "osakert": "Var i byn Backegården låg är inte funnet. Ingen källa säger vilka hus som stod här före 1838. Uppgifterna om husen är från 1995.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Kalmar kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_11",
+     "styrker": "område 73: första belägg 1377, tio gårdar, husens ålder, väderkvarnen och åsen"
+    },
+    {
+     "titel": "Gravfält i Igelösa, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/69eb42e2-c700-4419-8e6a-91137ac46460",
+     "styrker": "gravfältet och att byn ligger i Voxtorps socken"
+    }
+   ]
+  },
+  {
+   "id": "nanntorp",
+   "namn": "Nanntorp",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Nanntorp, Voxtorp"
+   ],
+   "lat": 56.5262,
+   "lon": 16.1375,
+   "lagekalla": "OpenStreetMap, bynamnet Nanntorp i Kalmar kommun",
+   "aldst": "känd från 1406",
+   "finns": "Byn finns kvar med delvis välbevarade bostadshus, ett ålderdomligt sädesmagasin och en loftbod. I markerna runt om ligger sex gravfält med sammanlagt 70 fornlämningar, mest gravar.",
+   "historia": "Byn ligger där slätten går över i skogsbygd. I sydost finns tio övergivna åkrar med upp till två meter höga terrasser. Länsstyrelsen skrev 1995 att en av gårdarna uppges vara socknens äldsta släktgård. Ett foto från 1920 visar en öppen spis i ett av byns hus.",
+   "familjen": "Sex led från 1725 till 1840, från Tore Olofsson till Christina Olsdotter. Olof Toresson, häradsdomare och talman för bondeståndet, bodde här hela livet, 1731 till 1804.",
+   "besok": "utifrån",
+   "besoktext": "Byn ligger knappt 1,5 km söder om Voxtorps kyrka. Husen är privata hem, så titta från byvägen.",
+   "status": "troligt",
+   "osakert": "Vilken gård släkten hade är inte visat. Källan ger inga årtal för sädesmagasinet, loftboden eller bostadshusen, och säger inte om släktgården hör till den här släkten.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Kalmar kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_11",
+     "styrker": "område 74: första belägg 1406, husen, magasinet, loftboden, gravfälten och terrasserna"
+    },
+    {
+     "titel": "Rörspis i byggnad i Nanntorp, foto 1920, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFB00781",
+     "styrker": "fotot av spisen"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "mortorps-kyrka",
+   "namn": "Mortorps kyrka",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Mortorp",
+   "lat": 56.5884,
+   "lon": 16.0849,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1200-talet",
+   "finns": "Kyrkan från 1200-talet står kvar, med bänkkvarter från 1600-talet, läktare från 1741 med målade apostlar och altartavla från tidigt 1500-tal. Klockstapeln är från 1737 och har klockor från 1659 och 1710. Norr om kyrkan står en tiondebod av sten med takbjälkar av träd som fälldes 1464 till 1470.",
+   "historia": "På bänkdörrarna stod vilken gård som satt var. Stenvalven byttes mot platt trätak 1759, altartavlan byggdes om 1774 och predikstolen kom 1795. En bänkdörr berättar om en man som begravdes under golvet 1688. I tiondeboden samlades säden som bönderna lämnade i skatt till kyrkan.",
+   "familjen": "Sockenkyrka för sex led i Österhult och för släkten i Runtorp och Västergården. I Mortorp gifte sig Sissela Nilsdotter och Jon Persson 1761, Ingrid Olofsdotter och Pehr Nilsson 1779 och Elin Jonsdotter och Pehr Håkansson 1785.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger vid Hagbyån. Kolla öppettiderna hos Södermöre pastorat. Leta efter bynamnen på bänkdörrarna.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till Mortorp, inte att de hölls inne i kyrkan. Det är inte kontrollerat om Runtorp, Österhult eller Västergården går att läsa på någon bänkdörr i dag.",
+   "kallor": [
+    {
+     "titel": "Historia om Mortorps kyrka, Södermöre pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/sodermore/historia-om-mortorp-kyrka",
+     "styrker": "byggtid, altartavla, läktare, tak, klockor och dateringen av tiondeboden"
+    },
+    {
+     "titel": "Mortorps kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/mortorp.pdf",
+     "styrker": "bänkarna, klockstapeln och tiondeboden"
+    },
+    {
+     "titel": "Mortorps kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000448152",
+     "styrker": "läget och gårdarnas platser på bänkdörrarna"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "osterhult",
+   "namn": "Österhult",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Österhult, Mortorp"
+   ],
+   "lat": 56.6528,
+   "lon": 16.0369,
+   "lagekalla": "OpenStreetMap, bynamnet Österhult i Kalmar kommun, jämfört med Fornsök som lägger platsen i Mortorps socken",
+   "finns": "Bebyggelse med namnet Österhult finns kvar i skogsbygden knappt 8 km norr om Mortorps kyrka. Omkring 700 meter öster om byn ligger en slagghög efter järntillverkning.",
+   "historia": "Slagghögen är omkring tio meter tvärs över. I en åker nära byn har myrmalm plöjts upp, det järnhaltiga råmaterial som användes i sådan tillverkning. När järnet gjordes framgår inte.",
+   "familjen": "Sex led från 1746 till 1877, från Per Jacobsson och Kerstin Olofsdotter till Karolina Petersson, som föddes här 1873. Maria Olsdotter bodde här från 1799 till 1877.",
+   "besok": "utifrån",
+   "besoktext": "Husen är privata hem, så titta från vägen. Slagghögen finns utmärkt i Fornsök.",
+   "status": "troligt",
+   "osakert": "Ingen beskrivning av husen i byn är funnen, så det är inte visat att något hus är från släktens tid eller var gården låg.",
+   "kallor": [
+    {
+     "titel": "Slagghög vid Österhult (L1955:3642), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/cca55a50-fcf8-4750-b1d0-161f7672008c",
+     "styrker": "slagghögen och att platsen ligger i Mortorps socken"
+    },
+    {
+     "titel": "Myrmalm vid Österhult (L1957:8775), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/e632ed31-7661-4798-974c-d52836940475",
+     "styrker": "myrmalmen i åkern"
+    }
+   ]
+  },
+  {
+   "id": "runtorp",
+   "namn": "Runtorp",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Runtorp, Mortorp"
+   ],
+   "lat": 56.6094,
+   "lon": 15.9648,
+   "lagekalla": "OpenStreetMap, bynamnet Runtorp i Kalmar kommun",
+   "finns": "Byn finns kvar och är en av de få större byarna i socknen. Kalmar läns museum fotograferade här 1948: ett stort ljust bostadshus i två våningar, ett klockhus och en parstuga.",
+   "historia": "Socknen är annars glest bebyggd skogsbygd. Smidesgrindar vid kyrkogårdarna i Oskar och Madesjö är märkta med en tillverkares namn och Runtorp. På Mortorps kyrkogård står stenar över Runtorpsbor, bland dem en från 1856 och en över en riksdagsman som dog i byn 1896.",
+   "familjen": "Fyra led från omkring 1688, då Truls Håkansson bodde här, till 1827. Olof Trulsson var bonde och ålderman och dog 1773, Peter Persson föddes här 1793 och Olof Petersson 1798.",
+   "besok": "utifrån",
+   "besoktext": "Byn ligger knappt 8 km nordväst om Mortorps kyrka. Husen är privata hem, så titta från vägen.",
+   "status": "troligt",
+   "osakert": "Det är inte visat om husen på bilderna från 1948 står kvar, eller om något av dem är från släktens tid.",
+   "kallor": [
+    {
+     "titel": "Mangårdsbyggnad i Runtorp, foto 1948, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFA7613N",
+     "styrker": "bostadshuset 1948"
+    },
+    {
+     "titel": "Klockhuset i Runtorp 2, foto 1948, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFA7617N",
+     "styrker": "klockhuset 1948"
+    },
+    {
+     "titel": "Interiör i parstuga på Runtorp 2, foto 1948, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFA7619N",
+     "styrker": "parstugan 1948"
+    },
+    {
+     "titel": "Mortorps kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/mortorp.pdf",
+     "styrker": "byns storlek, grindarna och gravstenarna"
+    }
+   ]
+  },
+  {
+   "id": "vastergarden-mortorp",
+   "namn": "Mortorps by och Västragårdarna",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Västergården, Mortorp"
+   ],
+   "lat": 56.5915,
+   "lon": 16.0714,
+   "lagekalla": "OpenStreetMap, bynamnet Västragårdarna intill Mortorps kyrka",
+   "aldst": "känd från 1344",
+   "finns": "Kyrkbyn finns kvar med gårdar längs Hagbyån, äldre parstugor och salsbyggnader, ladugårdar i skiftesverk och timrade bodar. Vid Västragårdarna fanns 1995 en gammal kvarndamm.",
+   "historia": "På 1500-talet hade byn sex gårdar. Vid ån finns också gravar och två domarringar, troligen från bronsåldern och järnåldern.",
+   "familjen": "Tre led på Västergården från 1722 till 1764. Truls Persson och Botil Håkansdotter levde här, Håkan Trulsson föddes här 1722 och Pehr Håkansson 1763.",
+   "besok": "utifrån",
+   "besoktext": "Västragårdarna ligger omkring 1 km väster om Mortorps kyrka. Husen är privata hem, så titta från vägen.",
+   "status": "osäkert",
+   "osakert": "Att Västergården i kyrkböckerna är dagens Västragårdarna är en gissning från namnet. Källan ger inga årtal för husen.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Kalmar kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_11",
+     "styrker": "område 65: första belägg 1344, sex gårdar, husen, kvarndammen och fornlämningarna"
+    }
+   ]
+  },
+  {
+   "id": "halltorps-kyrka",
+   "namn": "Halltorps kyrka",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Halltorp",
+   "lat": 56.4993,
+   "lon": 16.1102,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1200",
+   "finns": "Stenkyrkan står kvar, med dopfunt från 1240-talet, altaruppsats från 1760-talet och predikstol från slutet av 1700-talet. Klockstapeln är från 1725 och har klockor från 1743 och 1752.",
+   "historia": "Kyrkan byggdes som försvarskyrka i fyra våningar, med gudstjänstrummet tre meter över marken. Rummet byggdes om 1796 och har kvar stilen därifrån. På släktens tid satt en målning av Kristus och Maria Magdalena vid altaret, och den hänger nu på södra väggen. Den igenfyllda bottenvåningen hittades på 1950-talet, med över 2 500 föremål.",
+   "familjen": "Sockenkyrka för tre led i Trottorp från 1861. Karl Emil Ohlsson och Karolina Petersson flyttade 1913 till gården Foborg i Högsrum, också i Halltorp.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i östra delen av Halltorp. Vapenhuset vid ingången är från 2002 till 2003. Kolla öppettiderna hos Södermöre pastorat.",
+   "status": "belagt",
+   "osakert": "Trädet säger inte vilka dop, vigslar och begravningar som hölls i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Historia om Halltorp kyrka, Södermöre pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/sodermore/historia-om-halltorp-kyrka",
+     "styrker": "byggtid, våningar, dopfunt, altaruppsats och fynden på 1950-talet"
+    },
+    {
+     "titel": "Halltorps kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/halltorp.pdf",
+     "styrker": "ombyggnaden 1796, klockstapeln 1725 och vapenhuset"
+    },
+    {
+     "titel": "Klockstapeln i Halltorp, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbrb/21420000043325",
+     "styrker": "klockorna 1743 och 1752"
+    },
+    {
+     "titel": "Halltorps kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442682",
+     "styrker": "läget"
+    }
+   ]
+  },
+  {
+   "id": "trottorp",
+   "namn": "Trottorp",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Trottorp, Halltorp"
+   ],
+   "lat": 56.518,
+   "lon": 16.1217,
+   "lagekalla": "OpenStreetMap, bynamnet Trottorp i Kalmar kommun",
+   "finns": "Byn finns kvar omkring 2 km norr om Halltorps kyrka, och knappt 600 meter sydost om den ligger ett gravfält med tretton resta stenar. Ett foto visar byn på släktens tid, med stenmur, gärdsgård, bostadshus med tegeltak och stora ladugårdar med halmtak.",
+   "historia": "Fotot är märkt 1870-talet, i museets register daterat till 1869. Det togs alltså när Olaus och Kajsa Helena bodde i byn. År 1958 fotograferades byns kvarn, såg och handelsbod.",
+   "familjen": "Tre led från 1861 till 1912. Olaus Ohlsson och Kajsa Helena Pettersdotter hade gård med 40 tunnland jord, och sonen Karl Emil föddes här 1871.",
+   "besok": "utifrån",
+   "besoktext": "Husen är privata hem, så titta från vägen. Ta med fotot från 1869 och jämför.",
+   "status": "troligt",
+   "osakert": "Det är inte visat vilken gård på fotot som var släktens, eller om något av husen står kvar. Kartan har också ett ensamt hus med namnet Trottorp drygt 2 km längre västerut.",
+   "kallor": [
+    {
+     "titel": "Trottorps by på 1870-talet, foto, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFHalltorp00092",
+     "styrker": "hur byn såg ut på släktens tid"
+    },
+    {
+     "titel": "Kvarnen och sågen i Trottorp, foto 1958, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFA12397",
+     "styrker": "kvarnen och sågen"
+    },
+    {
+     "titel": "Gravfält vid Trottorp (L1959:9880), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/be0d988e-0120-4900-8cec-ec1962818818",
+     "styrker": "gravfältet och de resta stenarna"
+    },
+    {
+     "titel": "Dörren till handelsboden i Trottorp, foto 1958, Kalmar läns museum",
+     "url": "https://kulturarvsdata.se/ka/photo/KLMFA12394",
+     "styrker": "handelsboden"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "ljungby-kyrka",
+   "namn": "Ljungby kyrka",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Ljungby",
+   "lat": 56.6325,
+   "lon": 16.1691,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1100-talet",
+   "finns": "Kyrkan står kvar i Ljungbyholm. Murarna i långhus och kor är från medeltiden, de äldsta från 1100-talet, men utsidan och tornet är från 1850-talet. I västra gaveln sitter en runsten inmurad.",
+   "historia": "Kyrkan och klockstapeln brann efter ett blixtnedslag 1757 och byggdes upp igen. Det var den kyrkan släkten kände på 1780-talet. Hundra år efter branden gjordes den om efter ritningar av arkitekten Brunius. Den nuvarande prästgården intill är från 1827.",
+   "familjen": "Ulrica Asilander var piga i prostgården och gifte sig 1783 med Jonas Persson. Kjerstin Jansdotter från Sundtorp gifte sig 1804 med Thore Olofsson från Nanntorp.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger vid Ljungbyån i Ljungbyholm. Kolla öppettiderna hos Södermöre pastorat.",
+   "status": "belagt",
+   "osakert": "Prästgården intill är yngre än den prostgård där Ulrica arbetade 1783. Det mesta av det man ser utifrån är yngre än släktens tid.",
+   "kallor": [
+    {
+     "titel": "Ljungby kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/ljungby.pdf",
+     "styrker": "branden 1757, runstenen, ombyggnaden och prästgården 1827"
+    },
+    {
+     "titel": "Ljungby kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442690",
+     "styrker": "de medeltida murarna, ombyggnaden 1855 till 1860 och läget"
+    }
+   ]
+  },
+  {
+   "id": "madesjo-kyrka",
+   "namn": "Madesjö kyrka och kyrkstallar",
+   "typ": "kyrka",
+   "omrade": "Kalmartrakten",
+   "orter": [],
+   "socken": "Madesjö",
+   "lat": 56.7413,
+   "lon": 15.8814,
+   "lagekalla": "Svenska kyrkan, Nybro pastorat, och Bebyggelseregistret",
+   "aldst": "1757",
+   "finns": "Stenkyrkan från 1757 står kvar men byggdes ut på 1880-talet. Från träkyrkan före den finns en röd dopfunt från 1655. På kyrkogården står kornboden från 1761, och intill kyrkan långa röda kyrkstallar från 1800-talet.",
+   "historia": "Den tidigare träkyrkan byggdes efter den stora skogsbranden 1652 och blev för trång när socknen växte från omkring 1 000 till 4 000 personer. Den nya invigdes i januari 1757. Tornet kom 1830. Kyrkstallarna är yngre än släktens tid i Madesjö.",
+   "familjen": "Kerstin Olofsdotter och Per Persson gifte sig 1743, när träkyrkan ännu stod. Kerstin Persdotter och Olof Persson gifte sig 1774, i den nuvarande kyrkans tid.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan är öppen 8 till 18 alla dagar enligt pastoratet. I kyrkstallarna finns ett hembygdsmuseum som är öppet på sommaren, kolla tiderna innan.",
+   "status": "belagt",
+   "osakert": "Kyrkstallarnas ålder skiljer sig i samma källa: 1879 på ett ställe och mitten av 1800-talet för den norra längan på ett annat.",
+   "kallor": [
+    {
+     "titel": "Madesjö kyrka, Nybro pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/nybro/madesjo-kyrka",
+     "styrker": "byggår, invigning, dopfunt, ombyggnad och öppettider"
+    },
+    {
+     "titel": "Madesjö kyrkogård, kulturhistorisk inventering, Kalmar läns museum (PDF)",
+     "url": "https://kalmarlansmuseum.se/wp-content/uploads/2022/05/madesjo.pdf",
+     "styrker": "kornboden 1761, tornet 1830 och kyrkstallarna"
+    },
+    {
+     "titel": "Madesjö kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442742",
+     "styrker": "de två träkyrkorna, folkmängden och läget"
+    }
+   ]
+  },
+  {
+   "id": "norra-otteskruv",
+   "namn": "Norra Otteskruv",
+   "typ": "by",
+   "omrade": "Kalmartrakten",
+   "orter": [
+    "Norra Otteskruv, Madesjö"
+   ],
+   "lat": 56.7027,
+   "lon": 15.8797,
+   "lagekalla": "OpenStreetMap, bynamnet Norra Otteskruv i Nybro kommun",
+   "finns": "Byn Otteskruv finns kvar med gårdar längs ett gammalt vägsystem. Där finns en välbevarad parstuga, en dubbelbod i timmer och många stenmurar längs byvägen och runt små åkrar.",
+   "historia": "Runt åkrarna ligger många odlingsrösen, och i södra delen av byn finns en allé. Vid åkrarna fanns flera grindar kvar 1995. De flesta husen i byn är från 1900-talet.",
+   "familjen": "Tre led här under 1700-talet. Per Persson, bonde, föddes 1719, Kerstin Olofsdotter kom hit efter 1743 och Kerstin Persdotter föddes 1749.",
+   "besok": "utifrån",
+   "besoktext": "Byn ligger drygt 4 km söder om Madesjö kyrka. Husen är privata hem, men murarna syns från byvägen.",
+   "status": "troligt",
+   "osakert": "Källan beskriver hela Otteskruv och säger inte om parstugan står i Norra Otteskruv eller hur gammal den är.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Nybro kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_12",
+     "styrker": "område 54: vägarna, parstugan, dubbelboden, murarna och grindarna"
+    }
+   ]
+  },
+  {
+   "id": "hasselby-lofta",
+   "namn": "Hasselby",
+   "typ": "herrgård",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [
+    "Hasselby, Lofta"
+   ],
+   "lat": 57.9333,
+   "lon": 16.5169,
+   "lagekalla": "OpenStreetMap, gårdsnamnet Hasselby i Västerviks kommun",
+   "aldst": "huvudbyggnad från tidigt 1700-tal",
+   "finns": "Den vita huvudbyggnaden från början av 1700-talet står på en höjd över Loftadalen. Där finns också ett ålderdomligt sädesmagasin i skiftesverk och arbetarbostäder. På Husholmen, drygt 2 km bort, ligger ruinen av en medeltida borg.",
+   "historia": "Hasselby har varit säteri, alltså adelsgård, och frälsemän ska ha bott där tidigt. Borgruinen är en rund kulle, drygt 20 meter tvärs över, med en fyrkantig grop i mitten. Holmen var förr omgiven av vatten.",
+   "familjen": "Maja Lena Carlsdotter, piga, bodde här till 1858. Anders Fredrik Thunberg var statdräng här 1858 till 1859 och igen 1860, och de två gifte sig i november 1858.",
+   "besok": "utifrån",
+   "besoktext": "Gården är privat, så titta från vägen. Den ligger drygt 3 km öster om Lofta kyrka.",
+   "status": "belagt",
+   "osakert": "Arbetarbostädernas ålder framgår inte, så det är inte visat att statarfolket från 1850-talet bodde i just de husen. Uppgifterna om husen är från 1995.",
+   "kallor": [
+    {
+     "titel": "Odlingslandskapet i Kalmar län, bevarandeprogram, del Västerviks kommun, Länsstyrelsen i Kalmar län 1995",
+     "url": "https://catalog.lansstyrelsen.se/store/36/resource/1995_17",
+     "styrker": "område 57: säteriet, huvudbyggnaden, magasinet, arbetarbostäderna och Husholmen"
+    },
+    {
+     "titel": "Husholmen, borgruin (L1957:3321), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/ed15a3b7-c4bd-4118-8116-b709069e3eee",
+     "styrker": "ruinens läge och mått"
+    }
+   ]
+  },
+  {
+   "id": "lofta-kyrka",
+   "namn": "Lofta kyrka",
+   "typ": "kyrka",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [],
+   "socken": "Lofta",
+   "lat": 57.9364,
+   "lon": 16.4635,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1837",
+   "finns": "Den stora kyrkan från 1837 står kvar. Från den gamla kyrkan finns predikstolen från 1654, en ovanligt stor dopfunt från medeltiden, ett krucifix från 1400-talet och gravhällar i korgolvet.",
+   "historia": "Den gamla kyrkan, troligen från omkring 1200, revs för att ge plats åt den nya, som byggdes delvis på samma ställe. Arkitekt var Per Axel Nyström. Kyrkan är en av de största i Småland. Altarskåpet från tidigt 1500-tal finns på Historiska museet i Stockholm.",
+   "familjen": "Anders Thunberg föddes i socknen 1801 och Maja Lena Carlsdotter 1830, på den gamla kyrkans tid. Maja Lena och Anders Fredrik Thunberg gifte sig 3 november 1858, när den nuvarande kyrkan stod klar.",
+   "besok": "öppet",
+   "besoktext": "Vandringsleden Loftaleden går förbi kyrkan, med hällristningar och gravfält längs vägen. Kolla kyrkans öppettider hos Norra Tjusts pastorat.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigseln 1858 hör till Lofta, inte att den hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Lofta kyrka, Norra Tjusts pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/norratjust/lofta-kyrka",
+     "styrker": "byggår, arkitekt och det som finns kvar från den gamla kyrkan"
+    },
+    {
+     "titel": "Lofta kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000409264",
+     "styrker": "byggtiden och läget"
+    },
+    {
+     "titel": "Loftaleden, broschyr 2021, Lofta hembygdsförening (PDF)",
+     "url": "https://filer.hembygd.se/lofta/uploads/files/2021/07/03/Loftaleden%20-%20Broschyr%20-%202021%20-%202021-06-24.pdf",
+     "styrker": "leden, hällristningarna och gravfälten"
+    }
+   ]
+  },
+  {
+   "id": "loftahammars-kyrka",
+   "namn": "Loftahammars kyrka",
+   "typ": "kyrka",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [],
+   "socken": "Loftahammar",
+   "lat": 57.9078,
+   "lon": 16.6998,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1760",
+   "finns": "Kyrkan från 1760 står kvar, med torn från 1770-talet och en orgel från 1767 som står på sin ursprungliga plats. Från det äldre kapellet finns bland annat ett krucifix och gravstenar från slutet av 1600-talet.",
+   "historia": "Före kyrkan fanns ett träkapell från 1609. Den nya kyrkan invigdes 1764 och fick namn efter den unge prins Carl, som senare blev Karl XIII. Kyrkklockorna göts om på 1850-talet.",
+   "familjen": "Anna Caisa Lomberg, troligen född i Loftahammar 1812, gifte sig 4 augusti 1833 med Anders Thunberg. Sonen Anders Fredrik Thunberg föddes i maj samma år.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Loftahammar. Kolla öppettiderna hos Norra Tjusts pastorat.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigseln hör till Loftahammar, inte att den hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Loftahammars kyrka, Norra Tjusts pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/norratjust/loftahammars-kyrka",
+     "styrker": "kapellet 1609, byggåren, namnet, tornet och orgeln"
+    },
+    {
+     "titel": "Loftahammars kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000415110",
+     "styrker": "läget"
+    }
+   ]
+  },
+  {
+   "id": "frodinge-kyrka",
+   "namn": "Frödinge kyrka",
+   "typ": "kyrka",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [],
+   "socken": "Frödinge",
+   "lat": 57.6988,
+   "lon": 16.0003,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1739",
+   "finns": "Träkyrkan från 1739 står kvar, klädd med träspån utvändigt och målad invändigt på 1740-talet. Sakristian av sten är äldre och hör till den tidigare kyrkan. Klockstapeln är från 1694.",
+   "historia": "Varje hel gård fick köra fram 16 stockar till bygget, och varje torp skulle lämna sex tjog spån. Predikstolen köptes från Västervik 1744 och altaruppsatsen kom året därpå. Inredningen ändrades 1904 men fick mycket av sitt gamla utseende tillbaka 1950.",
+   "familjen": "Lovisa Andersdotter döptes i december 1823 och gifte sig 18 maj 1844 med Johan Fredrik Andersson. Familjen bodde på Hvenaholm under Flugenäs i samma socken.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger högt mitt i Frödinge. Kolla öppettiderna hos församlingen.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigseln hör till Frödinge, inte att den hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Frödinge kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000442788",
+     "styrker": "bygget, sakristian, målningarna, predikstolen, ändringarna och läget"
+    },
+    {
+     "titel": "Klockstapeln i Frödinge, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbrb/21420000040923",
+     "styrker": "klockstapeln 1694"
+    }
+   ]
+  },
+  {
+   "id": "toverum",
+   "namn": "Toverum",
+   "typ": "herrgård",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [
+    "Töfverum, Locknevi"
+   ],
+   "lat": 57.7232,
+   "lon": 16.0706,
+   "lagekalla": "OpenStreetMap, namnet Toverum, jämfört med Fornsök som lägger platsen i Locknevi socken",
+   "aldst": "järnbruk från 1735",
+   "finns": "Säteriet Toverum ligger kvar vid sjön Yxern, med huvudbyggnad, flygel och park. Huvudbyggnaden brukar dateras till 1740. Omkring 4 km norrut, vid Sporrbacka, finns ruinen av brukets masugn, omkring 4 meter hög, med slagghögar och husgrunder.",
+   "historia": "Ägaren fick tillstånd att anlägga järnbruk 1735. Malmen togs ur sjöarna i trakten och järnet smiddes i Toverum och Fängebo, bland annat till hästskor och spik. Bruket var i gång när släkten tjänade här och lades ner på 1880-talet.",
+   "familjen": "Nils Torstensson var stalldräng och Gunnilla Jönsdotter piga här 1784. Anders Nilsson föddes här 7 januari 1784, och Nils och Gunnilla gifte sig 15 februari.",
+   "besok": "utifrån",
+   "besoktext": "Säteriet är privat, så titta från vägen. Masugnsruinen ligger i skog vid sjön, med fritidshus intill.",
+   "status": "troligt",
+   "osakert": "Att Töfverum i kyrkboken är säteriet Toverum bygger på namnet och socknen. Årtalet 1740 för huvudbyggnaden är inte kontrollerat i någon äldre källa.",
+   "kallor": [
+    {
+     "titel": "Masugnsruin och bruksmiljö vid Sporrbacka (L1957:2157), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/6fd0ef54-e759-4022-bdd1-775a07b071b7",
+     "styrker": "ruinen, att den hörde till Toverums bruk, sjömalmen och nedläggningen"
+    },
+    {
+     "titel": "Locknevi kyrka med sockenbeskrivning, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21300000003040",
+     "styrker": "att Toverum är en av socknens fem större herrgårdar och hade bruk"
+    }
+   ]
+  },
+  {
+   "id": "blackstads-kyrkoruin",
+   "namn": "Blackstads gamla kyrka",
+   "typ": "ruin",
+   "omrade": "Tjust och Vimmerbytrakten",
+   "orter": [],
+   "socken": "Blackstad",
+   "lat": 57.7915,
+   "lon": 16.1947,
+   "lagekalla": "Fornsök, Riksantikvarieämbetet",
+   "aldst": "1600-talet",
+   "finns": "Ruinen av den gamla kyrkan finns kvar som en delvis övervuxen kulle, omkring 16 gånger 11 meter, med rester av murar upp till knappt 2 meter höga.",
+   "historia": "Kyrkan byggdes i trä och sten efter att den medeltida träkyrkan brunnit 1618. Den brann i sin tur på 1780-talet. Den nuvarande kyrkan, knappt 300 meter bort, byggdes 1788 till 1790 och invigdes 1793.",
+   "familjen": "Lena Cajsa Andersdotter, dotter till Anders Ottosson och Sara Nilsdotter i Skuttersta, föddes 4 december 1784 och döptes dagen efter.",
+   "besok": "utifrån",
+   "besoktext": "Ruinen ligger på en obrukad fläck i åkermark, intill en ladugård, några hundra meter sydost om dagens kyrka. Gå inte över sådd åker.",
+   "status": "troligt",
+   "osakert": "Källan ger inget exakt år för branden på 1780-talet. Det är därför inte visat att kyrkan stod kvar när Lena Cajsa döptes, eller att dopet hölls där.",
+   "kallor": [
+    {
+     "titel": "Blackstads gamla kyrka, ruin (L1959:7909), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/beb919f1-6007-4d68-99d4-c06f86b2d191",
+     "styrker": "ruinens läge, mått och omgivning"
+    },
+    {
+     "titel": "Blackstads kyrka, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000412164",
+     "styrker": "bränderna och den nya kyrkan"
+    }
+   ]
+  },
+  {
+   "id": "mogata-kyrka",
+   "namn": "Mogata kyrka",
+   "typ": "kyrka",
+   "omrade": "Östergötland",
+   "orter": [],
+   "socken": "Mogata",
+   "lat": 58.4518,
+   "lon": 16.4491,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister",
+   "aldst": "medeltiden (tornet), kyrkan i övrigt 1844",
+   "finns": "Tornet är från medeltiden och höjdes 1704 till 1705. Resten av kyrkan revs 1842 och ersattes av den som står nu, färdig 1844. Dopfunten av gotländsk kalksten från omkring 1300 och altartavlan från 1716 är kvar från den gamla kyrkan.",
+   "historia": "En stenkyrka fanns här i början av 1200-talet, och dess grundmurar ligger under dagens golv. Släktens bröllop fram till 1821 hörde alltså till den gamla kyrkan. Bredvid kyrkan låg socknens tingsplats, och tingshuset av timmer från omkring 1700 står kvar.",
+   "familjen": "Sju par i släkten gifte sig i Mogata mellan 1720 och 1821, först Per Svensson och Kerstin Börjesdotter 27 december 1720, sist Nils Hellman och Inga Nilsdotter 26 oktober 1821.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan och tingshuset, som nu är församlingshem, ligger intill varandra i Mogata. Kontrollera öppettiderna hos församlingen.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte om de hölls i kyrkan eller i hemmet.",
+   "kallor": [
+    {
+     "titel": "Mogata kyrka, Östergötlands länsmuseum 2005 (PDF)",
+     "url": "https://ep.liu.se/databases/kyrkomiljo/pdf/%C3%96g%20kyrkor/mogata_kyrka.pdf",
+     "styrker": "tornet, rivningen 1842, dopfunten, altartavlan och tingshuset"
+    },
+    {
+     "titel": "Mogata kyrka, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Mogata_kyrka",
+     "styrker": "byggåren"
+    }
+   ]
+  },
+  {
+   "id": "melby-gamla-tomt",
+   "namn": "Melby gamla tomt",
+   "typ": "gård",
+   "omrade": "Östergötland",
+   "orter": [
+    "Melby, Mogata"
+   ],
+   "lat": 58.4168,
+   "lon": 16.472,
+   "lagekalla": "Riksantikvarieämbetets fornminnesregister, Mogata 161:1",
+   "aldst": "nämnd 1358",
+   "finns": "På en ås i åkern ligger grunder efter ett bostadshus med rester av eldstad och minst två uthus. Platsen är skyddad som fornlämning.",
+   "historia": "Namnet skrevs maethalby 1358. Melby bestod av två gårdar, och den här tomten är den gamla platsen för en av dem.",
+   "familjen": "Sune i Melby begravdes 1693. Brita Sunesdotter föddes här omkring 1656.",
+   "besok": "platsen",
+   "besoktext": "Åsen ligger i åkermark ungefär en halv kilometer söder om dagens Melby. Gå inte över växande gröda.",
+   "status": "osäkert",
+   "osakert": "Det är inte visat vilken av de två Melbygårdarna som var Sunes. Den andra möjliga platsen ligger vid dagens Melby (Mogata 174:1, 58.4211, 16.4760).",
+   "kallor": [
+    {
+     "titel": "Mogata 161:1 (L2011:5466), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/28a155ec-41ec-410c-88e3-13761375a53f",
+     "styrker": "grunderna, namnet 1358 och läget"
+    }
+   ]
+  },
+  {
+   "id": "flammestad",
+   "namn": "Flämmestad (Flämstad)",
+   "typ": "by",
+   "omrade": "Östergötland",
+   "orter": [
+    "Flämstad, Mogata"
+   ],
+   "lat": 58.4472,
+   "lon": 16.4329,
+   "lagekalla": "OpenStreetMap, gårdens namn",
+   "aldst": "nämnd 1358",
+   "finns": "Gårdsläget finns kvar omkring en kilometer sydväst om Mogata kyrka. Väster om gården ligger ett gravfält med nio runda stensättningar, troligen från yngre järnåldern.",
+   "historia": "Byn nämns 1358 som flaemstatha, och gravarna talar för att den är äldre än så. Där fanns två gårdar, Västergården och Östergården. Byn mättes upp 1693 och kartlades igen vid storskiftet 1801, när släkten ännu bodde där.",
+   "familjen": "Fyra led bodde här, från Per Svensson (begravd 1763) och Kerstin Börjesdotter till Inga Nilsdotter, född här 22 september 1791. Nils Svensson och Catharina Persdotter bodde kvar till efter 1802.",
+   "besok": "utifrån",
+   "besoktext": "Utgå från Mogata kyrka. Gården är privat, så titta från vägen.",
+   "status": "troligt",
+   "osakert": "Om släkten bodde på Västergården eller Östergården är inte visat, och källorna säger inte hur gamla husen är. Att Flämstad i kyrkboken är Flämmestad bygger på namnet och socknen.",
+   "kallor": [
+    {
+     "titel": "Inför ny detaljplan i Flämmestad, Östergötlands länsmuseum, rapport 2010:36",
+     "url": "https://pub.raa.se/dokumentation/4e45a4f4-d044-422c-84e4-0494d72aff46",
+     "styrker": "namnet 1358, de två gårdarna, kartorna och gravarna"
+    }
+   ]
+  },
+  {
+   "id": "gottsten",
+   "namn": "Gottsten",
+   "typ": "by",
+   "omrade": "Östergötland",
+   "orter": [
+    "Gottsten, Mogata"
+   ],
+   "lat": 58.4406,
+   "lon": 16.4345,
+   "lagekalla": "OpenStreetMap, byns namn",
+   "finns": "Byn finns kvar söder om Mogata kyrka. På ett berg strax sydväst om byn finns rester av vad som kan vara en fornborg, omkring 150 gånger 120 meter, med en låg stenrad och en trolig ingång.",
+   "historia": "Riksantikvarieämbetets register beskriver berget som en möjlig fornborg med branta sidor åt alla håll. Om byns gårdar under släktens tid har ingen källa hittats.",
+   "familjen": "Två av släktens familjer var bönder här samtidigt 1695: Nils Nilssons (begravd 1735) och Börjes (begravd 1710). Ingrid Nilsdotter föddes här 26 april 1730 och bodde kvar till 1753.",
+   "besok": "utifrån",
+   "besoktext": "Gårdarna är privata. Lämningarna på berget (58.4378, 16.4272) är låga och kan vara svåra att se.",
+   "status": "troligt",
+   "osakert": "Vilken gård som var släktens och hur gamla husen är är inte visat. Registret sätter frågetecken efter ordet fornborg.",
+   "kallor": [
+    {
+     "titel": "Fornborg vid Gottsten i Mogata, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/a8995327-c514-45ab-bd60-c6a17453358c",
+     "styrker": "berget och lämningarna"
+    }
+   ]
+  },
+  {
+   "id": "ringarums-kyrka",
+   "namn": "Ringarums kyrka",
+   "typ": "kyrka",
+   "omrade": "Östergötland",
+   "orter": [],
+   "socken": "Ringarum",
+   "lat": 58.3335,
+   "lon": 16.4489,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister",
+   "aldst": "1200-talet (delar av murarna), kyrkan i övrigt 1779",
+   "finns": "Dagens kyrka byggdes 1777 till 1779. Den medeltida kyrkan revs 1776, men delar av dess västra och södra mur byggdes in och syns inne i kyrkan som ett tjockare väggparti. Predikstolen från 1642 och dopfunten av mässing från 1663, gjord vid Gusums bruk, är kvar från den gamla kyrkan.",
+   "historia": "Den gamla kyrkan var från slutet av 1200-talet. I den nya flyttades också brudbänkarna från 1722 över. Omkring kyrkan finns prästgården från 1792, kyrkstallar och ett sockenhus från 1847.",
+   "familjen": "Anders Olofsson i Fängebo gifte sig med Brita Pålsdotter 14 oktober 1716, på den gamla kyrkans tid. I dagens kyrkas tid gifte sig Botild Olofsdotter andra gången 1803, och Olof Andersson Blad med Anna Maja Persdotter 6 oktober 1816.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Ringarum i Valdemarsviks kommun. Kontrollera öppettiderna hos församlingen.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte om de hölls i kyrkan eller i hemmet.",
+   "kallor": [
+    {
+     "titel": "Ringarums kyrka, Östergötlands länsmuseum (PDF)",
+     "url": "https://ep.liu.se/databases/kyrkomiljo/pdf/%C3%96g%20kyrkor/ringarums_kyrka.pdf",
+     "styrker": "de återanvända murarna, predikstolen, dopfunten och husen omkring"
+    },
+    {
+     "titel": "Ringarums kyrka, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Ringarums_kyrka",
+     "styrker": "byggåren"
+    }
+   ]
+  },
+  {
+   "id": "gusum-loten",
+   "namn": "Löten och Gusums bruk",
+   "typ": "bruk",
+   "omrade": "Östergötland",
+   "orter": [
+    "Gusum, Ringarum"
+   ],
+   "lat": 58.2569,
+   "lon": 16.4908,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister, Gusums kyrka",
+   "aldst": "1653 (bruket), 1730-talet (kyrkan)",
+   "finns": "Den vitputsade timmerkyrkan från omkring 1730, klockstapeln från 1752 och en stenbro från slutet av 1600-talet står kvar i det gamla bruksområdet. Av torpet Löten, knappt två kilometer västerut, finns tre husgrunder och en källare med delar av taket kvar.",
+   "historia": "Bruket började som järnbruk 1653 och gick över till mässing på 1660-talet. På 1860-talet var mässingen viktigast, och en större nålfabrik byggdes 1867. Bruksherrgården brann 1995, och de gamla fabrikshusen revs 2010.",
+   "familjen": "Johan Edvard Hellman var dräng i Löten i Gusum 1875 till 1880.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger på en udde i Gusumsån mitt i samhället. I Löten (58.2643, 16.4625) finns bara lämningar.",
+   "status": "troligt",
+   "osakert": "Att det är just det här Löten bygger på namnet, socknen och avståndet till Gusum. Hur mycket av källaren som är kvar i dag är inte kontrollerat, och inte heller om släkten gick i Gusums kyrka.",
+   "kallor": [
+    {
+     "titel": "Gusums kyrka, Östergötlands länsmuseum 2005 (PDF)",
+     "url": "https://ep.liu.se/databases/kyrkomiljo/pdf/%C3%96g%20kyrkor/gusums_kyrka.pdf",
+     "styrker": "kyrkan, klockstapeln, bron och herrgårdsbranden"
+    },
+    {
+     "titel": "Löten, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/98e595a7-a5a4-434b-a19a-3f533fb04d20",
+     "styrker": "grunderna, källaren och läget"
+    },
+    {
+     "titel": "Gusums bruk, byggnadsdokumentation 2009, Valdemarsviks kommun",
+     "url": "https://www.valdemarsvik.se/wp-content/uploads/2020/08/kulturhistorisk-byggnadsdokumentation-gusums-bruk-2009-05-07.pdf",
+     "styrker": "brukets historia och nålfabriken 1867"
+    },
+    {
+     "titel": "Slutrapport om saneringen i Gusum 2017, Valdemarsviks kommun",
+     "url": "https://www.valdemarsvik.se/wp-content/uploads/2020/08/slutrapport-gusum-2017-09-22-to.pdf",
+     "styrker": "rivningen 2010"
+    }
+   ]
+  },
+  {
+   "id": "golen",
+   "namn": "Gölen (Göhlen)",
+   "typ": "torp",
+   "omrade": "Östergötland",
+   "orter": [
+    "Göhlen, Ringarum"
+   ],
+   "lat": 58.2926,
+   "lon": 16.4405,
+   "lagekalla": "Riksantikvarieämbetets fornminnesregister",
+   "finns": "Tre husgrunder finns kvar, en av dem efter bostadshuset. Vid grunden sattes en kopparskylt upp som berättar att Gölen var torp under Narebo.",
+   "historia": "Torpet hörde till gården Narebo, som finns kvar på kartan omkring en och en halv kilometer söderut. Enligt skylten flyttade de sista som brukade torpet härifrån 1947.",
+   "familjen": "Olof Andersson Blad och Anna Maja Persdotter bodde här från omkring 1818 till 1830. Dottern Christina Catharina föddes 8 april 1828, i Narebo enligt dopboken.",
+   "besok": "platsen",
+   "besoktext": "Använd koordinaterna. Räkna med låga grunder och att skylten kan vara borta.",
+   "status": "troligt",
+   "osakert": "Kopplingen bygger på att namnet, socknen och Narebo stämmer. Grunderna är inte daterade och kan vara från senare hus än 1820-talets.",
+   "kallor": [
+    {
+     "titel": "Gölen, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/e66e851b-c750-42db-bbd6-927973658007",
+     "styrker": "grunderna, skylten och kopplingen till Narebo"
+    }
+   ]
+  },
+  {
+   "id": "skallviks-kyrka",
+   "namn": "Skällviks kyrka",
+   "typ": "kyrka",
+   "omrade": "Östergötland",
+   "orter": [],
+   "socken": "Skällvik",
+   "lat": 58.4324,
+   "lon": 16.5889,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister",
+   "aldst": "början av 1300-talet",
+   "finns": "Kyrkan från början av 1300-talet, ombyggd av Johan III 1590 till 1593, står kvar och var alltså redan gammal när släkten gifte sig här 1758. Klockstapeln från 1754, dopfunten från 1607, predikstolen från 1661 och altartavlan från 1664 är också kvar.",
+   "historia": "Kyrkan hör ihop med Stegeborgs slott, och enligt traditionen kommer dopfunten från slottets kapell. Orgeln byggdes 1762. I närheten ligger också ruinen av Skällviks borg.",
+   "familjen": "Olof Månsson och Ingerd Bengtsdotter gifte sig i Skällvik 8 oktober 1758. Dottern Botild föddes 17 oktober 1761 i Glapptorpet.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger vid Slätbaken, omkring en kilometer söder om Stegeborgs slottsruin. Kontrollera öppettiderna för båda före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigseln hör till socknen, inte om den hölls i kyrkan eller i hemmet.",
+   "kallor": [
+    {
+     "titel": "Skällviks kyrka, Östergötlands länsmuseum (PDF)",
+     "url": "https://ep.liu.se/databases/kyrkomiljo/pdf/%C3%96g%20kyrkor/skallviks_kyrka.pdf",
+     "styrker": "byggnadens historia och inventarierna"
+    },
+    {
+     "titel": "Stegeborgs slottsruin, Naturkartan",
+     "url": "https://www.naturkartan.se/sv/ostergotlands-lan/stegeborgs-slottsruin",
+     "styrker": "ruinen och öppethållandet"
+    },
+    {
+     "titel": "Skällviks borg, Länsstyrelsen Östergötland",
+     "url": "https://www.lansstyrelsen.se/ostergotland/besoksmal/kulturmiljoer/skallviks-borg.html",
+     "styrker": "borgruinen"
+    }
+   ]
+  },
+  {
+   "id": "borrums-kyrka",
+   "namn": "Börrums kyrka",
+   "typ": "kyrka",
+   "omrade": "Östergötland",
+   "orter": [],
+   "socken": "Börrum",
+   "lat": 58.3457,
+   "lon": 16.5982,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister",
+   "aldst": "1718",
+   "finns": "Timmerkyrkan från 1718 står kvar, med klockstapel från 1726, vapenhus från 1748 och kyrkstallar. Predikstolen köptes 1742 från Törnevalla kyrka.",
+   "historia": "Börrum hörde till Mogata socken till 1718, då kyrkan byggdes och invigdes 27 juli. Innan dess hade gudstjänsterna hållits i en sal på Börrums gård i nästan 70 år. Utsidan putsades först 1850.",
+   "familjen": "Per Andersson och Annika Jönsdotter gifte sig i Börrum 4 oktober 1767. Annika bodde i Börrumsbyn fram till bröllopet.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i kyrkbyn Börrum i Söderköpings kommun. Kontrollera öppettiderna hos församlingen.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigseln hör till socknen, inte om den hölls i kyrkan eller i hemmet. Att Börrumsbyn är detsamma som dagens kyrkby Börrum är troligt men inte visat.",
+   "kallor": [
+    {
+     "titel": "Börrums kyrka, Östergötlands länsmuseum (PDF)",
+     "url": "https://ep.liu.se/databases/kyrkomiljo/pdf/%C3%96g%20kyrkor/borrum_kyrka.pdf",
+     "styrker": "bygget 1718, klockstapeln, putsen och kyrkstallarna"
+    }
+   ]
+  },
+  {
+   "id": "hammaren-borrum",
+   "namn": "Hammaren",
+   "typ": "torp",
+   "omrade": "Östergötland",
+   "orter": [
+    "Hammaren, Börrum"
+   ],
+   "lat": 58.3403,
+   "lon": 16.5994,
+   "lagekalla": "Riksantikvarieämbetets fornminnesregister",
+   "finns": "En husgrund med rester av eldstaden och grunden till ett uthus finns kvar.",
+   "historia": "Platsen finns i Riksantikvarieämbetets register under namnet Hammaren och ligger omkring 600 meter söder om Börrums kyrka. Mer än så har inte gått att hitta om torpet.",
+   "familjen": "Catharina Persdotter föddes här 8 januari 1768. Per Andersson bodde här 1768 till 1769.",
+   "besok": "platsen",
+   "besoktext": "Utgå från Börrums kyrka och använd koordinaterna. Bara låga grunder är kvar.",
+   "status": "troligt",
+   "osakert": "Namnet och socknen stämmer, men grunderna är inte daterade till 1760-talet.",
+   "kallor": [
+    {
+     "titel": "Hammaren, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/e11949fe-60f8-458c-8072-f414eac57682",
+     "styrker": "grunderna, namnet och läget"
+    }
+   ]
+  },
+  {
+   "id": "moklinta-kyrka",
+   "namn": "Möklinta kyrka",
+   "typ": "kyrka",
+   "omrade": "Sala och Möklinta",
+   "orter": [],
+   "socken": "Möklinta",
+   "lat": 60.0879,
+   "lon": 16.5453,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1470",
+   "finns": "Kyrkan från omkring 1470 står kvar med sina tre stjärnvalv. Altarskåpet från omkring 1510, predikstolen från 1600-talets första hälft och klockstapeln från 1698 är också kvar.",
+   "historia": "Sakristian byggdes ut 1743 till 1744. Den 16 maj 1790 brann yttertaket upp, och samma år fick kyrkan ett nytt. På 1930-talet byggdes ett brant spåntak av äldre form, och medeltida målningar togs fram i vapenhuset.",
+   "familjen": "Åtta par i släkten gifte sig i Möklinta mellan 1695 och 1815. Först var Per Olofsson i Visbäck och Kerstin Matsdotter från Leckenbo 17 november 1695, sist Eric Olsson och Anna Olofsdotter 10 november 1815.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan är öppen vid gudstjänster och förrättningar, annars efter överenskommelse med pastoratet. En hembygdsgård ligger väster om kyrkan.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Möklinta kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756348",
+     "styrker": "Byggnadstid, valv, altarskåp, klockstapel och branden 1790"
+    },
+    {
+     "titel": "Möklinta, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399319",
+     "styrker": "Kyrkbyn, kyrkstallarna och hembygdsgården"
+    },
+    {
+     "titel": "Möklinta kyrka, Sala-Norrby-Möklinta pastorat, Svenska kyrkan",
+     "url": "https://www.svenskakyrkan.se/sala/moklinta-kyrka",
+     "styrker": "När kyrkan är öppen"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "vaster-bannback",
+   "namn": "Väster Bännbäck",
+   "typ": "by",
+   "omrade": "Sala och Möklinta",
+   "orter": [
+    "Västerbännbäck, Möklinta"
+   ],
+   "lat": 60.1703,
+   "lon": 16.5863,
+   "lagekalla": "OpenStreetMap, byns punkt",
+   "aldst": "runsten från vikingatiden, kvarnplats känd 1696",
+   "finns": "Byn ligger kvar vid Dalälven, med bostadshus på ena sidan av byvägen och ekonomibyggnader på den andra. Strax norr om byn står en runristad sten vid landsvägen. Vid älven finns ruinen av Forsbo kvarn med en pir av natursten.",
+   "historia": "Stenen säger att någon lät bygga en bro till minne av en släkting. Kvarnen fick fler kvarnstenar 1696. Äldre kartor visar att byvägen då gick öster om bykärnan, och en karta från 1854 visar att gårdarna låg tätt.",
+   "familjen": "Tolv personer i fyra led hör hit. Anders Olofsson föddes här 1726 och bodde kvar till omkring 1799. Eric Olsson, som sedan flyttade till Visbäck, föddes här 1791.",
+   "besok": "utifrån",
+   "besoktext": "Runstenen står en halv meter från landsvägen och har en skylt. Vid kvarnruinen finns informationstavla och bänkar. Husen i byn är privata.",
+   "status": "troligt",
+   "osakert": "Stenen, kvarnruinen och byns läge är säkra. Det är inte visat att något av bostadshusen är från 1700-talet, eller vilken gård släkten hade.",
+   "kallor": [
+    {
+     "titel": "Kulturmiljöprogram Sala, delrapport landsbygden, avsnitt 6.22, Länsstyrelsen i Västmanlands län",
+     "url": "https://www.lansstyrelsen.se/download/18.2ace232419540c6a2c777282/1742203893125/LST-vastmanland_Kulturmiljoprogram-Landsbygden-TGA.pdf",
+     "styrker": "Bebyggelsen, byvägen, kartan 1854 och kvarnruinen"
+    },
+    {
+     "titel": "Runristning Vs 31 vid Bännbäck, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/10230700360001",
+     "styrker": "Runstenens läge, text och skylt"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "visback",
+   "namn": "Visbäck",
+   "typ": "by",
+   "omrade": "Sala och Möklinta",
+   "orter": [
+    "Visbäck, Möklinta"
+   ],
+   "lat": 60.0864,
+   "lon": 16.5212,
+   "lagekalla": "OpenStreetMap, byns punkt",
+   "finns": "Byn ligger kvar drygt en kilometer väster om Möklinta kyrka. Drygt 400 meter väster om bypunkten går vägen över bäcken på en stenvalvsbro, nio och en halv meter lång och lagd av huggna stenar utan bruk.",
+   "historia": "Tre trindyxor, en sorts stenyxor, är hittade i Visbäck, men ingen vet längre exakt var. Mer om byns äldre historia har inte gått att hitta i de källor som är öppnade.",
+   "familjen": "Sju led hör hit, fler än på någon annan plats i området. Bonden Olof Larsson bodde i Visbäck 1656, och Anna Olofsdotter och Eric Olsson bodde kvar till 1834.",
+   "besok": "utifrån",
+   "besoktext": "Bron går att se från vägen. Gårdarna är privata.",
+   "status": "troligt",
+   "osakert": "Ingen källa visar hur gamla husen eller bron är, eller vilken gård i byn som var släktens.",
+   "kallor": [
+    {
+     "titel": "Bro vid Visbäck, Möklinta, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/10230701660001",
+     "styrker": "Bron, dess mått och stenyxorna"
+    }
+   ]
+  },
+  {
+   "id": "kumla-kyrka-vastmanland",
+   "namn": "Kumla kyrka",
+   "typ": "kyrka",
+   "omrade": "Sala och Möklinta",
+   "orter": [],
+   "socken": "Kumla",
+   "lat": 59.8458,
+   "lon": 16.6377,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1300",
+   "finns": "Den medeltida kyrkan står kvar. I valven finns målningar som Albertus Pictor gjorde 1482. Predikstolen från 1665 och altartavlan från 1682 är också från släktens tid.",
+   "historia": "Kyrkan byggdes omkring 1285 till 1310 och fick tegelvalv på 1470-talet. Målningarna kalkades över på 1700-talet och togs fram igen senare. Tornet är från 1700-talets andra hälft, så före dess hängde klockorna i en stapel.",
+   "familjen": "Släkten i Åhsgården hörde till Kumla från 1674 till 1751, och Lisa Persdotter föddes i Pärsbo i samma socken 1671. Anders Gustaf Wisell flyttade till Kumla med familjen 1865.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger på åsen i Kumla kyrkby söder om Sala. Söder om den ligger hembygdsgården med en timrad stuga från 1700-talet. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger var släkten bodde i socknen, men har ingen uppgift om dop eller vigsel i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Kumla kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756319",
+     "styrker": "Byggnadstid, målningarna 1482, predikstol, altartavla och torn"
+    },
+    {
+     "titel": "Kumla kyrkby, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399298",
+     "styrker": "Kyrkbyn och hembygdsgården"
+    }
+   ]
+  },
+  {
+   "id": "sala-silvergruva",
+   "namn": "Sala silvergruva",
+   "typ": "gruva",
+   "omrade": "Sala och Möklinta",
+   "orter": [],
+   "lat": 59.9059,
+   "lon": 16.5767,
+   "lagekalla": "Naturkartan, Sala silvergruva",
+   "aldst": "1100-talet",
+   "finns": "Gruvan är besöksmål med guidade turer under jord och gamla gruvbyggnader ovan jord.",
+   "historia": "Nya dateringar visar att silver bröts här redan på 1100-talet. Dammar och kanaler grävdes på 1500-talet för att ge gruvan vattenkraft, och i dag går en vandringsled längs dem.",
+   "familjen": "Anders Gustaf Wisell, troligen hyttman, bodde i Stentorpet i Sala 1862 till 1865. Dottern Augusta Josefina Wisell föddes där 5 maj 1864.",
+   "besok": "öppet",
+   "besoktext": "Gruvan ligger vid Drottning Christinas väg i Sala. Kontrollera öppettiderna före besöket.",
+   "status": "osäkert",
+   "osakert": "Gruvan är säker, men kopplingen till släkten är en gissning. Trädet säger bara att Anders Gustaf troligen var hyttman, inte var han arbetade.",
+   "kallor": [
+    {
+     "titel": "Sala silvergruva, Naturkartan",
+     "url": "https://www.naturkartan.se/sv/vastmanlands-lan/sala-silvergruva",
+     "styrker": "Läget, visningarna, dateringen och dammarna"
+    },
+    {
+     "titel": "Sala gruvdammsrundan, Naturkartan",
+     "url": "https://www.naturkartan.se/sv/vastmanlands-lan/sala-gruvdammsrundan",
+     "styrker": "Vandringsleden längs dammarna"
+    },
+    {
+     "titel": "Riksintressen för kulturmiljövården i Västmanlands län, Sala silvergruva och bergstad U16, Riksantikvarieämbetet",
+     "url": "https://www.raa.se/app/uploads/2026/03/Vastmanland-U_riksintressen.pdf",
+     "styrker": "Gruvbyggnaderna"
+    }
+   ]
+  },
+  {
+   "id": "hallby-vasterfarnebo",
+   "namn": "Hällby",
+   "typ": "by",
+   "omrade": "Sala och Möklinta",
+   "orter": [
+    "Hällby, Västerfärnebo"
+   ],
+   "lat": 59.9403,
+   "lon": 16.272,
+   "lagekalla": "OpenStreetMap, byns punkt",
+   "aldst": "husen mest från slutet av 1800-talet",
+   "finns": "Gårdarna ligger kvar tätt längs vägen, med många uthus och ekonomibyggnader. De flesta boningshusen är byggda som man gjorde i slutet av 1800-talet. Längst i söder ligger en större lantbruksgård.",
+   "historia": "Byns jord delades om i mitten eller slutet av 1800-talet, och därefter flyttade en del gårdar i trakten ut. På ängarna vid Svartån och sjön Gorgen står gamla timrade lador.",
+   "familjen": "Oskar Herbert Thunberg föddes på Hällby gård 15 mars 1901. Hans mormor Greta Stina Andersdotter bodde i Hällby 1900 till 1911.",
+   "besok": "utifrån",
+   "besoktext": "Vägen går genom byn. Gårdarna är privata.",
+   "status": "belagt",
+   "osakert": "Byn och husens tid är säkra. Det är inte visat vilken av gårdarna som kallades Hällby gård 1901.",
+   "kallor": [
+    {
+     "titel": "Kulturmiljöprogram Sala, delrapport landsbygden, avsnitt 6.6, Länsstyrelsen i Västmanlands län",
+     "url": "https://www.lansstyrelsen.se/download/18.2ace232419540c6a2c777282/1742203893125/LST-vastmanland_Kulturmiljoprogram-Landsbygden-TGA.pdf",
+     "styrker": "Byns form, husens ålder och ladorna"
+    }
+   ]
+  },
+  {
+   "id": "kungsara-kyrka",
+   "namn": "Kungsåra kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Kungsåra",
+   "lat": 59.5957,
+   "lon": 16.7976,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "dopfunt från 1200-talet, kyrkan 1752",
+   "finns": "Kyrkan från 1751 till 1752 står på den medeltida kyrkans grundmurar. Dopfunten av sandsten från 1200-talet och predikstolen från 1643 flyttades med från den gamla kyrkan.",
+   "historia": "Den förra stenkyrkan var från mitten av 1300-talet och revs för att murarna inte höll. Tornet blev klart 1772. Två nummertavlor vid altaret snidades 1775 av en dräng från Kvistberga i socknen.",
+   "familjen": "Johan Mattsson och Anna Andersdotter gifte sig i Kungsåra 26 oktober 1690, och Olof Johansson och Anna Johansdotter 1 januari 1727, båda i den gamla kyrkans tid. Eric Ersson i Quistberga och Anna Jansdotter gifte sig 5 oktober 1779, när dagens kyrka fanns.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Kungsbyn öster om Västerås. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Kungsåra kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756325",
+     "styrker": "Den gamla kyrkan, bygget 1751 till 1752, dopfunten och predikstolen"
+    },
+    {
+     "titel": "Nummertavla i Kungsåra kyrka, Kulturmiljöbild, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/kmb/16001000029045",
+     "styrker": "Vem som gjorde nummertavlorna och när"
+    }
+   ]
+  },
+  {
+   "id": "kungsbyn",
+   "namn": "Kungsbyn",
+   "typ": "by",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Kungsby, Kungsåra"
+   ],
+   "lat": 59.5955,
+   "lon": 16.795,
+   "lagekalla": "Kulturmiljöregistret, Riksantikvarieämbetet",
+   "aldst": "känd 1308",
+   "finns": "Byn runt Kungsåra kyrka är fortfarande bebodd. I backen finns grunder efter hus som flyttades därifrån.",
+   "historia": "Kungsbyn nämns 1308 och gårdarna tillhörde från början kronan. På 1600- och 1700-talen fanns här mellan 9 och 13 gårdar. När jorden delades om 1849 till 1850 flyttade flera gårdar ut.",
+   "familjen": "Torparen Olof Ersson bodde här omkring 1733 till 1738. Per Ulric Hellsten och Maria Sophia Ramström bodde här 1837, och Johanna Gustava Hellsten föddes i byn 23 januari 1840.",
+   "besok": "utifrån",
+   "besoktext": "Börja vid kyrkan, som ligger mitt i den gamla byn. Husen och tomterna är privata.",
+   "status": "belagt",
+   "osakert": "Det är inte känt vilket hus eller torp släkten bodde i.",
+   "kallor": [
+    {
+     "titel": "Kungsbyns bytomt, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/10230001890001",
+     "styrker": "Byns ålder, antal gårdar och husgrunderna"
+    },
+    {
+     "titel": "Kungsåra, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399299",
+     "styrker": "Bebyggelsen i kyrkbyn"
+    }
+   ]
+  },
+  {
+   "id": "kilsta-gamla-tomt",
+   "namn": "Kilsta gamla tomt",
+   "typ": "ruin",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Kihlsta, Kungsåra"
+   ],
+   "lat": 59.587,
+   "lon": 16.8269,
+   "lagekalla": "Kulturmiljöregistret, Riksantikvarieämbetet",
+   "aldst": "känd 1344",
+   "finns": "Sex husgrunder, två terrasser och en källarkulle finns kvar i en hage. De största grunderna är av betong och alltså sena.",
+   "historia": "Kilsta nämns första gången 1344. På en karta från 1864 är byn utmärkt som gård på den här platsen. Vägen går i dag genom kanten av den gamla tomten.",
+   "familjen": "Johan Björkman bodde i Kihlsta 1863 och sonen Per Ulrik Björkman föddes här 7 oktober 1865, året efter kartan.",
+   "besok": "platsen",
+   "besoktext": "Den gamla tomten ligger intill vägen, i hagmark. Visa hänsyn till djur och grödor.",
+   "status": "belagt",
+   "osakert": "Det är inte visat att familjen bodde just på den gamla tomten. En statdräng kan ha bott i ett annat hus under Kilsta.",
+   "kallor": [
+    {
+     "titel": "Kilsta gamla tomt, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/10230001540001",
+     "styrker": "Grunderna, första belägget och kartan 1864"
+    }
+   ]
+  },
+  {
+   "id": "karrbo-kyrka",
+   "namn": "Kärrbo kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Kärrbo",
+   "lat": 59.5547,
+   "lon": 16.7545,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1200-talet",
+   "finns": "Den medeltida kyrkan står kvar med valv från 1400-talet, dopfunt från 1200-talet och predikstol från 1630-talet. Dörren i vapenhuset har kvar sina gamla järnbeslag. Klockstapeln är från 1723.",
+   "historia": "Koret byggdes ut 1485 till 1486 och ett gravkor kom till på 1630-talet. Valven lagades och murades delvis om 1815. Klockstapeln flyttades 1937 till en plats ungefär hundra meter norr om kyrkan.",
+   "familjen": "Lars Johansson och Anna Larsdotter gifte sig i Kärrbo 10 oktober 1735, och Anna gifte om sig här 20 september 1747. Släkten bodde i Skämsta, Hönsbo, Solvik och Gettorp i samma socken.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i en vägkorsning i Kärrbo by nära Mälaren. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Kärrbo kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756328",
+     "styrker": "Kyrkans delar, dopfunt, predikstol och klockstapel"
+    },
+    {
+     "titel": "Kärrbo, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399300",
+     "styrker": "Kyrkbyn och kyrkans läge"
+    }
+   ]
+  },
+  {
+   "id": "bjorksta-kyrka",
+   "namn": "Björksta kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Björksta",
+   "lat": 59.651,
+   "lon": 16.829,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1200-talet",
+   "finns": "Den medeltida kyrkan står kvar, med valvmålningar från 1400-talet i de två östra valven. Runt kyrkan finns hällristningar.",
+   "historia": "Kyrkan byggdes ut på 1340-talet och fick valv på 1460- eller 1470-talet. Blixten slog ned 1617, 1701 och 1858. Dagens tornspira är från 1860, så släkten på 1700-talet såg ett annat torn. Inredningen gjordes om 1953 till 1954.",
+   "familjen": "Släkten finns i Björksta socken från 1716 till 1822. Anna Andersdotter föddes i socknen 1 februari 1716 och soldaten Per Jansson Skräddare 20 april 1757.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan är startpunkt för besöksområdet Björksta bronsåldersbygd. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att de föddes i socknen, inte att de döptes i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Björksta kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756209",
+     "styrker": "Byggnadstid, målningar, bränder och tornspiran"
+    },
+    {
+     "titel": "Björksta bronsåldersbygd, Länsstyrelsen i Västmanlands län",
+     "url": "https://www.lansstyrelsen.se/vastmanland/besoksmal/kulturmiljoer/bjorksta-bronsaldersbygd.html",
+     "styrker": "Kyrkan som startpunkt och vägen dit"
+    }
+   ]
+  },
+  {
+   "id": "oversta-gamla-tomt",
+   "namn": "Översta gamla tomt",
+   "typ": "ruin",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Öfversta, Björksta"
+   ],
+   "lat": 59.663,
+   "lon": 16.8064,
+   "lagekalla": "Kulturmiljöregistret, Riksantikvarieämbetet",
+   "finns": "Här syns grunderna efter minst tre bostadshus, ungefär tio uthus, två källare och en stor ladugård. Platsen ligger vid en skyltad stig med hällristningar från bronsåldern.",
+   "historia": "Stigen går genom Björksta bronsåldersbygd, med hällristningar och en boplats från bronsåldern vid Översta. När byn övergavs har inte gått att få fram.",
+   "familjen": "Tre led bodde i Öfversta. Lisa Persdotter dog här 24 februari 1752, bonden Eric Larsson bodde här till 1760 och sonen Anders Ersson föddes här 6 februari 1755.",
+   "besok": "öppet",
+   "besoktext": "Börja vid Björksta kyrka och följ skylten Bronsåldersbygd. Länsstyrelsen har en karta över stigarna. Visa hänsyn vid gårdarna.",
+   "status": "belagt",
+   "osakert": "Grunderna är inte daterade, så det är inte visat att någon av dem är från 1700-talet eller från släktens gård.",
+   "kallor": [
+    {
+     "titel": "Översta gamla tomt, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/10227602010001",
+     "styrker": "Grunderna och läget"
+    },
+    {
+     "titel": "Björksta bronsåldersbygd, Länsstyrelsen i Västmanlands län",
+     "url": "https://www.lansstyrelsen.se/vastmanland/besoksmal/kulturmiljoer/bjorksta-bronsaldersbygd.html",
+     "styrker": "Vägbeskrivning och besöksråd"
+    },
+    {
+     "titel": "Karta över Björksta bronsåldersbygd, Länsstyrelsen i Västmanlands län",
+     "url": "https://www.lansstyrelsen.se/download/18.276e13411636c95dd936021/1526972317779/Bjorksta_karta.pdf",
+     "styrker": "Stigen vid Översta"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "malhammar",
+   "namn": "Målhammar",
+   "typ": "herrgård",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Målhammar, Björksta"
+   ],
+   "lat": 59.5986,
+   "lon": 16.8907,
+   "lagekalla": "OpenStreetMap, gårdens punkt",
+   "aldst": "1600-talet",
+   "finns": "Två flyglar från 1600-talet står kvar, med park och en runsten.",
+   "historia": "Målhammar är känt sedan 1390. Omkring 1640 byggdes ett stort slott efter ritningar av Simon de la Vallée, och flyglarna är det som återstår av det. De byggdes om på 1730- och 1740-talen. Runstenen kommer från Lilla Kyringe.",
+   "familjen": "Statdrängen Johan Björkman föddes på Målhammar 11 juni 1814.",
+   "besok": "utifrån",
+   "besoktext": "Gården är privat. Se den från allmän väg.",
+   "status": "belagt",
+   "osakert": "Det är inte känt i vilket hus på gården familjen bodde.",
+   "kallor": [
+    {
+     "titel": "Målhammar, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/M%C3%A5lhammar",
+     "styrker": "Slottet, flyglarna och ombyggnaden"
+    },
+    {
+     "titel": "Riksintressen för kulturmiljövården i Västmanlands län, Östanbro U28, Riksantikvarieämbetet",
+     "url": "https://www.raa.se/app/uploads/2026/03/Vastmanland-U_riksintressen.pdf",
+     "styrker": "Flyglar från 1600-talet, park och runsten"
+    },
+    {
+     "titel": "Runsten Vs 15 vid Målhammar, Kulturmiljöbild, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/kmb/16000300016719",
+     "styrker": "Var runstenen kommer från"
+    }
+   ]
+  },
+  {
+   "id": "saby-bjorksta",
+   "namn": "Säby",
+   "typ": "by",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Säby, Björksta"
+   ],
+   "lat": 59.5857,
+   "lon": 16.8813,
+   "lagekalla": "Kulturmiljöregistret, Riksantikvarieämbetet",
+   "aldst": "känd 1344",
+   "finns": "En gård ligger kvar på den gamla bytomten söder om Målhammar. Öster om husen är en husgrund och en källargrund utmärkta på karta.",
+   "historia": "Säby nämns 1344. Tre gårdar fanns i byn 1486, 1559 och på den äldsta kartan från 1695. I början av 1900-talet var det en gård, precis som nu.",
+   "familjen": "Anna Andersdotter bodde i Säby omkring 1780. Anders Andersson var torpare här från 1806, och Anders Ersson bodde här 1813 och dog 30 oktober 1816.",
+   "besok": "utifrån",
+   "besoktext": "Bytomten är bebodd och privat. Se den från allmän väg.",
+   "status": "belagt",
+   "osakert": "Husens ålder är inte angiven. Torpet där Anders Andersson bodde kan ha legat utanför själva byn.",
+   "kallor": [
+    {
+     "titel": "Säby bytomt, Björksta, Kulturmiljöregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/fmi/12000000082467",
+     "styrker": "Belägg, antal gårdar, kartor och grunder"
+    }
+   ]
+  },
+  {
+   "id": "badelunda-kyrka",
+   "namn": "Badelunda kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Badelunda",
+   "lat": 59.6406,
+   "lon": 16.6282,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1200-talets andra hälft",
+   "finns": "Den medeltida kyrkan står kvar. I vapenhuset finns målningar från 1540-talet, och predikstolen är från 1653 till 1654.",
+   "historia": "Kyrkan förlängdes tio meter västerut 1658 till 1659, så den hade den längden när släkten bodde här. År 1892 höjdes koret och fönstren gjordes större.",
+   "familjen": "Olof Ersson föddes omkring 1701 som son till Erik Ersson och Brita Hansdotter i Badelunda. Eric Larsson föddes i Närlunda i socknen 30 juli 1708 och Anna Matsdotter föddes i Badelunda 1753.",
+   "besok": "öppet",
+   "besoktext": "Ungefär en och en halv kilometer sydost om kyrkan ligger Anundshög, en av landets största gravhögar, med skeppssättningar och runsten. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att de hörde till socknen, inte att de döptes i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Badelunda kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756206",
+     "styrker": "Byggnadstid, målningar, förlängningen och ombyggnaden 1892"
+    },
+    {
+     "titel": "Riksintressen för kulturmiljövården i Västmanlands län, Badelunda U25, Riksantikvarieämbetet",
+     "url": "https://www.raa.se/app/uploads/2026/03/Vastmanland-U_riksintressen.pdf",
+     "styrker": "Anundshög och miljön runt kyrkan"
+    }
+   ]
+  },
+  {
+   "id": "irsta-kyrka",
+   "namn": "Irsta kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Irsta",
+   "lat": 59.5986,
+   "lon": 16.7061,
+   "lagekalla": "OpenStreetMap, kyrkans punkt",
+   "aldst": "omkring 1200",
+   "finns": "Den medeltida kyrkan står kvar med valv från omkring 1450 och en gammal beslagen dörr i söder. En dopfunt av täljsten skänktes till kyrkan 1653.",
+   "historia": "Kyrkan förlängdes på 1300-talet. Tornspiran fick sin form 1781 och de tre fönstren i söder förstorades 1802, så utsidan såg ungefär ut som nu när släkten bodde i Stubbhagen. Inredningen gjordes om 1905.",
+   "familjen": "Tre led bodde i Stubbhagen i Irsta från 1810. Maria Sophia Ramström föddes där 25 oktober 1817 och Anders Olsson dog där 10 april 1826.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i utkanten av Irsta samhälle öster om Västerås. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att de bodde i socknen, inte att dop och begravning hölls i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Irsta kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756305",
+     "styrker": "Byggnadstid, valv, dörr, dopfunt, spira och fönster"
+    },
+    {
+     "titel": "Irsta, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399293",
+     "styrker": "Kyrkbyn och kyrkans läge"
+    }
+   ]
+  },
+  {
+   "id": "irsta-prastgard",
+   "namn": "Irsta gamla prästgård",
+   "typ": "gård",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Prästgården, Irsta"
+   ],
+   "lat": 59.6087,
+   "lon": 16.7074,
+   "lagekalla": "OpenStreetMap, platsnamnet Prästgården",
+   "aldst": "1700-talet",
+   "finns": "Den gamla prästgården står kvar drygt en kilometer norr om kyrkbyn. Bredvid står en röd flygel där arrendatorn bodde, och två flyglar till.",
+   "historia": "Huset är timrat med brutet tak, som prästgårdar brukade byggas på 1700-talet. Panelen och verandan är yngre. En ny prästgård byggdes vid kyrkan 1928.",
+   "familjen": "Torparen Anders Gustaf Ramström bodde på Prästgården i Irsta 1837.",
+   "besok": "utifrån",
+   "besoktext": "Gården är privat. Se den från allmän väg.",
+   "status": "belagt",
+   "osakert": "Det är inte känt i vilket hus han bodde. Punkten bygger på platsnamnet i kartan, som stämmer med avståndet i inventeringen.",
+   "kallor": [
+    {
+     "titel": "Irsta, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399293",
+     "styrker": "Prästgårdens läge, ålder och flyglar"
+    }
+   ]
+  },
+  {
+   "id": "ramnas-kyrka",
+   "namn": "Ramnäs kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Ramnäs",
+   "lat": 59.7625,
+   "lon": 16.2087,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "1400-talet",
+   "finns": "Kyrkan står kvar med det omfång den fick 1791 till 1792. I långhuset ingår murar från 1400-talet, och tornet blev klart 1740. Målade takbräder från 1653 är bevarade.",
+   "historia": "Kyrkan byggdes ut på södra sidan 1685 till 1687. År 1791 till 1792 kom norra sidan och ett nytt kor till. Orgeln är från 1832 och bänkarna från 1887.",
+   "familjen": "Fyra vigslar i släkten hör till Ramnäs: Olof Danielsson och Sara Olofsdotter 1777, Olof Jansson och Brita Jansdotter 25 mars 1810, Olof Olofsson och Anna Ersdotter 10 november 1810, Anders Olofsson och Anna Stina Olofsdotter 1833.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger ungefär två och en halv kilometer sydost om bruket. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan. Vigseln 1777 var före den stora utbyggnaden.",
+   "kallor": [
+    {
+     "titel": "Ramnäs kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756357",
+     "styrker": "Byggnadstid, utbyggnader, torn, takbräder och orgel"
+    },
+    {
+     "titel": "Ramnäs, inventering av sockencentrum, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2399322",
+     "styrker": "Kyrkans omgivning"
+    }
+   ]
+  },
+  {
+   "id": "skultuna-kyrka",
+   "namn": "Skultuna kyrka",
+   "typ": "kyrka",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [],
+   "socken": "Skultuna",
+   "lat": 59.6997,
+   "lon": 16.4287,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "omkring 1300",
+   "finns": "Kyrkan står kvar med det omfång den fick 1770 till 1773. Murar från omkring 1300 ingår i den.",
+   "historia": "De medeltida valven revs på 1670-talet och ersattes av ett trävalv. Tornet är från 1770-talet. Inredningen gjordes om 1951 för att likna 1700-talets.",
+   "familjen": "Lars Sjöberg och Anna Matsdotter gifte sig i Skultuna 26 december 1824. Annas far Mats Ersson dog i Skarfsta utgjord i socknen 28 december 1825.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Svartåns dalgång norr om Västerås. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Skultuna kyrka, kulturhistorisk karakteristik, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756410",
+     "styrker": "Murarna, bygget 1770 till 1773 och inredningen"
+    }
+   ]
+  },
+  {
+   "id": "sorstafors-bruk",
+   "namn": "Sörstafors pappersbruk",
+   "typ": "bruk",
+   "omrade": "Västeråstrakten och Kolbäcksån",
+   "orter": [
+    "Sörstafors, Kolbäck"
+   ],
+   "lat": 59.5833,
+   "lon": 16.215,
+   "lagekalla": "Wikipedia, Sörstafors",
+   "aldst": "1870, ombyggt efter branden 1900",
+   "finns": "Den höga fabriksskorstenen står kvar och syns på långt håll. Enligt bebyggelseregistret kommer dagens fabriksbyggnader till stor del från bygget efter branden 1900.",
+   "historia": "Pappersbruket startade 1870 vid Kolbäcksån. Det brann i juli 1900 och byggdes upp igen. Skorstenen höjdes från 32 till 63 meter 1930, och bruket lades ned 1966.",
+   "familjen": "Per Ulrik Björkman var eldare vid bruket från 1 oktober 1901 och bodde i Sörstafors med Augusta Josefina Wisell. Annie Susanna Björkman föddes 10 april 1903.",
+   "besok": "utifrån",
+   "besoktext": "Se skorstenen och fabriken från allmän väg. Området är inte ett besöksmål.",
+   "status": "belagt",
+   "osakert": "Källorna är oense om hur mycket som är kvar. Hembygdsskriften säger att bara skorstenen återstår av det ursprungliga bruket. Var familjen bodde är inte känt.",
+   "kallor": [
+    {
+     "titel": "Före detta Sörstafors pappersbruk, Bebyggelseregistret, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/bbra/21320000019126",
+     "styrker": "Årtalen och vad som finns kvar efter bygget 1900"
+    },
+    {
+     "titel": "Vedspis, mikrofilm och bredband, Kolbäcks hembygdsförening",
+     "url": "https://kolbacksbygden.se/pdf_filer/vedspis_mikrofilm_bredband.pdf",
+     "styrker": "Branden 1900 och skorstenen, sidorna 83 och 84"
+    },
+    {
+     "titel": "Sörstafors, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/S%C3%B6rstafors",
+     "styrker": "Läget och nedläggningen 1966"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "larsbo-bruk",
+   "namn": "Larsbo bruk",
+   "typ": "bruk",
+   "omrade": "Södra Dalarna",
+   "orter": [
+    "Davidstorp, Söderbärke"
+   ],
+   "lat": 60.1299,
+   "lon": 15.614,
+   "egetlage": false,
+   "lagekalla": "Naturkartan, Larsbo bruk",
+   "aldst": "känt 1592",
+   "finns": "Vid Larsboån finns ruiner av en masugn och rester av en hammarsmedja. Flera slagghus från 1780- och 1790-talen står kvar.",
+   "historia": "Bruket är känt från 1592 och lades ned 1907. På 1700-talet gav brukets ägare Jacob Tersmeden mycket pengar till ombyggnaden av Söderbärke kyrka.",
+   "familjen": "Johan Olsson var mästare vid Larsbo bruk och bodde i Davidstorp 1700. Sonen Olof Johansson föddes där 4 september samma år.",
+   "besok": "öppet",
+   "besoktext": "Vandringsleden Larsbo Hyttrunda börjar vid dammen. Parkering finns vid korsningen Ingesarvsvägen och Knapptjärnsvägen.",
+   "status": "troligt",
+   "osakert": "Det är inte visat att ruinerna är från 1700. Davidstorp har inte gått att hitta, så punkten på kartan är bruket och inte familjens bostad.",
+   "kallor": [
+    {
+     "titel": "Larsbo bruk, Naturkartan",
+     "url": "https://www.naturkartan.se/sv/dalarnas-lan/larsbo-bruk",
+     "styrker": "Årtalen, ruinerna, slagghusen och leden"
+    },
+    {
+     "titel": "Söderbärke kyrka, kulturhistorisk karakterisering, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756003",
+     "styrker": "Tersmedens pengar till ombyggnaden"
+    }
+   ]
+  },
+  {
+   "id": "soderbarke-kyrka",
+   "namn": "Söderbärke kyrka",
+   "typ": "kyrka",
+   "omrade": "Södra Dalarna",
+   "orter": [],
+   "socken": "Söderbärke",
+   "lat": 60.0753,
+   "lon": 15.5661,
+   "lagekalla": "Bebyggelseregistret, Riksantikvarieämbetet",
+   "aldst": "slutet av 1300-talet",
+   "finns": "Kyrkan fick sin form 1729 till 1743. Det medeltida tornet byggdes in i den nya kyrkan och syns i västra gaveln. Den medeltida dopfunten är också kvar.",
+   "historia": "Den gamla stenkyrkan var ungefär hälften så lång som dagens. Den nya byggdes runt den, och gudstjänsterna fortsatte i den gamla under arbetet.",
+   "familjen": "Lisa Jansdotter levde i socknen 1700, då den gamla kyrkan ännu stod. Anna Ersdotter föddes i Söderbärke omkring 1788.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger vid sundet mellan sjöarna Norra och Södra Barken. En hembygdsgård finns i kyrkbyn. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att de hörde till socknen, inte att de döptes i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Söderbärke kyrka, kulturhistorisk karakterisering, Västerås stift",
+     "url": "https://www.svenskakyrkan.se/default.aspx?id=2756003",
+     "styrker": "Den medeltida kyrkan, ombyggnaden, tornet och dopfunten"
+    },
+    {
+     "titel": "Söderbärke kyrka, Naturkartan",
+     "url": "https://www.naturkartan.se/sv/dalarnas-lan/soderbarke-kyrka-2",
+     "styrker": "Kyrkan som besöksmål"
+    },
+    {
+     "titel": "Söderbärke kyrkby och hembygdsgård, Ekomuseum Bergslagen",
+     "url": "https://ekomuseum.se/en/besoksmalen/soderbarke-kyrkby-hembygdsgard/",
+     "styrker": "Hembygdsgården i kyrkbyn"
+    }
+   ]
+  },
+  {
+   "id": "hedesunda-kyrka",
+   "namn": "Hedesunda kyrka",
+   "typ": "kyrka",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [],
+   "socken": "Hedesunda",
+   "lat": 60.379,
+   "lon": 17.0191,
+   "lagekalla": "Riksantikvarieämbetets bebyggelseregister",
+   "aldst": "1200-talet (koret), kyrkan i övrigt 1775",
+   "finns": "Kyrkan från 1775 står kvar och ser utvändigt i stort sett ut som då. Den byggdes runt den medeltida kyrkan, och det gamla koret blev dagens sakristia i öster. Predikstolen från 1666, en medeltida kalkstensportal i västfasaden och en Mikaelsskulptur från mitten av 1400-talet är också kvar.",
+   "historia": "Den första stenkyrkan byggdes på 1200-talet, fick tegelvalv omkring 1500 och byggdes ut på 1600-talet. De som gifte sig här före 1775 kom alltså till den gamla kyrkan. Den nya invigdes 25 maj 1777. Den medeltida dopfunten finns sedan 1883 på Historiska museet, och i kyrkan står en kopia från 1937.",
+   "familjen": "Tretton par i släkten gifte sig i Hedesunda mellan 1703 och 1865, det första Per Ersson och Margeta Ersdotter 14 juni 1703. Anders Olsson i Harf (död 1764) var kyrkovärd.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Sundby i södra delen av Hedesunda, Sundbyvägen 3. Kontrollera öppettiderna hos församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte om de hölls i kyrkan eller i hemmet.",
+   "kallor": [
+    {
+     "titel": "Hedesunda kyrka, Svenska kyrkan Valbo-Hedesunda",
+     "url": "https://www.svenskakyrkan.se/valbohedesunda/hedesunda-kyrka",
+     "styrker": "byggnadens historia, adress och inventarier"
+    },
+    {
+     "titel": "Rapport 2018:06 om Hedesunda kyrka, Länsmuseet Gävleborg",
+     "url": "https://lansmuseetgavleborg.se/wp-content/uploads/2021/02/xlm_rapport_2018-06.pdf",
+     "styrker": "medeltida koret som sakristia, portalen, byggåren"
+    },
+    {
+     "titel": "Hedesunda kyrka, Bebyggelseregistret",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000444569",
+     "styrker": "läge"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "harv",
+   "namn": "Harv (Harf)",
+   "typ": "by",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Harf, Hedesunda"
+   ],
+   "lat": 60.3897,
+   "lon": 17.0182,
+   "lagekalla": "OpenStreetMap, byns namn",
+   "aldst": "nämnd 1401",
+   "finns": "Byn finns kvar på åsens södra utlöpare norr om kyrkan. På kartan från laga skifte 1844 låg fem av sex gårdar samlade i bykärnan, som troligen är byns ursprungliga plats.",
+   "historia": "Byn nämns 1401. Samma år var Gudlög i Harg vittne när jord såldes vid sockentinget, den enda kvinna som är känd i den rollen i Gästriklands medeltida handlingar. På 1500-talet fanns här fyra, ibland fem gårdar som betalade skatt i järn. Arkeologer grävde 1991 ut sju brandgravar, ett tiotal grophus och spår av boende från järnåldern och framåt i byn.",
+   "familjen": "Sex led i släkten bodde här, bland dem Anders Ersson, bonde och herredagsman (död 1743), och Anders Olsson, bonde och kyrkovärd (död 1764). Olof Andersson, nämndeman, bodde här med hustru och barn 1804 till 1810.",
+   "besok": "utifrån",
+   "besoktext": "Byn ligger drygt en kilometer norr om kyrkan. Gårdarna är privata, så håll dig till vägen.",
+   "status": "troligt",
+   "osakert": "Vilken av gårdarna som var släktens är inte visat, och källorna säger inte hur gamla husen är.",
+   "kallor": [
+    {
+     "titel": "Gravar och grophus i Harv, Upplandsmuseets rapporter 2024:20",
+     "url": "https://www.upplandsmuseet.se/globalassets/publikationer/rapportserien/rapporter-2024/2024_20_gravar-och-grophus-i-harv_web.pdf",
+     "styrker": "byns äldsta belägg, gårdarna, kartan 1844 och utgrävningen 1991"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "kungsgarden-hedesunda",
+   "namn": "Kungsgården i Hedesunda",
+   "typ": "gård",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Kungsgården, Hedesunda"
+   ],
+   "lat": 60.3777,
+   "lon": 17.0161,
+   "lagekalla": "OpenStreetMap, gårdens namn",
+   "aldst": "medeltiden",
+   "finns": "Gårdsläget finns kvar strax sydväst om kyrkan. Vid ån intill finns enligt fornminnesregistret fästena kvar efter Vibron, en stenvalvbro som revs i slutet av 1950-talet.",
+   "historia": "Gården hette troligen först Vi, ett ord för helig plats, och blev under medeltiden kungsgård. Riksantikvarieämbetet räknar området till socknens gamla stormannamiljö. I närheten finns slagghögar från järnframställning och gravar, bland dem en kvinnograv från 800-talet.",
+   "familjen": "Anders Olsson bodde i Kungsgården när han gifte sig 1714 med Kerstin Andersdotter från Harf. Olof Andersson föddes här omkring 1715, och Kerstin Larsdotter bodde här ännu omkring 1728.",
+   "besok": "utifrån",
+   "besoktext": "Kyrkan ligger ett par hundra meter bort. Gården är privat, men brofästena (60.3798, 17.0145) ligger vid ån där landsvägen gick förr.",
+   "status": "troligt",
+   "osakert": "Källorna beskriver inte dagens hus eller deras ålder.",
+   "kallor": [
+    {
+     "titel": "Uppsats i arkeologi, Uppsala universitet 2017, s. 22",
+     "url": "https://www.diva-portal.org/smash/get/diva2:1110559/FULLTEXT01.pdf",
+     "styrker": "namnet Vi, kungsgården, slagghögarna och gravarna"
+    },
+    {
+     "titel": "Riksintressen för kulturmiljövården i Gävleborgs län, Riksantikvarieämbetet",
+     "url": "https://www.raa.se/app/uploads/2022/11/G%C3%A4vleborg-X_riksintressen.pdf",
+     "styrker": "stormannamiljön vid Kungsgården"
+    },
+    {
+     "titel": "Vibron, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/036d6237-4537-440b-87e5-4d14dd13b3b2",
+     "styrker": "brofästena och namnet Vi"
+    }
+   ]
+  },
+  {
+   "id": "sevallbo",
+   "namn": "Sevallbo och Ansgariikyrkan",
+   "typ": "by",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Sevallbo, Hedesunda"
+   ],
+   "lat": 60.3115,
+   "lon": 17.1088,
+   "lagekalla": "OpenStreetMap, byns namn",
+   "finns": "Byn finns kvar på andra sidan Dalälven från kyrkan sett. Här står Ansgariikyrkan från 1927, som har bibelmålningar och ett målat tak från 1782 från en gård i Lilla Bälgsnäs.",
+   "historia": "Byn hör till Utomälven, den del av socknen som Dalälven skiljer från kyrkan. Folk rodde därför omkring en mil till Hedesunda kyrka, oftast i tre kyrkbåtar från Bälgsnäs eller Hällarna. Den sista kyrkbåten gick på pingsten 1891.",
+   "familjen": "Fyra led i släkten bodde här, från Olof Persson (nämnd 1688, död 1713) till Kristina Andersdotter, född här 29 september 1866. Nils Larsson var bonde i byn 1811 till 1828.",
+   "besok": "utifrån",
+   "besoktext": "Gårdarna är privata, men Ansgariikyrkan i byn (60.3084, 17.1033) hör till församlingen. Kontrollera med den när kyrkan är öppen.",
+   "status": "troligt",
+   "osakert": "Vilken gård släkten hade är inte visat, och källorna säger inte om hus från deras tid står kvar. Kyrkan byggdes efter att släkten lämnat byn.",
+   "kallor": [
+    {
+     "titel": "Ansgariikyrkan i Sevallbo, Svenska kyrkan Valbo-Hedesunda",
+     "url": "https://www.svenskakyrkan.se/valbohedesunda/ansgariikyrkan-i-sevallbo",
+     "styrker": "kyrkbåtarna, kyrkan och målningarna från 1782"
+    },
+    {
+     "titel": "Ansgariikyrkan, Bebyggelseregistret",
+     "url": "https://kulturarvsdata.se/raa/bbr/21400000444592",
+     "styrker": "kyrkans läge"
+    }
+   ]
+  },
+  {
+   "id": "on-asudden",
+   "namn": "Ön och hembygdsgården Åsudden",
+   "typ": "annat",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Ön, Hedesunda"
+   ],
+   "lat": 60.3647,
+   "lon": 17.0276,
+   "lagekalla": "Riksantikvarieämbetets fornminnesregister, hembygdsgården på Ön",
+   "aldst": "Ön nämnd 1356, Gammelgården troligen 1700-talet",
+   "finns": "På en udde på Ön ligger Hedesundas hembygdsgård med hus flyttade från olika delar av socknen, bland dem ett soldattorp och en bagarstuga. Gammelgården är en parstuga från Hallsbo, troligen från 1700-talet, med allmogemålningar. På Ön finns också ett gravfält från vikingatiden med sex högar.",
+   "historia": "Byn Ön nämns 1356, och 1424 bytte bönderna jord med bönder i Hade. Landskapet i Hedesunda och på Ön stämmer enligt Riksantikvarieämbetet väl med 1700-talets kartor. Gammelgården stod länge vid kyrkan och kördes till Åsudden i två halvor.",
+   "familjen": "Fyra led bodde på Ön. Jan Jonsson föddes här 1709 och var bonde, och Cecilia Persdotter, född här 1767, bodde på föräldragården med Nils Larsson och barn 1790.",
+   "besok": "utifrån",
+   "besoktext": "Åsudden är föreningens samlingsplats med kaffe och visningar vissa dagar. Kontrollera med hembygdsföreningen när husen är öppna.",
+   "status": "troligt",
+   "osakert": "Husen på Åsudden är från andra byar i socknen, inte från släktens gårdar. Var på Ön släkten bodde är inte visat.",
+   "kallor": [
+    {
+     "titel": "Gammelgården i Hedesunda, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/88520760-e00c-4493-9e1b-afaf6149621f",
+     "styrker": "att stugan kommer från Hallsbo och troligen är från 1700-talet"
+    },
+    {
+     "titel": "Hembygdsgården på Ön, Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/b2760d7a-4356-4569-bcfd-f9ab0ae25945",
+     "styrker": "läget"
+    },
+    {
+     "titel": "Riksintressen för kulturmiljövården i Gävleborgs län, Riksantikvarieämbetet",
+     "url": "https://www.raa.se/app/uploads/2022/11/G%C3%A4vleborg-X_riksintressen.pdf",
+     "styrker": "landskapet och kartorna"
+    },
+    {
+     "titel": "Ön, Hedesunda, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/%C3%96n,_Hedesunda",
+     "styrker": "åren 1356 och 1424 och gravfältet"
+    }
+   ]
+  },
+  {
+   "id": "ingevara",
+   "namn": "Ingevara (Ingenvara)",
+   "typ": "gård",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Ingenvara, Hedesunda"
+   ],
+   "lat": 60.2949,
+   "lon": 16.9112,
+   "lagekalla": "Riksantikvarieämbetets fornminnesregister, Hedesunda 200:1",
+   "aldst": "nämnd 1542",
+   "finns": "I skogen ligger grunder efter sex hus, två av dem med delvis stående väggar när platsen inventerades. Där finns också stenmurar och ett tjugotal röjningsrösen. Det största huset var 23 gånger 10 meter och hade två eldstäder.",
+   "historia": "Namnet skrevs igeware 1542. På 1540-talet brukades marken av andra byar, och 1880 var Ingevara ett litet skattehemman på en femtedels mantal. En gård fanns kvar på 1948 års karta.",
+   "familjen": "Per Ersson bodde i Ingenvara när han gifte sig 1703 och ännu 1708, då sonen Eric Persson troligen föddes här 1 april.",
+   "besok": "platsen",
+   "besoktext": "Grunderna ligger i skog nära Gysingevägen, öster om Gysinge. Ta med koordinaterna och räkna med att marken är igenvuxen.",
+   "status": "osäkert",
+   "osakert": "Registret är självt osäkert på om grunderna är gården Ingevara eller senare hus för tegelbruk eller industri. Murarnas skick i dag är inte kontrollerat.",
+   "kallor": [
+    {
+     "titel": "Hedesunda 200:1 (L1951:6194), Fornsök, Riksantikvarieämbetet",
+     "url": "https://kulturarvsdata.se/raa/lamning/1583fd98-991f-4c01-ac4c-dc1084016998",
+     "styrker": "grunderna, namnbeläggen och tvekan om vad de är"
+    }
+   ]
+  },
+  {
+   "id": "gysinge-bruk",
+   "namn": "Gysinge bruk",
+   "typ": "bruk",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Gysinge, Österfärnebo"
+   ],
+   "lat": 60.2878,
+   "lon": 16.8837,
+   "lagekalla": "OpenStreetMap",
+   "aldst": "1668",
+   "finns": "Mycket av bruket finns kvar: herrgården från 1830-talet, Krokiga smedjan från 1764, masugnsruinen från 1820-talet, värdshuset och långa rader av arbetarbostäder. Den elektriska ugnen från 1900, som gjorde bruket först i världen med stål på det sättet, går också att se.",
+   "historia": "Bruket grundades 1668. En sulfitfabrik byggdes 1889 till 1890, just när familjen flyttade hit, och brann ned 1901. På samma plats kom några år senare ett elektriskt stålverk, som lades ned vid årsskiftet 1926 till 1927. Järnvägsstationen invigdes 1901.",
+   "familjen": "Johan Edvard Hellman och Kristina Andersdotter flyttade hit 29 november 1890, och han arbetade vid fabriken. Fem av barnen föddes här, Selma 1891, Elin 1894, Edvard 1896, Anna Elisabeth 1902 och Ester 1904, innan familjen flyttade 7 november 1905.",
+   "besok": "öppet",
+   "besoktext": "Bruksområdet går att gå runt i, med parkering och stigar. Naturum ligger i en av brukets gamla byggnader.",
+   "status": "belagt",
+   "osakert": "I boken står sulfatfabriken, men källorna talar om en sulfitfabrik. Vilket hus familjen bodde i är inte visat.",
+   "kallor": [
+    {
+     "titel": "Gysinge bruk, Länsstyrelsen Gävleborg",
+     "url": "https://www.lansstyrelsen.se/gavleborg/besoksmal/kulturmiljoer/gysinge-bruk.html",
+     "styrker": "byggnaderna och besöket"
+    },
+    {
+     "titel": "Gysinge, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Gysinge",
+     "styrker": "sulfitfabriken, stålverket och årtalen"
+    },
+    {
+     "titel": "Gysinge, Visit Gävle",
+     "url": "https://www.visitgavle.se/en/gysinge",
+     "styrker": "den elektriska ugnen som står kvar"
+    },
+    {
+     "titel": "Foto från herrgårdsparken omkring 1900, Digitalt Museum",
+     "url": "https://digitaltmuseum.org/0210112373494/kvinna-med-barn-i-herrgardsparken-i-gysinge-foto-omkring-1900",
+     "styrker": "bruket vid tiden då familjen bodde där"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "larkebo",
+   "namn": "Lärkebo och Laggarbo",
+   "typ": "by",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Lärkebo, Gävletrakten"
+   ],
+   "lat": 60.603,
+   "lon": 17.2465,
+   "lagekalla": "OpenStreetMap, byn Lärkebo",
+   "finns": "Båda byarna finns kvar: Lärkebo vid Mårtsbo sydost om Gävle och Laggarbo (60.5492, 17.0885) söder om staden. Länsmuseet Gävleborg har porträtt från 1915 med titlarna Herr och fru Hellman, Barnen Hellman och Edvard Hellman, alla med orten Lärkebo, och från 1919 Anna Hellman och Ester Hellman i Laggarbo.",
+   "historia": "Porträtten togs av fotografen Gustaf Reimers, och museet anger namnet J E Hellman på mannen i det första. Om gårdarnas egen historia har ingen källa hittats.",
+   "familjen": "Johan Edvard Hellman arrenderade i Lärkebo från 1905 och i Laggarbo från 1918, och bodde där med Kristina Andersdotter. Ester på bilden från 1919 är i så fall deras dotter, 15 år gammal.",
+   "besok": "utifrån",
+   "besoktext": "Byarna nås på allmän väg, men gårdarna är privata. Porträtten går att se på Digitalt Museum.",
+   "status": "troligt",
+   "osakert": "Vilka hus familjen bodde i är inte visat. Att porträtten visar släkten bygger på att namn, gård och år stämmer. Den som känner igen dem får gärna bekräfta.",
+   "kallor": [
+    {
+     "titel": "Herr och fru Hellman, Lärkebo, 1915, Länsmuseet Gävleborg, Digitalt Museum",
+     "url": "https://digitaltmuseum.se/021017244202",
+     "styrker": "porträttet, namnet J E Hellman och året"
+    },
+    {
+     "titel": "Barnen Hellman, Lärkebo, 1915, Länsmuseet Gävleborg, Digitalt Museum",
+     "url": "https://digitaltmuseum.se/021017244201",
+     "styrker": "porträttet av barnen"
+    },
+    {
+     "titel": "Edvard Hellman, Lärkebo, 1915, Länsmuseet Gävleborg, Digitalt Museum",
+     "url": "https://digitaltmuseum.se/021017244204",
+     "styrker": "porträttet"
+    },
+    {
+     "titel": "Anna Hellman, Laggarbo, 1919, Länsmuseet Gävleborg, Digitalt Museum",
+     "url": "https://digitaltmuseum.se/021016946427",
+     "styrker": "porträttet"
+    },
+    {
+     "titel": "Ester Hellman, Laggarbo, 1919, Länsmuseet Gävleborg, Digitalt Museum",
+     "url": "https://digitaltmuseum.se/021016946428",
+     "styrker": "porträttet"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "gavle-riksdagen-1792",
+   "namn": "Riksdagens Gävle 1792",
+   "typ": "annat",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [
+    "Gävle"
+   ],
+   "lat": 60.6728,
+   "lon": 17.1381,
+   "lagekalla": "Wikipedia, koordinater för Heliga Trefaldighets kyrka",
+   "aldst": "1654 (kyrkan)",
+   "finns": "Heliga Trefaldighets kyrka från 1654, där riksregalierna förvarades under riksdagen, och Gävle slott på andra sidan ån, där Gustav III bodde, står båda kvar. Gymnasiet från 1671, där bönderna höll sina möten, flyttades omkring 1838 till Hemlingby i Gävle och finns enligt länsmuseet kvar där som bostadshus.",
+   "historia": "Gustav III valde Gävle för sin sista riksdag 1792. Omkring 700 riksdagsmän kom till en stad med ungefär 3 000 invånare. Alla fyra stånden samlades i en rikssal av timmer, 52 meter lång och byggd på tre veckor. Den togs ned efteråt och sattes upp som ridhus vid Drottningholm.",
+   "familjen": "Olof Toresson i Nanntorp, bonde och häradsdomare, var talman för bondeståndet vid riksdagen i Gävle 1792. Det står i husförhörslängden, i dödboken och i riksdagens egen förteckning över talmän.",
+   "besok": "öppet",
+   "besoktext": "Gå från kyrkan över Gavleån till slottet. Slottet är landshövdingens residens och ses utifrån, men i Slottshäktet intill ligger Sveriges fängelsemuseum.",
+   "status": "belagt",
+   "osakert": "Wikipedia anger en annan talman för bönderna, Anders Andersson i Tavelsjö, men riksdagens förteckning har Olof Thorsson i Nanntorp. Var i Hemlingby gymnasiehuset står och om ridhuset vid Drottningholm finns kvar är inte visat.",
+   "kallor": [
+    {
+     "titel": "Ståndsriksdagens talmän, förteckning, Riksdagsförvaltningen 2021 (PDF)",
+     "url": "https://www.riksdagen.se/globalassets/05.-sa-fungerar-riksdagen/arbetet-i-riksdagen/talmannen/talmannens-uppdrag/standsriksdagens-talman-16271866pdf-205-kb.pdf",
+     "styrker": "Olof Thorsson i Nanntorp, bondeståndets talman i Gävle 1792"
+    },
+    {
+     "titel": "Riksdagen 1792, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Riksdagen_1792",
+     "styrker": "mötesplatserna, rikssalen och talmännen"
+    },
+    {
+     "titel": "Kvarteret Syndicus, historisk utredning, Länsmuseet Gävleborg, rapport 2022:10",
+     "url": "https://lansmuseetgavleborg.se/wp-content/uploads/2022/04/xlm_rapport_2022-10_A.pdf",
+     "styrker": "gymnasiet från 1671 och flytten till Hemlingby"
+    },
+    {
+     "titel": "Gävle slott, Länsstyrelsen Gävleborg",
+     "url": "https://www.lansstyrelsen.se/gavleborg/besoksmal/kulturmiljoer/gavle-slott.html",
+     "styrker": "slottet i dess form från 1700-talet"
+    },
+    {
+     "titel": "Gävle slott, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/G%C3%A4vle_slott",
+     "styrker": "residenset och fängelsemuseet"
+    },
+    {
+     "titel": "Heliga Trefaldighets kyrka, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Heliga_Trefaldighets_kyrka,_G%C3%A4vle",
+     "styrker": "kyrkans ålder och läge"
+    }
+   ],
+   "tips": true
+  },
+  {
+   "id": "nora-kyrka-uppland",
+   "namn": "Nora kyrka",
+   "typ": "kyrka",
+   "omrade": "Gästrikland och norra Uppland",
+   "orter": [],
+   "socken": "Nora",
+   "lat": 60.1538,
+   "lon": 16.9199,
+   "lagekalla": "Wikipedia, Nora kyrka, Uppland",
+   "aldst": "medeltiden",
+   "finns": "Kyrkan står kvar. Östra och södra muren är från den medeltida kyrkan, resten kom till vid ombyggnaden på 1780-talet.",
+   "historia": "På 1780-talet gjordes kyrkan bredare och längre och fick torn. Det var alltså den kyrkan som fanns när släkten bodde i Sälja.",
+   "familjen": "Johan Edvard Hellman och Kristina Andersdotter gifte sig i Nora 1 mars 1890. Kristinas föräldrar Anders Olsson och Stina Ersdotter bodde i Sälja i socknen från 1876.",
+   "besok": "öppet",
+   "besoktext": "Kyrkan ligger i Heby kommun i Uppsala län. Öppettider är inte kontrollerade, så fråga församlingen före besöket.",
+   "status": "belagt",
+   "osakert": "Trädet säger att vigslarna hör till socknen, inte att de hölls inne i kyrkan.",
+   "kallor": [
+    {
+     "titel": "Nora kyrka, Uppland, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Nora_kyrka,_Uppland",
+     "styrker": "De medeltida murarna och ombyggnaden"
+    }
+   ]
+  },
+  {
+   "id": "allmanna-barnhuset",
+   "namn": "Allmänna barnhusets gamla plats",
+   "typ": "annat",
+   "omrade": "Stockholm och Södertälje",
+   "orter": [
+    "Allmänna barnhuset, Stockholm"
+   ],
+   "lat": 59.3367,
+   "lon": 18.0578,
+   "lagekalla": "Wikipedia, sidans koordinater",
+   "aldst": "1633",
+   "finns": "Barnhuset från 1600-talet är borta. Platsen är dagens kvarteret Barnhuset vid Drottninggatan, och Barnhusgatan har fått namn efter det.",
+   "historia": "Barnhuset låg här 1633 till 1885. Från 1785 var målet att lämna ut barnen till fosterhem i stället för att ha dem boende kvar. Verksamheten flyttade 1885 till Norrtullsgatan 14, där huset står kvar, men det byggdes långt efter släktens tid.",
+   "familjen": "Anders Thunberg, född 25 juni 1801, skrevs in här 1808 som nummer 135. Han lämnades ut från barnhuset 1812 till 1813 som nummer 1965.",
+   "besok": "platsen",
+   "besoktext": "Gå till hörnet av Drottninggatan och Barnhusgatan på Norrmalm i Stockholm.",
+   "status": "troligt",
+   "osakert": "Läget är säkert, men inget av husen från släktens tid är visat som bevarat.",
+   "kallor": [
+    {
+     "titel": "Allmänna Barnhuset, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Allm%C3%A4nna_Barnhuset",
+     "styrker": "platsen, åren och flytten"
+    },
+    {
+     "titel": "Norrtulls sjukhus, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Norrtulls_sjukhus",
+     "styrker": "det senare huset på Norrtullsgatan"
+    }
+   ]
+  },
+  {
+   "id": "tvetaberg",
+   "namn": "Tvetabergs säteri",
+   "typ": "herrgård",
+   "omrade": "Stockholm och Södertälje",
+   "orter": [
+    "Tvetaberg, Tveta"
+   ],
+   "lat": 59.1582,
+   "lon": 17.6012,
+   "lagekalla": "Wikipedia, sidans koordinater",
+   "aldst": "slutet av 1600-talet",
+   "finns": "Fyra flygelbyggnader, stora ekonomibyggnader från början av 1900-talet och en omkring 700 meter lång allé står kvar. Huvudbyggnaden brann 1986 och 1987 och är återuppbyggd i 1700-talsstil, så det är inte samma hus som på 1930-talet.",
+   "historia": "Säteriet bildades i slutet av 1600-talet vid sjön Måsnaren. Tveta kyrka från slutet av 1200-talet ligger direkt norr om huvudbyggnaden och har torn från 1400-talet.",
+   "familjen": "Herbert Thunberg var trädgårdsmästare på Tvetaberg 1931 till 1938 och bodde här med Annie.",
+   "besok": "utifrån",
+   "besoktext": "Gården är privat. Tveta kyrka ligger alldeles intill, och buss 789 från Södertälje centrum stannar vid Tvetaberg.",
+   "status": "belagt",
+   "osakert": "Vilket hus trädgårdsmästaren bodde i är inte visat, och inte heller om något av trädgården finns kvar.",
+   "kallor": [
+    {
+     "titel": "Tvetabergs säteri, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Tvetabergs_s%C3%A4teri",
+     "styrker": "byggnaderna, bränderna och allén"
+    },
+    {
+     "titel": "Tveta kyrka, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/Tveta_kyrka,_S%C3%B6dermanland",
+     "styrker": "kyrkan intill"
+    },
+    {
+     "titel": "Tveta kapell, Svenska kyrkan Södertälje",
+     "url": "https://www.svenskakyrkan.se/sodertalje/tveta-kapell",
+     "styrker": "bussen till Tvetaberg"
+    }
+   ]
+  }
+ ]
+}

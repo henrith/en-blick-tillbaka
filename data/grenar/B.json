@@ -1474,7 +1474,7 @@
    ],
    "yrke": null,
    "status": "belagt",
-   "anm": "Känd från sonen Nils dop 1758. Ålder och yrke står inte där.",
+   "anm": "Gifte sig med Lisken i juni 1753 och fick dottern Sara samma år och sonen Nils 1758. Troligen var han då änkling och betydligt äldre än Lisken: en Torsten Hansson i Rafshult gifte sig 1 november 1722 med hustru Sara Pärsdotter och fick barn med henne 1723 och 1724, och hustru Sara Persdotter i Rafshult dog 24 januari 1752, 58 år gammal. Första dottern i det nya äktenskapet fick namnet Sara. Ingen källa säger rakt ut att det är samme man, en yngre namne är också möjlig.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1484,6 +1484,51 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00036",
      "lasning": "Nils, Mars 2. 12. Torsten Hanssons och H. Lisken Svens Drs barn i Rafshult. Wittnen Nils Svensson i Wiken(?), Sven Knutsson(?) ib., Jacob [oläsligt] i Wästerhult(?), Pigan Greta i Rafshult",
      "styrker": "Far till Nils, bosatt i Rafshult"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Locknevi, SE/VALA/00230/C/3",
+     "sida": "sida 233, 1753 nr 1",
+     "bild": "C0027986_00128",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027986_00128",
+     "lasning": "d 10 Junii wigdes Torsten Hansson ifrån Rafshult med Pigan Lisken Svens dr i Söderången(?)",
+     "styrker": "Vigseln mellan Torsten och Lisken"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/3",
+     "sida": "sida 192, 1753 nr 59",
+     "bild": "C0027986_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027986_00107",
+     "lasning": "Sara, Torsten Hanssons och Hustru Elisabeth Svensdotters barn i Rafshult, född d 28, döpt d 1 Jan. 54",
+     "styrker": "Dottern Sara, född 28 december 1753"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Locknevi, SE/VALA/00230/C/2",
+     "sida": "sida 13, november 1722",
+     "bild": "C0027985_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027985_00014",
+     "lasning": "1 Novemb. wigdes Torsten Hanson och H. Sara Pärsdr i Räfshult",
+     "styrker": "En Torsten Hansson gifter sig till Rafshult 1722, troligen samme man"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/2",
+     "sida": "sida 118, 1724 nr 15",
+     "bild": "C0027985_00066",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027985_00066",
+     "lasning": "Torsten Hanssons och H. Sara Pärsdotters son i Rafshult, Pär",
+     "styrker": "Sonen Pär i det troliga första äktenskapet"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Locknevi, SE/VALA/00230/C/3",
+     "sida": "sida 279, 1752 nr 6",
+     "bild": "C0027986_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027986_00152",
+     "lasning": "d: 24 Jan: dödde hust: Sara Persdotter i Rafshult, begrofs d: 2 febr. 58 år 9 månader gl:",
+     "styrker": "Den troliga första hustruns död, ett och ett halvt år före vigseln med Lisken"
     }
    ],
    "uppgifter": [
@@ -1493,6 +1538,27 @@
      "ar": 1758,
      "ort": "Rafshult, Locknevi",
      "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "10 juni 1753 med Lisken Svensdotter",
+     "ar": 1753,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/3, sida 233, 1753 nr 1"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1753 eller tidigare till efter 1758",
+     "ar": 1753,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/3, sida 192, 1753 nr 59"
+    },
+    {
+     "typ": "mer",
+     "text": "Troligen gift första gången 1 november 1722 med änkan Sara Pärsdotter i Rafshult, död 1752",
+     "ar": 1722,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/2, sida 13, november 1722"
     }
    ]
   },
@@ -1507,7 +1573,7 @@
    ],
    "yrke": null,
    "status": "belagt",
-   "anm": "Lisken är en gammal form av Elisabet. Känd från sonen Nils dop 1758.",
+   "anm": "Lisken är en gammal form av Elisabet, och i dottern Saras dop 1753 står hon som Elisabeth. Var piga när hon gifte sig, i en by som ser ut att heta Söderången i Locknevi. Namnet på byn är svårläst.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1517,6 +1583,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00036",
      "lasning": "Nils, Mars 2. 12. Torsten Hanssons och H. Lisken Svens Drs barn i Rafshult. Wittnen Nils Svensson i Wiken(?), Sven Knutsson(?) ib., Jacob [oläsligt] i Wästerhult(?), Pigan Greta i Rafshult",
      "styrker": "Mor till Nils, hustru till Torsten Hansson"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Locknevi, SE/VALA/00230/C/3",
+     "sida": "sida 233, 1753 nr 1",
+     "bild": "C0027986_00128",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027986_00128",
+     "lasning": "d 10 Junii wigdes Torsten Hansson ifrån Rafshult med Pigan Lisken Svens dr i Söderången(?)",
+     "styrker": "Vigseln mellan Torsten och Lisken"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/3",
+     "sida": "sida 192, 1753 nr 59",
+     "bild": "C0027986_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027986_00107",
+     "lasning": "Sara, Torsten Hanssons och Hustru Elisabeth Svensdotters barn i Rafshult, född d 28, döpt d 1 Jan. 54",
+     "styrker": "Dottern Sara, född 28 december 1753"
     }
    ],
    "uppgifter": [
@@ -1526,6 +1610,20 @@
      "ar": 1758,
      "ort": "Rafshult, Locknevi",
      "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "10 juni 1753 med Torsten Hansson",
+     "ar": 1753,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/3, sida 233, 1753 nr 1"
+    },
+    {
+     "typ": "bodde",
+     "text": "från 1753 till efter 1758",
+     "ar": 1753,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/3, sida 192, 1753 nr 59"
     }
    ]
   },
@@ -1662,8 +1760,8 @@
    "id": "catharina-nilsdotter-1781",
    "namn": "Catharina Nilsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "nils-jonsson-vimmerby-1781",
+   "mor": "maja-carlsdotter-vimmerby-1781",
    "makar": [
     "anders-sunesson-1759"
    ],
@@ -1715,16 +1813,18 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029055_00232",
      "lasning": "Enkan Carin Nilsdr, Wby 1781, 25[oläsligt], från Bredshult 30, sida 9, död 35 28/3. Son Johan Andersson, Ibm 1822 [ändrad dag]/11, till Lönberga(?) 35",
      "styrker": "Dödsdagen och sonen Johan Andersson"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)",
+     "sida": "sida 350, år 1781",
+     "bild": "C0029040_00176",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00176",
+     "lasning": "25 [februari], döpt 4 mars. Catharina, Nils Jonssons och Hust: Maja Carlsdotters barn i F[...]lid. Faddrar: Anders Jonsson i F[...]udden, Jöns(?) Larsson i Knabbarp, dr. Lars Jonsson i F[...]lid, Hust. Catharina Månsdotter ibid., Hust. Elin Nilsdotter i Hjälthult(?), pig. Maja Jonsdotter ibid.",
+     "styrker": "Troligen Catharinas dop, med föräldrarnas namn"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "25 mars 1781 enligt husförhörslängderna",
-     "ar": 1781,
-     "ort": "Vimmerby",
-     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
-    },
     {
      "typ": "bodde",
      "text": "1822 till 1827",
@@ -1752,6 +1852,79 @@
      "ar": 1835,
      "ort": "Fattigstugan, Vimmerby",
      "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/10"
+    },
+    {
+     "typ": "född",
+     "text": "troligen 25 februari 1781, döpt 4 mars",
+     "ar": 1781,
+     "ort": "Vimmerby",
+     "kalla": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)"
+    }
+   ]
+  },
+  {
+   "id": "nils-jonsson-vimmerby-1781",
+   "namn": "Nils Jonsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "maja-carlsdotter-vimmerby-1781"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Känd från dopet av dottern Catharina 1781. Husförhörslängderna säger att Catharina föddes 25 mars, men dopboken har 25 februari. Hon är den enda Catharina med en far som hette Nils i dopboken från slutet av januari till början av april 1781, så månaden är troligen fel i längderna.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)",
+     "sida": "sida 350, år 1781",
+     "bild": "C0029040_00176",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00176",
+     "lasning": "25 [februari], döpt 4 mars. Catharina, Nils Jonssons och Hust: Maja Carlsdotters barn i F[...]lid. Faddrar: Anders Jonsson i F[...]udden, Jöns(?) Larsson i Knabbarp, dr. Lars Jonsson i F[...]lid, Hust. Catharina Månsdotter ibid., Hust. Elin Nilsdotter i Hjälthult(?), pig. Maja Jonsdotter ibid.",
+     "styrker": "Far till Catharina, född 1781"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1781, då dottern Catharina föddes",
+     "ar": 1781,
+     "ort": "Vimmerby",
+     "kalla": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)"
+    }
+   ]
+  },
+  {
+   "id": "maja-carlsdotter-vimmerby-1781",
+   "namn": "Maja Carlsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "nils-jonsson-vimmerby-1781"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Känd från dopet av dottern Catharina 1781. Husförhörslängderna säger att Catharina föddes 25 mars, men dopboken har 25 februari. Hon är den enda Catharina med en far som hette Nils i dopboken från slutet av januari till början av april 1781, så månaden är troligen fel i längderna.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)",
+     "sida": "sida 350, år 1781",
+     "bild": "C0029040_00176",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00176",
+     "lasning": "25 [februari], döpt 4 mars. Catharina, Nils Jonssons och Hust: Maja Carlsdotters barn i F[...]lid. Faddrar: Anders Jonsson i F[...]udden, Jöns(?) Larsson i Knabbarp, dr. Lars Jonsson i F[...]lid, Hust. Catharina Månsdotter ibid., Hust. Elin Nilsdotter i Hjälthult(?), pig. Maja Jonsdotter ibid.",
+     "styrker": "Mor till Catharina, född 1781"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1781, då dottern Catharina föddes",
+     "ar": 1781,
+     "ort": "Vimmerby",
+     "kalla": "Vimmerby, SE/VALA/00419/C I/5 (1756-1824)"
     }
    ]
   }
@@ -1808,33 +1981,27 @@
  ],
  "steg": {
   "cajsa-rabb": "Läs resten av Loftahammar A I/5 (bild 87 till 109) och A I/6, och sök pigan Cajsa Rabb i Västra Ed kring 1812 till 1829.",
-  "johan-fredrik-andersson-golpan": "Sök honom i Lönnebergas inflyttningslängd 1835 och husförhörslängd 1835 till 1844, och i Vimmerby landsförsamling A I/11 (C0029056). För tiden efter 1854: sök i Stockholm på födelsedagen 7 eller 11 november 1822 och födelseorten Vimmerby.",
-  "lena-cajsa-andersdotter-1784": "Sök hennes död i Frödinges dödbok från 1847 och framåt.",
-  "nils-torstensson-1758": "Sök hans död i Frödinges dödbok från 1826 och framåt. Dödsnotiserna där nämner ofta föräldrar.",
-  "gunnilla-jonsdotter": "Sök hennes död i Frödinges dödbok före 1820, för födelseort och föräldrar. Sök sedan dopet omkring 1754, först i Locknevi C/4.",
-  "torsten-hansson-rafshult": "Leta upp Rafshult i Locknevis husförhörslängder kring 1758 och vigseln före 1758 i Locknevi C/4.",
-  "lisken-svensdotter-rafshult": "Leta upp Rafshult i Locknevis husförhörslängder kring 1758 och vigseln före 1758 i Locknevi C/4.",
+  "gunnilla-jonsdotter": "Läs dopen i Locknevi januari till juli 1753 (C/3, bild 101 till 104) och 1752. Sök också hennes död i Frödinges dödbok före 1820, för födelseort och föräldrar.",
   "anders-ottosson-skuttersta": "Leta upp Skuttersta i Blackstads husförhörslängd A I/2 (C0026739) för födelseår och födelseort.",
   "sara-nilsdotter-skuttersta": "Leta upp Skuttersta i Blackstads husförhörslängd A I/2 (C0026739) för födelseår och födelseort.",
   "anders-sunesson-1759": "Läs dödsnotisen 17 juni 1827 i Vimmerby och hushållet Stormen i Vimmerby landsförsamling A I/7 och A I/8 (C0029052, C0029053) för födelsesocknen.",
-  "catharina-nilsdotter-1781": "Läs dopen i mars 1781 i Vimmerby C I/5, från bild C0029040_00175 och några bilder framåt.",
   "sergeant-lomberg": "Beställ generalmönsterrullorna för Kalmar regemente kring 1810 hos Krigsarkivet och sök en sergeant Lomberg född 1789. Läs också Västerviks dop 1789 (C/5, C0029263) med inloggning.",
-  "anders-thunberg": "Sök Anders Fredrik Tunberg eller Thunberg i Stockholms stadsarkivs databas över Allmänna barnhusets rullor 1798 till 1916: nummer 135 år 1808 och nummer 1965 åren 1812 till 1813. När moderns namn är känt, sök födelsen 25 juni 1801 i Stockholms församlingar."
+  "anders-thunberg": "Sök Anders Fredrik Tunberg eller Thunberg i Stockholms stadsarkivs databas över Allmänna barnhusets rullor 1798 till 1916: nummer 135 år 1808 och nummer 1965 åren 1812 till 1813. När moderns namn är känt, sök födelsen 25 juni 1801 i Stockholms församlingar.",
+  "nils-jonsson-vimmerby-1781": "Läs gårdens namn i dopet 1781 (Vimmerby C I/5, C0029040_00176) och leta upp familjen i Vimmerby landsförsamlings husförhörslängder 1770 till 1788 (A I/2, C0029047), där ålder och födelsesocken bör stå. Knabbarp, där en fadder bodde, finns på bild 391.",
+  "torsten-hansson-rafshult": "Hitta hans död i Locknevis dödböcker. 1758 till juni 1770 är genomsett utan träff (C/4, bild 134 till 142), fortsätt i bild 142 och framåt och se även åren 1754 till 1757 i C/3. Åldern där avgör om han är samme man som gifte sig 1722. Sök i så fall dopet före 1702 i C/1, med en far som heter Hans.",
+  "lisken-svensdotter-rafshult": "Sök hennes dop omkring 1720 till 1735 i Locknevi C/2 och C/3, med en far som heter Sven i Söderången, och hennes död efter 1758 i C/4."
  },
  "stopp": {
-  "johan-fredrik-andersson-golpan": "Hans föräldrar är funna i Vimmerby. Efter juli 1854 är han inte följd, och prästen i Västrum trodde att han var i Stockholm. Åren 1835 till 1844 är också en lucka: Lönneberga är inte uppsökt och i Vimmerby A I/11 är ingen sida läst.",
-  "lena-cajsa-andersdotter-1784": "Föräldrarna är funna i Blackstads födelsebok 1784. Hennes egen död är inte uppsökt. Sista spåret är Hvenaholm i Frödinge 1847.",
-  "nils-torstensson-1758": "Föräldrarna är funna i Locknevis födelsebok 1758. Hans egen död är inte uppsökt. Sista spåret är Åkroken i Frödinge 1826.",
-  "gunnilla-jonsdotter": "Födelseboken 1784 ger bara åldern 30 år, inte var hon föddes. Hennes dop omkring 1754 är inte uppsökt. Dödsnotisen är inte heller uppsökt, den bör ligga före 1820.",
-  "torsten-hansson-rafshult": "Bara sonens dop 1758 är läst. Ålder, vigsel och död är inte uppsökta.",
-  "lisken-svensdotter-rafshult": "Bara sonens dop 1758 är läst. Ålder, vigsel och död är inte uppsökta.",
+  "gunnilla-jonsdotter": "Födelseboken 1784 ger bara åldern 30 år, inte var hon föddes. Dopen i Locknevi från augusti 1753 till mars 1755 är lästa utan någon Gunnilla. Dödsnotisen är inte uppsökt, den bör ligga före 1820.",
+  "torsten-hansson-rafshult": "Vigseln 1753 säger varken ålder, fars namn eller att han var änkling. Dödsnotisen är inte hittad 1758 till juni 1770.",
+  "lisken-svensdotter-rafshult": "Vigseln 1753 ger en by men inte ålder eller far. Dop och död är inte uppsökta.",
   "anders-ottosson-skuttersta": "Bara dotterns dop 1784 är läst. Familjen är inte uppsökt i Blackstads husförhörslängd.",
   "sara-nilsdotter-skuttersta": "Bara dotterns dop 1784 är läst. Familjen är inte uppsökt i Blackstads husförhörslängd.",
   "anders-sunesson-1759": "Födelsesocknen i längden går inte att läsa. Dödsnotisen 1827 och Hvena före 1810 är inte uppsökta.",
-  "catharina-nilsdotter-1781": "Födelsedagen är känd, men dopet är inte uppslaget. Vi hann hitta var 1781 ligger i boken men läste inte sidorna.",
   "sergeant-lomberg": "Förnamnet är inte säkert och ingen källa binder honom till dottern. Kalmar regementes rullor från omkring 1810 hittade vi inte skannade hos Riksarkivet. Dopboken för Västervik 1770 till 1804 krävde inloggning och är inte läst.",
   "cajsa-rabb": "Hon är bara känd från dotterns dödsnotis. Ingen Rabb eller Lomberg finns i dopen vi läste: Loftahammar februari 1810 till juni 1813, och tiden kring januari 1812 i Lofta, Västra Ed, Östra Ed, Gladhammar och Västervik. Loftahammars längd 1814 till 1816 är läst till bild 86 av 109 utan träff.",
-  "anders-thunberg": "Föräldrarna står inte i kyrkböckerna, eftersom han kom från Allmänna barnhuset. De bör stå i barnhusets rulla över äldre barn, volym D 2 CA/3 för 1807 och 1808, nummer 135 år 1808. Fosterplatsen bör stå i rullan över barn utanför barnhuset, volym D 2 H/5 för 1812 och 1813, nummer 1965. De rullorna är inte skannade hos Riksarkivet utan finns hos Stockholms stadsarkiv, vars databas inte svarade när vi försökte.",
-  "maja-lena-carlsdotter-1830": "Hon är Anders Fredriks första hustru och inte anmoder till Ingrid, så hennes föräldrar är inte sökta. Dopboken i Lofta 1830 är nästa ställe att leta."
+  "anders-thunberg": "Föräldrarna står inte i kyrkböckerna där han bodde, eftersom han kom från Allmänna barnhuset. De bör stå i barnhusets rulla över äldre barn, volym D 2 CA/3 för 1807 och 1808, nummer 135 år 1808. Fosterplatsen bör stå i rullan över barn utanför barnhuset, volym D 2 H/5 för 1812 och 1813, nummer 1965. De rullorna är inte skannade hos Riksarkivet utan finns hos Stockholms stadsarkiv, vars databas inte svarade när vi försökte. Vi har också letat efter en Anders född kring 25 juni 1801 i dopböckerna för Hedvig Eleonora och Kungsholmen och för barn utom äktenskapet i Katarina, Klara, Adolf Fredrik och Maria, utan träff. Efternamnet Thunberg finns inte heller 1801 i registren för Storkyrkan, Katarina och Jakob.",
+  "maja-lena-carlsdotter-1830": "Hon är Anders Fredriks första hustru och inte anmoder till Ingrid, så hennes föräldrar är inte sökta. Dopboken i Lofta 1830 är nästa ställe att leta.",
+  "nils-jonsson-vimmerby-1781": "Bara dotterns dop 1781 är läst. Gårdens namn är svårt att läsa, och familjen fanns inte på de sidor vi gick igenom i husförhörslängden 1770 till 1788 (C0029047, bild 388 och 391 till 393 och 395)."
  }
 }

@@ -63,6 +63,8 @@ const grundkarta = async (el, rutan, natet, nyStil = () => {}) => {
 };
 const ruta = l => l.reduce((b, o) => b.extend([o.lon, o.lat]), new LngLatBounds());
 
+const HUS = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3 2.5 11h2.8v9.5h5V15h3.4v5.5h5V11h2.8z" fill="currentColor"/></svg>';
+// kvar: något på orten finns kvar att se (husmärke och fet stil). hus: markören är själva platsen.
 // Släktens karta. orter: [{namn, lon, lat, folk:[id], farg, ring}], band: [{fran, till, farg}], personer(ort) ger texten i rutan.
 export const slaktkarta = async ({el, start, natet, personer}) => {
   let orter = [], band = [], nyckel = "", markorer = [], grupp = {}, vidZoom = -9;
@@ -81,7 +83,7 @@ export const slaktkarta = async ({el, start, natet, personer}) => {
     return g;
   };
   const rita = () => {
-    const g = gruppera(), ny = JSON.stringify(g.map(q => [q.ort.namn, q.orter.length, q.folk.size, q.ort.farg, q.ort.ring])); vidZoom = m.getZoom();
+    const g = gruppera(), ny = JSON.stringify(g.map(q => [q.ort.namn, q.orter.length, q.folk.size, q.ort.farg, q.ort.ring, q.orter.map(o => +!!o.kvar).join("")])); vidZoom = m.getZoom();
     grupp = {}; for (const q of g) for (const o of q.orter) grupp[o.namn] = q.ort;
     // Namnet läggs där det får plats: höger, vänster, över eller under. Annars syns det när man zoomar in.
     const upptaget = g.map(q => [q.x - q.r, q.y - q.r, q.x + q.r, q.y + q.r]), ledig = r => !upptaget.some(q => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
@@ -92,9 +94,9 @@ export const slaktkarta = async ({el, start, natet, personer}) => {
     const lagen = ny + g.map(q => q.sida).join(); if (lagen !== nyckel) {
       nyckel = lagen; markorer.forEach(k => k.remove());
       markorer = g.map(q => {
-        const k = document.createElement("button"), n = document.createElement("span"), fler = q.orter.length - 1; k.type = "button"; k.className = "ortm" + (q.orter.some(o => o.ring) ? " ring" : ""); k.style.cssText = `--f:${q.ort.farg};--d:${2 * q.r}px`; k.textContent = q.folk.size;
-        k.setAttribute("aria-label", `${q.ort.namn}${fler ? ` och ${fler} ${fler === 1 ? "ort" : "orter"} till` : ""}, ${q.folk.size} ${q.folk.size === 1 ? "person" : "personer"}${fler ? ", zooma in" : ""}`); k.title = q.orter.slice(0, 8).map(o => o.namn).join("\n") + (fler > 7 ? "\nmed flera" : "");
-        n.className = "ortn " + q.sida; n.textContent = q.text; n.hidden = !q.sida; k.append(n); k.addEventListener("click", e => { e.stopPropagation(); fler ? narmare(q) : oppna(q.ort); });
+        const k = document.createElement("button"), n = document.createElement("span"), fler = q.orter.length - 1, kvar = q.orter.some(o => o.kvar), [en, flera] = q.ort.hus ? ["plats", "platser"] : ["person", "personer"]; k.type = "button"; k.className = "ortm" + (q.orter.some(o => o.ring) ? " ring" : "") + (q.ort.hus ? " hus" : kvar ? " kvar" : ""); k.style.cssText = `--f:${q.ort.farg};--d:${2 * q.r}px`; if (q.ort.hus && !fler) k.innerHTML = HUS; else k.textContent = q.folk.size;
+        k.setAttribute("aria-label", `${q.ort.namn}${fler ? ` och ${fler} ${fler === 1 ? "ort" : "orter"} till` : ""}, ${q.folk.size} ${q.folk.size === 1 ? en : flera}${kvar && !q.ort.hus ? ", något finns kvar att se" : ""}${fler ? ", zooma in" : ""}`); k.title = q.orter.slice(0, 8).map(o => o.namn).join("\n") + (fler > 7 ? "\nmed flera" : "");
+        n.className = "ortn " + q.sida + (q.ort.kvar ? " fet" : ""); n.textContent = q.text; n.hidden = !q.sida; k.append(n); k.addEventListener("click", e => { e.stopPropagation(); fler ? narmare(q) : oppna(q.ort); });
         return new Marker({element:k}).setLngLat([q.ort.lon, q.ort.lat]).addTo(m);
       });
       // Kartans egna namn göms där vi redan har skrivit samma namn
