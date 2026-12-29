@@ -121,6 +121,22 @@ input[type=range]{width:100%;accent-color:var(--guld);height:32px}
 #platslista>ul>li{border-top:1px solid var(--linje);padding:14px 0 18px}#platslista>ul>li>.platslank{font-size:20px;line-height:1.3;min-height:32px}#platslista p{margin:4px 0 0}#platslista .forkl{margin:8px 0 0;gap:4px 18px}
 #stalle .knapp{display:inline-flex;align-items:center;text-decoration:none;color:inherit}#stalle .knapp:hover{color:var(--guld)}#stalle summary{padding:10px 0;cursor:pointer;color:var(--guld)}
 
+/* Släkten i siffror. Prickarna och staplarna har bläckets färg: guld, blått och rosa betyder redan vem som hittade uppgiften */
+#siffror .in{position:relative}#siffror h3{font-size:23px;line-height:1.25;margin:0 0 8px}#siffror .stycke{margin-top:clamp(44px,5vw,64px)}#siffror p .lank{display:inline;padding:0;text-align:left}
+.sf2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(44px,5vw,64px) 64px}.sf2>div{min-width:0}
+.diagram{margin:14px 0 6px}.diagram svg{display:block;max-width:100%;overflow:visible}.diagram svg[tabindex]{cursor:pointer}
+.diagram .axel{font-size:14px;fill:var(--dov);font-variant-numeric:tabular-nums}.diagram .radnamn,.diagram .varde{font-size:15.5px}.diagram .varde{font-weight:400}.diagram .namnt{font-size:15px;paint-order:stroke;stroke:var(--djup);stroke-width:4px}.diagram .snittal{font-size:17px;font-weight:600;paint-order:stroke;stroke:var(--djup);stroke-width:4px}
+.stodlinje{stroke:#3b3435;stroke-width:1}.baslinje{stroke:#6d6461;stroke-width:1}.markor{stroke:var(--vit);stroke-width:1.5}
+.full{fill:#b9ada0;stroke:var(--djup);stroke-width:1.5}.tom{fill:var(--djup);stroke:#b9ada0;stroke-width:1.75}.snitt{stroke:var(--vit);stroke-width:3;stroke-linecap:round}.vald{fill:none;stroke:var(--vit);stroke-width:2}
+.stapel{fill:#b9ada0}.stapel.topp{fill:var(--vit)}g:hover>.stapel,g:focus-visible>.stapel{fill:var(--vit)}.stang{stroke:#6d6461;stroke-width:2}.yta{fill:#b9ada0;opacity:.16}.linje{fill:none;stroke:#b9ada0;stroke-width:2;stroke-linejoin:round}
+#siffertips{position:absolute;z-index:4;pointer-events:none;max-width:300px;padding:8px 12px;background:var(--yta);border:1px solid var(--dov);border-radius:3px;font-size:15px;line-height:1.35}#siffertips b{display:block;font-weight:600}#siffertips span{color:var(--dov)}
+#siffror details{margin-top:6px}#siffror summary{cursor:pointer;min-height:40px;display:inline-flex;align-items:center;color:var(--dov);font-size:15px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--linje)}#siffror summary:hover{color:var(--guld)}#siffror details .scroll{max-height:380px;overflow:auto;border-block:1px solid var(--linje)}#siffror details td:first-child,#siffror details th:first-child{width:9em}
+#sf-rekord{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 44px}#sf-rekord li{border-top:1px solid var(--linje);padding:16px 0 26px}#sf-rekord h4{margin:0;font-size:16px;font-weight:400;color:var(--dov)}#sf-rekord p{margin:4px 0 0}#sf-rekord .varde{font-size:31px;line-height:1.15;font-weight:300;margin:2px 0 6px}#sf-rekord .lank,#sf-rekord .platslank{font-weight:600}#sf-rekord .liten :is(.lank,.platslank){font-weight:400;font-size:inherit}
+#sf-nar-rubrik{font-size:21px;line-height:1.3;margin:18px 0 4px;max-width:none}#sf-nar-rubrik b{font-size:40px;font-weight:300;margin-right:8px;font-variant-numeric:tabular-nums}#sf-nar-t{min-height:3.2em}#sf-kurva{margin:14px 0 0;cursor:pointer}#sf-ar{display:block;margin:0 0 14px}
+#sf-hande{display:flex;flex-wrap:wrap;gap:8px}#sf-hande .knapp{font-size:15px;padding:0 13px}#sf-hande b{font-weight:600}
+.fdag{display:flex;gap:10px;margin:14px 0}.fdag select{min-height:46px;padding:8px 12px;background:var(--yta);border:1px solid var(--linje);border-radius:3px}
+@media(max-width:600px){#sf-hande{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 8px}#sf-hande .knapp{flex:none}}
+
 /* Lista */
 .sok{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .sok input,.sok select,form input,form select,form textarea{min-height:46px;padding:8px 12px;background:var(--yta);border:1px solid var(--linje);border-radius:3px;font-size:16px;width:100%}
@@ -210,7 +226,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 
 <div id="rad"><div class="in">
   <div id="vem" role="group" aria-label="Visa vem som har hittat uppgifterna"></div>
-  <nav aria-label="Avsnitt"><a class="gor" href="#bidra">Fyll i</a><a href="#trad-del">Träd</a><a href="#karta-del">Karta</a><a href="#platser">Platser</a><a href="#kallor">Källor</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
+  <nav aria-label="Avsnitt"><a class="gor" href="#bidra">Fyll i</a><a href="#trad-del">Träd</a><a href="#karta-del">Karta</a><a href="#platser">Platser</a><a href="#siffror">Siffror</a><a href="#kallor">Källor</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
 </div></div>
 
 <main>
@@ -277,6 +293,36 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
   <div id="platslista"></div>
 </div></section>
 
+<section id="siffror" class="band djup"><div class="in">
+  <div id="siffertips" role="status" hidden></div>
+  <h2>Släkten i siffror</h2>
+  <p>Allt räknas fram ur trädet när sidan öppnas, så siffrorna ändras när någon fyller på. Klicka på en prick eller ett namn så öppnas personen.</p>
+
+  <div class="stycke"><h3>Så gamla blev de</h3><p id="sf-alder-t"></p><div id="sf-alder" class="diagram"></div>
+    <p class="liten">Snittet säger inte hur gamla folk blev i allmänhet. Nästan alla här är förfäder, och de levde åtminstone tills de hade fått barn. De äldsta böckerna börjar dessutom på 1650-talet eller senare, så den som föddes på 1600-talet och dog ung syns sällan.</p><details id="sf-alder-tab"></details></div>
+
+  <div class="stycke"><h3>Så många barn fick de</h3><p id="sf-barn-t"></p><div id="sf-barn" class="diagram"></div><p class="liten" id="sf-barn-n"></p><details id="sf-barn-tab"></details></div>
+
+  <div class="stycke"><h3>Rekordboken</h3><ul id="sf-rekord"></ul></div>
+
+  <div class="stycke"><h3>Vem levde när?</h3><p>Dra i reglaget eller välj en händelse.</p>
+    <div id="sf-hande" role="group" aria-label="Händelser"></div>
+    <p id="sf-nar-rubrik"></p><p id="sf-nar-t" aria-live="polite"></p>
+    <div id="sf-kurva" class="diagram"></div><input type="range" id="sf-ar" min="1610" max="2026" step="1" aria-label="År">
+    <details id="sf-nar-tab"></details><p class="liten">Den som saknar dödsår räknas till och med det sista året som personen nämns.</p></div>
+
+  <div class="stycke sf2">
+    <div><h3>Bröllop på hösten</h3><p id="sf-man-t"></p><div id="sf-man" class="diagram"></div></div>
+    <div><h3>Ålder vid bröllopet</h3><p id="sf-gift-t"></p><div id="sf-gift" class="diagram"></div><p class="liten">Öppen prick är kvinnor och fylld är män, efter när de föddes.</p></div>
+    <div><h3>Vanligaste namnen</h3><p id="sf-namn-t"></p><h4>Kvinnor</h4><div id="sf-namn-k" class="diagram"></div><h4>Män</h4><div id="sf-namn-m" class="diagram"></div><p class="liten" id="sf-ensam"></p></div>
+    <div id="sf-kedja-del"><h3>Sex liv tillbaka till 1600-talet</h3><p id="sf-kedja-t"></p><div id="sf-kedja" class="diagram"></div></div>
+    <div><h3>Född i samma socken som föräldrarna</h3><p id="sf-flytt-t"></p><div id="sf-flytt" class="diagram"></div><p class="liten">Den som kom långt ifrån är svårare att hitta föräldrar till. Därför kan andelen ha varit lägre på riktigt.</p></div>
+    <div><h3>Så mycket av trädet är hittat</h3><p id="sf-led-t"></p><div id="sf-led" class="diagram"></div></div>
+  </div>
+
+  <div class="stycke"><h3>Vem delar du födelsedag med?</h3><div class="fdag"><select id="sf-dag" aria-label="Dag"></select><select id="sf-manad" aria-label="Månad"></select></div><p id="sf-fdag-svar" aria-live="polite"></p><p class="liten">Datum före 1753 följer den gamla kalendern.</p></div>
+</div></section>
+
 <section id="kallor" class="band"><div class="in">
   <h2>Personer och källor</h2>
   <p>Släktskapet räknas från <span data-namn="mitt">mittpersonen</span>. Varje uppgift går att spåra till en sida i boken, en bild hos Riksarkivet eller den släkting som lade in den. Uppgifter som bara finns i boken är märkta så tills originalet är läst.</p>
@@ -306,5 +352,6 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 <script src="data.js"></script>
 <script src="orter.js"></script>
 <script src="sida.js"></script>
+<script src="siffror.js"></script>
 </body>
 </html>

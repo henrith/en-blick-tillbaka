@@ -41,6 +41,9 @@ for q in PLATSER:
     if q.get("typ") not in ("kyrka", "annat") and q.get("status") != "osäkert" and q.get("egetlage", True):
         for o in q.get("orter", []): ORT.setdefault(o, dict(lat=q["lat"], lon=q["lon"], kalla=q.get("lagekalla", "")))
 
+# Antal barn per par, räknat i källorna. Används bara till statistiken.
+BARN = las(ROT / "data/barn.json")["par"] if (ROT / "data/barn.json").exists() else []
+
 # ---------- 2. Fynden läggs ovanpå boken ----------
 NYTT_NAMN = {"sara", "stina-a"}               # här ger arkivet ett annat namn än boken
 STATUS = {"belagt", "troligt", "osäkert", "slakt"}
@@ -159,8 +162,18 @@ for q in PLATSER:
     fel += [f"{vad}: ingen i trädet har orten {o}" for o in q.get("orter", []) if o not in orter]
     if q.get("socken") and not any(o.split(", ")[-1] == q["socken"] for o in orter): fel.append(f"{vad}: ingen i trädet har socknen {q['socken']}")
 
+sett = set()
+for q in BARN:
+    par = (q.get("far"), q.get("mor")); vad = f"data/barn.json, {par[0]} och {par[1]}"
+    if par[0] not in P or par[1] not in P: fel.append(f"{vad}: personen saknas"); continue
+    if P[par[0]]["levande"] or P[par[1]]["levande"]: fel.append(f"{vad}: levande personer räknas ur trädet och ska inte stå här")
+    if par in sett: fel.append(f"{vad}: paret står två gånger")
+    sett.add(par); kanda = sum((b["far"], b["mor"]) == par for b in P.values())
+    if not isinstance(q.get("antal"), int) or q["antal"] < max(1, kanda): fel.append(f"{vad}: antal är {q.get('antal')} men trädet har {kanda} barn")
+    if not q.get("bilder"): fel.append(f"{vad}: skriv bildnumret där barnen är räknade")
+
 # ---------- 6. Skriv filen ----------
-ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, platser=PLATSER, steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
+ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, platser=PLATSER, barn=[[q["far"], q["mor"], q["antal"], bool(q.get("alla"))] for q in BARN], steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
 text = json.dumps(ut, ensure_ascii=False, indent=0).replace("<", "\\u003c")
 if priv["boktitel"] != "Boken": text = re.sub(r"\b[Bb]oken, s\.", priv["boktitel"] + ", s.", text)
 (ROT / "site/data.js").write_text("window.SLAKT=" + text + ";\n", encoding="utf-8")

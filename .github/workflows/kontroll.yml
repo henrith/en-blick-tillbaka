@@ -19,6 +19,6 @@ jobs:
       - name: Inget privat i repot
         run: python3 verktyg/kontroll.py
       - name: Koden går att läsa
-        run: node --check site/sida.js && node --check --input-type=module < site/kartan.js
+        run: node --check site/sida.js && node --check site/siffror.js && node --check --input-type=module < site/kartan.js
       - name: Prova lösenordsskyddet
         run: npm ci --prefix webb && node verktyg/prov.mjs

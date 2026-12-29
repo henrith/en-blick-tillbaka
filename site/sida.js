@@ -823,9 +823,11 @@ $("datum").textContent = "Uppdaterad " + new Date(D.uppdaterad + "T12:00").toLoc
 if (PRIVATA_NAMN) for (const [k, n] of [["mitt", fornamn(P[MITT])], ["mitthel", P[MITT].namn.split(",")[0]], ["make", fornamn(P[MAKE])], ["bok", GRUND.boktitel]]) document.querySelectorAll(`[data-namn=${k}]`).forEach(e => e.textContent = n);
 
 // ---------- Rita allt ----------
-const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
+const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); window.ritaSiffror?.(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
 allt();
 try { const s = JSON.parse(localStorage.getItem("bidrag") || "{}"); falt.forEach(f => { if (s[f] != null && s[f] !== "") $(f).value = s[f]; }); if ($("b-person").selectedIndex < 0) $("b-person").value = ""; if ($("b-till").selectedIndex < 0) $("b-till").value = ""; visaFalt(); } catch {}
 centrera();
 const ro = new ResizeObserver(() => { ritaBage(); }); ro.observe($("start"));
+// Det som siffror.js behöver härifrån. nu() ger trädet som det ser ut just nu, med släktens tillägg.
+window.SLAKTVERK = {$, esc, GRUND, MITT, MAKE, PLATSER, upp, fodd, dod, fodort, fodplats, kart, nar, levnad, sista, folkVid, antalLed, platslank, barnTill, fornamn, enligt, visa, nu:() => ({P, ORT, ANOR, alla})};
 }

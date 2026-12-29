@@ -97,6 +97,16 @@ Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, 
 - **`status`:** `belagt` när en pålitlig källa visar att huset eller miljön finns kvar och är från släktens tid. `troligt` när byn eller gården finns kvar men husens ålder inte är visad. `osäkert` när läget eller kopplingen är en gissning. Skriv då alltid i `osakert` vad som saknas.
 - Skriv aldrig vem som äger, bor på eller driver platsen i dag, och länka inte till privatpersoners sidor eller bostadsannonser.
 
+## Antal barn
+
+`data/barn.json` säger hur många barn varje par fick och används bara till siffrorna på sidan. Där räknas också de barn som inte har någon egen ruta i trädet.
+
+- **`far`, `mor`:** id på föräldrarna. Bara döda personer. Familjer där alla barn finns i trädet räknas av sig själva.
+- **`antal`:** så många barn som källan visar, minst så många som i trädet.
+- **`alla`:** `true` bara när källan själv anger hela antalet, till exempel "med henne 7 barn" i en dödbok. `false` när du har räknat dem i en husförhörslängd eller födelsebok.
+- **`bilder`:** bildnumren där barnen står.
+- Vet du bara om ett enda barn, och källan inte säger att det var det enda, ska paret inte stå här.
+
 ## Källor och hur de nås
 
 - Skannade kyrkböcker finns hos Riksarkivet, `https://sok.riksarkivet.se/bildvisning/<bildid>_<fem siffror>`. De läses i en vanlig webbläsare. Sajten släpper oftast inte in automatiska hämtningar. Försök inte ta dig runt det, och kryssa aldrig i "Jag är inte en robot". Be användaren öppna sidan.
@@ -111,6 +121,7 @@ Sidan är vanlig HTML, CSS och JavaScript utan byggsteg eller ramverk. Håll det
 
 - `site/index.html`: innehåll och utseende. Färgerna kommer från bokens omslag: varmsvart, solgult, vitt, blått.
 - `site/sida.js`: släktord, tidsbåge, träd, lista, personruta, ifyllning och ändringslogg. Det släkten fyller i sparas som en rad händelser, och det senaste gäller. Ett ångrat tillägg märks som borttaget men raderas aldrig, så att det går att lägga tillbaka.
+- `site/siffror.js`: avsnittet Släkten i siffror. Allt räknas fram ur trädet varje gång det ritas, och hjälpfunktionerna kommer från `sida.js` genom `window.SLAKTVERK`. Diagrammen är i bläckets färg, för guld, blått och rosa betyder redan vem som hittade en uppgift.
 - `site/forska.html`: hur släkten forskar vidare med en AI, och prompterna att kopiera. Ändras arbetssättet här i filen, ändra även där.
 - `site/kartan.js`: kartan, med MapLibre och OpenFreeMap. `site/karta.js` är en enklare reservkarta när kartbilden inte går att nå.
 - `site/maplibre-gl*` är MapLibre 6.21.0, oförändrad. Ändra inte i filerna.

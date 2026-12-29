@@ -6,7 +6,7 @@ import { avtryck, inloggad, nyKaka, rattLosenord, tomKaka } from "../lib/las.js"
 import { giltigtId, laggTill, laggTillbaka, lista, taBort } from "../lib/tillagg.js";
 import { loginsida } from "../lib/loginsida.js";
 
-const FILER = { "": "index.html", ...Object.fromEntries(["index.html", "forska.html", "forska.js", "sida.js", "data.js", "kartan.js", "karta.js", "orter.js", "maplibre-gl.mjs", "maplibre-gl-worker.mjs", "maplibre-gl.css"].map(f => [f, f])) };
+const FILER = { "": "index.html", ...Object.fromEntries(["index.html", "forska.html", "forska.js", "sida.js", "siffror.js", "data.js", "kartan.js", "karta.js", "orter.js", "maplibre-gl.mjs", "maplibre-gl-worker.mjs", "maplibre-gl.css"].map(f => [f, f])) };
 const TYP = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8" };
 const SKYDD = {
   "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex, nofollow, noarchive", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin", "X-Frame-Options": "DENY",
