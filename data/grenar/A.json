@@ -2593,6 +2593,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00147",
      "lasning": "1778: Elin. Jaen Jönssons och Hustru Stina (40) Olofs Dotters i Sundtorp, föd. d. 22, dop. Dca Rogate. M.F.F. Pähr Jacobs i Ölfvingstorp",
      "styrker": "Systern Elin, samma föräldrar och moderns ålder"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 1",
+     "bild": "C0028235_00007",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00007",
+     "lasning": "Åhr 1759 Wigde. d. 4 Jun: dr Johan Jönß: ifr: Sundtorp med pig: Stina(?) olsd. i Österhult",
+     "styrker": "Vigseldagen, hans hemby Sundtorp och hennes hemby Österhult"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/4 (1732-1764)",
+     "sida": "sida 287",
+     "bild": "C0027957_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00152",
+     "lasning": "Karin. Född i Sundtorp d. 14. Sept. Fadren Johan Jönßon, modren H: Kirsten Olofsdotter; döpt Dom. 16 Trinit: Faddrar woro Olof Bengtßon i Ölfwingtorp, dr. Jon Larßon i Sundtorp, H. Maria Larsdott. i Hagby, p. Elin Olofsdotter i Ölfwingtorp.",
+     "styrker": "Dottern Karin 1760, föräldrarna och hembyn"
     }
    ],
    "uppgifter": [
@@ -2616,6 +2634,13 @@
      "ar": 1785,
      "ort": "Sundtorp, Ljungby",
      "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "gift",
+     "text": "4 juni 1759 med Kjerstin Olofsdotter från Österhult",
+     "ar": 1759,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
@@ -2623,14 +2648,14 @@
    "id": "kjerstin-olofsdotter-1738",
    "namn": "Kjerstin Olofsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-larsson-osterhult",
+   "mor": "kerstin-olofsdotter-osterhult",
    "makar": [
     "jaen-jonsson-sundtorp"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Dopboken kallar henne Stina 1776 och 1778, men Kirsten 1761 och Kjerstin i längderna. Åldrarna 1776, 1778, 1783 och 1795 pekar alla på 1737 till 1739.",
+   "anm": "Hon kallas både Kirsten och Stina i böckerna. Vigseln 1759 säger att hon kom från Österhult, och åldrarna i Ljungby stämmer med dopet sommaren 1737. I Mortorps dopbok 1735 till 1739 finns ingen annan Stina eller Kerstin med en far Olof i Österhult.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -2676,16 +2701,45 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00159",
      "lasning": "1761: Olof. Född i Sundtorp d. 16 Decemb. Fadern Johan Jönsson, modern H. Kirsten Olofsdotter, döpt Dom. p. N.C. Faddrar woro Per Jonsson i Hagby, H. Karin Jönsdotter i Ljungby(?), dr. Per Larsson i Hossmo.",
      "styrker": "Äldsta kända barnet, båda föräldrarna, och att Jaen också skrevs Johan"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 46",
+     "bild": "C0028235_00030",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00030",
+     "lasning": "Dominica IV post. Trinitatis Oluf Larßons barn uthi Österhult Kallades Stina. fadd: Lars olufsons hustru i Kaxgiärde Maria, Carl(?) olufson i Runtorp och Jöns Larsson i Mortorp.",
+     "styrker": "Dopet 1737, fadern Olof Larsson och hembyn Österhult"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 1",
+     "bild": "C0028235_00007",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00007",
+     "lasning": "Åhr 1759 Wigde. d. 4 Jun: dr Johan Jönß: ifr: Sundtorp med pig: Stina(?) olsd. i Österhult",
+     "styrker": "Vigseldagen, hans hemby Sundtorp och hennes hemby Österhult"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/4 (1732-1764)",
+     "sida": "sida 272",
+     "bild": "C0027957_00145",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00145",
+     "lasning": "27. Jöns. Född i Ölfwingtorp. Fadren Danjel Öjerßon(?), modren H. Ingri Månsdotter; döpt Dom. Cantate. Faddrar woro Nils Perßon i Ölfwingtorp, dr. Johan Jönßon i Sundtorp, H. Ingegierd N[oläsligt]dotter i Gundgärde, p. Kirsten Olofsd. i Österhult.",
+     "styrker": "Hon och Jaen var faddrar tillsammans våren 1759, och hon var då piga i Österhult"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/4 (1732-1764)",
+     "sida": "sida 287",
+     "bild": "C0027957_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00152",
+     "lasning": "Karin. Född i Sundtorp d. 14. Sept. Fadren Johan Jönßon, modren H: Kirsten Olofsdotter; döpt Dom. 16 Trinit: Faddrar woro Olof Bengtßon i Ölfwingtorp, dr. Jon Larßon i Sundtorp, H. Maria Larsdott. i Hagby, p. Elin Olofsdotter i Ölfwingtorp.",
+     "styrker": "Dottern Karin 1760, föräldrarna och hembyn"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1738",
-     "ar": 1738,
-     "ort": "",
-     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
-    },
     {
      "typ": "bodde",
      "text": "1761 till 1808",
@@ -2706,6 +2760,27 @@
      "ar": 1808,
      "ort": "Sundtorp, Ljungby",
      "kalla": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)"
+    },
+    {
+     "typ": "född",
+     "text": "döpt fjärde söndagen efter trefaldighet 1737",
+     "ar": 1737,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "4 juni 1759 med Jaen Jönsson från Sundtorp",
+     "ar": 1759,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1759",
+     "ar": 1759,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Ljungby, SE/VALA/00228/C/4 (1732-1764)"
     }
    ]
   },
@@ -3798,7 +3873,7 @@
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Hagbys kyrkböcker börjar 1701, så hans dop är inte bevarat där.",
+   "anm": "Åldern i dödboken 1752 säger att han föddes omkring 1681. Hagbys kyrkböcker börjar 1701, så hans dop är inte bevarat där. Ingen annan Jon Amundsson finns i Hagbys dödbok 1735 till 1756.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -3835,6 +3910,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00132",
      "lasning": "1757 N:3: Sönd: Septuagesima Jon Amundssons Enka, Hustru Karin Jons dotter från N: Hageby, död af ålder och bröstsjuka d: 28. Januarii, g: 86. år.",
      "styrker": "Dödsdag, ålder, hemby och mannens namn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 233",
+     "bild": "C0027279_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00126",
+     "lasning": "År 1752. N:o 1. 2. Sönd: i Fastan Sexmannen Sal: Jon Amundsson ifrån N: Hageby, död ... d: 9. Febr: Hans ålder war 71. år.",
+     "styrker": "Dödsdag, ålder, hemby och uppdraget som sexman"
     }
    ],
    "uppgifter": [
@@ -3851,6 +3935,20 @@
      "ar": 1717,
      "ort": "Norra Hagby, Hagby",
      "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "född",
+     "text": "omkring 1681",
+     "ar": 1681,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "död",
+     "text": "9 februari 1752, 71 år",
+     "ar": 1752,
+     "ort": "Norra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
     }
    ]
   },
@@ -3907,6 +4005,13 @@
      "ar": 1757,
      "ort": "Norra Hagby, Hagby",
      "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1703, i en by som skrivs ungefär Gresiöla (svårläst)",
+     "ar": 1703,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
     }
    ]
   },
@@ -3963,14 +4068,14 @@
    "id": "ulrica-asilander-1760",
    "namn": "Ulrica Asilander",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "philip-assilander",
+   "mor": "christina-olofsdotter-binga",
    "makar": [
     "jonas-persson-yxneberga"
    ],
    "yrke": "piga i prostgården i Ljungby",
    "status": "troligt",
-   "anm": "Dopboken 1784 nämner inte mammans namn men säger att hon var 24 år. Ulrica gifte sig med Jonas Persson i Yxneberga nio månader tidigare.",
+   "anm": "Dopboken 1784 nämner inte mammans namn men säger att hon var 24 år, och Ulrica gifte sig med Jonas Persson nio månader tidigare. Hennes egna föräldrar är bara troliga: efternamnet är mycket ovanligt, och Philip och Christina gifte sig i grannsocknen Hossmo i oktober 1758. Hennes dop är inte funnet, så ingen källa säger rakt ut att hon var deras dotter.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -3989,6 +4094,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00057",
      "lasning": "1784 N:13: Dom. 8. post Trinit. Tredingsbruk. Jonas Perss: goßeb. Olof ifr. Yxneberga, född d. 25. Julii. Faddr. Daniel Anderss. i Ljungby, dr. Olof Olsson i Yxneberga, Carl Olss. Hu. Cajsa i Hossmo, Pig. Kirstin Olofsd. i Södr. Hageby. modr. 24 år gl.",
      "styrker": "Exakt samma födelsedag som i längden, och en far med rätt namn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/3 (1783-1794)",
+     "sida": "sida 707",
+     "bild": "C0027916_00361",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027916_00361",
+     "lasning": "1783 d: 14 maji. Doctorn och Prosten, magister Anders Bäckerström 58 ... Pig: Ulrica Asilander 23.",
+     "styrker": "Åldern i maj 1783 och att hon bodde i prostgården"
     }
    ],
    "uppgifter": [
@@ -4654,14 +4768,15 @@
    "id": "kerstin-olofsdotter-osterhult",
    "namn": "Kerstin Olofsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-jonsson-osterhult",
+   "mor": "ingegerd-ingesdotter-osterhult",
    "makar": [
-    "per-jacobsson-osterhult"
+    "per-jacobsson-osterhult",
+    "olof-larsson-osterhult"
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "Är säkert Per Jacobssons hustru i juli 1751, men dopet 1746 nämner inte modern. En Kerstin Olofsdotter i Österhult dog 12 februari 1773, 61 år gammal (C0028235_00167), men hon var då gift, så är det samma person måste hon ha gift om sig efter 1751.",
+   "anm": "Hon är säkert Per Jacobssons hustru i juli 1751, men dopet 1746 nämner inte modern. Att hon är samma Kerstin som 1732 gifte sig med Olof Larsson, begravd 1743, är troligt men inte bevisat: byn och namnet är desamma, och dottern med Per fick namnet Ingärd, som Kerstins mor. Den Kerstin Olofsdotter som dog i Österhult 1773, 61 år, stämmer i ålder med dopet 1711 men var då gift, och eftersom Per dog 1751 måste hon i så fall ha gift om sig en gång till.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4671,6 +4786,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00061",
      "lasning": "Dom: X p: Trinit: [1751] Bondens Per Jacobss: och Kierstin Olufsd:s barn i Österhult, Olof född d. 28 Julii",
      "styrker": "Hustru till Per Jacobsson och mor till en Olof"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 35",
+     "bild": "C0028221_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00033",
+     "lasning": "Domin: 2 Trinit: ... Jtem drängen Olof larßon i Kaxgiäre, med Pigan Kirstin Olofzdotr i Österhult",
+     "styrker": "Vigseln 1732, att han kom från Kaxgärde och hon från Österhult"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 64",
+     "bild": "C0028221_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00049",
+     "lasning": "Feria 2da Nat. Oluf Jönsons i Österhult Kerstin",
+     "styrker": "Dopet annandag jul 1711, fadern och hembyn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 300",
+     "bild": "C0028235_00167",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00167",
+     "lasning": "d: 12 Februarii dog Gifta Hustrun Kerstin Olofsdotter i Österhult ... 61 åhr",
+     "styrker": "Dödsdag 1773 och ålder"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 86",
+     "bild": "C0028235_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00050",
+     "lasning": "Adväntz Söndag [1747] Crisnades Pär Jacobs barn i Östrhultt Kalades Ingärd.",
+     "styrker": "Dottern Ingärd, samma namn som Kerstins mor"
     }
    ],
    "uppgifter": [
@@ -4678,6 +4829,27 @@
      "typ": "bodde",
      "text": "1751",
      "ar": 1751,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "född",
+     "text": "döpt annandag jul 1711",
+     "ar": 1711,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "gift",
+     "text": "1732, andra söndagen efter trefaldighet, med Olof Larsson från Kaxgärde",
+     "ar": 1732,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "troligen 12 februari 1773, 61 år",
+     "ar": 1773,
      "ort": "Österhult, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
@@ -5073,6 +5245,546 @@
      "kalla": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)"
     }
    ]
+  },
+  {
+   "id": "philip-assilander",
+   "namn": "Philip Assilander",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "christina-olofsdotter-binga"
+   ],
+   "yrke": "trädgårdsmästare",
+   "status": "troligt",
+   "anm": "Kopplingen till Ulrica bygger på det ovanliga namnet, tiden och att socknarna gränsar till varandra. Vigseln är säkert läst.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Hossmo, SE/VALA/00141/C/2 (1754-1860)",
+     "sida": "sida 6",
+     "bild": "C0027373_00012",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027373_00012",
+     "lasning": "Wigde i Hosmo Församling Åhr 1758. N:1 den 8 Octobr Trägårdsmästaren Philip Assilander samt pigan Christina Olofs dotter i Binga",
+     "styrker": "Vigseldagen, hans yrke och hennes hemby"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "8 oktober 1758 med Christina Olofsdotter",
+     "ar": 1758,
+     "ort": "Hossmo",
+     "kalla": "Hossmo, SE/VALA/00141/C/2 (1754-1860)"
+    }
+   ]
+  },
+  {
+   "id": "christina-olofsdotter-binga",
+   "namn": "Christina Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "philip-assilander"
+   ],
+   "yrke": "piga",
+   "status": "troligt",
+   "anm": "Hon är mor till Ulrica bara om Ulrica är Philips dotter i detta gifte. Det är troligt men inte bevisat.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Hossmo, SE/VALA/00141/C/2 (1754-1860)",
+     "sida": "sida 6",
+     "bild": "C0027373_00012",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027373_00012",
+     "lasning": "Wigde i Hosmo Församling Åhr 1758. N:1 den 8 Octobr Trägårdsmästaren Philip Assilander samt pigan Christina Olofs dotter i Binga",
+     "styrker": "Vigseldagen, hans yrke och hennes hemby"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1758",
+     "ar": 1758,
+     "ort": "Binga, Hossmo",
+     "kalla": "Hossmo, SE/VALA/00141/C/2 (1754-1860)"
+    },
+    {
+     "typ": "gift",
+     "text": "8 oktober 1758 med Philip Assilander",
+     "ar": 1758,
+     "ort": "Hossmo",
+     "kalla": "Hossmo, SE/VALA/00141/C/2 (1754-1860)"
+    }
+   ]
+  },
+  {
+   "id": "olof-larsson-osterhult",
+   "namn": "Olof Larsson",
+   "kon": "M",
+   "far": "lars-olofsson-kaxgarde",
+   "mor": "maria-ingesdotter-kaxgarde",
+   "makar": [
+    "kerstin-olofsdotter-osterhult"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Han var dräng i Kaxgärde när han gifte sig 1732 och flyttade till hustruns by Österhult. Åldern 37 år i dödboken 1743 stämmer med dopet i Kaxgärde 1706. Hans far fick en son Olof till 1736 i ett senare gifte, men det gäller en halvbror.",
+   "kallor": [
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 46",
+     "bild": "C0028235_00030",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00030",
+     "lasning": "Dominica IV post. Trinitatis Oluf Larßons barn uthi Österhult Kallades Stina. fadd: Lars olufsons hustru i Kaxgiärde Maria, Carl(?) olufson i Runtorp och Jöns Larsson i Mortorp.",
+     "styrker": "Dopet 1737, fadern Olof Larsson och hembyn Österhult"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 35",
+     "bild": "C0028221_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00033",
+     "lasning": "Domin: 2 Trinit: ... Jtem drängen Olof larßon i Kaxgiäre, med Pigan Kirstin Olofzdotr i Österhult",
+     "styrker": "Vigseln 1732, att han kom från Kaxgärde och hon från Österhult"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 265",
+     "bild": "C0028235_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00147",
+     "lasning": "Dom: Sexag: ... dito Oluf Larsson i österhult 37 åhr",
+     "styrker": "Begravningen 1743 och åldern"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 59",
+     "bild": "C0028221_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00046",
+     "lasning": "Dnica Invocavit. Lars Olsons i Kaxgierde Oluff",
+     "styrker": "Dopet 1706, fadern och hembyn"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 86",
+     "bild": "C0028221_00060",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00060",
+     "lasning": "Dominica 7 Trinit: döptes Olof Larsons doter i Österhult Marja",
+     "styrker": "Dottern Marja 1733"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 88",
+     "bild": "C0028221_00061",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00061",
+     "lasning": "Andra dag Juhl döptes Olof Larßons dotr i Österhult och Kallades Karin",
+     "styrker": "Dottern Karin 1734"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "döpt första söndagen i fastan 1706",
+     "ar": 1706,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "gift",
+     "text": "1732, andra söndagen efter trefaldighet, med Kerstin Olofsdotter från Österhult",
+     "ar": 1732,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1733 till 1743",
+     "ar": 1733,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "begravd på söndagen Sexagesima 1743, 37 år",
+     "ar": 1743,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "lars-olofsson-kaxgarde",
+   "namn": "Lars Olofsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "maria-ingesdotter-kaxgarde"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Han gifte sig två gånger, 1704 med Maria Ingesdotter och 1726 med Maria Nilsdotter från Haltorp. Den andra hustrun var fadder när sondottern Stina döptes i Österhult 1737.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 111",
+     "bild": "C0028221_00072",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00072",
+     "lasning": "Dnica 2da p: Tr: Wigdes Lars Olson och Marie Jnges dotter i Kaxgiärde",
+     "styrker": "Vigseln 1704 och hembyn"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 59",
+     "bild": "C0028221_00046",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00046",
+     "lasning": "Dnica Invocavit. Lars Olsons i Kaxgierde Oluff",
+     "styrker": "Dopet 1706, fadern och hembyn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 42",
+     "bild": "C0028221_00037",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00037",
+     "lasning": "Dnica Lætare begrafdes Larses hustru i Kaxgiärde Marja",
+     "styrker": "Den första hustruns begravning 1726, samma år som han gifte om sig"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 120",
+     "bild": "C0028221_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00077",
+     "lasning": "Dnica 16 wigdes Lars Olofßon uti Kaxgiärde med pigan Marje Nilsdoter i Haltorp.",
+     "styrker": "Det andra giftet 1726"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 91",
+     "bild": "C0028221_00062",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00062",
+     "lasning": "Andra Söndagen effter trättonde dagen döptes Lars Olßons barn i Kaxgiärde Olof",
+     "styrker": "Sonen Olof 1736 i det andra giftet"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 259",
+     "bild": "C0028235_00144",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00144",
+     "lasning": "Dom 19 trin: Lars olufson i Kaxgiärde 61. åhr.",
+     "styrker": "Begravningen 1740 och åldern"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1679, efter åldern i dödboken",
+     "ar": 1679,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "1704, andra söndagen efter trefaldighet, med Maria Ingesdotter",
+     "ar": 1704,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "gift",
+     "text": "1726 med Maria Nilsdotter från Haltorp",
+     "ar": 1726,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1704 till 1740",
+     "ar": 1704,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "begravd 19 söndagen efter trefaldighet 1740, 61 år",
+     "ar": 1740,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "maria-ingesdotter-kaxgarde",
+   "namn": "Maria Ingesdotter",
+   "kon": "K",
+   "far": "inge-kaxgarde",
+   "mor": null,
+   "makar": [
+    "lars-olofsson-kaxgarde"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken 1706 nämner bara fadern. Hon är mor till Olof eftersom hon var Lars hustru från 1704 till sin död 1726.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 111",
+     "bild": "C0028221_00072",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00072",
+     "lasning": "Dnica 2da p: Tr: Wigdes Lars Olson och Marie Jnges dotter i Kaxgiärde",
+     "styrker": "Vigseln 1704 och hembyn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 42",
+     "bild": "C0028221_00037",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00037",
+     "lasning": "Dnica Lætare begrafdes Larses hustru i Kaxgiärde Marja",
+     "styrker": "Den första hustruns begravning 1726, samma år som han gifte om sig"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 42",
+     "bild": "C0028221_00037",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00037",
+     "lasning": "Dominica 17 Trinit: ... Dito Lars Olßons lilla Son i Kaxgiärde Jnge",
+     "styrker": "Sonen Inge 1725, som bar namnet Inge efter Marias far"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "1704, andra söndagen efter trefaldighet, med Lars Olofsson",
+     "ar": 1704,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1704 till 1726",
+     "ar": 1704,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "begravd fjärde söndagen i fastan 1726",
+     "ar": 1726,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    }
+   ]
+  },
+  {
+   "id": "inge-kaxgarde",
+   "namn": "Inge Rebb",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Längden från 1688 skriver Inge Rebb i Kaxgärde, ovanför ett överstruket namn, så han kom dit efter att längden börjades. Maria Ingesdotter bodde i Kaxgärde när hon gifte sig 1704, och hennes son fick namnet Inge, men ingen källa säger rakt ut att Inge Rebb var hennes far. En annan Inge, Inge Jönsson i Runtorp, hade också en dotter Maria i samma längd, så kopplingen är bara trolig.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 21",
+     "bild": "C0028221_00026",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00026",
+     "lasning": "Kaxgiärdh: Jnge Rebb [överstruket namn]. Hustrun. [överstruken rad]",
+     "styrker": "Hans fulla namn och hembyn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 18",
+     "bild": "C0028221_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00025",
+     "lasning": "Runtorp: Jnge Jönson, Hustrun, Dottern Marieh(?) ... Jnge Rebb[oläsligt], Hustrun, Pigan Elin",
+     "styrker": "Att han först bodde i Runtorp, och att en annan Inge med dottern Maria bodde där"
+    },
+    {
+     "typ": "Kyrkans gåvolista",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 121",
+     "bild": "C0028221_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00077",
+     "lasning": "Påskadag uthj Åhr 1693 ... Nils [oläsligt] i Runtorp 16 ... Jnge Reb ibm(?) 24",
+     "styrker": "Att han bodde i Runtorp ännu påsken 1693"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 106",
+     "bild": "C0028221_00070",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00070",
+     "lasning": "[oläsligt] Advents Jnge i Kaxgiärde",
+     "styrker": "Begravningen i advent 1718 och hembyn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 111",
+     "bild": "C0028221_00072",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00072",
+     "lasning": "Dnica 2da p: Tr: Wigdes Lars Olson och Marie Jnges dotter i Kaxgiärde",
+     "styrker": "Vigseln 1704 och hembyn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 42",
+     "bild": "C0028221_00037",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00037",
+     "lasning": "Dominica 17 Trinit: ... Dito Lars Olßons lilla Son i Kaxgiärde Jnge",
+     "styrker": "Sonen Inge 1725, som bar namnet Inge efter Marias far"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1693",
+     "ar": 1693,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "begravd i advent 1718",
+     "ar": 1718,
+     "ort": "Kaxgärde, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    }
+   ]
+  },
+  {
+   "id": "olof-jonsson-osterhult",
+   "namn": "Olof Jönsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ingegerd-ingesdotter-osterhult"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Dopet 1711 säger att han var far till en Kerstin i Österhult. Att den Kerstin är hon som gifte sig 1732 bygger på byn och faderns namn.",
+   "kallor": [
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 64",
+     "bild": "C0028221_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00049",
+     "lasning": "Feria 2da Nat. Oluf Jönsons i Österhult Kerstin",
+     "styrker": "Dopet annandag jul 1711, fadern och hembyn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 113",
+     "bild": "C0028221_00073",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00073",
+     "lasning": "Dnica 23 p: Trin Wigdes Oluf Jonson i Österhult och Pigan Jngegiärd Jnges dotter",
+     "styrker": "Vigseln 1709 och hans hemby"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 63",
+     "bild": "C0028221_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00048",
+     "lasning": "Dnica 9 p: Trinit: Oluf Jönsons dotter i Österhult Karin",
+     "styrker": "Dottern Karin 1710"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "1709, 23 söndagen efter trefaldighet, med Ingegerd Ingesdotter",
+     "ar": 1709,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1709 till 1711",
+     "ar": 1709,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    }
+   ]
+  },
+  {
+   "id": "ingegerd-ingesdotter-osterhult",
+   "namn": "Ingegerd Ingesdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-jonsson-osterhult"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Dopboken 1711 nämner bara fadern, men hon och Olof gifte sig två år tidigare. En hustru till Olof Jönsson i Österhult begravdes hösten 1741, 63 år gammal. Det är troligen hon, men namnet står inte där.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688)",
+     "sida": "sida 113",
+     "bild": "C0028221_00073",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00073",
+     "lasning": "Dnica 23 p: Trin Wigdes Oluf Jonson i Österhult och Pigan Jngegiärd Jnges dotter",
+     "styrker": "Vigseln 1709 och hans hemby"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 263",
+     "bild": "C0028235_00146",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00146",
+     "lasning": "Dom: 23 post trinit: ... dito Oluf Jönsons Hust: ifrån Österhult 63 åhr",
+     "styrker": "Troligen hennes begravning 1741 och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "troligen omkring 1678",
+     "ar": 1678,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "1709, 23 söndagen efter trefaldighet, med Olof Jönsson",
+     "ar": 1709,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688)"
+    },
+    {
+     "typ": "död",
+     "text": "troligen begravd hösten 1741, 63 år",
+     "ar": 1741,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
   }
  ],
  "avvikelser": [
@@ -5138,29 +5850,23 @@
   }
  ],
  "steg": {
-  "olof-jonsson-1784": "Mortorps längd för Meltorp (A I/4, volym C0028224) och Arbys längd för Idehult 1806 till 1812 kan skriva ut att han var född i Hagby. Då blir länken säker.",
-  "ulrica-asilander-1760": "Ljungbys dopbok 1759 till 1760 (C0027957, bild 143 till 153) och längden för prostgården 1783 (volym C0027916).",
-  "jonas-persson-yxneberga": "Yxneberga i Hagbys längd 1755 till 1797 (volym C0027267), för ålder och föräldrar.",
-  "kjerstin-olofsdotter-1738": "Vigselboken i Hossmo 1755 till 1761, och Ljungbys längd 1771 till 1782 (volym C0027915) för Sundtorp.",
-  "jaen-jonsson-sundtorp": "Ljungbys längd 1771 till 1782 (volym C0027915) för Sundtorp. Den kan ge hans födelseår och visa om Jöns Aronsson var hans far.",
-  "jons-aronsson-sundtorp": "Ljungbys dopbok 1698 till 1712 (volym C0027955) och dödboken efter 1731 för hans ålder och hustruns namn.",
-  "olof-persson-1737": "Hossmos dopbok 1732 till 1733 och 1739 till 1741 (volym C0027372, bild 32 och 36).",
-  "brita-jonsdotter-1717": "Hennes död efter december 1757 i Hagby är inte eftersökt.",
-  "jon-amundsson-norra-hagby": "Hans död mellan 1737 och 1757 i Hagby (volym C0027279, dödboken från bild 103).",
+  "jonas-persson-yxneberga": "Läs Hagbys dopbok 1785 till 1791 (C0027280) efter fler barn till Jonas och Ulrica, för att se vart de flyttade.",
+  "jons-aronsson-sundtorp": "Läs Ljungbys dödbok efter 1726 (C0027956 och C0027957) efter Jöns själv, för att få hans ålder.",
+  "olof-persson-1737": "Läs Ljungbys dödbok 1737 till 1764 (C0027957, från bild 181) för att se vilken av de två pojkarna från 1737 som levde vidare.",
   "truls-persson-1686": "Läs mantalslängder för Södra Möre härad omkring 1690 till 1715, Mortorps by, och se vem som hade Västergården före Truls.",
   "botil-hakansdotter-1700": "Få vigseln 1715 på bild C0028221_00075 läst av någon som är van vid blekt skrift.",
   "kerstin-persdotter-mortorp": "Leta efter hennes dödsfall efter 1763 i Mortorps dödbok, åldern kan visa vilket dop som är hennes.",
   "per-andersson-runtorp": "Leta efter båda Per Anderssons dödsfall i Runtorp i Mortorp C/1 från 1737, och jämför med mantalslängderna.",
   "nils-persson-vastergarden": "Se i mantalslängderna för 1740-talet om det fanns en eller två Nils Persson i Mortorps by.",
-  "pehr-nilsson-runtorp": "Läs Madesjös dop 1754 till 1756, bild C0028159_00009 till 00021, och sedan samma år i Karlslunda, Ljungby, Arby, Hagby och Voxtorp.",
+  "pehr-nilsson-runtorp": "Följ de två pojkarna i Arbys husförhör 1731 till 1795 (C0026715), för Idehult och Saxsjö, och se om någon av dem flyttade till Mortorp före 1779.",
   "truls-hakansson-runtorp": "Läs mantalslängder och jordeböcker för Runtorp 1670 till 1702 och se om Truls tog över efter Håkan Nilsson.",
   "gertrud-jonsdotter-runtorp": "Leta efter hennes dödsfall efter 1761 i Mortorps dödbok, och efter en Gertrud med en far Jon i dopen 1715 till 1738.",
-  "olof-nilsson-osterhult": "Läs husförhöret 1810 till 1814 (C0028224) för Österhult, och Mortorps dödbok efter 1810 (C0028236 bild 285 till 326).",
-  "per-jacobsson-osterhult": "Läs dopen i Madesjö, Karlslunda och Ljungby 1720 till 1725 efter en Per med en far Jacob, först i och runt Tranetorp.",
-  "kerstin-olofsdotter-osterhult": "Leta efter en ny vigsel för änkan Kerstin i Österhult 1752 till 1760.",
+  "olof-nilsson-osterhult": "Läs Mortorps dödbok efter 1810 (C0028236, bild 285 till 326) efter hans död, åldern kan peka ut rätt dop.",
+  "per-jacobsson-osterhult": "Läs dopen 1722 till 1724 i Arby (C0026729 och C0026730), Hagby (C0027278) och Voxtorp efter en Per med en far Jacob.",
   "per-otteskruv": "Läs mantalslängder för Norra Otteskruv 1715 till 1735 och bouppteckningar efter Per Persson 1721 och Per Månsson 1723.",
   "olof-joransson-rasebo": "Läs dopen i Råsebo 1677 till 1700 i Madesjö C I/1 (C0028157) efter en Olof med en far Jöran.",
-  "karin-rasebo": "Leta efter vigseln mellan Olof Jöransson och Karin i Madesjö före 1708, och hennes dödsfall efter 1740."
+  "karin-rasebo": "Leta efter vigseln mellan Olof Jöransson och Karin i Madesjö före 1708, och hennes dödsfall efter 1740.",
+  "jon-amundsson-norra-hagby": "Läs dopen 1703 till 1716 i Hagby (C0027278, före bild 63) efter Jons barn. En dotter som heter Gertrud, Marja eller Sisla kan peka ut rätt mor."
  },
  "stopp": {
   "jon-jonsson-igelosa-1732": "Dopböckerna i Voxtorp börjar 1714, så hans eget dop finns inte där. Vigseln med Marja Eskilsdotter är inte funnen bland vigslarna från 1714 och framåt. En människa kan pröva mantalslängder och domböcker för Södra Möre före 1719.",
@@ -5172,27 +5878,31 @@
   "tore-olofsson-1692": "Han föddes omkring 1692 och Voxtorps dopbok börjar 1714. En ledtråd är inhysesmannen Olof Larsson i Nanntorp, som dog i december 1728, 73 år gammal (bild C0029167_00077 i dödboken). Ingen källa säger att han var Tores far. En bouppteckning eller dombok kan avgöra det.",
   "ingrid-jonsdotter-1690": "Modern är trolig, men fadern Jon nämns bara genom hennes namn. Dop och vigsel är äldre än Voxtorps böcker. Domböcker för Södra Möre är nästa väg.",
   "elin-persdotter-nanntorp": "Hon är bara känd från sin dödsnotis 1735, som saknar ålder. Hennes dop och vigsel är äldre än Voxtorps böcker, som börjar 1714. En dombok eller bouppteckning för Nanntorp kan ge mannens namn.",
-  "olof-persson-1737": "Han kom från Rinkaby i Hossmo med intyg från Ljungby. Dopen i Hossmo 1734 till 1738 är lästa utan träff. Dopen 1732, 1733 och 1739 till 1741 är inte lästa, och inte heller en genomgång av Ljungby efter en Olof med fadern Per.",
+  "olof-persson-1737": "Tre pojkar passar i ålder. Två är döpta i Ljungby 1737 (C0027957_00017): Olof 13 augusti, son till Pär Olofsson i Qvigerum, och Olof 9 oktober, son till Pär Jönsson i Bottorp. Den tredje är Olof 22 juli 1739, son till Pär Svensson i Södra Rinkaby i Hossmo (C0027372_00036), men en liten son till honom begravdes 1741. Ingen källa säger vilken av dem som flyttade till Hagby.",
   "per-mansson-1711": "Dopen i Hagby 1710 till 1712 är lästa. Den enda möjliga är Per, son till Måns Jonsson i Yxneberga, döpt fjortonde söndagen efter trefaldighet 1712 (bild C0027278_00051). Det är ett år för sent mot åldern i dödboken, så han är inte kopplad. Mantalslängder för Södra Hagby kan visa om Måns Jonsson bodde där.",
-  "jon-amundsson-norra-hagby": "Hagbys böcker börjar 1701 och han gifte sig redan 1703. Hans död före januari 1757 är inte eftersökt och kan ge en ålder. Mantalslängder för Norra Hagby kan visa om fadern Amund hade gården.",
-  "karin-jonsdotter-1671": "Hon var änka när hon gifte sig 1703, och hennes förra hemort går inte att läsa i vigselboken. Dopet är äldre än Hagbys böcker. En människa med vana vid handstilen kan pröva ortnamnet på bild C0027278_00010.",
-  "kjerstin-olofsdotter-1738": "Vigseln med Jaen finns varken i Ljungby 1756 till 1762 eller i Hagby 1758 till 1763. Faddrarna 1761 kom från Hagby och Hossmo, så hon kan ha kommit därifrån. En Kerstin, dotter till Olof Ingesson i Yxneberga, döptes 13 mars 1738, men hon gifte sig med en annan man 1758. Vigselboken i Hossmo 1755 till 1761 är inte läst.",
-  "jons-aronsson-sundtorp": "Ljungbys dopbok från 1698 till 1712 är inte läst, och han kan vara äldre än den. Fadern hette Aron. En människa kan leta efter en Aron i Sundtorp i den boken (volym C0027955) och i mantalslängderna.",
-  "jonas-persson-yxneberga": "Hans ålder och födelsesocken är inte funna. Vigselboken 1783 säger bara att han var dräng och hemmansbrukare i Yxneberga. Hagbys längd 1755 till 1797 för Yxneberga är inte läst för hans hushåll.",
-  "ulrica-asilander-1760": "Hennes föräldrar är inte funna. Namnet Asilander är ovanligt och kan höra till en präst eller en soldat. Dopen i Ljungby 1759 till 1760 är inte lästa efter henne.",
+  "jon-amundsson-norra-hagby": "Fadern hette Amund, men tre änkor efter en Amund i Norra Hagby passar i ålder som hans mor: Gertrud, först gift med Amund Håkansson, begravd 1730, omkring 70 år (C0027278_00118), Marja Larsdotter, begravd nyårsdagen 1731, 72 år (C0027278_00119), och Sisla Pärsdotter, änka efter båtsmannen Amund Giöt, begravd 1733, 76 år (C0027278_00122). Ingen källa säger vilken av dem som var hans mor, så ingen förälder är inlagd. Bothil Amundsdotter från Norra Hagby, gift trettondedagen 1704 (C0027278_00010), kan vara hans syster.",
+  "karin-jonsdotter-1671": "Hon var änka när hon gifte sig 1703. Vigselboken skriver att hon kom ifrån Gresiöla eller liknande (C0027278_00010), troligen samma by som i de senare böckerna läses ungefär Gräsgiöhle (C0027278_00111 och C0027279_00111). Hennes första man är inte känd, och dopet är äldre än Hagbys böcker.",
+  "jons-aronsson-sundtorp": "Hans vigsel är inte funnen. Ljungbys vigslar 1701 till 1717 (C0027955, bild 62 till 71, och C0027956, bild 8 till 11) och Hossmos 1706 till 1723 (C0027372, bild 10 och 11) är lästa i översikt. En Pehr Aronsson bodde i samma by 1721 och 1722 (C0027956_00041 och C0027956_00042) och är troligen hans bror, så fadern Aron kan ha bott i Sundtorp. Ljungbys dödbok 1699 till 1712 (C0027955, bild 85 till 103) har ingen Aron i Sundtorp, bara en Aron Olsson i Råby 1705 (C0027955_00090), och inget knyter honom till Jöns.",
+  "jonas-persson-yxneberga": "Hans ålder och födelsesocken är inte funna. Längden 1766 för Yxneberga, Norra Hagby och Södra Hagby (C0027267, bild 19 till 23, 25 och 26) har ingen son Jonas till någon Per. I längden 1797 för Yxneberga (bild 33) finns varken han eller Ulrica, så de hade flyttat eller dött innan dess.",
   "truls-persson-1686": "Truls dog 1759 och var född omkring 1686, men Mortorps dopbok börjar först 1700. Fadern hette Per. I Mortorps by bodde en Per Nilsson 1688 (C0028221_00022), men inget säger att han är rätt man. Mantalslängder på Riksarkivet kan visa vem som hade gården före Truls.",
   "botil-hakansdotter-1700": "Inget dop nämner Botil som Truls hustru. En vigsel från 1715 kan vara deras, men bläcket är så blekt att förnamnen inte går att läsa. Ett vant öga eller en bättre bild kan avgöra det.",
-  "kerstin-persdotter-mortorp": "Hon nämns bara som mor 1758 och 1763. Vigseln faller i luckan 1728 till 1758, då Mortorp saknar vigslar. Utan ålder eller hemby går det inte att skilja henne från andra med samma namn.",
+  "kerstin-persdotter-mortorp": "Hon nämns bara som mor 1758 och 1763. Mortorps vigslar 1730 till 1736 finns, i den äldsta boken (C0028221, bild 33 till 36), men de är för tidiga för henne. Vigslarna 1737 till 1757 saknas, och utan ålder eller hemby går det inte att skilja henne från andra med samma namn.",
   "per-andersson-runtorp": "Det fanns två Per Andersson i Runtorp på 1720-talet, en unge och en gamle. Dopet 1727 säger inte vilken som är fadern. Mantalslängderna kan visa vilken gård var och en hade.",
-  "nils-persson-vastergarden": "Han dog troligen 1765, 73 år gammal, och är då född innan dopboken börjar 1700. Vigslar saknas 1728 till 1758, så hustrun är okänd. Dopen nämner inte modern.",
-  "pehr-nilsson-runtorp": "Alla dop i Mortorp 1754 till hösten 1756 är lästa utan träff. Han är alltså troligen född i en grannsocken, men ingen bok säger vilken. Flera socknar runt om har dopböcker från de åren som kan läsas en i taget.",
+  "nils-persson-vastergarden": "Han dog troligen 1765, 73 år gammal, och är då född innan dopboken börjar 1700. Mortorps vigslar 1730 till 1736 finns (C0028221, bild 33 till 36) och är lästa i översikt utan att någon vigsel för honom syns. Vigslarna 1737 till 1757 saknas, så hustrun är okänd, och dopen nämner inte modern.",
+  "pehr-nilsson-runtorp": "Hans dop är inte säkert funnet. Han var 40 år i februari 1796, och tre pojkar i grannsocknarna passar ungefär: Pär, född 22 december 1755, son till Nils Pärsson i Idehult (C0026731_00056, Arby), Petter, född 12 juli 1755 i Saxsjö (C0026731_00055, Arby, faderns efternamn är svårläst), och Peter, född 4 januari 1755, son till Nils Andersson i Högahult (C0028159_00012, Madesjö). Ljungby, Hagby, Voxtorp och Halltorp 1755 är lästa utan träff, och ingen källa knyter någon av de tre till Mortorp.",
   "truls-hakansson-runtorp": "Truls fick barn från 1702, så han är född före 1680 och finns inte i någon dopbok. En Håkan Nilsson i Runtorp begravdes 1702 (C0028221_00066) och kan vara fadern, men det är bara en gissning efter namn och by. Mantalslängder, jordeböcker och häradets domböcker från 1650 till 1700 är vägen vidare.",
-  "gertrud-jonsdotter-runtorp": "Hon nämns bara som mor. Vigseln med Olof faller i luckan 1728 till 1758 och hennes död är inte funnen. Därför saknas både ålder och hemby.",
-  "olof-nilsson-osterhult": "Vigseln omkring 1795 finns varken i Mortorp eller i Madesjö. Två pojkar i Mortorp passar i ålder: Olof från Kroxtorpsmåla 1763 (C0028235_00084) och Olof från Folkahylta 1762 (C0028235_00082). Ingen källa knyter någon av dem till Österhult, så han kan också komma utifrån.",
-  "per-jacobsson-osterhult": "Han är född omkring 1723, men dopen i Mortorp 1721 till 1725 och i Madesjö maj 1721 till april 1724 gav ingen träff. Det mesta i Madesjö är läst i översikt, så ett dop kan ha missats. Ett spår är att faddern 1746, Per Månsson, bodde i Tranetorp i Madesjö, där det också fanns en Jacob med familj (C0028117_00170). Något dop av en Per där är inte funnet.",
-  "kerstin-olofsdotter-osterhult": "Hon är bara känd genom dopet 1751. Vigseln omkring 1744 faller i luckan i Mortorp. Namnet är så vanligt att en ålder eller hemby behövs för att komma vidare.",
+  "gertrud-jonsdotter-runtorp": "Hon nämns bara som mor. Mortorps vigslar 1730 till 1736 finns (C0028221, bild 33 till 36) och är lästa i översikt utan att hennes syns. Vigslarna 1737 till 1757 saknas och hennes död är inte funnen, så både ålder och hemby är okända.",
+  "olof-nilsson-osterhult": "Vigseln omkring 1795 finns varken i Mortorp eller i Madesjö. Längden 1810 till 1814 (C0028224) skriver bara födelseår och ingen födelsesocken, så den kan inte visa varifrån han kom. Två pojkar i Mortorp passar i ålder, Olof från Kroxtorpsmåla 1763 (C0028235_00084) och Olof från Folkahylta 1762 (C0028235_00082), men ingen källa knyter någon av dem till Österhult.",
+  "per-jacobsson-osterhult": "Hans dop är inte funnet. Mortorp 1721 till 1725, Madesjö 1721 till 1724 och Ljungby september 1721 till mars 1724 (C0027956, bild 41 till 46) är lästa utan någon Per med en far Jacob. Madesjös vigslar 1743 och 1744 nämner honom inte heller. Ett spår är att faddern 1746, Per Månsson, bodde i Tranetorp i Madesjö, där det också fanns en Jacob med familj (C0028117_00170).",
   "per-otteskruv": "Dopet 1719 säger bara Per, och två bönder med det namnet bodde i Norra Otteskruv. Båda var döda när husförhöret börjar 1728, och där står två unga Per Persson. En bouppteckning eller mantalslängd som räknar upp barnen kan avgöra saken. Per Perssons änka var troligen Brita Månsdotter, som gifte om sig i maj 1722 (C0028158_00039).",
   "olof-joransson-rasebo": "Ingen vigsel för honom syns bland Madesjös vigslar 1708 till 1724, men de är bara lästa i översikt och delvis svårlästa. Han försvinner ur husförhöret efter 1728 och hans ålder är inte känd. Fadern hette Jöran, mer säger källorna inte.",
-  "karin-rasebo": "Dopen nämner bara fadern, och husförhöret bara förnamnet Karin. Utan vigseln går det inte att få fram hennes efternamn."
+  "karin-rasebo": "Dopen nämner bara fadern, och husförhöret bara förnamnet Karin. Utan vigseln går det inte att få fram hennes efternamn.",
+  "lars-olofsson-kaxgarde": "Han är född omkring 1679 och Mortorps dopbok börjar först 1700. I längden från 1688 har Kaxgärde bara en gård (C0028221_00026), och där finns ingen Olof och ingen Lars, så han flyttade troligen dit. På raden efter står en Oluff Larsson i Mosstorp, som kan vara fadern efter namnskicket, men ingen son nämns där.",
+  "maria-ingesdotter-kaxgarde": "Fadern är troligen Inge Rebb i Kaxgärde. Modern nämns bara som hustrun i längden från 1688, utan namn, och dopboken börjar först 1700.",
+  "inge-kaxgarde": "Vem hans föräldrar var står inte. Kyrkböckerna i Mortorp börjar 1688, och då var han redan gift och bodde i Runtorp. Rebb är troligen ett binamn, och hans fadersnamn är inte funnet.",
+  "olof-jonsson-osterhult": "Hans egen ålder är inte funnen. I längden från 1688 bor en Jon Månsson i Österhult med dottern Kerstin och sonen Måns (C0028221_00029), och han kan vara hans far, men någon Olof nämns inte där. Mantalslängder för Österhult 1690 till 1710 kan avgöra det.",
+  "ingegerd-ingesdotter-osterhult": "Vigselboken 1709 säger bara att hon var piga och att fadern hette Inge. Hennes hemby står inte, och dopboken börjar för sent för henne. I längden från 1688 finns både Inge Jönsson och Inge Rebb i Runtorp (C0028221_00025), men ingen dotter Ingegerd nämns hos dem.",
+  "philip-assilander": "Han är bara känd från vigseln 1758. Var han föddes står inte, och trädgårdsmästare flyttade ofta. Han är inte funnen i dopen i Ljungby 1759 till 1761 eller Hossmo 1758 till 1765.",
+  "christina-olofsdotter-binga": "Hennes dop är inte säkert funnet. Hossmos dopbok 1729 till 1743 har bara en Kerstin i Binga med en far Olof, dottern till Norre Olof Persson 17 september 1738 (C0027372_00035). En liten dotter till samma Olof begravdes 31 januari 1742 (C0027372_00061), och det kan vara just hon, så ingen far är inlagd."
  }
 }

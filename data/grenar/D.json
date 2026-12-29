@@ -570,7 +570,7 @@
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Vigselboken säger att hon kom från Yxningerum, alltså Yxnerum. Den tidigare gissningen Ringarum stämmer troligen inte.",
+   "anm": "Både vigselboken och dödboken säger att hon kom från Yxnerum. Längden har dagen 13 juli 1773, men i Yxnerums födelsebok finns ingen Stina med en far som heter Måns det året.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -607,16 +607,18 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0017023_00045",
      "lasning": "Häckenstad: Båtsm. Sven Hellman, hust. Stina Månsdr, son Niclas 1798(?) Mog., son Johan Gustaf 1804",
      "styrker": "Namnet Hellman i bruk omkring 1804-1808, hustru och söner"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 506",
+     "bild": "C0017043_00263",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00263",
+     "lasning": "Stina Månsdr 8 13. Född år 1773 i Yxenerum. Gift 1796 med Båtsman Sven Hällman. 5 barn af hvilka 4 Söner och 1 dr. Enka 1821. Dödde Timanstorpet på Dynghults ägor",
+     "styrker": "Död, födelseår och födelsesocken, make, torp"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "13 juli 1773",
-     "ar": 1773,
-     "ort": "Ringarum",
-     "kalla": "Mogata, SE/VALA/00250/A I/3 (1817-1824)"
-    },
     {
      "typ": "gift",
      "text": "26 juni 1796 med Sven Hellman",
@@ -643,6 +645,20 @@
      "text": "till 1796",
      "ar": 1796,
      "ort": "Yxnerum",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "född",
+     "text": "1773",
+     "ar": 1773,
+     "ort": "Yxnerum",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "död",
+     "text": "8 januari 1828",
+     "ar": 1828,
+     "ort": "Timanstorpet, Mogata",
      "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
     }
    ]
@@ -757,14 +773,14 @@
    "id": "anna-maja-persdotter-1791",
    "namn": "Anna Maja Persdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "peter-johansson-kolf-1766",
+   "mor": "kerstin-bengtsdotter-falktorpet",
    "makar": [
     "olof-andersson-narebo"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Tre längder ger samma födelsedag. Hon flyttade in från Norrköping i augusti 1816 med sonen Frans Olof. Hon var piga i Stora Fänge när hon gifte sig samma år.",
+   "anm": "Flyttattesten säger att hon var född i Ringarum 12 februari 1791, men dopboken har en Anna Maria född 23 februari i Falktorpet, så dagen skiljer. Hon kom till Höckerum 1805 och flyttade 1806 till Bredals ägor, där Pehr Kolf från Falktorpet bodde. Därför är Peter Kolf och Kerstin Bengtsdotter troligen hennes föräldrar.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -819,6 +835,60 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0017665_00010",
      "lasning": "Augusti 20, nr 40: Pigan Anna Maja Persdotter, med oägta Sonen Frans Olof, [från] Norrköping, [till] Norra(?) Fänge",
      "styrker": "Flytt från Norrköping, son"
+    },
+    {
+     "typ": "Flyttattest",
+     "ref": "Ringarum, SE/VALA/00304/H II/1 (1796-1827)",
+     "sida": "nr 105",
+     "bild": "C0017679_00194",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017679_00194",
+     "lasning": "Pigan Anna Maja Pehrsdotter Är född år 1791 12/2 uti Ringarum [...] Och flyttar nu till Norrköping [...] Attest af Ringarum d 25/9 1815",
+     "styrker": "Födelsedag, födelsesocken, flytt"
+    },
+    {
+     "typ": "Flyttattest",
+     "ref": "Ringarum, SE/VALA/00304/H II/1 (1796-1827)",
+     "sida": "nr 176, baksidan av samma attest",
+     "bild": "C0017679_00195",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017679_00195",
+     "lasning": "Pigan Anna Maj Persd. återflytter till Ringarum med samma Betyg. [...] 1816 d. 13 aug",
+     "styrker": "Återflytt"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)",
+     "sida": "stämplad sida 304, flickor vid första nattvarden 1806",
+     "bild": "C0017616_00170",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017616_00170",
+     "lasning": "Höckerum [...] ibidem [...] ibidem Anna Maja Pehrsd 91 12/2 D:o",
+     "styrker": "Födelsedag, by 1806"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)",
+     "sida": "sida 5, Höckerum",
+     "bild": "C0017616_00013",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017616_00013",
+     "lasning": "Pig Anna M. Pehrsdr 1780(?) [ankom] 05 Frösbo [...] Com 06 [...] [bort] 06 Bredals äg:",
+     "styrker": "Kom från Frösbo 1805, första nattvarden 1806, flyttade till Bredals ägor 1806"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "stämplad sida 592",
+     "bild": "C0017674_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00191",
+     "lasning": "Falktorpet 23, 27. Förd. Båtsm. Peter Kolfs och H. Kerstin Bengtsd. Anna Maria. test. Israel och dr Anders Bengtsson i Algersbo, hust. Anna Andersdot i Krossbo(?), pig Elsa Andersdot ibid",
+     "styrker": "Dottern Anna Maria, född 23 februari 1791, föräldrar, torp"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)",
+     "sida": "sida 86",
+     "bild": "C0017616_00096",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017616_00096",
+     "lasning": "Bredal ägor [...] [oläsligt] förr i Falktorp på Allgutsbo ägor. Afsk. B. Pehr Kolf 66. H. Lena Andersdotter 76. dott. Brita Lisa 95. Stina 04(?). [Bort] Bredalstorp 08, död 1808",
+     "styrker": "Pehr Kolf på Bredals ägor, tidigare i Falktorp, födelseår, dödsår"
     }
    ],
    "uppgifter": [
@@ -833,7 +903,7 @@
      "typ": "född",
      "text": "12 februari 1791",
      "ar": 1791,
-     "ort": "",
+     "ort": "Ringarum",
      "kalla": "Ringarum, SE/VALA/00304/A I/10 (1821-1830)"
     },
     {
@@ -845,17 +915,24 @@
     },
     {
      "typ": "bodde",
-     "text": "till 1816",
-     "ar": 1816,
-     "ort": "Norrköping",
-     "kalla": "Ringarum, SE/VALA/00304/A I/6 (1816-1820)"
-    },
-    {
-     "typ": "bodde",
      "text": "omkring 1818 till 1830",
      "ar": 1818,
      "ort": "Göhlen, Ringarum",
      "kalla": "Ringarum, SE/VALA/00304/A I/10 (1821-1830)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1806",
+     "ar": 1806,
+     "ort": "Höckerum, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "från september 1815 till augusti 1816",
+     "ar": 1815,
+     "ort": "Norrköping",
+     "kalla": "Ringarum, SE/VALA/00304/H II/1 (1796-1827)"
     }
    ]
   },
@@ -870,7 +947,7 @@
    ],
    "yrke": "dräng, senare torpare",
    "status": "belagt",
-   "anm": "Paret bodde först i Köp, sedan i Knoppsätter, Raskopp och Aspången. Torparen Anders Andersson i Aspången som dog 1794, 53 år gammal, är troligen han.",
+   "anm": "Paret bodde först i Köp och sedan på ett torp under Kullerstad. I december 1771 flyttade de till Ängsbacken i Skönberga med barnen Sven och Maja, och 1776 var de tillbaka i Mogata. Torparen Anders Andersson i Aspången som dog 1794, 53 år gammal, är troligen han.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -925,6 +1002,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00211",
      "lasning": "26 jan. 1794: torparen Anders Andersson i Aspången, 53 år",
      "styrker": "Trolig död, ålder"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 546",
+     "bild": "C0017043_00283",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00283",
+     "lasning": "Torp. på Kullerstads ägor Anders Andersson och Hust: Carin Svens dr flyttade i Decemb. til torp. Ängsbacken på Bålltorps ägor i Skönberga Sn, med 2ne barn Sven och Maja.",
+     "styrker": "Hustruns namn, sonen Sven, flytten till Skönberga"
     }
    ],
    "uppgifter": [
@@ -983,6 +1069,20 @@
      "ar": 1780,
      "ort": "Aspången, Mogata",
      "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till december 1771",
+     "ar": 1771,
+     "ort": "Kullerstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "från december 1771",
+     "ar": 1771,
+     "ort": "Ängsbacken, Skönberga",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
     }
    ]
   },
@@ -997,7 +1097,7 @@
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Vigseln och barnen är säkra, men födelsen är bara trolig. Hon kallas Cajsa eller Carin. Dopvittnen från Äppelgården och Köp följer paret till Knoppsätter och Raskopp, och dottern Caisa dog i Aspången 1780, där änkan Cajsa Svensdotter dog 1802.",
+   "anm": "Vigseln och barnen är säkra, men födelsen är bara trolig. Hon kallas Cajsa eller Carin. Familjen bodde i Skönberga från december 1771 och var tillbaka i Mogata 1776.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -1061,6 +1161,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00207",
      "lasning": "12 juni 1780: flickan Caisa Andersdotter i Aspången, 1 år 8 mån.",
      "styrker": "Familjen flyttade till Aspången"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Mogata, SE/VALA/00250/C/2 (1762-1833)",
+     "sida": "sida 546",
+     "bild": "C0017043_00283",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017043_00283",
+     "lasning": "Torp. på Kullerstads ägor Anders Andersson och Hust: Carin Svens dr flyttade i Decemb. til torp. Ängsbacken på Bålltorps ägor i Skönberga Sn, med 2ne barn Sven och Maja.",
+     "styrker": "Hustruns namn, sonen Sven, flytten till Skönberga"
     }
    ],
    "uppgifter": [
@@ -1118,6 +1227,20 @@
      "text": "omkring 1780 till 1802",
      "ar": 1780,
      "ort": "Aspången, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "till december 1771",
+     "ar": 1771,
+     "ort": "Kullerstad, Mogata",
+     "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
+    },
+    {
+     "typ": "bodde",
+     "text": "från december 1771",
+     "ar": 1771,
+     "ort": "Ängsbacken, Skönberga",
      "kalla": "Mogata, SE/VALA/00250/C/2 (1762-1833)"
     }
    ]
@@ -3819,14 +3942,14 @@
    "id": "anders-olofsson-fangebo",
    "namn": "Anders Olofsson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "olof-olofsson-fangebo",
+   "mor": "brita-vibjornsdotter-fangebo",
    "makar": [
     "brita-palsdotter-fangebo"
    ],
    "yrke": "bonde, sockenman",
    "status": "troligt",
-   "anm": "Vittnena vid sonens dop 1730, Lars Svensson och Elisabeth i Lilla Norby, är det par som vigdes 1715, då Elisabeth Olofsdotter kom från Fängebo. Hon var troligen hans syster, och därför är han troligen samme Anders som vigdes 1716. År 1731 tvistade han om en tredjedel av hemmanet Fängebo.",
+   "anm": "Boken skriver bara Olofs son i Försum vid dopet 1684, men året stämmer med hans ålder i dödboken 1738. Olof fick barn i Försum 1683 och 1684 och därefter i Fängebo. En annan Anders, son till Per i Fängebo, döptes 18 januari 1685, men han hette Persson.",
    "kallor": [
     {
      "typ": "Dopbok",
@@ -3872,16 +3995,27 @@
      "url": "https://sok.riksarkivet.se/bildvisning/A0067475_00901",
      "lasning": "Grufwebrytarne Nils och Lars Östensöner uti Fängebo upwijste för Bergtings Rätten [oläsligt] Lagmans Rättens den 1 Octob: 1731 fälte domb och utslag, emillan dem och Anders Olofsson Ibm, angående Lösen af 1/3 dehl uti samma Skattehemman, at Anders Olofsson intet är befogat till den samma",
      "styrker": "Bostad, tvist om gården"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 226",
+     "bild": "C0017670_00122",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00122",
+     "lasning": "d 14 7br. Olofz son i försum, Anders.",
+     "styrker": "Dop, faderns namn och gård"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 226",
+     "bild": "C0017670_00122",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00122",
+     "lasning": "d 18 dito [januari 1685], Pers son i fangebo, Anders",
+     "styrker": "Annan Anders i samma by, inte han"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1684",
-     "ar": 1684,
-     "ort": "",
-     "kalla": "Ringarum, SE/VALA/00304/C/3 (1706-1754)"
-    },
     {
      "typ": "död",
      "text": "begravd 5 maj 1738, 53 år",
@@ -3909,6 +4043,13 @@
      "ar": 1731,
      "ort": "Fängebo, Ringarum",
      "kalla": "Bergskollegium, rättsprotokoll Södermanlands och Östergötlands bergmästardöme, SE/RA/420013/02/E II j/11 (1729-1732)"
+    },
+    {
+     "typ": "född",
+     "text": "döpt 14 september 1684",
+     "ar": 1684,
+     "ort": "Försum, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
     }
    ]
   },
@@ -3916,14 +4057,14 @@
    "id": "brita-palsdotter-fangebo",
    "namn": "Brita Pålsdotter",
    "kon": "K",
-   "far": null,
+   "far": "pavel-saverum",
    "mor": null,
    "makar": [
     "anders-olofsson-fangebo"
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "Dopboken 1730 kallar henne bara Britta. Fadersnamnet kommer från vigseln 1716, och det förutsätter att Anders inte hann gifta om sig med en annan Brita. Ingen sådan vigsel finns i Ringarum från 1716 till november 1729.",
+   "anm": "Gården i vigseln 1716 är Säverum, som boken också skriver Sefwerum. Där fanns samtidigt en Brita, dotter till Per, döpt 1 november 1691. Vigseln säger Pålsdotter, så dopet 1696 passar henne.",
    "kallor": [
     {
      "typ": "Dopbok",
@@ -3942,6 +4083,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0017672_00240",
      "lasning": "d 14 Octobr [1716] Man Swen Jönsson i Torp, Pig. Brita Olufsdotter ifrå Fängebo. Item D. Anders Olufsson i Fängebo, Pig. Brita Påulsdotter ifrå Sefrum(?)",
      "styrker": "Vigsel, bostäder"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 136",
+     "bild": "C0017670_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00077",
+     "lasning": "19. Feb. Johans son i Streta, Inge. [nästa post] dito, Påfwelß dotter i Sefwerum, Brijta.",
+     "styrker": "Dop, faderns namn och gård"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 236",
+     "bild": "C0017670_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00127",
+     "lasning": "1. Novemb. [1691] [nästa post] dito, Pers dotter i Sefuerum, Brijta",
+     "styrker": "Annan Brita på samma gård, inte hon"
     }
    ],
    "uppgifter": [
@@ -3965,6 +4124,13 @@
      "ar": 1730,
      "ort": "Fängebo, Ringarum",
      "kalla": "Ringarum, SE/VALA/00304/C/3 (1706-1754)"
+    },
+    {
+     "typ": "född",
+     "text": "döpt i början av 1696, boken skriver 19 februari",
+     "ar": 1696,
+     "ort": "Säverum, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
     }
    ]
   },
@@ -4169,14 +4335,14 @@
    "id": "olof-olsson-harmyra-aldre",
    "namn": "Olof Olsson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "olof-jonsson-harmyra",
+   "mor": "anna-andersdotter-harmyra",
    "makar": [
     "anna-jonsdotter-harmyra"
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "",
+   "anm": "Tog över gården i Harmyra efter sin far.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4186,6 +4352,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00168",
      "lasning": "Olof f. 14 Junii. Bonden Olof Olsson, hustru Anna Jöns dotter uti Harmyra. Faddrar: Bonden Jon Ersson och Anna Jöns dotter i Harbeck, Jon Jonsson i Harmyra, Anna Ers dotter i Sefvalbo",
      "styrker": "födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 321",
+     "bild": "C0031207_00146",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00146",
+     "lasning": "Harmyra B. Olof Olsson 1764 död 1803; H. Ana Jönsd:r 1774; D Brita 1797; Dot. Anna 1800; S. Olof 1802; Fadren Olof Jönssen 1730 död; Svägerska P. Brita Jöns d:r 1777 till 327",
+     "styrker": "Bonde i Harmyra, född 1764 och död 1803, med hustrun Anna Jönsdotter, sonen Olof född 1802 och fadern Olof Jönsson"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 281",
+     "bild": "C0031203_00301",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00301",
+     "lasning": "Harmyra B Olof Jönsson 1730; H Ana And d:r 1732; Son Anders 1755 död 1785(?); Son Olof 1764; Dot. Carin 1758; Dot Brita",
+     "styrker": "Son till Olof Jönsson och Anna Andersdotter i Harmyra"
     }
    ],
    "uppgifter": [
@@ -4195,6 +4379,20 @@
      "ar": 1802,
      "ort": "Harmyra, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "född",
+     "text": "1764",
+     "ar": 1764,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)"
+    },
+    {
+     "typ": "död",
+     "text": "1803",
+     "ar": 1803,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)"
     }
    ]
   },
@@ -4202,14 +4400,14 @@
    "id": "anna-jonsdotter-harmyra",
    "namn": "Anna Jönsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "jons-ek-sevallbo",
+   "mor": "cajsa-holm-sevallbo",
    "makar": [
     "olof-olsson-harmyra-aldre"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "",
+   "anm": "Kopplingen till soldaten Jöns Ek bygger på systern Brita Jönsdotter, född 1777, som kallas svägerska i Harmyra och flyttar till sidan där hon står som dotter hos honom. Anna gifte om sig med Anders Larsson, född 1782.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4219,6 +4417,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031243_00168",
      "lasning": "Olof f. 14 Junii. Bonden Olof Olsson, hustru Anna Jöns dotter uti Harmyra. Faddrar: Bonden Jon Ersson och Anna Jöns dotter i Harbeck, Jon Jonsson i Harmyra, Anna Ers dotter i Sefvalbo",
      "styrker": "födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 321",
+     "bild": "C0031207_00146",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00146",
+     "lasning": "Harmyra B. Olof Olsson 1764 död 1803; H. Ana Jönsd:r 1774; D Brita 1797; Dot. Anna 1800; S. Olof 1802; Fadren Olof Jönssen 1730 död; Svägerska P. Brita Jöns d:r 1777 till 327",
+     "styrker": "Hustru i Harmyra, född 1774, med sonen Olof född 1802 och systern Brita"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/13 (1811-1815)",
+     "sida": "s. 352",
+     "bild": "C0031209_00372",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031209_00372",
+     "lasning": "Harmyra And Larsson 1782; H. Anna Jöns 1774; Styfdotter Brita Ols dr 1797; Styfdotter Anna 1800 14/4(?); Styfson Olof 1802 14/6; S. Lars 1806",
+     "styrker": "Omgift i Harmyra, med de tre barnen från första giftet"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 287, hushåll 2",
+     "bild": "C0031203_00307",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00307",
+     "lasning": "Säfvalbo; Soldat Jöns Ek 1748; H. Cathar. Holm 1750; D. Ana Cathar 1774 till 12(?); D. Brita 1777; S. Olof 1781; Dr Christina 1786",
+     "styrker": "Dotter till soldaten Jöns Ek och Catharina Holm, född 1774, med systern Brita född 1777"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 327, hushåll 2",
+     "bild": "C0031207_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00152",
+     "lasning": "Sefvalbo; Sold. Jöns Ek 1748; H. Cajsa Holm 1750; Son Olof 1781; Dot. Brita 1777 från 221(?)",
+     "styrker": "Systern Brita, född 1777, är hos föräldrarna på den sida som Harmyra hänvisar till"
     }
    ],
    "uppgifter": [
@@ -4228,6 +4462,20 @@
      "ar": 1802,
      "ort": "Harmyra, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/4 (1785-1821)"
+    },
+    {
+     "typ": "född",
+     "text": "1774",
+     "ar": 1774,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)"
+    },
+    {
+     "typ": "levde",
+     "text": "1811 till 1815, omgift med Anders Larsson",
+     "ar": 1811,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/13 (1811-1815)"
     }
    ]
   },
@@ -4235,14 +4483,14 @@
    "id": "lars-andersson-vastbyggeby",
    "namn": "Lars Andersson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "anders-aman-vastbyggeby",
+   "mor": "margeta-jonsdotter-vastbyggeby",
    "makar": [
     "margeta-nilsdotter-vastbyggeby"
    ],
    "yrke": "bonde",
    "status": "troligt",
-   "anm": "Födelseåret 1744 i längden är svårläst och kan vara fel, för hustrun var född omkring 1735 och äldsta kända barnet är fött 1763.",
+   "anm": "Född 1734 enligt längden för 1769 till 1775, inte 1744 som den senare längden ser ut att säga. Föräldrarna står med namn i vigseln 1759.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4261,6 +4509,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00081",
      "lasning": "B. Lars Ands 1744(?), H. Marg. Nilsdr 1735, Son Lars 1767, Dot Estina 1766, Dot Margr. 1763 gift 89, Son Jöns 1773",
      "styrker": "familjen i Västbyggeby"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Vigseln, med ålder och båda föräldraparen"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)",
+     "sida": "s. 59",
+     "bild": "C0031201_00071",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031201_00071",
+     "lasning": "Wäsbyggeby. Afsk. Fourier And: Åman 1702 Död 1773; H. Marg: Jönsdr 1705; B. S Lars And:son 1734; H. Marg: Nilsdr 1735; S. Anders 1761; S Nils 1765; S Lars 1767; D. Kjerstin 1760; D. Margeta 1763; D. Anna 1769 Död 1770",
+     "styrker": "Son till Anders Åman och Margeta Jönsdotter på gården, född 1734, med hustru och barn"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 50, född 27 juli 1760",
+     "bild": "C0031241_00238",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00238",
+     "lasning": "50. Kierstin född d: 27. Föräldr: Lars Anderßon och Hu Margeta Nilsdr i Wästbyggeby: W: B. Olof Anderßon i Berg, dr: Per Nilßon i Öhlbo, Hu Karin Ersdr i Berg, Pig: Karin Andersdr i Wästbyggeby.",
+     "styrker": "Första barnets dop, i Västbyggeby"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 53, född 26 december 1734",
+     "bild": "C0031241_00054",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00054",
+     "lasning": "53 Lars född d 26(?). Föräldr. Sold. Anders Tröger och H. Marngta Jönsd. W. Sold. Palmlöf. dr Olof Nilson i Berg. H. Karin Pehrsd. i Öhlbo P. Brita Olofsd. i Berg.",
+     "styrker": "Troligen hans dop. Fadern kallas där soldat Anders Tröger"
     }
    ],
    "uppgifter": [
@@ -4270,6 +4554,20 @@
      "ar": 1789,
      "ort": "Västbyggeby, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "född",
+     "text": "1734, troligen 26 december",
+     "ar": 1734,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)"
+    },
+    {
+     "typ": "gift",
+     "text": "1 november 1759 med Margeta Nilsdotter från Öhlbo",
+     "ar": 1759,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -4277,14 +4575,14 @@
    "id": "margeta-nilsdotter-vastbyggeby",
    "namn": "Margeta Nilsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "nils-persson-ohlbo",
+   "mor": "kerstin-larsdotter-ohlbo",
    "makar": [
     "lars-andersson-vastbyggeby"
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "",
+   "anm": "Kom från Öhlbo. Föräldrarna står med namn både i dopet 1735 och i vigseln 1759.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4303,15 +4601,49 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00081",
      "lasning": "B. Lars Ands 1744(?), H. Marg. Nilsdr 1735",
      "styrker": "familjen i Västbyggeby, med hennes födelseår"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 14, född 22 mars 1735",
+     "bild": "C0031241_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00056",
+     "lasning": "14 Maregta född d 22. Föräldr. Nils Pehrson och H. Kjerstin Larsd. i Flösta. W. Anders Matson och hans hustru i Wästbyggeby. dr. Lars Nilson i Flösta. P. Anna Larsd. i Wall i Årsunda.",
+     "styrker": "Dopet, med båda föräldrarna, i Flösta"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Vigseln, med ålder, hemby och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)",
+     "sida": "s. 59",
+     "bild": "C0031201_00071",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031201_00071",
+     "lasning": "Wäsbyggeby. Afsk. Fourier And: Åman 1702 Död 1773; H. Marg: Jönsdr 1705; B. S Lars And:son 1734; H. Marg: Nilsdr 1735; S. Anders 1761; S Nils 1765; S Lars 1767; D. Kjerstin 1760; D. Margeta 1763; D. Anna 1769 Död 1770",
+     "styrker": "Hustru till Lars Andersson, född 1735"
     }
    ],
    "uppgifter": [
     {
      "typ": "född",
-     "text": "omkring 1735",
+     "text": "22 mars 1735",
      "ar": 1735,
+     "ort": "Flösta, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "gift",
+     "text": "1 november 1759 med Lars Andersson i Västbyggeby",
+     "ar": 1759,
      "ort": "Hedesunda",
-     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -4536,14 +4868,14 @@
    "id": "karin-olsdotter-1717",
    "namn": "Karin Olsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-ersson-ostveda",
+   "mor": "ingeborg-bengtsdotter-ostveda",
    "makar": [
     "jan-jonsson-on"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Kan komma från Östveda, för Eric Olsson och Elin Olsdotter i Östveda var faddrar 1741. Det är bara en ledtråd.",
+   "anm": "Föräldrarna är troliga, inte säkra. I Östveda fanns 1724 en Karin på sjunde året hos Olof Ersson, och syskonen Eric och Ella passar med faddrarna Eric Olsson och Elin Olsdotter från Östveda 1741. Dopet är inte funnet i dopboken för 1717 och 1718.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -4580,6 +4912,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00033",
      "lasning": "B. Pehr Olsson 1737; H. Carin Jansd 1743; måg Nils Larsson 1765 från 24; Dot. Cicilia 1767; Son Jonas 1776; Dot. Carin 1779; Dot. Lena 1782; Svermod. H. Carin Olsdr 1717 död 87",
      "styrker": "familjen på Ön, mågen Nils Larsson och svärmodern Carin Olsdotter"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 161",
+     "bild": "C0031196_00175",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00175",
+     "lasning": "B. Olof Erßon; H. Ingebor Bängtsd.; Modr. H. Elin Pehrsd.; Sohn Eric Olßon på 12te; Dot. Karin på 7de; Dot. Ella på 2dra; Sohn Olof född 1725",
+     "styrker": "Dottern Karin på sjunde året, alltså född omkring 1717 till 1718, med föräldrar, farmor och syskon"
     }
    ],
    "uppgifter": [
@@ -4603,6 +4944,13 @@
      "ar": 1787,
      "ort": "Ön, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "bodde",
+     "text": "troligen som barn",
+     "ar": 1724,
+     "ort": "Östveda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
     }
    ]
   },
@@ -4782,7 +5130,7 @@
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Kom från en annan socken, för hon hade besked med sig vid vigseln. Ortnamnet i vigselboken är svårläst.",
+   "anm": "Kom från en annan socken, för hon hade besked med sig vid vigseln. Ortnamnet läses nu Startte(?) i Wåhla, vilket troligen är Stärte i Östervåla.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -4840,7 +5188,7 @@
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Kom till Hällby som måg, för hustruns mor bodde kvar på gården. Död före oktober 1764.",
+   "anm": "Kom till Hällby som måg, för hustruns mor bodde kvar på gården. Var dräng när han gifte sig. Död före oktober 1764.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4877,6 +5225,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031242_00039",
      "lasning": "Brudg. dr. Per Olsson på Öhn, 27 år g. Fadr: afl. B. Olof Persson och modr: Enk. Hu Cicilia Nilsdr i Hällby. Brud: Pig. Karin Jansdr på Öhn, 21 år g. Fadr: B. Jan Jönss. modr: Hu Karin Olsdr på Öhn.",
      "styrker": "vigsel, åldrar och båda föräldraparen"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 17 bland brudfolket, 28 december 1731",
+     "bild": "C0031241_00035",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00035",
+     "lasning": "17 Dr. Olof Pehrson och P. Cicilia Ersd. i Hjällby. m.g. 30(?) lod Silf. och Klädning",
+     "styrker": "Vigseln. Hans hemby står inte"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 46, född 16 oktober 1732",
+     "bild": "C0031241_00040",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00040",
+     "lasning": "46 Eric född d 16. Föräldr. Olof Pehrson och [oläsligt] Ersd. i Hjällby. V. [oläsligt] Pehrson i Gräsbäcken(?)",
+     "styrker": "Sonen Erics dop, första barnet efter vigseln"
     }
    ],
    "uppgifter": [
@@ -4893,6 +5259,13 @@
      "ar": 1756,
      "ort": "Hällby, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)"
+    },
+    {
+     "typ": "gift",
+     "text": "omkring 28 december 1731 med Cecilia Ersdotter",
+     "ar": 1731,
+     "ort": "Hällby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -5224,7 +5597,7 @@
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Vuxen med egna barn 1688 och ännu i livet hos sonen Eric 1724 till 1728. Hans far hette Erik.",
+   "anm": "Vuxen med egna barn 1688 och ännu i livet hos sonen Eric 1724 till 1728. Han begravdes i januari 1730, 70 år gammal. Hans far hette Erik.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -5243,6 +5616,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00073",
      "lasning": "Erij Olßon; H. Anna Olsd; Fadren Olof Erßon; Modr. H. Cicilia Nielsd; Dot. Cicilia Ersd på 15de; Anna; Karin 11; Ella 9; Eric 4; Petter 1; Brita 17",
      "styrker": "tre led i samma hushåll, med åldrar"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 5 bland begravna, 18 januari 1730",
+     "bild": "C0031241_00022",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00022",
+     "lasning": "5 Olof Erson i Hjällby 70 åhr gammal",
+     "styrker": "Dödsfallet och hans ålder"
     }
    ],
    "uppgifter": [
@@ -5252,6 +5634,20 @@
      "ar": 1728,
      "ort": "Hällby, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    },
+    {
+     "typ": "född",
+     "text": "omkring 1660",
+     "ar": 1660,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "död",
+     "text": "i januari 1730, 70 år gammal",
+     "ar": 1730,
+     "ort": "Hällby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -5517,6 +5913,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00104",
      "lasning": "Anders född d. 25 [Aug]. Föräldr. Olof Anders. och H. Maregta Larsd. i Harf. Pehr Larson och Pehr Pehrson ibid. H. Maregta Ersd. och P. Anna Pehrsd. ibid.",
      "styrker": "födelse och föräldrar"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 10 bland brudfolket, 9 november 1740",
+     "bild": "C0031241_00099",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00099",
+     "lasning": "10 Bonde Sohn Olof Anderson i Harf. och P. Maregta Larsd. m.g. 30 lod Silf och Klädning efter Stånde.",
+     "styrker": "Vigseln, med Harf som hans by"
     }
    ],
    "uppgifter": [
@@ -5533,6 +5938,13 @@
      "ar": 1765,
      "ort": "Harf, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+    },
+    {
+     "typ": "gift",
+     "text": "9 november 1740 med Margeta Larsdotter",
+     "ar": 1740,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -5547,7 +5959,7 @@
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "",
+   "anm": "Vigseln säger inte vilken by hon kom från.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -5575,6 +5987,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031242_00051",
      "lasning": "Brudg. dr. Anders Olsson i Harf, 24 år g. varit gift tillförne [1 år ?] allenast, Fadr: B. Olof Anderss. i Harf, modr: Hu Margeta Larsdr ibid. Brud: Pig. Chierstin Ersdr [ska vara Andersdr] ifr Berg, 20 år g. Fadr: B. Anders Erss. i Berg, modr: Hu Margeta Olsdr.",
      "styrker": "vigsel, åldrar och båda föräldraparen"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 10 bland brudfolket, 9 november 1740",
+     "bild": "C0031241_00099",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00099",
+     "lasning": "10 Bonde Sohn Olof Anderson i Harf. och P. Maregta Larsd. m.g. 30 lod Silf och Klädning efter Stånde.",
+     "styrker": "Vigseln, ett år före sonen Anders dop"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)",
+     "sida": "s. 159",
+     "bild": "C0031200_00170",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031200_00170",
+     "lasning": "Anders Olsson; Hu Kierstin Anders dr; Son Olof Anderßon 42. 39.; Hu Margeta Lars dr 41. 38.; Son Anders Olß: 16. 13.",
+     "styrker": "Hustru i Harf, född omkring 1717, med sonen Anders"
     }
    ],
    "uppgifter": [
@@ -5591,6 +6021,13 @@
      "ar": 1765,
      "ort": "Harf, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+    },
+    {
+     "typ": "gift",
+     "text": "9 november 1740 med Olof Andersson i Harf",
+     "ar": 1740,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
     }
    ]
   },
@@ -5952,14 +6389,14 @@
    "id": "anders-ersson-berg",
    "namn": "Anders Ersson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "eric-andersson-berg",
+   "mor": "kerstin-andersdotter-berg",
    "makar": [
     "margeta-olsdotter-berg"
    ],
    "yrke": "bonde",
    "status": "troligt",
-   "anm": "Paret miste döttrarna Margeta, 5 år, och Kerstin, 2 år, i augusti 1741.",
+   "anm": "Dopet 1706, åldern 19 år i Berg 1724 och barnens namn Eric och Kerstin pekar på samma föräldrar. Paret miste döttrarna Margeta, 5 år, och Kerstin, 2 år, i augusti 1741.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -5996,6 +6433,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00085",
      "lasning": "Kierstin född d. 10 [Jan], död. Föräldr. Anders Ers. och H. Maregta Olsd. i Berg. W. Nils Olsson ibid., dr. Eric Erson ibid., H. Kierstin Larsd. i Berg",
      "styrker": "samma föräldrapar i Berg"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "28 april 1706",
+     "bild": "C0031240_00059",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00059",
+     "lasning": "28 Ap: Född, d. 30 döpt Erick Anders ors H:n Kierst[in] Andersd:r i Berg Son Anders. Wit: Anders Be[ngtz]Son i Flaten, Anders OlofSon i Berg, H:n Br[ita] Andersd:r i Berg, p:n Margeta Larsd:r ibid.",
+     "styrker": "Dopet, med båda föräldrarna och byn"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 4 bland brudfolket, oktober 1733",
+     "bild": "C0031241_00047",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00047",
+     "lasning": "4. Dr. Anders Erson och Maregta Olsd. i Berg m.g. 30 lod Silf och Klädning",
+     "styrker": "Vigseln, ett år före sonen Erics dop"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)",
+     "sida": "s. 161, hushåll 3",
+     "bild": "C0031200_00172",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031200_00172",
+     "lasning": "3. Bd: Anders Erßon 52. 47.; Hu Margeta Ols dr 47. 43.; Son Eric Anderßon 23. 21.; Dotter: Kierstin Anders dr 12. 10.; Do Margeta Anders dr 6. 4.",
+     "styrker": "Hans ålder, med hustru och tre barn i Berg"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 19",
+     "bild": "C0031196_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00029",
+     "lasning": "B. Eric Anderson; H. Kjerstin Andersd.; Svd. Nils Olson; modr. H. Brita Bengtsd.; Dot: Kjerstin på 22; Sohn Anders på 19; Sohn Nils Erson på 12te; Dot. Brita på 9de; Sohn Eric på 4de",
+     "styrker": "Sonen Anders 19 år gammal 1724, med föräldrar, mormor och syskon"
     }
    ],
    "uppgifter": [
@@ -6005,6 +6478,20 @@
      "ar": 1765,
      "ort": "Berg, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+    },
+    {
+     "typ": "gift",
+     "text": "i oktober 1733 med Margeta Olsdotter i Berg",
+     "ar": 1733,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "född",
+     "text": "28 april 1706, döpt 30 april",
+     "ar": 1706,
+     "ort": "Berg, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
     }
    ]
   },
@@ -6019,7 +6506,7 @@
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "",
+   "anm": "Berg står som hemby i vigseln 1733.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -6047,6 +6534,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00053",
      "lasning": "Eric född d. 12 [Oct]. Föräldr. Anders Erson och H. Maregta Olsd. i Berg",
      "styrker": "äldsta kända barnet"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 4 bland brudfolket, oktober 1733",
+     "bild": "C0031241_00047",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00047",
+     "lasning": "4. Dr. Anders Erson och Maregta Olsd. i Berg m.g. 30 lod Silf och Klädning",
+     "styrker": "Vigseln, med Berg som by"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)",
+     "sida": "s. 161, hushåll 3",
+     "bild": "C0031200_00172",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031200_00172",
+     "lasning": "3. Bd: Anders Erßon 52. 47.; Hu Margeta Ols dr 47. 43.; Son Eric Anderßon 23. 21.; Dotter: Kierstin Anders dr 12. 10.; Do Margeta Anders dr 6. 4.",
+     "styrker": "Hennes ålder, med man och tre barn i Berg"
     }
    ],
    "uppgifter": [
@@ -6056,6 +6561,20 @@
      "ar": 1765,
      "ort": "Berg, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+    },
+    {
+     "typ": "gift",
+     "text": "i oktober 1733 med Anders Ersson",
+     "ar": 1733,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "född",
+     "text": "omkring 1710 till 1712",
+     "ar": 1711,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)"
     }
    ]
   },
@@ -6195,13 +6714,13 @@
    "id": "olof-persson-ullanda",
    "namn": "Olof Persson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "per-svensson-ullanda",
+   "mor": "anna-persdotter-ullanda",
    "makar": [
     "anna-andersdotter-ullanda"
    ],
    "yrke": "bonde",
-   "status": "troligt",
+   "status": "belagt",
    "anm": "Redan bonde när han gifte sig 1725. Kallas gammal bonde 1761.",
    "kallor": [
     {
@@ -6230,6 +6749,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00249",
      "lasning": "Brudg. dr. Anders Olsson ifr Ullanda, 23 år g. Fadr: g. B. Olof Persson i Ullanda, modr: Hu Anna Andersdr. Brud: Pig. Anna Ersdr i Harf, 26 år g. Fadr: B. Eric Persson, modr: Hu Brita Ersdr i Harf.",
      "styrker": "vigsel, åldrar och båda föräldraparen"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 117",
+     "bild": "C0031196_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00127",
+     "lasning": "Ullanda B. Olof Pehrson; H.; Modr. Anna Pehrsd. död 1725",
+     "styrker": "Bonde i Ullanda 1724, ännu utan hustru, med modern Anna Persdotter på gården"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 257, nedre hushållet",
+     "bild": "C0031195_00130",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00130",
+     "lasning": "dod 1715 Jöns Erßon; H Karin Pers dr; 700 blef ord Sold 71[oläsligt] död i Pomm(?) Per Swenß; H: Anna Pers dr; Dott Annick Pers dr; Son Olof Perßon",
+     "styrker": "Son till Per Svensson och Anna Persdotter i Ullanda"
     }
    ],
    "uppgifter": [
@@ -6246,6 +6783,13 @@
      "ar": 1761,
      "ort": "Ullanda, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1728, med modern på gården",
+     "ar": 1724,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
     }
    ]
   },
@@ -6369,7 +6913,7 @@
      "sida": "1708, 1 april",
      "bild": "C0031240_00064",
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00064",
-     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Grindbo, j. Sissla Ericksd i Grindbo",
+     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Gundbo, j. Sissla Ericksd i Gundbo",
      "styrker": "födelse och föräldrar"
     },
     {
@@ -6553,14 +7097,14 @@
    "id": "margeta-persdotter-kagbo",
    "namn": "Margeta Persdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "per-andersson-vastbyggeby",
+   "mor": "karin-vastbyggeby",
    "makar": [
     "eric-olsson-kagbo"
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "",
+   "anm": "Kom från Västbyggeby. Föräldrarna är troliga, för deras Margeta är den enda dottern med det namnet på sidorna för byn i den äldsta längden. Anteckningen om vart dottern flyttade går inte att läsa.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -6570,6 +7114,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00081",
      "lasning": "Bond. Erig Olßon; H. Margta Pehrsd.; Fadr. Olof Erßon; Modr. Brita Andersd.; Dot. Anna Ersd.; Sohn Ollen på 10de; Dot. Brita på 8de; Dot. Karin på 6te; Dot. Kjersten på 4de; Dot. Margeta på 1sta",
      "styrker": "tre led i samma hushåll"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1711, 22 oktober",
+     "bild": "C0031240_00018",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00018",
+     "lasning": "dito Erick OlofzSon i Kågbo, Qwinnan Margeta Persd:r i Westbÿggebÿ",
+     "styrker": "Vigseln och hennes hemby"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 67",
+     "bild": "C0031195_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00033",
+     "lasning": "Wäßbÿgbÿ död 704(?) Pär Anderßon; H. Karin; S And. Perßon; 705 flyt D: Karin Perßdr; S: Oluff Perßon; flyt: 690 Karin Olßdr; 695 flyt till Gefle. Anna Lars dr; 702 flyt till Präßtgården Son Per Pärß; Dott: Margeta Pers dr; [oläsligt] flyt till [oläsligt] Dott Brita Pers dr; [oläsligt] Soldat Son Lars Perßon",
+     "styrker": "Dotter till Per Andersson och Karin i Västbyggeby"
     }
    ],
    "uppgifter": [
@@ -6579,6 +7141,13 @@
      "ar": 1728,
      "ort": "Kågbo, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    },
+    {
+     "typ": "gift",
+     "text": "22 oktober 1711 med Eric Olsson i Kågbo",
+     "ar": 1711,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
     }
    ]
   },
@@ -6601,7 +7170,7 @@
      "sida": "1703, 14 juni",
      "bild": "C0031240_00015",
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00015",
-     "lasning": "Per Ericksson i Ingenwara, pn Margeta Ersdotter i Grindbo",
+     "lasning": "Per Ericksson i Ingenwara, pn Margeta Ersdotter i Gundbo",
      "styrker": "vigsel och hemorter"
     },
     {
@@ -6610,7 +7179,7 @@
      "sida": "1708, 1 april",
      "bild": "C0031240_00064",
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00064",
-     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Grindbo, j. Sissla Ericksd i Grindbo",
+     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Gundbo, j. Sissla Ericksd i Gundbo",
      "styrker": "födelse och föräldrar"
     },
     {
@@ -6621,12 +7190,30 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00079",
      "lasning": "Pär Ersons och H. Margareta Ersdotters i Harf Son Oloff. Faddr Anders Erson i Harf, Joen Larson i Seivalbo, H. Ingeborg Jonsdr i Harf, H. Kerstin Ersdotter i Wästbyggeby",
      "styrker": "paret bodde i Harf 1714"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "september 1705",
+     "bild": "C0031240_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00058",
+     "lasning": "Född d. 10 döpt Per Erickz ors H. Margeta Ersd:r i Ingewara d:r Anna. Wit: [oläsligt] Perßon i Koffsla, Per Hängelß i Landa, H:n Anna Ersd:r Limnelia, H:n Anna Persdotter i Koffsla",
+     "styrker": "Bodde i Ingenvara när dottern Anna döptes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 55",
+     "bild": "C0031196_00065",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00065",
+     "lasning": "B. Pehr Erson; H. Maregta Ersd.; Sohn Eric på 16de; Sohn Olla på 9de(?); Dot. Anna på 19de",
+     "styrker": "Bonde i Harf 1724, med hustrun Margeta Ersdotter och sönerna Eric och Olof"
     }
    ],
    "uppgifter": [
     {
      "typ": "gift",
-     "text": "14 juni 1703 med Margeta Ersdotter i Grindbo",
+     "text": "14 juni 1703 med Margeta Ersdotter i Gundbo",
      "ar": 1703,
      "ort": "Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
@@ -6644,6 +7231,13 @@
      "ar": 1714,
      "ort": "Harf, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1728",
+     "ar": 1724,
+     "ort": "Harf, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
     }
    ]
   },
@@ -6651,14 +7245,14 @@
    "id": "margeta-ersdotter-harf",
    "namn": "Margeta Ersdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "erik-jonsson-gundbo",
+   "mor": "karin-gundbo",
    "makar": [
     "per-ersson-harf"
    ],
    "yrke": "",
    "status": "troligt",
-   "anm": "Kom från Grindbo. Per Ersson och Sissla Ersdotter i Grindbo var faddrar 1708 och kan vara hennes syskon.",
+   "anm": "Kom från Gundbo. Föräldrarna bygger på vigseln 1703 och på att längden för Gundbo säger att dottern Margareta Ersdotter gifte sig bort till en by på Ing, som troligen är Ingenvara. Per Ersson i Gundbo var fadder 1708 och är troligen hennes bror.",
    "kallor": [
     {
      "typ": "Vigselbok",
@@ -6666,7 +7260,7 @@
      "sida": "1703, 14 juni",
      "bild": "C0031240_00015",
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00015",
-     "lasning": "Per Ericksson i Ingenwara, pn Margeta Ersdotter i Grindbo",
+     "lasning": "Per Ericksson i Ingenwara, pn Margeta Ersdotter i Gundbo",
      "styrker": "vigsel och hemorter"
     },
     {
@@ -6675,7 +7269,7 @@
      "sida": "1708, 1 april",
      "bild": "C0031240_00064",
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00064",
-     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Grindbo, j. Sissla Ericksd i Grindbo",
+     "lasning": "född d. 6 döptes Per Ericks och Hu Margeta Ericksdr i Ingenwara Son Erick. Wit Erick Persson i Mönäs(?), dr Per Ericksson i Gundbo, j. Sissla Ericksd i Gundbo",
      "styrker": "födelse och föräldrar"
     },
     {
@@ -6686,6 +7280,33 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00079",
      "lasning": "Pär Ersons och H. Margareta Ersdotters i Harf Son Oloff. Faddr Anders Erson i Harf, Joen Larson i Seivalbo, H. Ingeborg Jonsdr i Harf, H. Kerstin Ersdotter i Wästbyggeby",
      "styrker": "paret bodde i Harf 1714"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 339",
+     "bild": "C0031195_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00171",
+     "lasning": "Gundboo död 69[2?] Jöns Olßon; döth 1691 H. Margrettha; Erik Jönßon; död 1713 H. Karin; Oluff Erßon; d:r Brita Erikz dr; 70[2?] gifft till Ing[oläsligt] d:r Margrettha Ers d:r; Son Per Erickßon; Sißla Erßdr",
+     "styrker": "Dotter i hushållet hos Erik Jönsson och Karin i Gundbo, gift till en by som börjar på Ing, med syskonen Per och Sissla"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "september 1705",
+     "bild": "C0031240_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00058",
+     "lasning": "Född d. 10 döpt Per Erickz ors H. Margeta Ersd:r i Ingewara d:r Anna. Wit: [oläsligt] Perßon i Koffsla, Per Hängelß i Landa, H:n Anna Ersd:r Limnelia, H:n Anna Persdotter i Koffsla",
+     "styrker": "Hustru till Per Ersson i Ingenvara när dottern Anna döptes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 55",
+     "bild": "C0031196_00065",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00065",
+     "lasning": "B. Pehr Erson; H. Maregta Ersd.; Sohn Eric på 16de; Sohn Olla på 9de(?); Dot. Anna på 19de",
+     "styrker": "Hustru i Harf 1724, med sönerna Eric och Olof"
     }
    ],
    "uppgifter": [
@@ -6702,6 +7323,2712 @@
      "ar": 1714,
      "ort": "Harf, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1728",
+     "ar": 1724,
+     "ort": "Harf, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "olof-olofsson-fangebo",
+   "namn": "Olof Olofsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "brita-vibjornsdotter-fangebo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Han gifte sig i Försum 1682 och hade tvillingdöttrar där 1683 och sonen Anders 1684. Från 1686 döps Olofs barn i stället i Fängebo, och där är hans hustru fortfarande en Brita. I gåvolängden från 1682 står Joen, Per, Måns och Sven i Fängebo men ingen Olof.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 190",
+     "bild": "C0017670_00104",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00104",
+     "lasning": "d 22 dito, Olof Olofzson i försum och Brijta Wijbiörenssdotter",
+     "styrker": "Vigsel, gård"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 225",
+     "bild": "C0017670_00121",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00121",
+     "lasning": "d 24 dito [juni 1683]. Olofz döttrar i försum, Twillinger, Segred. Ingeborg.",
+     "styrker": "Döttrarna Sigrid och Ingeborg, gården Försum"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 226",
+     "bild": "C0017670_00122",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00122",
+     "lasning": "d 14 7br. Olofz son i försum, Anders.",
+     "styrker": "Sonen Anders"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 229",
+     "bild": "C0017670_00123",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00123",
+     "lasning": "dito [december 1686], Olofz son i fänjebo, Erich.",
+     "styrker": "Sonen Erik, första dopet i Fängebo"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 234",
+     "bild": "C0017670_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00126",
+     "lasning": "10. Novemb. [1689] [nästa post] dito, Olofß dotter i fänjebo, Elijsabeth.",
+     "styrker": "Dottern Elisabeth, gården Fängebo"
+    },
+    {
+     "typ": "Gåvolängd",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 31",
+     "bild": "C0017670_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00024",
+     "lasning": "Joen i fänjebo, Pär ibid:, Måns ibid:, Swen ibid:",
+     "styrker": "Bönderna i Fängebo 1682, ingen Olof"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 136",
+     "bild": "C0017670_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00077",
+     "lasning": "24. Aprilij. Olofz dotter i fänjebo, Brijta. Test: Östen i fänjebo, Nielß i fänje, Jonas i fänjebotorpet. Svens hustru i fänjebo, h. Kirstin.",
+     "styrker": "Dottern Brita, gården Fängebo"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 132",
+     "bild": "C0017670_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00075",
+     "lasning": "5. Maÿ. Swens son i fänjebo, Anders [vittne] Olofz hust: h. Brijta",
+     "styrker": "Hustruns namn i Fängebo 1695"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 238",
+     "bild": "C0017670_00128",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00128",
+     "lasning": "22. Jan. Erichz dotter i försum, Brijta",
+     "styrker": "Dop i Försum 1693 med vittnet Olofz hust: i fänjebo, som binder ihop gårdarna"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "22 oktober 1682 med Brita Vibjörnsdotter",
+     "ar": 1682,
+     "ort": "Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1682 till 1684",
+     "ar": 1682,
+     "ort": "Försum, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1686 till 1696",
+     "ar": 1686,
+     "ort": "Fängebo, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    }
+   ]
+  },
+  {
+   "id": "brita-vibjornsdotter-fangebo",
+   "namn": "Brita Vibjörnsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-olofsson-fangebo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Vigseln 1682 är det enda stället där hennes fadersnamn står. I Fängebo kallas hon bara Olofs hustru, hustru Brita.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 190",
+     "bild": "C0017670_00104",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00104",
+     "lasning": "d 22 dito, Olof Olofzson i försum och Brijta Wijbiörenssdotter",
+     "styrker": "Vigsel, fadersnamn"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 132",
+     "bild": "C0017670_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00075",
+     "lasning": "5. Maÿ. Swens son i fänjebo, Anders [vittne] Olofz hust: h. Brijta",
+     "styrker": "Vittne vid dop i Fängebo 1695"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "22 oktober 1682 med Olof Olofsson",
+     "ar": 1682,
+     "ort": "Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1695",
+     "ar": 1695,
+     "ort": "Fängebo, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    }
+   ]
+  },
+  {
+   "id": "pavel-saverum",
+   "namn": "Påvel i Säverum",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Han kallas både Påvel och Pål i boken, och hans eget fadersnamn är inte funnet. År 1678 gifte han om sig, men prästen lämnade en lucka där den nya hustruns namn skulle stå. Vem som var Britas mor går därför inte att säga.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 186",
+     "bild": "C0017670_00102",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00102",
+     "lasning": "A:o 1678. Dnica Septuages: wigdes Påfwel i Sefwerum wid sin andra hustru, [lucka]",
+     "styrker": "Andra vigseln"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 136",
+     "bild": "C0017670_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00077",
+     "lasning": "dito, Påfwelß dotter i Sefwerum, Brijta.",
+     "styrker": "Dottern Brita"
+    },
+    {
+     "typ": "Gåvolängd",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 32",
+     "bild": "C0017670_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00025",
+     "lasning": "Pär i Sefwerum [nästa rad] Påfwel ibid:",
+     "styrker": "Två gårdar i Säverum 1682"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 225",
+     "bild": "C0017670_00121",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00121",
+     "lasning": "d 16 7b: [1683] [nästa post] dito, Pålß son i Sefuerum, Pär.",
+     "styrker": "Sonen Per, faderns namn skrivet Pål"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 228",
+     "bild": "C0017670_00123",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00123",
+     "lasning": "14. dito [februari 1686] [nästa post] dito, Påfwels dotter i Sefuerum, Kirstin",
+     "styrker": "Dottern Kerstin"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/1 (1671-1701)",
+     "sida": "stämplad sida 235",
+     "bild": "C0017670_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017670_00126",
+     "lasning": "9 9br. [1690] Påfwelß dotter i Sefuerum, Kerstin(?)",
+     "styrker": "En dotter till"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "1678 med sin andra hustru",
+     "ar": 1678,
+     "ort": "",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1678 till 1696",
+     "ar": 1678,
+     "ort": "Säverum, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/1 (1671-1701)"
+    }
+   ]
+  },
+  {
+   "id": "peter-johansson-kolf-1766",
+   "namn": "Peter Johansson Kolf",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "kerstin-bengtsdotter-falktorpet"
+   ],
+   "yrke": "båtsman",
+   "status": "troligt",
+   "anm": "Han var båtsman och bodde i Falktorpet, sedan på Bredals ägor och sist i Bredalstorp. Kerstin dog 1798, och samma år gifte han om sig med Lena Andersdotter. I dödboken heter han Peter Bredal, men yrke, torp, födelseår och dödsår stämmer med Pehr Kolf i husförhörslängden.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "stämplad sida 292, nr 5",
+     "bild": "C0017674_00079",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00079",
+     "lasning": "[8 Aug. 1790] dr och Förd. Båtsm. Peter Johansson Kolf och Pig Kerstin Bengtsdot. i Falcktorpet",
+     "styrker": "Vigsel, hans fadersnamn, yrke, torp"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "stämplad sida 592",
+     "bild": "C0017674_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00191",
+     "lasning": "Falktorpet 23, 27. Förd. Båtsm. Peter Kolfs och H. Kerstin Bengtsd. Anna Maria. test. Israel och dr Anders Bengtsson i Algersbo, hust. Anna Andersdot i Krossbo(?), pig Elsa Andersdot ibid",
+     "styrker": "Dottern Anna Maria, född 23 februari 1791, föräldrar, torp"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "sida 724",
+     "bild": "C0017674_00257",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00257",
+     "lasning": "Falktorpet 29 [Julii] [begr] 4 [Aug] Pietnb. Nils Båtsm. Peter Kolfs Son",
+     "styrker": "Familjen bodde kvar i Falktorpet 1793"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "sida 733",
+     "bild": "C0017674_00261",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00261",
+     "lasning": "[överstruket] Falktorpet 3, 6 [Junii] Hust. Kerstin Bencts dot. Båtsm. Peter Kolfs Hust 32 [...]",
+     "styrker": "Kerstins dödsdag och ålder, mannens namn och torp"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "sida 298, nr 22",
+     "bild": "C0017674_00082",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00082",
+     "lasning": "Dec 26. Fördub. Båtsm. och Enklingen Peter Kolf i Falktorpet och Pigan Lena Andersdotter ifrån Moskog 22",
+     "styrker": "Peter Kolf var änkling och bodde kvar i Falktorpet i december 1798"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)",
+     "sida": "sida 86",
+     "bild": "C0017616_00096",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017616_00096",
+     "lasning": "Bredal ägor [...] [oläsligt] förr i Falktorp på Allgutsbo ägor. Afsk. B. Pehr Kolf 66. H. Lena Andersdotter 76. dott. Brita Lisa 95. Stina 04(?). [Bort] Bredalstorp 08, död 1808",
+     "styrker": "Pehr Kolf på Bredals ägor, tidigare i Falktorp, födelseår, dödsår"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ringarum, SE/VALA/00304/C/6 (1800-1840)",
+     "sida": "sida 606",
+     "bild": "C0017676_00346",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017676_00346",
+     "lasning": "Peter Bredal 17 [November 1808] Fördubbl: Båtsman Peter Bredal i Bredals torp på Gistesums(?) äg: Född i Askeby(?) 1766 Begrofs d 20 Nov. 1808 [...] 42 [...] Gift",
+     "styrker": "Dödsdag, ålder, yrke, torp, födelsesocken"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1766, enligt dödboken i Askeby (sockennamnet är svårläst)",
+     "ar": 1766,
+     "ort": "Askeby",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    },
+    {
+     "typ": "gift",
+     "text": "8 augusti 1790 med Kerstin Bengtsdotter",
+     "ar": 1790,
+     "ort": "Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1791 till 1798",
+     "ar": 1791,
+     "ort": "Falktorpet, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "gift",
+     "text": "26 december 1798 med Lena Andersdotter",
+     "ar": 1798,
+     "ort": "Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1805 till 1808",
+     "ar": 1805,
+     "ort": "Bredals ägor, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/A I/3 (1805-1808)"
+    },
+    {
+     "typ": "död",
+     "text": "17 november 1808, 42 år gammal",
+     "ar": 1808,
+     "ort": "Bredalstorp, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/6 (1800-1840)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-bengtsdotter-falktorpet",
+   "namn": "Kerstin Bengtsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "peter-johansson-kolf-1766"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hon var piga i Falktorpet när hon gifte sig med båtsmannen Peter Kolf 1790. Dottern Anna Maria föddes där i februari 1791. Dödboken säger 32 år i juni 1798, så hon var född omkring 1766.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "stämplad sida 292, nr 5",
+     "bild": "C0017674_00079",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00079",
+     "lasning": "[8 Aug. 1790] dr och Förd. Båtsm. Peter Johansson Kolf och Pig Kerstin Bengtsdot. i Falcktorpet",
+     "styrker": "Vigsel, hans fadersnamn, yrke, torp"
+    },
+    {
+     "typ": "Dopbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "stämplad sida 592",
+     "bild": "C0017674_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00191",
+     "lasning": "Falktorpet 23, 27. Förd. Båtsm. Peter Kolfs och H. Kerstin Bengtsd. Anna Maria. test. Israel och dr Anders Bengtsson i Algersbo, hust. Anna Andersdot i Krossbo(?), pig Elsa Andersdot ibid",
+     "styrker": "Dottern Anna Maria, född 23 februari 1791, föräldrar, torp"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ringarum, SE/VALA/00304/C/5 (1754-1800)",
+     "sida": "sida 733",
+     "bild": "C0017674_00261",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0017674_00261",
+     "lasning": "[överstruket] Falktorpet 3, 6 [Junii] Hust. Kerstin Bencts dot. Båtsm. Peter Kolfs Hust 32 [...]",
+     "styrker": "Kerstins dödsdag och ålder, mannens namn och torp"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1766",
+     "ar": 1766,
+     "ort": "",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "gift",
+     "text": "8 augusti 1790 med Peter Johansson Kolf",
+     "ar": 1790,
+     "ort": "Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1790 till 1798",
+     "ar": 1790,
+     "ort": "Falktorpet, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    },
+    {
+     "typ": "död",
+     "text": "3 juni 1798, 32 år gammal",
+     "ar": 1798,
+     "ort": "Falktorpet, Ringarum",
+     "kalla": "Ringarum, SE/VALA/00304/C/5 (1754-1800)"
+    }
+   ]
+  },
+  {
+   "id": "olof-ersson-ostveda",
+   "namn": "Olof Ersson",
+   "kon": "M",
+   "far": "erik-olsson-ostveda",
+   "mor": "elin-persdotter-ostveda",
+   "makar": [
+    "ingeborg-bengtsdotter-ostveda"
+   ],
+   "yrke": "Bonde",
+   "status": "troligt",
+   "anm": "Övertog gården i Östveda efter fadern. Själv är han säkert läst i tre böcker, men att han är far till Karin på Ön är bara troligt.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 269",
+     "bild": "C0031195_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00136",
+     "lasning": "Östweda död 1700, Erik Olßon; H. Elin; Son Olof Erßon; 705 gift ifr [oläsligt] Hust Ingeb: Bengts dr",
+     "styrker": "Son till Erik Olsson och Elin i Östveda, gift 1705 med Ingeborg Bengtsdotter"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1705, 5 november",
+     "bild": "C0031240_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00016",
+     "lasning": "Olof Erickßon i Östwerda, pn Ingeborg Benchtzdr i Öhlsbo(?)",
+     "styrker": "Vigseln, med båda byarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 161",
+     "bild": "C0031196_00175",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00175",
+     "lasning": "B. Olof Erßon; H. Ingebor Bängtsd.; Modr. H. Elin Pehrsd.; Sohn Eric Olßon på 12te; Dot. Karin på 7de; Dot. Ella på 2dra; Sohn Olof född 1725",
+     "styrker": "Bonde på gården 1724, med hustru, mor och barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "5 november 1705 med Ingeborg Bengtsdotter",
+     "ar": 1705,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1728",
+     "ar": 1724,
+     "ort": "Östveda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "ingeborg-bengtsdotter-ostveda",
+   "namn": "Ingeborg Bengtsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-ersson-ostveda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kom från en annan by, troligen Öhlbo. Själv är hon säkert läst i tre böcker, men att hon är mor till Karin på Ön är bara troligt.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1705, 5 november",
+     "bild": "C0031240_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00016",
+     "lasning": "Olof Erickßon i Östwerda, pn Ingeborg Benchtzdr i Öhlsbo(?)",
+     "styrker": "Vigseln och hennes hemby"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 269",
+     "bild": "C0031195_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00136",
+     "lasning": "Östweda död 1700, Erik Olßon; H. Elin; Son Olof Erßon; 705 gift ifr [oläsligt] Hust Ingeb: Bengts dr",
+     "styrker": "Kom som hustru till Östveda 1705"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 161",
+     "bild": "C0031196_00175",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00175",
+     "lasning": "B. Olof Erßon; H. Ingebor Bängtsd.; Modr. H. Elin Pehrsd.; Sohn Eric Olßon på 12te; Dot. Karin på 7de; Dot. Ella på 2dra; Sohn Olof född 1725",
+     "styrker": "Hustru på gården 1724"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "5 november 1705 med Olof Ersson i Östveda",
+     "ar": 1705,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1728",
+     "ar": 1724,
+     "ort": "Östveda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "erik-olsson-ostveda",
+   "namn": "Erik Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "elin-persdotter-ostveda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Östveda i socknens äldsta husförhörslängd.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 269",
+     "bild": "C0031195_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00136",
+     "lasning": "Östweda död 1700, Erik Olßon; H. Elin; Son Olof Erßon; 705 gift ifr [oläsligt] Hust Ingeb: Bengts dr",
+     "styrker": "Husbonde i Östveda, hustrun Elin, sonen Olof och året för hans död"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "döda 1700",
+     "bild": "C0031240_00109",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00109",
+     "lasning": "gl. Erick OlofzSon i Östweda",
+     "styrker": "Dödsfallet 1700"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1700",
+     "ar": 1700,
+     "ort": "Östveda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    }
+   ]
+  },
+  {
+   "id": "elin-persdotter-ostveda",
+   "namn": "Elin Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "erik-olsson-ostveda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Bodde som änka hos sonen Olof. Hennes fadersnamn står först i längden från 1724.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 269",
+     "bild": "C0031195_00136",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00136",
+     "lasning": "Östweda död 1700, Erik Olßon; H. Elin; Son Olof Erßon; 705 gift ifr [oläsligt] Hust Ingeb: Bengts dr",
+     "styrker": "Hustru till Erik Olsson"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 161",
+     "bild": "C0031196_00175",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00175",
+     "lasning": "B. Olof Erßon; H. Ingebor Bängtsd.; Modr. H. Elin Pehrsd.; Sohn Eric Olßon på 12te; Dot. Karin på 7de; Dot. Ella på 2dra; Sohn Olof född 1725",
+     "styrker": "Mor till bonden Olof Ersson, med fadersnamn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "ännu 1724",
+     "ar": 1724,
+     "ort": "Östveda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "per-svensson-ullanda",
+   "namn": "Per Svensson",
+   "kon": "M",
+   "far": "sven-persson-kofstad",
+   "mor": "anna-kofstad",
+   "makar": [
+    "anna-persdotter-ullanda"
+   ],
+   "yrke": "Soldat",
+   "status": "belagt",
+   "anm": "Flyttade 1701 från Kofstad till hustruns hemby Ullanda. Blev soldat omkring 1700.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1698, 23 oktober",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Per Swenßon i Kåfstad. Pig: Anna Persdr i Ullanda",
+     "styrker": "Vigseln, med båda byarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 249",
+     "bild": "C0031195_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00126",
+     "lasning": "Kofstad Swen Perßon; död 1702 H. Anna; Död 1705 Mod. Hust. Karin; 701 flyt med sitt hustru(?) till Ullanda S. Pär; d: Karin; Elin",
+     "styrker": "Son till Sven Persson i Kofstad, flyttade till Ullanda 1701"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 257, nedre hushållet",
+     "bild": "C0031195_00130",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00130",
+     "lasning": "dod 1715 Jöns Erßon; H Karin Pers dr; 700 blef ord Sold 71[oläsligt] död i Pomm(?) Per Swenß; H: Anna Pers dr; Dott Annick Pers dr; Son Olof Perßon",
+     "styrker": "Soldat, med hustrun Anna Persdotter och sonen Olof i Ullanda"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "23 oktober 1698 med Anna Persdotter i Ullanda",
+     "ar": 1698,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "mer",
+     "text": "flyttade 1701 från Kofstad till Ullanda",
+     "ar": 1701,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    },
+    {
+     "typ": "mer",
+     "text": "soldat från omkring 1700",
+     "ar": 1700,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "anna-persdotter-ullanda",
+   "namn": "Anna Persdotter",
+   "kon": "K",
+   "far": "per-larsson-ullanda",
+   "mor": "anna-ullanda",
+   "makar": [
+    "per-svensson-ullanda"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1698, 23 oktober",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Per Swenßon i Kåfstad. Pig: Anna Persdr i Ullanda",
+     "styrker": "Vigseln och hennes hemby"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 251",
+     "bild": "C0031195_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00127",
+     "lasning": "Uhlanda Pär Larßon; H. Anna; måg. Jorn Erßon; H. Ingebor; 693 gift till Öst[oläsligt] d. Sigrid; 698 gift till Kåfst(?) Anna; Karin; död 1694 Sr Ingebor Larßdr",
+     "styrker": "Dotter till Per Larsson och Anna i Ullanda, gift 1698 till Kofstad"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 117",
+     "bild": "C0031196_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00127",
+     "lasning": "Ullanda B. Olof Pehrson; H.; Modr. Anna Pehrsd. död 1725",
+     "styrker": "Mor till bonden Olof Persson, död 1725"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "23 oktober 1698 med Per Svensson i Kofstad",
+     "ar": 1698,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "död",
+     "text": "1725",
+     "ar": 1725,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "sven-persson-kofstad",
+   "namn": "Sven Persson",
+   "kon": "M",
+   "far": null,
+   "mor": "karin-kofstad",
+   "makar": [
+    "anna-kofstad"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Står först på gården i Kofstad i socknens äldsta husförhörslängd, som börjar 1688.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 249",
+     "bild": "C0031195_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00126",
+     "lasning": "Kofstad Swen Perßon; död 1702 H. Anna; Död 1705 Mod. Hust. Karin; 701 flyt med sitt hustru(?) till Ullanda S. Pär; d: Karin; Elin",
+     "styrker": "Husbonde i Kofstad, med hustru, mor och sonen Per"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Kofstad, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "anna-kofstad",
+   "namn": "Anna i Kofstad",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sven-persson-kofstad"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 249",
+     "bild": "C0031195_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00126",
+     "lasning": "Kofstad Swen Perßon; död 1702 H. Anna; Död 1705 Mod. Hust. Karin; 701 flyt med sitt hustru(?) till Ullanda S. Pär; d: Karin; Elin",
+     "styrker": "Hustru till Sven Persson, död 1702"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1702",
+     "ar": 1702,
+     "ort": "Kofstad, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "karin-kofstad",
+   "namn": "Karin i Kofstad",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kallas mor i hushållet hos Sven Persson. Troligen är hon hans egen mor, men längden säger inte om hon var hans eller hustruns.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 249",
+     "bild": "C0031195_00126",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00126",
+     "lasning": "Kofstad Swen Perßon; död 1702 H. Anna; Död 1705 Mod. Hust. Karin; 701 flyt med sitt hustru(?) till Ullanda S. Pär; d: Karin; Elin",
+     "styrker": "Mor på gården, död 1705"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1705",
+     "ar": 1705,
+     "ort": "Kofstad, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "per-larsson-ullanda",
+   "namn": "Per Larsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anna-ullanda"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Står först på gården i Ullanda i socknens äldsta husförhörslängd, som börjar 1688. Hans syster Ingeborg Larsdotter bodde på samma gård.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 251",
+     "bild": "C0031195_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00127",
+     "lasning": "Uhlanda Pär Larßon; H. Anna; måg. Jorn Erßon; H. Ingebor; 693 gift till Öst[oläsligt] d. Sigrid; 698 gift till Kåfst(?) Anna; Karin; död 1694 Sr Ingebor Larßdr",
+     "styrker": "Husbonde i Ullanda, med hustrun Anna, dottern Anna och systern Ingeborg"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "anna-ullanda",
+   "namn": "Anna i Ullanda",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "per-larsson-ullanda"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 251",
+     "bild": "C0031195_00127",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00127",
+     "lasning": "Uhlanda Pär Larßon; H. Anna; måg. Jorn Erßon; H. Ingebor; 693 gift till Öst[oläsligt] d. Sigrid; 698 gift till Kåfst(?) Anna; Karin; död 1694 Sr Ingebor Larßdr",
+     "styrker": "Hustru till Per Larsson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Ullanda, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "erik-jonsson-gundbo",
+   "namn": "Erik Jönsson",
+   "kon": "M",
+   "far": "jons-olsson-gundbo",
+   "mor": "margareta-gundbo",
+   "makar": [
+    "karin-gundbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Bodde på gården i Gundbo med sina gamla föräldrar när socknens äldsta husförhörslängd börjar 1688.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 339",
+     "bild": "C0031195_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00171",
+     "lasning": "Gundboo död 69[2?] Jöns Olßon; döth 1691 H. Margrettha; Erik Jönßon; död 1713 H. Karin; Oluff Erßon; d:r Brita Erikz dr; 70[2?] gifft till Ing[oläsligt] d:r Margrettha Ers d:r; Son Per Erickßon; Sißla Erßdr",
+     "styrker": "Andra paret på gården i Gundbo, med dottern Margeta"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Gundbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "karin-gundbo",
+   "namn": "Karin i Gundbo",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "erik-jonsson-gundbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 339",
+     "bild": "C0031195_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00171",
+     "lasning": "Gundboo död 69[2?] Jöns Olßon; döth 1691 H. Margrettha; Erik Jönßon; död 1713 H. Karin; Oluff Erßon; d:r Brita Erikz dr; 70[2?] gifft till Ing[oläsligt] d:r Margrettha Ers d:r; Son Per Erickßon; Sißla Erßdr",
+     "styrker": "Hustru till Erik Jönsson, död 1713"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1713",
+     "ar": 1713,
+     "ort": "Gundbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "jons-olsson-gundbo",
+   "namn": "Jöns Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "margareta-gundbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Gundbo i socknens äldsta husförhörslängd, som börjar 1688. Att Erik Jönsson är hans son bygger på fadersnamnet och platsen i hushållet.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 339",
+     "bild": "C0031195_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00171",
+     "lasning": "Gundboo död 69[2?] Jöns Olßon; döth 1691 H. Margrettha; Erik Jönßon; död 1713 H. Karin; Oluff Erßon; d:r Brita Erikz dr; 70[2?] gifft till Ing[oläsligt] d:r Margrettha Ers d:r; Son Per Erickßon; Sißla Erßdr",
+     "styrker": "Husbonde i Gundbo, död på 1690-talet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Gundbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "margareta-gundbo",
+   "namn": "Margareta i Gundbo",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jons-olsson-gundbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 339",
+     "bild": "C0031195_00171",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00171",
+     "lasning": "Gundboo död 69[2?] Jöns Olßon; döth 1691 H. Margrettha; Erik Jönßon; död 1713 H. Karin; Oluff Erßon; d:r Brita Erikz dr; 70[2?] gifft till Ing[oläsligt] d:r Margrettha Ers d:r; Son Per Erickßon; Sißla Erßdr",
+     "styrker": "Hustru till Jöns Olsson, död 1691"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1691",
+     "ar": 1691,
+     "ort": "Gundbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "olof-jonsson-harmyra",
+   "namn": "Olof Jönsson",
+   "kon": "M",
+   "far": "jons-hedberg",
+   "mor": "karin-olsdotter-hedberg",
+   "makar": [
+    "anna-andersdotter-harmyra"
+   ],
+   "yrke": "Bonde",
+   "status": "belagt",
+   "anm": "Längderna för Harmyra skriver bara Olof Jönsson, men vid vigseln 1754 står tillnamnet Hedberg. Att det är samme man bygger på hustruns namn, båda födelseåren, sonen Anders född 1755 och faddrarna från Kågbo 1758. I dopboken 1730 finns ingen annan Olof med en far som hette Jöns.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 281",
+     "bild": "C0031203_00301",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00301",
+     "lasning": "Harmyra B Olof Jönsson 1730; H Ana And d:r 1732; Son Anders 1755 död 1785(?); Son Olof 1764; Dot. Carin 1758; Dot Brita",
+     "styrker": "Bonde i Harmyra, född 1730, med hustru och barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 321",
+     "bild": "C0031207_00146",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00146",
+     "lasning": "Harmyra B. Olof Olsson 1764 död 1803; H. Ana Jönsd:r 1774; D Brita 1797; Dot. Anna 1800; S. Olof 1802; Fadren Olof Jönssen 1730 död; Svägerska P. Brita Jöns d:r 1777 till 327",
+     "styrker": "Kallas fadern hos bonden Olof Olsson, död"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 8 bland brudfolket, 20 oktober 1754",
+     "bild": "C0031241_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00191",
+     "lasning": "8. Brudg Ol: Jönss: Hedberg och Pig: Anna Anders dr i Kågbo. M: g. 30. lod Silf. och en ny Kläd.",
+     "styrker": "Troligen hans vigsel, med tillnamnet Hedberg"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 31, döpt 24 augusti 1730",
+     "bild": "C0031241_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00024",
+     "lasning": "31 Olof född d 23. Föräldr. Sochn. Skrifwaren(?) Jöns Hedberg och H. Karin Olsd. W. Klockaren Jan Olsson. gl. Olof Anderson på Öön. J. Sara Lisa Rosling och H. Kjerstin Larsd. i Swarta",
+     "styrker": "Troligen hans dop, med båda föräldrarna"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 75, döpt 24 december 1758",
+     "bild": "C0031241_00225",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00225",
+     "lasning": "75. Caisa. född d: 20. Föräldr: B: Olof Jönsson ors Hu Anna And: dr i Harmyra: W: B: Lars Anderß: i Kågbo, dr: Jan Jönsson i Harmyra, Hu Anna Lars dr i Harback, Pig: Karin Anders dr i Kågbo.",
+     "styrker": "Far till Caisa, i Harmyra, med två faddrar från Kågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1783 till 1789",
+     "ar": 1783,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "född",
+     "text": "23 augusti 1730",
+     "ar": 1730,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "gift",
+     "text": "20 oktober 1754 med Anna Andersdotter från Kågbo",
+     "ar": 1754,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "anna-andersdotter-harmyra",
+   "namn": "Anna Andersdotter",
+   "kon": "K",
+   "far": "anders-jonsson-kagbo",
+   "mor": "bengta-larsdotter-kagbo",
+   "makar": [
+    "olof-jonsson-harmyra"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Kom från Kågbo när hon gifte sig 1754. Lars Andersson och Karin Andersdotter i Kågbo var faddrar 1758 och kan vara hennes syskon. En annan Anna med en far Anders döptes 1732, men hon är struken som död.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 281",
+     "bild": "C0031203_00301",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00301",
+     "lasning": "Harmyra B Olof Jönsson 1730; H Ana And d:r 1732; Son Anders 1755 död 1785(?); Son Olof 1764; Dot. Carin 1758; Dot Brita",
+     "styrker": "Hustru i Harmyra, född 1732"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 8 bland brudfolket, 20 oktober 1754",
+     "bild": "C0031241_00191",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00191",
+     "lasning": "8. Brudg Ol: Jönss: Hedberg och Pig: Anna Anders dr i Kågbo. M: g. 30. lod Silf. och en ny Kläd.",
+     "styrker": "Troligen hennes vigsel, med hembyn Kågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 29, döpt 21 juli 1732",
+     "bild": "C0031241_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00039",
+     "lasning": "29 Anna född d 16. Föräldr. Anders Jönson och H. Bängta Larsd. i Kågbo. W. Eric Marcuson i Nordansjö. Jon Jönson i Kågbo. H. Anna Jönsd. i Lågbo. P. Kjerstin Larsd. i Sänna.",
+     "styrker": "Troligen hennes dop, med båda föräldrarna"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 75, döpt 24 december 1758",
+     "bild": "C0031241_00225",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00225",
+     "lasning": "75. Caisa. född d: 20. Föräldr: B: Olof Jönsson ors Hu Anna And: dr i Harmyra: W: B: Lars Anderß: i Kågbo, dr: Jan Jönsson i Harmyra, Hu Anna Lars dr i Harback, Pig: Karin Anders dr i Kågbo.",
+     "styrker": "Mor till Caisa, i Harmyra, med två faddrar från Kågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1783 till 1789",
+     "ar": 1783,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "född",
+     "text": "16 juli 1732",
+     "ar": 1732,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "gift",
+     "text": "20 oktober 1754 med Olof Jönsson Hedberg",
+     "ar": 1754,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "jons-ek-sevallbo",
+   "namn": "Jöns Ek",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "cajsa-holm-sevallbo"
+   ],
+   "yrke": "Soldat",
+   "status": "belagt",
+   "anm": "Ek är ett soldatnamn. Barnen kallas Jönsdotter.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 287, hushåll 2",
+     "bild": "C0031203_00307",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00307",
+     "lasning": "Säfvalbo; Soldat Jöns Ek 1748; H. Cathar. Holm 1750; D. Ana Cathar 1774 till 12(?); D. Brita 1777; S. Olof 1781; Dr Christina 1786",
+     "styrker": "Soldat i Sevallbo, född 1748, med hustru och barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 327, hushåll 2",
+     "bild": "C0031207_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00152",
+     "lasning": "Sefvalbo; Sold. Jöns Ek 1748; H. Cajsa Holm 1750; Son Olof 1781; Dot. Brita 1777 från 221(?)",
+     "styrker": "Samma familj 1797 till 1803"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1748",
+     "ar": 1748,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "mer",
+     "text": "soldat",
+     "ar": 1783,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "levde",
+     "text": "1797 till 1803",
+     "ar": 1797,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)"
+    }
+   ]
+  },
+  {
+   "id": "cajsa-holm-sevallbo",
+   "namn": "Catharina (Cajsa) Holm",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jons-ek-sevallbo"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)",
+     "sida": "s. 287, hushåll 2",
+     "bild": "C0031203_00307",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031203_00307",
+     "lasning": "Säfvalbo; Soldat Jöns Ek 1748; H. Cathar. Holm 1750; D. Ana Cathar 1774 till 12(?); D. Brita 1777; S. Olof 1781; Dr Christina 1786",
+     "styrker": "Hustru i Sevallbo, född 1750"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)",
+     "sida": "s. 327, hushåll 2",
+     "bild": "C0031207_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031207_00152",
+     "lasning": "Sefvalbo; Sold. Jöns Ek 1748; H. Cajsa Holm 1750; Son Olof 1781; Dot. Brita 1777 från 221(?)",
+     "styrker": "Kallas Cajsa Holm 1797 till 1803"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1750",
+     "ar": 1750,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/9 (1783-1789)"
+    },
+    {
+     "typ": "levde",
+     "text": "1797 till 1803",
+     "ar": 1797,
+     "ort": "Sevallbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/11 b (1797-1803)"
+    }
+   ]
+  },
+  {
+   "id": "eric-andersson-berg",
+   "namn": "Eric Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "kerstin-andersdotter-berg"
+   ],
+   "yrke": "Bonde",
+   "status": "troligt",
+   "anm": "Kom till gården i Berg som måg.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "28 april 1706",
+     "bild": "C0031240_00059",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00059",
+     "lasning": "28 Ap: Född, d. 30 döpt Erick Anders ors H:n Kierst[in] Andersd:r i Berg Son Anders. Wit: Anders Be[ngtz]Son i Flaten, Anders OlofSon i Berg, H:n Br[ita] Andersd:r i Berg, p:n Margeta Larsd:r ibid.",
+     "styrker": "Far till Anders, född 1706 i Berg"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 19",
+     "bild": "C0031196_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00029",
+     "lasning": "B. Eric Anderson; H. Kjerstin Andersd.; Svd. Nils Olson; modr. H. Brita Bengtsd.; Dot: Kjerstin på 22; Sohn Anders på 19; Sohn Nils Erson på 12te; Dot. Brita på 9de; Sohn Eric på 4de",
+     "styrker": "Bonde i Berg 1724, med hustru och fem barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 211",
+     "bild": "C0031195_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00107",
+     "lasning": "699 blifwit her Bonde Nilß Oloffß; H. Brita Bängtzd; måg Erich Andersson; Hust. Kerstin Andersd; S: d:r Kerstin Ersd:r; Son Anders Erßon",
+     "styrker": "Måg på gården hos Nils Olofsson, med hustru, dotter och sonen Anders"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1724 till 1727",
+     "ar": 1724,
+     "ort": "Berg, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-andersdotter-berg",
+   "namn": "Kerstin Andersdotter",
+   "kon": "K",
+   "far": null,
+   "mor": "brita-bengtsdotter-berg",
+   "makar": [
+    "eric-andersson-berg"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes far hette Anders och var troligen modern Britas förste man, före Nils Olofsson. En annan Kerstin Andersdotter i Berg gifte sig 1700 med Anders Bengtsson i Östveda. Den här Kerstin är den som står på gården i Berg som hustru till mågen Erik Andersson.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 19",
+     "bild": "C0031196_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00029",
+     "lasning": "B. Eric Anderson; H. Kjerstin Andersd.; Svd. Nils Olson; modr. H. Brita Bengtsd.; Dot: Kjerstin på 22; Sohn Anders på 19; Sohn Nils Erson på 12te; Dot. Brita på 9de; Sohn Eric på 4de",
+     "styrker": "Hustru i Berg 1724, med modern Brita Bengtsdotter i hushållet"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 211",
+     "bild": "C0031195_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00107",
+     "lasning": "699 blifwit her Bonde Nilß Oloffß; H. Brita Bängtzd; måg Erich Andersson; Hust. Kerstin Andersd; S: d:r Kerstin Ersd:r; Son Anders Erßon",
+     "styrker": "Hustru till mågen Erik Andersson"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1700, 4 november",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Anders Benchts Son i Östweda, Pign Kierstin Andersd:r i Bergh",
+     "styrker": "En annan med samma namn i samma by"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1724 till 1727",
+     "ar": 1724,
+     "ort": "Berg, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "brita-bengtsdotter-berg",
+   "namn": "Brita Bengtsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Var omgift med Nils Olofsson i Berg. Att hon är mor till Kerstin Andersdotter bygger på att Kerstins man kallas måg på gården.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 19",
+     "bild": "C0031196_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00029",
+     "lasning": "B. Eric Anderson; H. Kjerstin Andersd.; Svd. Nils Olson; modr. H. Brita Bengtsd.; Dot: Kjerstin på 22; Sohn Anders på 19; Sohn Nils Erson på 12te; Dot. Brita på 9de; Sohn Eric på 4de",
+     "styrker": "Kallas mor i hushållet 1724, med fadersnamn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 211",
+     "bild": "C0031195_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00107",
+     "lasning": "699 blifwit her Bonde Nilß Oloffß; H. Brita Bängtzd; måg Erich Andersson; Hust. Kerstin Andersd; S: d:r Kerstin Ersd:r; Son Anders Erßon",
+     "styrker": "Hustru till Nils Olofsson, som blev bonde på gården 1699"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 203",
+     "bild": "C0031195_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00103",
+     "lasning": "Bergh; oct(?) 170[2?] Olaff Olßon; dödh 1712 H. Ingeborg; S. Nills Olßon, H. Brÿta 699 flyt på Per Måns hem(?)",
+     "styrker": "Hustru till Nils Olsson före flytten 1699"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1724 till 1727",
+     "ar": 1724,
+     "ort": "Berg, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "anders-aman-vastbyggeby",
+   "namn": "Anders Åman",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "margeta-jonsdotter-vastbyggeby"
+   ],
+   "yrke": "Furir",
+   "status": "troligt",
+   "anm": "Åman är ett soldatnamn. Troligen är han samme man som soldaten Anders Tröger, som 1727 lystes med Margeta Jönsdotter från Lågbo och 1734 fick en son Lars. Hustruns födelseår 1705 stämmer med dopet i Lågbo, men det är inte säkert.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)",
+     "sida": "s. 59",
+     "bild": "C0031201_00071",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031201_00071",
+     "lasning": "Wäsbyggeby. Afsk. Fourier And: Åman 1702 Död 1773; H. Marg: Jönsdr 1705; B. S Lars And:son 1734; H. Marg: Nilsdr 1735; S. Anders 1761; S Nils 1765; S Lars 1767; D. Kjerstin 1760; D. Margeta 1763; D. Anna 1769 Död 1770",
+     "styrker": "Avskedad furir i Västbyggeby, född 1702 och död 1773, med hustru och sonen Lars"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Nämns som far till brudgummen Lars Andersson, redan avskedad"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 53, född 26 december 1734",
+     "bild": "C0031241_00054",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00054",
+     "lasning": "53 Lars född d 26(?). Föräldr. Sold. Anders Tröger och H. Marngta Jönsd. W. Sold. Palmlöf. dr Olof Nilson i Berg. H. Karin Pehrsd. i Öhlbo P. Brita Olofsd. i Berg.",
+     "styrker": "Troligen sonen Lars dop, med det äldre soldatnamnet Tröger"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "lysning 18 oktober 1727",
+     "bild": "C0031240_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00142",
+     "lasning": "18 Oct: Lystes 1sta g. för Sold Anders Tröger och P. Maregta Jönsd. fr. Lågbo(?). m.g. 20 lod Silf o",
+     "styrker": "Troligen hans lysning, med det äldre soldatnamnet Tröger"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1702",
+     "ar": 1702,
+     "ort": "",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)"
+    },
+    {
+     "typ": "mer",
+     "text": "avskedad furir",
+     "ar": 1769,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)"
+    },
+    {
+     "typ": "död",
+     "text": "1773",
+     "ar": 1773,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)"
+    }
+   ]
+  },
+  {
+   "id": "margeta-jonsdotter-vastbyggeby",
+   "namn": "Margeta Jönsdotter",
+   "kon": "K",
+   "far": "jons-andersson-lagbo",
+   "mor": "sissla-andersdotter-lagbo",
+   "makar": [
+    "anders-aman-vastbyggeby"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kom troligen från Lågbo. Det bygger på lysningen 1727 för soldaten Anders Tröger, som troligen är samme man som Anders Åman, och på att hennes födelseår 1705 stämmer med dopet i Lågbo. I dopboken 1705 finns ingen annan Margeta med en far som hette Jöns.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/7 (1769-1775)",
+     "sida": "s. 59",
+     "bild": "C0031201_00071",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031201_00071",
+     "lasning": "Wäsbyggeby. Afsk. Fourier And: Åman 1702 Död 1773; H. Marg: Jönsdr 1705; B. S Lars And:son 1734; H. Marg: Nilsdr 1735; S. Anders 1761; S Nils 1765; S Lars 1767; D. Kjerstin 1760; D. Margeta 1763; D. Anna 1769 Död 1770",
+     "styrker": "Hustru till Anders Åman, född 1705"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Nämns som mor till brudgummen Lars Andersson"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "lysning 18 oktober 1727",
+     "bild": "C0031240_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00142",
+     "lasning": "18 Oct: Lystes 1sta g. för Sold Anders Tröger och P. Maregta Jönsd. fr. Lågbo(?). m.g. 20 lod Silf o",
+     "styrker": "Troligen hennes lysning"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 15 november 1705",
+     "bild": "C0031240_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00058",
+     "lasning": "d 15 Nov: Född d. 19 döpt Jöns Anders ors H:n Sissla Andersd:r i Loogbo Dot Margeta. Wit: Anders OlofS:n i Öhn, Erick Marckußon i Nordansiö, H Elin Nilsd:r i Löfåsen(?), p:n Lisbets Larsd:r i Sunda",
+     "styrker": "Troligen hennes dop, med båda föräldrarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Dottern Margeta Jönsdotter hemma i Lågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "15 november 1705",
+     "ar": 1705,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1759",
+     "ar": 1759,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "nils-persson-ohlbo",
+   "namn": "Nils Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "kerstin-larsdotter-ohlbo"
+   ],
+   "yrke": "Bonde",
+   "status": "troligt",
+   "anm": "Bodde i Flösta 1735 och var bonde i Öhlbo 1759.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Bonde i Öhlbo, far till bruden Margeta"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 14, född 22 mars 1735",
+     "bild": "C0031241_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00056",
+     "lasning": "14 Maregta född d 22. Föräldr. Nils Pehrson och H. Kjerstin Larsd. i Flösta. W. Anders Matson och hans hustru i Wästbyggeby. dr. Lars Nilson i Flösta. P. Anna Larsd. i Wall i Årsunda.",
+     "styrker": "Far till Margeta, då i Flösta"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1735",
+     "ar": 1735,
+     "ort": "Flösta, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "levde",
+     "text": "1759",
+     "ar": 1759,
+     "ort": "Öhlbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-larsdotter-ohlbo",
+   "namn": "Kerstin Larsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "nils-persson-ohlbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "En fadder 1735 var Anna Larsdotter i Wall i Årsunda. Hon kan vara en syster, men det är bara en ledtråd.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 13, 1 november 1759",
+     "bild": "C0031241_00231",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00231",
+     "lasning": "13. Brudg. dr: Lars Anderßon i Wästbyggeby 25. år g: Föräldr: afskied: Föraren(?) Anders Åman och Hu Margeta Jönsdr i Wästbygg: Bruden Pig: Margeta Nilsdr ifr Öhlbo, 24. år g. Föräldr: B. Nils Perß: i Öhlbo och Hu Kierstin Larsdr. m.g. 30(?). Silfr och en ny Klädn.",
+     "styrker": "Mor till bruden Margeta, i Öhlbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 14, född 22 mars 1735",
+     "bild": "C0031241_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00056",
+     "lasning": "14 Maregta född d 22. Föräldr. Nils Pehrson och H. Kjerstin Larsd. i Flösta. W. Anders Matson och hans hustru i Wästbyggeby. dr. Lars Nilson i Flösta. P. Anna Larsd. i Wall i Årsunda.",
+     "styrker": "Mor till Margeta, då i Flösta"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1735",
+     "ar": 1735,
+     "ort": "Flösta, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "levde",
+     "text": "1759",
+     "ar": 1759,
+     "ort": "Öhlbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "per-andersson-vastbyggeby",
+   "namn": "Per Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "karin-vastbyggeby"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Västbyggeby i socknens äldsta husförhörslängd, som börjar 1688.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 67",
+     "bild": "C0031195_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00033",
+     "lasning": "Wäßbÿgbÿ död 704(?) Pär Anderßon; H. Karin; S And. Perßon; 705 flyt D: Karin Perßdr; S: Oluff Perßon; flyt: 690 Karin Olßdr; 695 flyt till Gefle. Anna Lars dr; 702 flyt till Präßtgården Son Per Pärß; Dott: Margeta Pers dr; [oläsligt] flyt till [oläsligt] Dott Brita Pers dr; [oläsligt] Soldat Son Lars Perßon",
+     "styrker": "Husbonde i Västbyggeby, med hustrun Karin och dottern Margeta Persdotter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "karin-vastbyggeby",
+   "namn": "Karin i Västbyggeby",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "per-andersson-vastbyggeby"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 67",
+     "bild": "C0031195_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00033",
+     "lasning": "Wäßbÿgbÿ död 704(?) Pär Anderßon; H. Karin; S And. Perßon; 705 flyt D: Karin Perßdr; S: Oluff Perßon; flyt: 690 Karin Olßdr; 695 flyt till Gefle. Anna Lars dr; 702 flyt till Präßtgården Son Per Pärß; Dott: Margeta Pers dr; [oläsligt] flyt till [oläsligt] Dott Brita Pers dr; [oläsligt] Soldat Son Lars Perßon",
+     "styrker": "Hustru till Per Andersson, med dottern Margeta Persdotter"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "jons-andersson-lagbo",
+   "namn": "Jöns Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sissla-andersdotter-lagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kom till Lågbo som måg och står inte kvar på gården i längden från 1724. Ett annat par med samma namn bodde samtidigt i Nybo, men deras dotter Ingeborg föddes i februari 1703 och Lågboparets son Per i januari 1704. Margetas dop 1705 nämner Lågbo.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 15 november 1705",
+     "bild": "C0031240_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00058",
+     "lasning": "d 15 Nov: Född d. 19 döpt Jöns Anders ors H:n Sissla Andersd:r i Loogbo Dot Margeta. Wit: Anders OlofS:n i Öhn, Erick Marckußon i Nordansiö, H Elin Nilsd:r i Löfåsen(?), p:n Lisbets Larsd:r i Sunda",
+     "styrker": "Far till Margeta, i Lågbo"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Måg på gården i Lågbo, med hustrun Cecilia"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 29(?) januari 1704",
+     "bild": "C0031240_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00055",
+     "lasning": "Föd d 31 döpt Jöns Anders ors H:n Sissla Anders d:r i Lågbo Son Per. Wit:n Erick Nilßon i Fellninge(?) Lars Anderß i Westbygby H. Karin Matzd:r i Löfåsen p:n Britta Olofzd:r i Westbygby",
+     "styrker": "Far till Per, i Lågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 13 februari 1703",
+     "bild": "C0031240_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00053",
+     "lasning": "Föd d 15 döpt Skomak:r Jöns Anders ors H:n Sissla Anders d:r i Nybo d:r Ingeborg Wit: Anders [oläsligt]ßon i [oläsligt] Lars Nilßon i Rolansby(?) [oläsligt] Anna Ersd:r i Axiön p:n Ingeborg Jönsd:r i Lågbo",
+     "styrker": "Skiljer honom från skomakaren med samma namn i Nybo"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 83",
+     "bild": "C0031196_00093",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00093",
+     "lasning": "Lågbo(?) Anders Larson; H. Anna Jönsdotter; Swärmodr. H. Cicilia; Sohn Lars på 11te året Anderson; Sohn Jöns på 9de; Dot: marngta på 6te; Sohn Anders på 4de",
+     "styrker": "Gården i Lågbo 1724, där bara hustrun står kvar"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1704 till 1705",
+     "ar": 1705,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    }
+   ]
+  },
+  {
+   "id": "sissla-andersdotter-lagbo",
+   "namn": "Cecilia (Sissla) Andersdotter",
+   "kon": "K",
+   "far": "anders-jonsson-lagbo",
+   "mor": "margareta-lagbo",
+   "makar": [
+    "jons-andersson-lagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kallas Sissla i dopboken och Cecilia i längderna. Hennes man står som måg på gården, så hon är troligen dotter till Anders Jonsson och Margareta. Ett annat par med samma namn bodde samtidigt i Nybo, men deras dotter Ingeborg föddes i februari 1703 och Lågboparets son Per i januari 1704.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 15 november 1705",
+     "bild": "C0031240_00058",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00058",
+     "lasning": "d 15 Nov: Född d. 19 döpt Jöns Anders ors H:n Sissla Andersd:r i Loogbo Dot Margeta. Wit: Anders OlofS:n i Öhn, Erick Marckußon i Nordansiö, H Elin Nilsd:r i Löfåsen(?), p:n Lisbets Larsd:r i Sunda",
+     "styrker": "Mor till Margeta, med sitt fadersnamn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Hustru till mågen Jöns Andersson i Lågbo"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 83",
+     "bild": "C0031196_00093",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00093",
+     "lasning": "Lågbo(?) Anders Larson; H. Anna Jönsdotter; Swärmodr. H. Cicilia; Sohn Lars på 11te året Anderson; Sohn Jöns på 9de; Dot: marngta på 6te; Sohn Anders på 4de",
+     "styrker": "Svärmor på gården i Lågbo 1724"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 29(?) januari 1704",
+     "bild": "C0031240_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00055",
+     "lasning": "Föd d 31 döpt Jöns Anders ors H:n Sissla Anders d:r i Lågbo Son Per. Wit:n Erick Nilßon i Fellninge(?) Lars Anderß i Westbygby H. Karin Matzd:r i Löfåsen p:n Britta Olofzd:r i Westbygby",
+     "styrker": "Mor till Per, i Lågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 13 februari 1703",
+     "bild": "C0031240_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00053",
+     "lasning": "Föd d 15 döpt Skomak:r Jöns Anders ors H:n Sissla Anders d:r i Nybo d:r Ingeborg Wit: Anders [oläsligt]ßon i [oläsligt] Lars Nilßon i Rolansby(?) [oläsligt] Anna Ersd:r i Axiön p:n Ingeborg Jönsd:r i Lågbo",
+     "styrker": "Skiljer henne från hustrun med samma namn i Nybo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1704 till omkring 1724",
+     "ar": 1724,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "anders-jonsson-lagbo",
+   "namn": "Anders Jonsson",
+   "kon": "M",
+   "far": null,
+   "mor": "elin-lagbo",
+   "makar": [
+    "margareta-lagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Lågbo i socknens äldsta husförhörslängd, som börjar 1688. Mågen Jöns Andersson hade en son Anders och en son Jon.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Husbonde i Lågbo, med hustru, mor och måg"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "margareta-lagbo",
+   "namn": "Margareta i Lågbo",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-jonsson-lagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes fadersnamn står inte i längden. Margareta Jönsdotter i Lågbo var fadder 1704 och kan vara hon, men det är bara en ledtråd.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Hustru till Anders Jonsson i Lågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 1 mars 1704",
+     "bild": "C0031240_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00055",
+     "lasning": "Föd d 6 döpt Lars Aßars ors H:n Benckta Erichz d:r i Sända Son Olof Wit: Anders Larß i Backan Erick OlofS:n i Helby H. Margreta Jönsd:r i Lågbo, p:n Anna Olofd:r i Kågbo",
+     "styrker": "Ledtråd: fadder Margareta Jönsdotter i Lågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "elin-lagbo",
+   "namn": "Elin i Lågbo",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står som moder på gården, näst efter Anders Jonsson och hans hustru. Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 281",
+     "bild": "C0031195_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00142",
+     "lasning": "Lågbou And. Jonßon; H. Margretha; Mod. Hust. Elin; Måg Jöns Anderßon; H. Cecilia; [flera rader] Son Son Anders Jönßon; Son Son Jon Jönßon; Hust: dr dr Annick(?) Jönßdr; [flera rader] Måg gift if: Målb: Anders Larßon; Dr Margeta Jönsd:r; Dr Cicilia Jönsd:r 1717 död",
+     "styrker": "Mor på gården i Lågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Lågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "jons-hedberg",
+   "namn": "Jöns Hedberg",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "karin-olsdotter-hedberg"
+   ],
+   "yrke": "Sockenskrivare",
+   "status": "troligt",
+   "anm": "Yrket i dopboken 1730 är svårläst. En dräng Jan Jönsson i Harmyra var fadder 1758 och kan vara en son till honom, men det är bara en ledtråd.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 31, döpt 24 augusti 1730",
+     "bild": "C0031241_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00024",
+     "lasning": "31 Olof född d 23. Föräldr. Sochn. Skrifwaren(?) Jöns Hedberg och H. Karin Olsd. W. Klockaren Jan Olsson. gl. Olof Anderson på Öön. J. Sara Lisa Rosling och H. Kjerstin Larsd. i Swarta",
+     "styrker": "Far till Olof"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 75, döpt 24 december 1758",
+     "bild": "C0031241_00225",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00225",
+     "lasning": "75. Caisa. född d: 20. Föräldr: B: Olof Jönsson ors Hu Anna And: dr i Harmyra: W: B: Lars Anderß: i Kågbo, dr: Jan Jönsson i Harmyra, Hu Anna Lars dr i Harback, Pig: Karin Anders dr i Kågbo.",
+     "styrker": "Ledtråd: fadder Jan Jönsson i Harmyra"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1730",
+     "ar": 1730,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "karin-olsdotter-hedberg",
+   "namn": "Karin Olsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jons-hedberg"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Gamle Olof Andersson på Ön var fadder 1730 och kan vara en släkting, men det är bara en ledtråd.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 31, döpt 24 augusti 1730",
+     "bild": "C0031241_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00024",
+     "lasning": "31 Olof född d 23. Föräldr. Sochn. Skrifwaren(?) Jöns Hedberg och H. Karin Olsd. W. Klockaren Jan Olsson. gl. Olof Anderson på Öön. J. Sara Lisa Rosling och H. Kjerstin Larsd. i Swarta",
+     "styrker": "Mor till Olof"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1730",
+     "ar": 1730,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    }
+   ]
+  },
+  {
+   "id": "anders-jonsson-kagbo",
+   "namn": "Anders Jönsson",
+   "kon": "M",
+   "far": "jons-bengtsson-kagbo",
+   "mor": "karin-olsdotter-kagbo",
+   "makar": [
+    "bengta-larsdotter-kagbo"
+   ],
+   "yrke": "Bonde",
+   "status": "troligt",
+   "anm": "Bodde 1724 på gården i Kågbo med hustru, mor, morfar och mormor. Att Jöns Bengtsson är hans far bygger på fadersnamnet, på moderns vigsel 1699 och på att längden har en måg Jöns på gården, för dopet är inte funnet. En annan Anders Jönsson fanns i Lågbo, men längden för Kågbo visar att det inte är han.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 29, döpt 21 juli 1732",
+     "bild": "C0031241_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00039",
+     "lasning": "29 Anna född d 16. Föräldr. Anders Jönson och H. Bängta Larsd. i Kågbo. W. Eric Marcuson i Nordansjö. Jon Jönson i Kågbo. H. Anna Jönsd. i Lågbo. P. Kjerstin Larsd. i Sänna.",
+     "styrker": "Far till Anna, i Kågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1721, 22 oktober",
+     "bild": "C0031240_00022",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00022",
+     "lasning": "Oct:r 22. Bond Anders Jönson i Kågbo. Pigan Bengta Lars d:r i Sända",
+     "styrker": "Vigseln"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 73",
+     "bild": "C0031196_00083",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00083",
+     "lasning": "Kågbo Bond Anders Jönson; H. Bängta Larsd.; morfadren Olof Anderson död 1725; mormodr. H. Anna Jönsd.; modr. H. Karin Olsd; Syster Karin Jönsd:r; [oläsligt] Jonas på 8d; Sohn Jöns på [oläsligt]",
+     "styrker": "Bonde i Kågbo, med mor, morfar och mormor"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "Sonson på gården i Kågbo, med mågen Jöns i samma hushåll"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1699, 26 december",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Jöns Benchtßon if:n Tijerp [oläsligt] med [...] Karin Olofz d:r i Kågbo [...]",
+     "styrker": "Troligen föräldrarnas vigsel"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "22 oktober 1721 med Bengta Larsdotter från Sända",
+     "ar": 1721,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1732",
+     "ar": 1732,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "bengta-larsdotter-kagbo",
+   "namn": "Bengta Larsdotter",
+   "kon": "K",
+   "far": "lars-assarsson-sanda",
+   "mor": "bengta-eriksdotter-sanda",
+   "makar": [
+    "anders-jonsson-kagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kom från Sända, som också skrivs Senda och Sänna. Hon är den enda Bengta Larsdotter på sidan för Sända i den äldsta längden. Kerstin Larsdotter i Sänna var fadder 1732 och står som dotter på samma gård.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 29, döpt 21 juli 1732",
+     "bild": "C0031241_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00039",
+     "lasning": "29 Anna född d 16. Föräldr. Anders Jönson och H. Bängta Larsd. i Kågbo. W. Eric Marcuson i Nordansjö. Jon Jönson i Kågbo. H. Anna Jönsd. i Lågbo. P. Kjerstin Larsd. i Sänna.",
+     "styrker": "Mor till Anna, i Kågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1721, 22 oktober",
+     "bild": "C0031240_00022",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00022",
+     "lasning": "Oct:r 22. Bond Anders Jönson i Kågbo. Pigan Bengta Lars d:r i Sända",
+     "styrker": "Vigseln, med hennes hemby"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 73",
+     "bild": "C0031196_00083",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00083",
+     "lasning": "Kågbo Bond Anders Jönson; H. Bängta Larsd.; morfadren Olof Anderson död 1725; mormodr. H. Anna Jönsd.; modr. H. Karin Olsd; Syster Karin Jönsd:r; [oläsligt] Jonas på 8d; Sohn Jöns på [oläsligt]",
+     "styrker": "Hustru till Anders Jönsson i Kågbo"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 21 november 1701",
+     "bild": "C0031240_00051",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00051",
+     "lasning": "Föd d 24 döpt Lars Aßars ors H. Bengta Erichz d:r i Senda d:r Bengta Wit: Matz Nilßon i Fellningen And. Anderß i Westbyby H. Kierstin Ers d:r i Backan H Kierstin Jons d:r i Felninge",
+     "styrker": "Dopet, med båda föräldrarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 277",
+     "bild": "C0031195_00140",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00140",
+     "lasning": "Sända [i kanten] dödh 697(?) Aßar Larßon; [i kanten] dödh(?) 1699 H. Elizabett; Lars Aßarßon; [i kanten] dödh 1708(?) H. Bängta; [i kanten] gifft till Juwansbo d. Ewa; [i kanten] dödh 1700 Kerstin; [flera rader] D:n Bängta Larß d:r; H. Kerstin Olß d:r; Son Jöns Larßon; D. Kierstin Lars d:r",
+     "styrker": "Dotter på gården i Sända"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "21 november 1701",
+     "ar": 1701,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "gift",
+     "text": "22 oktober 1721 med Anders Jönsson i Kågbo",
+     "ar": 1721,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724 till 1732",
+     "ar": 1732,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "karin-olsdotter-kagbo",
+   "namn": "Karin Olsdotter",
+   "kon": "K",
+   "far": "olof-andersson-kagbo",
+   "mor": "anna-jonsdotter-kagbo",
+   "makar": [
+    "jons-bengtsson-kagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Bodde kvar hos sonen Anders 1724. En Karin Olsdotter i Kågbo, mor till Jon Jons, begravdes 1732 vid 54 års ålder och kan vara hon.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 73",
+     "bild": "C0031196_00083",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00083",
+     "lasning": "Kågbo Bond Anders Jönson; H. Bängta Larsd.; morfadren Olof Anderson död 1725; mormodr. H. Anna Jönsd.; modr. H. Karin Olsd; Syster Karin Jönsd:r; [oläsligt] Jonas på 8d; Sohn Jöns på [oläsligt]",
+     "styrker": "Mor till Anders Jönsson, på gården i Kågbo"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "Dotter på gården i Kågbo i den äldsta längden"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1699, 26 december",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Jöns Benchtßon if:n Tijerp [oläsligt] med [...] Karin Olofz d:r i Kågbo [...]",
+     "styrker": "Vigseln, med Kågbo som hennes by"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 21 september 1701",
+     "bild": "C0031240_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00050",
+     "lasning": "Föd d 29 döpt Jöns Benckts ors H. Karin Olofz dotters i Kågbo d:r Annicka Wit: Matz Jönßon i Löfåsen Per BenckzSon i Lims[oläsligt] ors Tijerp H. Sigrid Persd:r i Kågbo H Karin Matzd:r i Löfåsen",
+     "styrker": "Mor till Annicka, i Kågbo, gift med Jöns Bengtsson"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)",
+     "sida": "nr 39 bland begravna, 7 maj 1732",
+     "bild": "C0031241_00038",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00038",
+     "lasning": "39 Jon Jons moder i Kågbo H. Karin Olsd. 54 åhr g.",
+     "styrker": "Kan vara hennes död, bara en möjlighet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "26 december 1699 med Jöns Bengtsson från Tierp",
+     "ar": 1699,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1724",
+     "ar": 1724,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "olof-andersson-kagbo",
+   "namn": "Olof Andersson",
+   "kon": "M",
+   "far": "anders-olsson-kagbo",
+   "mor": null,
+   "makar": [
+    "anna-jonsdotter-kagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kallas morfar på gården 1724.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 73",
+     "bild": "C0031196_00083",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00083",
+     "lasning": "Kågbo Bond Anders Jönson; H. Bängta Larsd.; morfadren Olof Anderson död 1725; mormodr. H. Anna Jönsd.; modr. H. Karin Olsd; Syster Karin Jönsd:r; [oläsligt] Jonas på 8d; Sohn Jöns på [oläsligt]",
+     "styrker": "Morfar till Anders Jönsson, död 1725"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "På gården i Kågbo, med hustrun Anna Jönsdotter och dottern Karin"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688",
+     "ar": 1688,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    },
+    {
+     "typ": "död",
+     "text": "1725",
+     "ar": 1725,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "anna-jonsdotter-kagbo",
+   "namn": "Anna Jönsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-andersson-kagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kallas mormor på gården 1724.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)",
+     "sida": "s. 73",
+     "bild": "C0031196_00083",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00083",
+     "lasning": "Kågbo Bond Anders Jönson; H. Bängta Larsd.; morfadren Olof Anderson död 1725; mormodr. H. Anna Jönsd.; modr. H. Karin Olsd; Syster Karin Jönsd:r; [oläsligt] Jonas på 8d; Sohn Jöns på [oläsligt]",
+     "styrker": "Mormor till Anders Jönsson"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "Hustru till Olof Andersson i Kågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "omkring 1688 till 1724",
+     "ar": 1724,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/2 (1724-1728)"
+    }
+   ]
+  },
+  {
+   "id": "anders-olsson-kagbo",
+   "namn": "Anders Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Kågbo i den äldsta längden, närmast före Olof Andersson. Att han är Olofs far bygger på ordningen och på fadersnamnet.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "Husbonde i Kågbo, död 1693"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "1693",
+     "ar": 1693,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "jons-bengtsson-kagbo",
+   "namn": "Jöns Bengtsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "karin-olsdotter-kagbo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Kom från Tierp när han gifte sig 1699 och blev måg på gården i Kågbo. Per Bengtsson från Tierp var fadder 1701 och kan vara hans bror.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "vigda 1699, 26 december",
+     "bild": "C0031240_00014",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00014",
+     "lasning": "Jöns Benchtßon if:n Tijerp [oläsligt] med [...] Karin Olofz d:r i Kågbo [...]",
+     "styrker": "Vigseln, med Tierp som hans hemsocken"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 21 september 1701",
+     "bild": "C0031240_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00050",
+     "lasning": "Föd d 29 döpt Jöns Benckts ors H. Karin Olofz dotters i Kågbo d:r Annicka Wit: Matz Jönßon i Löfåsen Per BenckzSon i Lims[oläsligt] ors Tijerp H. Sigrid Persd:r i Kågbo H Karin Matzd:r i Löfåsen",
+     "styrker": "Far till Annicka, i Kågbo"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 291",
+     "bild": "C0031195_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00147",
+     "lasning": "Kågbou Anders Olßon [i kanten] dödh 693; Olof Anderßon; H. Anna Jönß d:r; D. Karin Olß d:r; [flera rader] [i kanten] 1700(?) [oläsligt] ifrån [oläsligt] Måg Jöns Bencktß(?); [flera rader] [i kanten] [oläsligt] 1721 Son Son Anders Jönßon; [flera rader] Karin Jöns d:r",
+     "styrker": "Måg på gården i Kågbo"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "26 december 1699 med Karin Olsdotter i Kågbo",
+     "ar": 1699,
+     "ort": "Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "levde",
+     "text": "1701",
+     "ar": 1701,
+     "ort": "Kågbo, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    }
+   ]
+  },
+  {
+   "id": "lars-assarsson-sanda",
+   "namn": "Lars Assarsson",
+   "kon": "M",
+   "far": "assar-larsson-sanda",
+   "mor": "elisabet-sanda",
+   "makar": [
+    "bengta-eriksdotter-sanda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Att Assar Larsson är hans far bygger på fadersnamnet och på att de står efter varandra på gården. Att Elisabet är hans mor bygger bara på platsen i hushållet.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 21 november 1701",
+     "bild": "C0031240_00051",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00051",
+     "lasning": "Föd d 24 döpt Lars Aßars ors H. Bengta Erichz d:r i Senda d:r Bengta Wit: Matz Nilßon i Fellningen And. Anderß i Westbyby H. Kierstin Ers d:r i Backan H Kierstin Jons d:r i Felninge",
+     "styrker": "Far till Bengta, i Sända"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 1 mars 1704",
+     "bild": "C0031240_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00055",
+     "lasning": "Föd d 6 döpt Lars Aßars ors H:n Benckta Erichz d:r i Sända Son Olof Wit: Anders Larß i Backan Erick OlofS:n i Helby H. Margreta Jönsd:r i Lågbo, p:n Anna Olofd:r i Kågbo",
+     "styrker": "Far till Olof, i Sända"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 277",
+     "bild": "C0031195_00140",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00140",
+     "lasning": "Sända [i kanten] dödh 697(?) Aßar Larßon; [i kanten] dödh(?) 1699 H. Elizabett; Lars Aßarßon; [i kanten] dödh 1708(?) H. Bängta; [i kanten] gifft till Juwansbo d. Ewa; [i kanten] dödh 1700 Kerstin; [flera rader] D:n Bängta Larß d:r; H. Kerstin Olß d:r; Son Jöns Larßon; D. Kierstin Lars d:r",
+     "styrker": "På gården i Sända, efter Assar Larsson och Elisabet"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1701 till 1704",
+     "ar": 1704,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    }
+   ]
+  },
+  {
+   "id": "bengta-eriksdotter-sanda",
+   "namn": "Bengta Eriksdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "lars-assarsson-sanda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Sista siffran i hennes dödsår är svårläst.",
+   "kallor": [
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 21 november 1701",
+     "bild": "C0031240_00051",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00051",
+     "lasning": "Föd d 24 döpt Lars Aßars ors H. Bengta Erichz d:r i Senda d:r Bengta Wit: Matz Nilßon i Fellningen And. Anderß i Westbyby H. Kierstin Ers d:r i Backan H Kierstin Jons d:r i Felninge",
+     "styrker": "Mor till Bengta, med sitt fadersnamn"
+    },
+    {
+     "typ": "Kyrkobok",
+     "ref": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)",
+     "sida": "född 1 mars 1704",
+     "bild": "C0031240_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031240_00055",
+     "lasning": "Föd d 6 döpt Lars Aßars ors H:n Benckta Erichz d:r i Sända Son Olof Wit: Anders Larß i Backan Erick OlofS:n i Helby H. Margreta Jönsd:r i Lågbo, p:n Anna Olofd:r i Kågbo",
+     "styrker": "Mor till Olof, i Sända"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 277",
+     "bild": "C0031195_00140",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00140",
+     "lasning": "Sända [i kanten] dödh 697(?) Aßar Larßon; [i kanten] dödh(?) 1699 H. Elizabett; Lars Aßarßon; [i kanten] dödh 1708(?) H. Bängta; [i kanten] gifft till Juwansbo d. Ewa; [i kanten] dödh 1700 Kerstin; [flera rader] D:n Bängta Larß d:r; H. Kerstin Olß d:r; Son Jöns Larßon; D. Kierstin Lars d:r",
+     "styrker": "Hustru till Lars Assarsson i Sända, med dödsår"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1701 till 1704",
+     "ar": 1704,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "död",
+     "text": "troligen 1708",
+     "ar": 1708,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "assar-larsson-sanda",
+   "namn": "Assar Larsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "elisabet-sanda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Står först på gården i Sända i socknens äldsta husförhörslängd, som börjar 1688.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 277",
+     "bild": "C0031195_00140",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00140",
+     "lasning": "Sända [i kanten] dödh 697(?) Aßar Larßon; [i kanten] dödh(?) 1699 H. Elizabett; Lars Aßarßon; [i kanten] dödh 1708(?) H. Bängta; [i kanten] gifft till Juwansbo d. Ewa; [i kanten] dödh 1700 Kerstin; [flera rader] D:n Bängta Larß d:r; H. Kerstin Olß d:r; Son Jöns Larßon; D. Kierstin Lars d:r",
+     "styrker": "Husbonde i Sända, med hustrun Elisabet och dödsår"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "troligen 1697",
+     "ar": 1697,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
+    }
+   ]
+  },
+  {
+   "id": "elisabet-sanda",
+   "namn": "Elisabet i Sända",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "assar-larsson-sanda"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hennes fadersnamn står inte i längden.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)",
+     "sida": "s. 277",
+     "bild": "C0031195_00140",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0031195_00140",
+     "lasning": "Sända [i kanten] dödh 697(?) Aßar Larßon; [i kanten] dödh(?) 1699 H. Elizabett; Lars Aßarßon; [i kanten] dödh 1708(?) H. Bängta; [i kanten] gifft till Juwansbo d. Ewa; [i kanten] dödh 1700 Kerstin; [flera rader] D:n Bängta Larß d:r; H. Kerstin Olß d:r; Son Jöns Larßon; D. Kierstin Lars d:r",
+     "styrker": "Hustru till Assar Larsson i Sända, med dödsår"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "troligen 1699",
+     "ar": 1699,
+     "ort": "Sända, Hedesunda",
+     "kalla": "Hedesunda, SE/HLA/1010068/A I/1 (1688-1723)"
     }
    ]
   }
@@ -6790,6 +10117,18 @@
    "bok": "Tidigare i trädet: Lena Nilsdotters föräldrar okända.",
    "motsagelse": "Lena och Stina Nilsdotter var systrar, döttrar till Nils Larsson i Sevallbo. Deras barn Anders och Stina, som gifte sig med varandra, var alltså kusiner.",
    "person": "lena-nilsdotter-1805"
+  },
+  {
+   "titel": "Anna Johansdotters hemort",
+   "bok": "Tidigare i trädet: ortnamnet i vigselboken 1705 gick inte att läsa.",
+   "motsagelse": "Ny läsning av samma post ger Startte(?) i Wåhla, troligen Stärte i Östervåla.",
+   "person": "anna-johansdotter-on"
+  },
+  {
+   "titel": "Lars Anderssons födelseår",
+   "bok": "Tidigare i trädet: född 1744 enligt längden för 1783 till 1789, med frågetecken.",
+   "motsagelse": "Längden för 1769 till 1775 har 1734. Vigseln i november 1759 säger 25 år, och det stämmer med 1734.",
+   "person": "lars-andersson-vastbyggeby"
   }
  ],
  "steg": {
@@ -6801,22 +10140,27 @@
   "borje-gottsten": "Läs vittnet Börjes hustru i Gottsten från 1694 en gång till (C0017042, bild 72), och sök Gottsten i mantalslängder före 1693.",
   "sven-martensson-saterstorpet": "Läs vigslarna i Mogata 1731 till 1737 (C0017042, bild 61) och födda omkring 1711 till 1722 (bild 97 till 114).",
   "brita-eriksdotter-saterstorpet": "Läs födda i Mogata omkring 1715 till 1722 (C0017042, bild 103 till 114) efter Brita med en far som heter Erik.",
-  "anders-andersson-kop": "Läs födda 1739 till 1742 i grannsocknarna Skönberga, Gårdeby, Börrum, Skällvik och Ringarum efter en Anders med en far som heter Anders.",
   "per-andersson-hersbrata": "Läs de döda i Börrum 1775 till 1787 (C0015398, bild 179 till 182) och inflyttade i Mogata 1772 till 1786 (C0017043, bild 283).",
   "annika-jonsdotter-borrum": "Läs de döda i Börrum 1775 till 1787 (C0015398, bild 179 till 182) efter Per Anderssons hustru i Hersbråta.",
-  "stina-mansdotter-1773": "Läs Mogatas husförhör från 1825 (A I/4, C0017026, bild 28) och hennes dödspost efter 1824 (C0017043, bild 256 till 272) för en tydlig födelsesocken.",
-  "anna-maja-persdotter-1791": "Sök flyttattest nummer 40 från 1816 i Ringarums flyttattester (H II/1, C0017679) och sonen Frans Olofs dop i Norrköping före augusti 1816. Längden för Narebo 1836 till 1840 (C0017630, sida 109) kan också ha födelsesocknen.",
-  "anders-olofsson-fangebo": "Läs födda i Ringarum 1683 till 1686 (C/1, C0017670) efter Anders, son till Olof i Fängebo, och systrarna Elisabeth och Brita några år före och efter.",
-  "brita-palsdotter-fangebo": "Läs födda i Ringarum omkring 1685 till 1698 (C/1, C0017670) efter Brita, dotter till Pål i Sefrum(?), och döda efter 1746 (C0017672, bild 289 till 299).",
   "karin-jonsdotter-fange": "Läs de döda i Ringarum 1775 till 1782 (C0017674, bild 235 till 244) efter Karin Jonsdotter i Stora Fänge.",
   "olof-mansson-glapptorpet": "Läs de döda i Börrum 1754 till 1787 (C0015398) efter Olof Månsson och efter Måns Olofsson i Börrum.",
   "ingerd-bengtsdotter-askesum": "Läs födda i Skällvik 1725 till 1740 (C0018124, bild 194 till 211) efter Ingerd, dotter till Bengt i Askesum.",
-  "olof-olsson-harmyra-aldre": "Läs A I/13 (1811 till 1815) s. 352, bild C0031209_00372, för födelseåren för honom och hustrun.",
-  "karin-olsdotter-1717": "Läs Östveda i A I/2 (1724 till 1728), bild C0031196_00174.",
-  "olof-persson-hallby": "Läs vigslarna 1730 till 1733 i C/2, bild C0031241_00022 till 00048.",
-  "margeta-larsdotter-harf": "Läs vigslarna 1738 till 1741 i C/2, bild C0031241_00086 till 00099.",
-  "olof-persson-ullanda": "Läs Ullanda i A I/2 (1724 till 1728) s. 113, bild C0031196_00123.",
-  "per-ersson-harf": "Läs Ingenvara i A I/1 (1688 till 1723)."
+  "olof-olofsson-fangebo": "Läs döda i Ringarum 1701 till 1713 (C/2, C0017671, bild 58 till 150) efter Olof i Fängebo.",
+  "pavel-saverum": "Läs döda i Ringarum 1701 till 1713 (C/2, C0017671, bild 58 till 150) efter Påvel i Säverum och hans hustru.",
+  "stina-mansdotter-1773": "Läs vigslar i Yxnerum 1761 till 1779 (C/2, C0019447, bild 76 och 77) efter en Måns, och födda 1773 i grannsocknarna.",
+  "anders-andersson-kop": "Läs Skönbergas flyttningslängd och husförhör 1771 till 1776 efter familjen i Ängsbacken. De kan ha hans födelsesocken.",
+  "kerstin-bengtsdotter-falktorpet": "Läs Hierpedalen i husförhörslängden 1774 till 1779 (A I/1, C0017614) och följ dottern Kerstin framåt i längden 1780 till 1802 (A I/2, C0017615). Där kan man se om hon blev piga i Falktorpet.",
+  "brita-palsdotter-fangebo": "Läs döda i Ringarum efter 1746 (C/3, C0017672, bild 289 till 299) efter Brita i Fängebo. Hennes ålder kan visa om dopet 1696 är rätt.",
+  "anna-johansdotter-on": "Läs dopen 1684 till 1690 i Östervåla C/1 (1684 till 1697), volym C0008805, efter en Anna i Stärte med en far Johan.",
+  "jons-hedberg": "Läs vigslarna 1728 och 1729 i C/2 på de olästa bilderna C0031241_00009, 00011 och 00015 till 00017.",
+  "margeta-olsdotter-berg": "Läs dopen 1709 och 1712 i C/1, bild C0031240_00065, 00066 och 00070 till 00072.",
+  "margeta-larsdotter-harf": "Läs dopen 1715 och 1716 i C/1, bild C0031240_00080 till 00085, och 1719 och 1720 från bild 00093.",
+  "bengta-eriksdotter-sanda": "Läs vigslarna 1688 till 1698 i C/1, bild C0031240_00009 till 00013, efter Lars Assarsson i Sända.",
+  "jons-andersson-lagbo": "Läs vigslarna 1688 till 1698 i C/1, bild C0031240_00009 till 00013, efter en Jöns Andersson som gifter sig till Lågbo.",
+  "nils-persson-ohlbo": "Läs vigslarna 1733 i C/2, bild C0031241_00043 till 00048.",
+  "kerstin-larsdotter-ohlbo": "Läs vigslarna 1733 i C/2, bild C0031241_00043 till 00048.",
+  "jons-ek-sevallbo": "Läs vigslarna 1770 till 1774 i C/3 (1762 till 1784), volym C0031242.",
+  "cajsa-holm-sevallbo": "Läs vigslarna 1770 till 1774 i C/3 (1762 till 1784), volym C0031242."
  },
  "stopp": {
   "ingiall-mansdotter-gottsten": "Fadern är funnen men inte modern: dopet 1699 nämner bara Måns i Passdal. Vigseln med Nils Nilsson finns inte i Mogata 1716 till 1730. En bouppteckning eller arvsuppgörelse i Hammarkinds häradsrätt 1737 kan nämna hennes syskon och föräldrar.",
@@ -6825,42 +10169,70 @@
   "sune-melby": "Mogatas kyrkbok börjar 1693, samma år som han begravdes, och posten har bara förnamn och by. Kerstin Sunesdotters död finns inte i Mogata 1693 till 1730. Mantalslängder för Melby kan visa om en Sune satt där när Brita föddes på 1650-talet.",
   "per-svensson-1685": "Han föddes omkring 1685, åtta år innan Mogatas kyrkbok börjar. Varken vigseln 1720 eller dödboken 1763 säger varifrån han kom. Mantalslängderna kan visa om en Sven satt på Flämstad före honom.",
   "borje-gottsten": "Han föddes omkring 1652, fyrtio år innan Mogatas kyrkbok börjar, och dödboken nämner inga föräldrar. Hustrun är inte säker: ett dopvittne 1694 ser ut att heta Anna Månsdotter, men Månses moder i Gottsten som dog 1744, 86 år, hette Anna Ingesdotter. Mantalslängder kan visa vem som hade gården före honom.",
-  "sven-martensson-saterstorpet": "Hans död finns inte bland Mogatas döda 1731 till 1804, och vigseln finns inte där 1737 till 1742. Han kan ha flyttat eller vigts i en annan socken. Vigslarna 1731 till 1737 och födda 1711 till 1722 är inte lästa.",
-  "brita-eriksdotter-saterstorpet": "Vigseln är inte funnen, så hennes hemby är okänd. Utan hemby eller ålder går det inte att välja rätt Brita i födelseboken. Vigselboken 1731 till 1737 och grannsocknarna är nästa väg.",
+  "sven-martensson-saterstorpet": "Vigseln finns inte i Mogata 1731 till 1742, och hans död finns inte där 1731 till 1804. Han kan ha gift sig i brudens socken och senare flyttat. Hans ålder är okänd.",
+  "brita-eriksdotter-saterstorpet": "Vigseln finns inte i Mogata 1731 till 1742, så hennes hemby är okänd. En annan Brita Eriksdotter, som tjänade i prästgården, gifte sig 30 september 1733 med Per Larsson. Utan hemby eller ålder går det inte att välja rätt Brita i födelseboken.",
   "anders-andersson-kop": "Mogatas födelsebok har en Anders född 29 maj 1740, son till båtsmannen Anders Engdahl och Karin Olofsdotter. Inget mer än namn och ålder binder honom till Anders i Köp, så det räcker inte. Mogata har inga bevarade husförhör före 1799. Födda i grannsocknarna 1739 till 1742 bör läsas innan någon väljs.",
-  "per-andersson-hersbrata": "Familjen finns inte i Börrums husförhör från 1788, så de hade flyttat eller dött innan dess. Åldrarna är okända, och Börrums egen födelsebok börjar först 1754. De döda 1775 till 1787 kan ge hans ålder och hemort.",
-  "annika-jonsdotter-borrum": "Hon var piga i Börrumsbyn 1767, men hennes ålder är okänd. Börrums födelsebok börjar 1754 och hon är troligen född tidigare. En dödspost med ålder behövs innan hon kan sökas i andra böcker.",
-  "stina-mansdotter-1773": "Födda i juli 1773 är lästa i Yxnerum, Ringarum och Skällvik, och ingen Stina med en far som heter Måns finns där. Dagen eller året i längden kan vara fel. En senare längd eller dödsposten kan ge rätt socken, och sedan bör födda 1772 till 1775 läsas i Yxnerum.",
-  "anna-maja-persdotter-1791": "Alla födda i Ringarum 1791 är lästa, och ingen Anna Maja med en far som heter Per är född 12 februari. Inflyttningslängden säger bara att hon kom från Norrköping i augusti 1816 med sonen Frans Olof, inte var hon var född. Flyttattesten, sonens dop eller en senare längd kan ge födelsesocknen.",
-  "anders-olofsson-fangebo": "Vigseln och dödsposten nämner inga föräldrar. Ringarums äldsta födelsebok 1671 till 1701 täcker hans födelse men är inte läst än. Lagmansrättens dom 1 oktober 1731 kan också säga varför han ville lösa en tredjedel av gården.",
-  "brita-palsdotter-fangebo": "Hennes död är inte funnen, så åldern är okänd. Per Pålsson i Sefrum(?), begravd 1738 vid 54 år, kan vara en bror. Ringarums födelsebok 1671 till 1701 är inte läst än och kan ha hennes dop.",
-  "karin-jonsdotter-fange": "Födelseåret i längden går inte ihop med barnens ålder, och vigseln med Olof är inte funnen. Dödsposten ger troligen hennes rätta ålder. Vittnen vid dopet 1762 från Sägaretorpet och Börrum kan vara hennes syskon.",
-  "olof-mansson-glapptorpet": "Vigselboken säger att han kom från Börrum, men Börrums egen kyrkbok börjar först 1754, långt efter hans födelse. Hans död är inte sökt. En dödspost med ålder för honom, och för Måns Olofsson i Börrum, är nästa väg.",
-  "ingerd-bengtsdotter-askesum": "Hon kom från Askesum i Skällvik, men hennes ålder är okänd. Skällviks födelsebok finns från 1666, så hennes dop kan finnas där. Födda 1725 till 1740 är inte lästa än.",
-  "olof-olsson-harmyra-aldre": "Han är bara läst i sonens dop 1802 (C/4, bild C0031243_00168). Harmyra hittades inte på de sidor som lästes i husförhörslängderna, så hans födelseår är okänt. Troligen står byn på de olästa sidorna mellan Harbäck och Sevallbo: A I/13 s. 352 (bild C0031209_00372) och A I/9 s. 281 (bild C0031203_00301).",
-  "anna-jonsdotter-harmyra": "Hon är bara läst i sonens dop 1802 (C/4, bild C0031243_00168). Hennes ålder och hemby är okända. Läs Harmyra i A I/13 s. 352 (bild C0031209_00372) för födelseåret, och sedan vigslarna före 1802 i C/4 (från bild C0031243_00338).",
-  "lars-andersson-vastbyggeby": "Familjen är läst i A I/9 s. 67 (bild C0031203_00081). Där är hans födelseår svårläst, så dopet gick inte att söka. Läs Västbyggeby i A I/7 (1769 till 1775) och A I/8 (1776 till 1782) för en säker ålder, och sedan vigseln omkring 1760 till 1763 i C/2 och C/3.",
-  "margeta-nilsdotter-vastbyggeby": "Hon är född omkring 1735 enligt A I/9 s. 67 (bild C0031203_00081). Dopet och vigseln är inte sökta. Läs dopen 1734 till 1736 i C/2 (från bild C0031241_00049) och vigslarna omkring 1760 till 1763.",
-  "karin-olsdotter-1717": "Hon är läst i vigseln 1737, i husförhörslängderna för Ön och som död 1787, men ingen av dem nämner hennes föräldrar. Faddrar från Östveda 1741 pekar dit. Resten av Östveda i A I/2 (bild C0031196_00174) och hennes död 1787 i C/4 (bild C0031243_00030 till 00044) är inte lästa.",
+  "per-andersson-hersbrata": "De döda i Börrum 1758 till 1787 är genomsökta utan att han hittades. De utflyttade från Mogata 1771 till 1784 har honom inte heller. Åldern är okänd, och Börrums födelsebok börjar först 1754.",
+  "annika-jonsdotter-borrum": "De döda i Börrum 1758 till 1787 är genomsökta utan att hon hittades. Hennes ålder är okänd, och Börrums födelsebok börjar först 1754. Utan dödspost går hon inte att söka i andra böcker.",
+  "stina-mansdotter-1773": "Dödboken säger att hon var född i Yxnerum 1773. Alla födda i Yxnerum från 1770 till början av 1776 är lästa, och 1773 finns ingen far som heter Måns. Några rader längst upp och längst ner på sidorna är beskurna. Hon kan vara döpt i en grannsocken eller ha glömts i boken.",
+  "brita-palsdotter-fangebo": "Hennes far var troligen Påvel i Säverum, men modern är okänd. Dopet 1696 nämner bara fadern, och prästen lämnade en lucka för den andra hustruns namn 1678. Britas egen död är inte funnen, så åldern är okänd.",
+  "karin-jonsdotter-fange": "Födelseåret i längden går inte ihop med barnens ålder, och vigseln med Olof är inte funnen. De döda i Ringarum från 1773 till januari 1782 är genomsökta utan att hon hittades. Den nedersta delen av varje sida är beskuren på bilderna, så hon kan ha missats.",
+  "olof-mansson-glapptorpet": "De döda i Börrum 1758 till 1787 är genomsökta. En Olof Månsson dog 3 februari 1781, 57 år gammal, men inget binder honom till Glapptorpet. Änkan Annicka Månsdotter i Glapptorpet dog i juni 1773, 73 år gammal, men hur hon hörde till familjen är okänt. Börrums egen kyrkbok börjar först 1754.",
+  "ingerd-bengtsdotter-askesum": "Födda i Skällvik 1724 till 1740 är genomsökta. Där finns ingen Ingerd med en far som heter Bengt, och ingen Bengt i Askesum. Hon kan ha varit piga i Askesum och född i en annan socken. Hennes död är inte funnen, så åldern är okänd.",
   "olof-persson-sevallbo": "Hedesundas dopböcker och vigselböcker börjar 1688, och den äldsta husförhörslängden (A I/1) börjar samma år. Han är redan bonde med stora barn i Sevallbo då (A I/1 s. 327, bild C0031195_00165). Äldre källor är mantalslängder och jordeböcker för Gästrikland i Riksarkivet, och de är inte lästa.",
   "cicilia-sevallbo": "Hedesundas dopböcker och vigselböcker börjar 1688, och den äldsta husförhörslängden (A I/1) börjar samma år. Hon är redan gift då och står utan fadersnamn (A I/1 s. 327, bild C0031195_00165). Hennes död efter 1688 kan sökas i C/1, där dödsnotisen kan nämna ålder och hemby.",
-  "anna-johansdotter-on": "Vigselboken 1705 säger att hon kom från en annan socken med besked, men ortnamnet är svårläst (C/1, bild C0031240_00016). Någon som är van vid stilen kan läsa om ortnamnet. Därefter kan dopet sökas i den socknen.",
-  "olof-persson-hallby": "Han är född omkring 1703 enligt A I/6 s. 197 (bild C0031200_00208) och kom till Hällby som måg. Hans hemby är okänd eftersom vigseln inte är funnen. Den bör ligga omkring 1730 till 1733 i C/2 (bild C0031241_00022 till 00048), där bara 00046 är läst.",
+  "anna-johansdotter-on": "Vigselboken 1705 säger att hon kom från Startte(?) i Wåhla med besked (C/1, bild C0031240_00016). Det är troligen byn Stärte i Östervåla. Dopen i Östervåla är inte lästa.",
+  "olof-persson-hallby": "Vigseln med Cecilia Ersdotter är nu funnen, omkring 28 december 1731 (C/2, bild C0031241_00035), men den säger inte vilken by han kom från. Han var dräng då. Utan hemby går det inte att säga vilket dop omkring 1703 som är hans.",
   "olof-eriksson-kagbo": "Hedesundas dopböcker och vigselböcker börjar 1688, och den äldsta husförhörslängden (A I/1) börjar samma år. Han är redan bonde i Kågbo då (A I/1 s. 287, bild C0031195_00145). Han levde ännu 1728, så hans död i C/2 från 1728 (bild C0031241_00009 och framåt) kan ge ålder och kanske mer.",
   "brita-kagbo": "Hedesundas dopböcker och vigselböcker börjar 1688, och den äldsta husförhörslängden (A I/1) börjar samma år. Hon är redan gift i Kågbo då. Hennes fadersnamn Andersdotter står i A I/2 s. 71 (bild C0031196_00081), men faderns by är okänd. Hennes död kan sökas i C/1 och C/2 från 1726.",
-  "margeta-persdotter-kagbo": "Hon är bara läst i A I/2 s. 71 (bild C0031196_00081). Där står varken ålder eller hemby. Vigseln med Eric Olsson bör ligga före omkring 1714 i C/1 (bild C0031240_00015 till 00020).",
-  "olof-ersson-hallby": "Modern Brita är känd, men fadern Erik nämns aldrig med fullt namn i A I/1 s. 279 (bild C0031195_00141). Han var troligen död före 1688, när kyrkböckerna börjar. Mantalslängder och jordeböcker för Hällby före 1688 kan visa vilken Erik som hade gården.",
+  "olof-ersson-hallby": "Modern Brita är känd, men fadern Erik nämns aldrig med fullt namn. Han begravdes i januari 1730, 70 år gammal (C/2, bild C0031241_00022), så han är född omkring 1660. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
   "cicilia-nilsdotter-hallby": "Hedesundas dopböcker och vigselböcker börjar 1688, och den äldsta husförhörslängden (A I/1) börjar samma år. Hon är redan gift i Hällby då (A I/1 s. 279, bild C0031195_00141). Hon levde ännu omkring 1728, så hennes död i C/2 från 1728 kan ge ålder.",
   "brita-hallby": "Hon dog 1692 enligt A I/1 s. 279 (bild C0031195_00141) och står utan fadersnamn. Hon är född långt före 1688, då kyrkböckerna börjar. Dödsnotisen 1692 i C/1 är inte läst och kan ge ålder.",
-  "margeta-larsdotter-harf": "Hon är född omkring 1717 enligt A I/6 s. 19 (bild C0031200_00030). Hennes hemby är okänd eftersom vigseln med Olof Andersson inte är funnen. Den bör ligga omkring 1738 till 1741 i C/2, där bild C0031241_00086 till 00089, 00091 till 00096, 00098 och 00099 är olästa.",
+  "margeta-larsdotter-harf": "Vigseln med Olof Andersson är nu funnen, den 9 november 1740 (C/2, bild C0031241_00099), men den säger inte vilken by hon kom från. Dopen 1717 och 1718 är lästa (C/1, bild C0031240_00086 till 00092) utan att något går att knyta till henne. Dopen två år före och två år efter är inte lästa.",
   "anders-olsson-1684": "Modern är känd, men fadern Olof nämns bara genom sonens fadersnamn. Anders är född omkring december 1684, före den första dopboken 1688, och kom till Kungsgården först omkring 1712 till 1714 (A I/1 s. 33, bild C0031195_00016). Sök en änka Kerstin Larsdotter med sonen Anders i andra byar i A I/1.",
   "kerstin-larsdotter-kungsgarden": "Hon är troligen född omkring 1652, långt före kyrkböckernas början 1688. Därför finns inget dop att läsa. Vet man vilken by hon bodde i före Kungsgården kan mantalslängderna för den byn prövas.",
   "anders-ersson-1665": "Han är född omkring 1665, långt före den första dopboken 1688, och vigseln finns inte på de lästa bilderna i C/1 (00009 till 00012 och 00014). Han var herredagsman, så riksdagens handlingar för bondeståndet kan nämna honom. Mantalslängder för Harf före 1688 kan visa vilken Erik som hade gården.",
   "anna-ersdotter-1665": "Hon är född omkring 1665, före den första dopboken 1688. Vigseln med Anders Ersson finns inte på de lästa bilderna i C/1 (00009 till 00012 och 00014), så de gifte sig troligen före 1688. Därmed saknas uppgift om hennes hemby.",
-  "anders-ersson-berg": "Paret är läst från 1734, när sonen Eric föddes (C/2, bild C0031241_00053). Vigseln är inte funnen, så hans hemby och ålder är okända. Läs C/2 bild C0031241_00009 till 00045, och Berg i A I/6 för åldern.",
-  "margeta-olsdotter-berg": "Paret är läst från 1734 (C/2, bild C0031241_00053). Vigseln är inte funnen, så hennes hemby och ålder är okända. Läs C/2 bild C0031241_00009 till 00045, och Berg i A I/6 för åldern.",
-  "olof-persson-ullanda": "Han var redan bonde i Ullanda när han gifte sig 1725 (C/1, bild C0031240_00141). Föräldrarna är inte funna i det som är läst. Ullanda i A I/2 s. 113 (bild C0031196_00123) är inte läst och bör visa om en far eller mor bodde kvar på gården.",
-  "per-ersson-harf": "Han kom från Ingenvara när han gifte sig 1703 (C/1, bild C0031240_00015). Föräldrarna är inte sökta. Läs Ingenvara i A I/1 (1688 till 1723) och leta efter en Erik med sonen Per.",
-  "margeta-ersdotter-harf": "Hon kom från Grindbo när hon gifte sig 1703 (C/1, bild C0031240_00015). Föräldrarna är inte sökta. Läs Grindbo i A I/1 (1688 till 1723) och leta efter en Erik med barnen Margeta, Per och Sissla."
+  "margeta-olsdotter-berg": "Vigseln 1733 säger att hon kom från Berg (C/2, bild C0031241_00047), och åldern i A I/6 ger födelse omkring 1710 till 1712. Dopen från januari 1710 till december 1711 är lästa utan att någon Margeta med en far Olof i Berg finns där. Sidorna för Berg i A I/2 (bild C0031196_00028 till 00032) nämner henne inte heller. Hon kan ha varit piga i Berg och född i en annan by.",
+  "per-ersson-harf": "Han kom från Ingenvara när han gifte sig 1703 (C/1, bild C0031240_00015). Ingenvara finns inte med i registret till den äldsta längden (A I/1, bild C0031195_00009 och 00010), så hans föräldrahem är inte funnet. En Sissla Eriksdotter från Ingenvara gifte sig 1701 med Olof Ersson i Gundbo och kan vara hans syster.",
+  "olof-olofsson-fangebo": "Vigseln 1682 nämner bara namnet Olofsson och gården Försum. Gåvolängden 1682 har Måns som bonde i Försum, så Olof var kanske inte född där. Hans död är inte funnen i döda 1714 till 1719, så åldern är okänd.",
+  "brita-vibjornsdotter-fangebo": "Minst två män hette Vibjörn i Ringarum 1672, en i Perstorp och en i Viborg(?). En Vibjörn Håkansson gifte om sig 1677 och 1682. Inget säger vem av dem som var hennes far.",
+  "pavel-saverum": "Prästen skrev aldrig ut den andra hustruns namn, och vigseln 1678 har ingen ort. En hustru Karin Påhrsdotter i Säverum dog 3 oktober 1714, men två familjer bodde på gården och det går inte att säga vems hustru hon var. Hans egen död är inte funnen i döda 1714 till 1719.",
+  "peter-johansson-kolf-1766": "Dödboken säger född i Askeby 1766, men sockennamnet är svårläst. Alla döpta i Askeby 1764 till 1767 är genomsökta, och där finns ingen Peter eller Per med en far som heter Johan. En Petter föddes i Juby i december 1766, men hans far hette Eric. Han kan vara född i en annan socken.",
+  "kerstin-bengtsdotter-falktorpet": "Dödboken ger åldern 32 år i juni 1798 men ingen födelsesocken. Alla döpta i Ringarum från april 1764 till januari 1767 är genomsökta. Den enda Kerstin med en far som heter Bengt är född 29 juli 1766 i Hierpedalen, dotter till Bengt Larsson och Brita Nilsdotter. Hon kan vara rätt, men det är inte visat, för vår Kerstin kan också vara född i en annan socken.",
+  "ingeborg-bengtsdotter-ostveda": "Vigseln 1705 ger en by som troligen är Öhlbo (C/1, bild C0031240_00016). På de lästa sidorna för Öhlbo i A I/1 (bild C0031195_00110 till 00114) finns ingen bonde Bengt, bara en piga Ingeborg Bengtsdotter. Var hon tjänstefolk där kom hon från en annan gård, och den är inte funnen.",
+  "erik-olsson-ostveda": "Han står först på gården i Östveda i den äldsta längden (A I/1 s. 269, bild C0031195_00136) och dog 1700. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "elin-persdotter-ostveda": "Hon var redan hustru i Östveda i den äldsta längden (A I/1 s. 269, bild C0031195_00136). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Hennes död efter 1724 kan ge ålder, men den är inte sökt.",
+  "sven-persson-kofstad": "Modern Karin står på gården, men fadern Per nämns bara genom sonens fadersnamn (A I/1 s. 249, bild C0031195_00126). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "anna-kofstad": "Hon står utan fadersnamn i A I/1 s. 249 (bild C0031195_00126) och dog 1702. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen 1702 i C/1 kan nämna mer, men den är inte läst.",
+  "karin-kofstad": "Hon står utan fadersnamn i A I/1 s. 249 (bild C0031195_00126) och dog 1705. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen 1705 i C/1 kan ge ålder, men den är inte läst.",
+  "per-larsson-ullanda": "Han står först på gården i Ullanda i den äldsta längden (A I/1 s. 251, bild C0031195_00127). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "anna-ullanda": "Hon står utan fadersnamn i A I/1 s. 251 (bild C0031195_00127). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Därmed saknas uppgift om hennes hemby.",
+  "karin-gundbo": "Hon står utan fadersnamn i A I/1 s. 339 (bild C0031195_00171) och dog 1713. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen 1713 i C/1 kan ge ålder och hemby, men den är inte läst.",
+  "jons-olsson-gundbo": "Han står först på gården i Gundbo i den äldsta längden (A I/1 s. 339, bild C0031195_00171) och dog i början av 1690-talet. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "margareta-gundbo": "Hon står utan fadersnamn i A I/1 s. 339 (bild C0031195_00171) och dog 1691. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen 1691 i C/1 kan ge ålder, men den är inte läst.",
+  "jons-ek-sevallbo": "Han är läst som soldat i Sevallbo från 1783, född 1748 (A I/9 s. 287, bild C0031203_00307). Ek är ett soldatnamn, och hans eget fadersnamn är inte känt. Vigseln före 1774 är inte funnen. Soldatrullorna för Hälsinge regemente kan ge födelseort, men de är inte lästa.",
+  "cajsa-holm-sevallbo": "Hon är läst som hustru till soldaten Jöns Ek från 1783, född 1750 (A I/9 s. 287, bild C0031203_00307). Vigseln före 1774 är inte funnen, så hennes hemby är okänd.",
+  "eric-andersson-berg": "Han kom till gården i Berg som måg (A I/1 s. 211, bild C0031195_00107), så han är född på en annan gård. Vigseln med Kerstin Andersdotter finns inte bland vigslarna från juni 1698 till september 1703 (C/1, bild C0031240_00014 och 00015). Därför är hans hemby okänd.",
+  "kerstin-andersdotter-berg": "Modern Brita är känd, men fadern Anders nämns bara genom hennes fadersnamn. Han var troligen död före 1699, när Nils Olofsson blev bonde på gården (A I/1 s. 211, bild C0031195_00107). En annan Kerstin Andersdotter i Berg gifte sig i november 1700 med Anders Bengtsson i Östveda, så två kvinnor i byn hade samma namn.",
+  "brita-bengtsdotter-berg": "Hon var omgift i Berg 1699 (A I/1 s. 203 och 211, bild C0031195_00103 och 00107) och levde ännu hos mågen 1724. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Hennes död efter 1724 kan ge ålder, men den är inte sökt.",
+  "anders-aman-vastbyggeby": "Han var född 1702 och dog 1773 i Västbyggeby (A I/7 s. 59, bild C0031201_00071). Åman och Tröger är soldatnamn, och hans fadersnamn är inte känt, så dopet går inte att söka. Soldatrullorna för Hälsinge regemente kan ge födelseort, men de är inte lästa.",
+  "nils-persson-ohlbo": "Han är läst i Flösta 1735 och i Öhlbo 1759 (C/2, bild C0031241_00056 och 00231). Vigseln med Kerstin Larsdotter är inte funnen på de lästa bilderna i C/2 (00022 till 00028, 00035 till 00042 och 00049 till 00054). Därför är hans ålder och hemby okända.",
+  "kerstin-larsdotter-ohlbo": "Hon är läst 1735 och 1759 (C/2, bild C0031241_00056 och 00231). Vigseln med Nils Persson är inte funnen på de lästa bilderna i C/2 (00022 till 00028, 00035 till 00042 och 00049 till 00054). Faddern Anna Larsdotter i Wall i Årsunda kan vara en syster, och då bör dopet sökas i Årsunda.",
+  "per-andersson-vastbyggeby": "Han står först på gården i Västbyggeby i den äldsta längden (A I/1 s. 67, bild C0031195_00033). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "karin-vastbyggeby": "Hon står utan fadersnamn i A I/1 s. 67 (bild C0031195_00033). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Därmed saknas uppgift om hennes hemby.",
+  "jons-andersson-lagbo": "Han kom till Lågbo som måg (A I/1 s. 281, bild C0031195_00142), så han är född på en annan gård. Vigseln är inte funnen, och hans hemby är okänd. Ett annat par i Nybo hade samma namn, så en vigselpost måste nämna Lågbo för att räknas.",
+  "anders-jonsson-lagbo": "Modern Elin står på gården, men fadern Jon nämns bara genom sonens fadersnamn (A I/1 s. 281, bild C0031195_00142). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "margareta-lagbo": "Hon står utan fadersnamn i A I/1 s. 281 (bild C0031195_00142). En Margareta Jönsdotter i Lågbo var fadder 1704 (C/1, bild C0031240_00055) och kan vara hon. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa.",
+  "elin-lagbo": "Hon står utan fadersnamn som moder på gården i A I/1 s. 281 (bild C0031195_00142). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen efter 1688 i C/1 kan ge ålder, men den är inte sökt.",
+  "jons-hedberg": "Han är bara läst i sonens dop 1730 (C/2, bild C0031241_00024), som inte nämner någon by. Vigseln är inte funnen på de lästa bilderna 1728 och 1729 i C/2 (00010, 00012 till 00014, 00018 och 00019). Hedberg är ett taget namn, så hans fadersnamn är okänt.",
+  "karin-olsdotter-hedberg": "Hon är bara läst i sonens dop 1730 (C/2, bild C0031241_00024), som inte nämner någon by. Vigseln är inte funnen på de lästa bilderna 1728 och 1729 i C/2 (00010, 00012 till 00014, 00018 och 00019). Faddern Olof Andersson på Ön är en ledtråd till hennes hemby.",
+  "olof-andersson-kagbo": "Fadern är trolig, men modern nämns inte i A I/1 s. 291 (bild C0031195_00147). Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Hans död 1725 i C/1 kan ge ålder, men den är inte läst.",
+  "anna-jonsdotter-kagbo": "Hon var redan hustru i Kågbo i den äldsta längden (A I/1 s. 291, bild C0031195_00147) och levde ännu hos dottersonen 1724. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Hennes död efter 1724 kan ge ålder, men den är inte sökt.",
+  "anders-olsson-kagbo": "Han står först på gården i Kågbo i den äldsta längden (A I/1 s. 291, bild C0031195_00147) och dog 1693. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "jons-bengtsson-kagbo": "Han kom från Tierp när han gifte sig 1699 (C/1, bild C0031240_00014). Tierps dopböcker börjar först 1723 och husförhörslängderna 1774, så han går inte att följa där i kyrkböckerna. Faddern Per Bengtsson från Tierp 1701 kan vara en bror, och hans by är delvis oläslig. Domböcker och mantalslängder för Tierp är nästa väg.",
+  "bengta-eriksdotter-sanda": "Hon är läst med fadersnamn i dopen 1701 och 1704 (C/1, bild C0031240_00051 och 00055). Vigseln med Lars Assarsson finns inte bland vigslarna från juni 1698 till dopet 1701 (bild C0031240_00014 och 00015), så den är troligen äldre. Därför är hennes hemby okänd.",
+  "assar-larsson-sanda": "Han står först på gården i Sända i den äldsta längden (A I/1 s. 277, bild C0031195_00140) och dog troligen 1697. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Äldre källor är mantalslängder och jordeböcker för Gästrikland, och de är inte lästa.",
+  "elisabet-sanda": "Hon står utan fadersnamn i A I/1 s. 277 (bild C0031195_00140) och dog troligen 1699. Hedesundas kyrkböcker börjar 1688, så dop och vigsel före dess finns inte att läsa. Dödsnotisen omkring 1699 i C/1 kan ge ålder, men den är inte läst."
  }
 }

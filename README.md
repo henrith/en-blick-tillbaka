@@ -1,6 +1,6 @@
 # En blick långt tillbaka
 
-En släktsida med träd, karta och källor, och forskningen bakom den. Den utgår från familjens bok om släkten Thunberg, Karlsson, Björkman och Hellman, och bygger vidare med fynd i Riksarkivets kyrkböcker. I slutet av december 2026 fanns 342 döda personer här, den äldsta född omkring 1615, och 65 gårdar, byar, kyrkor och bruk från släktens tid där det finns något att se i dag.
+En släktsida med träd, karta och källor, och forskningen bakom den. Den utgår från familjens bok om släkten Thunberg, Karlsson, Björkman och Hellman, och bygger vidare med fynd i Riksarkivets kyrkböcker. I slutet av december 2026 fanns 513 döda personer här, den äldsta född omkring 1611, och 65 gårdar, byar, kyrkor och bruk från släktens tid där det finns något att se i dag.
 
 Repot är öppet för släkten att bygga vidare på. Det går att göra för hand eller med hjälp av ChatGPT, Claude eller någon annan AI.
 
