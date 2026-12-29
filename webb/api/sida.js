@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { avtryck, inloggad, nyKaka, rattLosenord, tomKaka } from "../lib/las.js";
-import { giltigtId, laggTill, lista, taBort } from "../lib/tillagg.js";
+import { giltigtId, laggTill, laggTillbaka, lista, taBort } from "../lib/tillagg.js";
 import { loginsida } from "../lib/loginsida.js";
 
 const FILER = { "": "index.html", ...Object.fromEntries(["index.html", "sida.js", "data.js", "kartan.js", "karta.js", "orter.js", "maplibre-gl.mjs", "maplibre-gl-worker.mjs", "maplibre-gl.css"].map(f => [f, f])) };
@@ -28,12 +28,12 @@ async function hantera(r) {
   if (!inloggad(r.headers.get("cookie"))) return vag.startsWith("api/") ? json({ fel: "utloggad" }, 401) : svar(loginsida(), 401);
   if (vag === "logga-ut" && r.method === "POST") return hem(tomKaka);
   if (vag === "api/tillagg") {
-    if (r.method === "GET") return json({ tillagg: await lista() });
+    if (r.method === "GET") return json(await lista());
     if (r.method !== "POST" || !(r.headers.get("content-type") || "").startsWith("application/json")) return json({ fel: "fel anrop" }, 405);
     const t = await r.text(); if (t.length > 20000) return json({ fel: "för långt" }, 413);
     let b; try { b = JSON.parse(t); } catch { return json({ fel: "trasigt" }, 400); }
     if (!giltigtId(b?.id)) return json({ fel: "ogiltigt id" }, 400);
-    return json({ tillagg: b.bort === true ? await taBort(b.id) : await laggTill(b.id, b.data) });
+    return json(b.bort === true ? await taBort(b.id, b.av) : b.tillbaka === true ? await laggTillbaka(b.id, b.av) : await laggTill(b.id, b.data));
   }
   if (!Object.hasOwn(FILER, vag) || r.method !== "GET") return svar("Sidan finns inte.", 404, { "Content-Type": "text/plain; charset=utf-8" });
   // Webbläsaren får spara filerna, men måste fråga varje gång om de fortfarande gäller. Då kontrolleras inloggningen också.

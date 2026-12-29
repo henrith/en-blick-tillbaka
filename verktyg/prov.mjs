@@ -34,6 +34,14 @@ try {
   koll("städad post", L.length && !("elak" in L[0]) && !("lat" in L[0]) && !("borttagen" in L[0]) && L[0].skapad, JSON.stringify(L[0]));
   const id = L[0].id; await sp(id, { namn: "ÖVERSKRIVEN" }); koll("kan inte skriva över", (await (await g("/api/tillagg", C)).json()).tillagg.find(x => x.id === id).namn !== "ÖVERSKRIVEN");
   const b = await (await post("/api/tillagg", JSON.stringify({ id, bort: true }), J)).json(); koll("ta bort", !b.tillagg.some(x => x.id === id) && b.tillagg.length === L.length - 1);
+  // Ändringsloggen: det ångrade finns kvar, går att lägga tillbaka, och det syns vem som gjorde vad
+  const api = async b => (await post("/api/tillagg", JSON.stringify(b), J)).json(), hitta = (l, i) => l.find(x => x.id === i);
+  koll("ångrat ligger i loggen", hitta(b.borttagna, id)?.borttagen && hitta(b.borttagna, id).borttagenAv === "Släkting" && hitta(b.borttagna, id).namn, JSON.stringify(b.borttagna));
+  const ti = await api({ id, tillbaka: true, av: " Moster " }); koll("lägg tillbaka", hitta(ti.tillagg, id)?.aterstalldAv === "Moster" && !hitta(ti.tillagg, id).borttagen && !ti.borttagna.length, JSON.stringify(hitta(ti.tillagg, id)));
+  const bo = await api({ id: "tbor00001", data: { person: "x", bor: "Lund", borlat: 55.7, borlon: 13.2, tom: "ort", borttagen: "nu", aterstalldAv: "falsk" } }), br = hitta(bo.tillagg, "tbor00001"); koll("bostadsort sparas", br?.bor === "Lund" && br.borlat === 55.7 && br.tom === "ort" && !("aterstalldAv" in br), JSON.stringify(br));
+  const bb = await api({ id: "tbor00001", bort: true, av: "x".repeat(300) }); koll("vem som ångrade", hitta(bb.borttagna, "tbor00001")?.borttagenAv.length === 80); koll("ångra två gånger ändrar inget", hitta((await api({ id: "tbor00001", bort: true, av: "Annan" })).borttagna, "tbor00001").borttagenAv[0] === "x");
+  koll("ångrat id kan inte återanvändas", !hitta((await api({ id: "tbor00001", data: { bor: "Kiruna" } })).tillagg, "tbor00001")); koll("okänt id går inte att lägga tillbaka", !hitta((await api({ id: "tfinnsinte", tillbaka: true })).tillagg, "tfinnsinte"));
+  koll("ångra utan kaka", (await post("/api/tillagg", JSON.stringify({ id, bort: true }), { ...O, "Content-Type": "application/json" })).status === 401);
   // Mjs-filer måste skickas som javascript, annars vägrar webbläsaren köra dem
   koll("filtyper", /javascript/.test((await g("/maplibre-gl.mjs", C)).headers.get("content-type")) && /css/.test((await g("/maplibre-gl.css", C)).headers.get("content-type")));
   const ut = await post("/logga-ut", "", { ...C, ...O }); koll("logga ut", ut.status === 303 && /Max-Age=0/.test(ut.headers.get("set-cookie")));
