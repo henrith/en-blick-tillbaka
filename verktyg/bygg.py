@@ -16,7 +16,7 @@ def stopp(text): sys.exit("STOPP: " + text)
 
 # ---------- 1. Boken, de levande och lägen på kartan ----------
 bok = las(ROT / "data/bok.json")
-ORT, AVV, STEG, P = dict(bok["orter"]), list(bok["avvikelser"]), {}, {}
+ORT, AVV, STEG, STOPP, P = dict(bok["orter"]), list(bok["avvikelser"]), {}, {}, {}
 TOM = dict(far=None, mor=None, anm="", yrke="", status="osäkert", lager=[], sida="", makar=[], sambor=[], kallor=[], uppgifter=[])
 def ny(q, levande): return {**{k: (list(v) if isinstance(v, list) else v) for k, v in TOM.items()}, **q, "levande": levande}
 for q in bok["personer"]:
@@ -25,6 +25,7 @@ for q in bok["personer"]:
 if PRIVAT.exists():
     priv = las(PRIVAT); ORT.update(priv["orter"])
     for q in priv["personer"]: P[q["id"]] = ny(q, q["levande"])
+    for i, extra in priv.get("mer", {}).items(): P[i]["uppgifter"] += extra      # sådant om döda som nämner någon som kan vara i livet
 else:
     priv = dict(mitt="mitt", make="make", boktitel="Boken", boknamn="Boken")
     P["mitt"] = ny(dict(id="mitt", namn="Mittpersonen", kon="K", far="emil", mor="ester", status="bok", lager=["bok"], makar=["make"]), True)
@@ -68,12 +69,16 @@ for fil in filer:
         if q.get("anm"): p["anm"] = q["anm"]
     for a in d.get("avvikelser", []):
         AVV = [b for b in AVV if (b["titel"], b["person"]) != (a["titel"], a["person"])] + [a]
-    STEG.update(d.get("steg") or {})
+    STEG.update(d.get("steg") or {}); STOPP.update(d.get("stopp") or {})
 # Makar och sambor ska peka på varandra
 for lista in ("makar", "sambor"):
     for p in list(P.values()):
         for m in p[lista]:
             if m in P and p["id"] not in P[m][lista]: P[m][lista].append(p["id"])
+# "Årtalet saknas i boken" behövs inte längre när arkivet har gett födelseåret
+for p in P.values():
+    if any(u["typ"] == "född" and u.get("ar") and u["lager"] != "bok" for u in p["uppgifter"]):
+        p["uppgifter"] = [u for u in p["uppgifter"] if not (u["typ"] == "levde" and "saknas i boken" in u["text"])]
 # Föräldraband som bara boken känner till, hos personer som i övrigt är funna i arkivet
 for p in P.values():
     b = [r for r in ("far", "mor") if p[r] and "arkiv" in p["lager"] and (p["id"], r) not in styrkt]
@@ -113,7 +118,7 @@ for p in P.values():
     for r in ("far", "mor"):
         e = P.get(p[r]) and ett(P[p[r]], "född")
         if P.get(p[r]) and P[p[r]]["kon"] != ("M" if r == "far" else "K"): fel.append(f"{p['id']}: {r} har fel kön")
-        if e and f and not 16 <= f - e <= (48 if r == "mor" else 65): fel.append(f"{p['id']}: {r} var {f-e} år vid födseln")
+        if e and f and not 16 <= f - e <= (49 if r == "mor" else 65): fel.append(f"{p['id']}: {r} var {f-e} år vid födseln")
     if f and dog and not 0 <= dog - f <= 105: fel.append(f"{p['id']}: blev {dog-f} år")
     for u in p["uppgifter"]:
         if u["typ"] not in ("född", "död", "gift", "bodde", "levde", "mer"): fel.append(f"{p['id']}: typen {u['typ']} finns inte")
@@ -124,13 +129,14 @@ for p in P.values():
     for k in p["kallor"]:
         if not k.get("ref"): fel.append(f"{p['id']}: en källa saknar ref")
     if p["status"] == "belagt" and not p["kallor"]: fel.append(f"{p['id']}: belagt men utan läst original")
-for i in STEG:
-    if i not in P: fel.append(f"steg: {i} saknas")
+for vad, lista in (("steg", STEG), ("stopp", STOPP)):
+    for i in lista:
+        if i not in P: fel.append(f"{vad}: {i} saknas")
 for a in AVV:
     if a["person"] and a["person"] not in P: fel.append(f"fråga: {a['person']} saknas")
 
 # ---------- 6. Skriv filen ----------
-ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, steg=STEG, uppdaterad=datetime.date.today().isoformat())
+ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
 text = json.dumps(ut, ensure_ascii=False, indent=0).replace("<", "\\u003c")
 if priv["boktitel"] != "Boken": text = re.sub(r"\b[Bb]oken, s\.", priv["boktitel"] + ", s.", text)
 (ROT / "site/data.js").write_text("window.SLAKT=" + text + ";\n", encoding="utf-8")

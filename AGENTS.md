@@ -55,7 +55,8 @@ Varje fil i `data/grenar/` är en gren: A Halltorp och Mortorp, B Thunberg, C V�
   }
  ],
  "avvikelser": [{"titel": "Kort rubrik", "bok": "Det boken säger (boken, s. 32).", "motsagelse": "Det källan säger.", "person": "anna-exempelsdotter-1790"}],
- "steg": {"anna-exempelsdotter-1790": "Vad som bör läsas härnäst för att komma vidare bakåt."}
+ "steg": {"anna-exempelsdotter-1790": "Vad som bör läsas härnäst för att komma vidare bakåt."},
+ "stopp": {"anna-exempelsdotter-1790": "Vad som redan är läst, varför det tog slut och hur någon kan komma förbi."}
 }
 ```
 
@@ -72,6 +73,7 @@ Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, 
 
 - Skannade kyrkböcker finns hos Riksarkivet, `https://sok.riksarkivet.se/bildvisning/<bildid>_<fem siffror>`. De läses i en vanlig webbläsare. Sajten släpper oftast inte in automatiska hämtningar. Försök inte ta dig runt det, och kryssa aldrig i "Jag är inte en robot". Be användaren öppna sidan.
 - Volymer med uppgifter yngre än 110 år kräver att användaren loggar in med ett eget gratis konto.
+- `verktyg/bocker.py` listar alla böcker i ett sockenarkiv med år och bildid: `python3 verktyg/bocker.py Mortorp C`. `verktyg/textsok.py` söker i domböcker som Riksarkivet har låtit en dator läsa av: `python3 verktyg/textsok.py Runtorp 40 1650 1800`. Båda använder Riksarkivets öppna data, som är gjord för program. En träff i texten är en ledtråd, inte en källa, förrän någon har läst bilden.
 - `verktyg/ra.py` söker i Riksarkivets öppna register: `python3 verktyg/ra.py tools` visar vad som går att söka. Det kräver att din miljö når internet, och registren täcker bara vissa län.
 - [docs/METOD.md](docs/METOD.md) har mer om källorna och en lista över vad som är svagast belagt.
 

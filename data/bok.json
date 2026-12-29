@@ -1318,6 +1318,1192 @@
     }
    ],
    "sambor": []
+  },
+  {
+   "id": "maria-k",
+   "namn": "Maria Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "34",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1897",
+     "ar": 1897,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "död",
+     "text": "omkring 1901, ungefär tre och ett halvt år gammal",
+     "ar": 1901,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "adina",
+   "namn": "Adina Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "34",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1899",
+     "ar": 1899,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "död",
+     "text": "april 1905",
+     "ar": 1905,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "elin-k",
+   "namn": "Elin Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "35",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1902",
+     "ar": 1902,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Chicago, dit hon reste 1921",
+     "ar": 1921,
+     "ort": "Chicago",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    },
+    {
+     "typ": "mer",
+     "text": "Tänkte flytta hem till Sverige, men biljetten brann upp kvällen före resan. Hon kom hem på besök först 1970",
+     "ar": 1970,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    },
+    {
+     "typ": "död",
+     "text": "81 år gammal, omkring 1983",
+     "ar": 1983,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "eber",
+   "namn": "Eber Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg i början av 1940-talet, efter föräldrarnas gård i Högsrum.",
+   "yrke": "inkasserare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "35",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1904",
+     "ar": 1904,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "på Lilla Essingen i Stockholm",
+     "ar": 1940,
+     "ort": "Stockholm",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "elsie",
+   "namn": "Elsie Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "35",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "augusti 1906",
+     "ar": 1906,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Chicago, dit hon reste 1921, hos sin farbror Oskar",
+     "ar": 1921,
+     "ort": "Chicago",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Saint Paul, Minnesota, tillsammans med sina kusiner",
+     "ar": null,
+     "ort": "Saint Paul, USA",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    },
+    {
+     "typ": "död",
+     "text": "lite över 91 år gammal, omkring 1997",
+     "ar": 1997,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "enok",
+   "namn": "Enok Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg 1942, efter föräldrarnas gård i Högsrum.",
+   "yrke": "snickare och verkmästare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "35",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1908",
+     "ar": 1908,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Kalmar",
+     "ar": 1942,
+     "ort": "Kalmar",
+     "lager": "bok",
+     "kalla": "Boken, s. 35"
+    },
+    {
+     "typ": "död",
+     "text": "1991, nästan 83 år gammal",
+     "ar": 1991,
+     "ort": "Kalmar",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "erik-k",
+   "namn": "Erik Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg 1942, efter föräldrarnas gård i Högsrum.",
+   "yrke": "murare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "36",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1910",
+     "ar": 1910,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Kalmar",
+     "ar": 1935,
+     "ort": "Kalmar",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": 1944,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "död",
+     "text": "90 år gammal, omkring 2000",
+     "ar": 2000,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "eva-k",
+   "namn": "Eva Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "36",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1912",
+     "ar": 1912,
+     "ort": "Trottorp, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "på Vikbolandet hos systern Elva, från 1946",
+     "ar": 1946,
+     "ort": "Vikbolandet",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": null,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "död",
+     "text": "1994",
+     "ar": 1994,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "ernst",
+   "namn": "Ernst Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg 1942, efter föräldrarnas gård i Högsrum.",
+   "yrke": "hotellvaktmästare, försäljare och kyrkvaktmästare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "36",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1914",
+     "ar": 1914,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Hedemora från 1931",
+     "ar": 1931,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Eskilstuna",
+     "ar": null,
+     "ort": "Eskilstuna",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "död",
+     "text": "91 år gammal, omkring 2005",
+     "ar": 2005,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "elva",
+   "namn": "Elva Karlsson (Foborg)",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg tillsammans med flera av syskonen.",
+   "yrke": "hemvårdarinna",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "36",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1916",
+     "ar": 1916,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "på Vikbolandet, först i Häradshammar, sedan i Jonsberg och Kättinge",
+     "ar": 1946,
+     "ort": "Vikbolandet",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    },
+    {
+     "typ": "död",
+     "text": "2001",
+     "ar": 2001,
+     "ort": "Vikbolandet",
+     "lager": "bok",
+     "kalla": "Boken, s. 36"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "evald",
+   "namn": "Evald Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "Tog namnet Foborg 1942, efter föräldrarnas gård i Högsrum.",
+   "yrke": "målare, sedan vid järnvägen",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "36",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1919",
+     "ar": 1919,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Halmstad",
+     "ar": null,
+     "ort": "Halmstad",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "död",
+     "text": "2001",
+     "ar": 2001,
+     "ort": "Halmstad",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "ella",
+   "namn": "Ella Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1922",
+     "ar": 1922,
+     "ort": "Högsrum, Halltorp",
+     "lager": "bok",
+     "kalla": "Boken, s. 34",
+     "hem": true
+    },
+    {
+     "typ": "bodde",
+     "text": "i Hedemora från hösten 1942",
+     "ar": 1942,
+     "ort": "Hedemora",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Norrköping från 1949",
+     "ar": 1949,
+     "ort": "Norrköping",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "död",
+     "text": "82 år gammal, omkring 2004",
+     "ar": 2004,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "erika",
+   "namn": "Erika",
+   "kon": "K",
+   "far": null,
+   "mor": "kristina-a",
+   "anm": "Halvsyster till Ester. Kristina fick tre barn innan hon träffade Johan Hellman.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född före 1890, årtalet saknas i boken",
+     "ar": 1889,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    },
+    {
+     "typ": "levde",
+     "text": "reste till Amerika året före Ester föddes",
+     "ar": 1903,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "mer",
+     "text": "Kom hem till Sverige på besök först 1959, och träffade då sin syster Ester för första gången",
+     "ar": 1959,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "elin-liten",
+   "namn": "Elin",
+   "kon": "K",
+   "far": null,
+   "mor": "kristina-a",
+   "anm": "Halvsyster till Ester. En yngre syster fick samma namn.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född före 1890, dog som liten, årtalen saknas i boken",
+     "ar": 1889,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "bernhard",
+   "namn": "Bernhard",
+   "kon": "M",
+   "far": null,
+   "mor": "kristina-a",
+   "anm": "Halvbror till Ester.",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "37",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född före 1890, dog vid 16 års ålder, årtalen saknas i boken",
+     "ar": 1889,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 37"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "selma",
+   "namn": "Selma Elvira Hellman",
+   "kon": "K",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "38",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född mellan 1890 och 1904, årtalet saknas i boken",
+     "ar": 1891,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "elin-hellman",
+   "namn": "Elin Hellman",
+   "kon": "K",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "38",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född mellan 1890 och 1904, årtalet saknas i boken",
+     "ar": 1892,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Hagaström utanför Gävle från 1929",
+     "ar": 1929,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "edvard-hellman",
+   "namn": "Edvard Hellman",
+   "kon": "M",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "38",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född mellan 1890 och 1904, årtalet saknas i boken",
+     "ar": 1893,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Strömsbro utanför Gävle",
+     "ar": null,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "död",
+     "text": "hösten 1938",
+     "ar": 1938,
+     "ort": "Gävletrakten",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "anna-elisabeth",
+   "namn": "Anna Elisabeth Hellman",
+   "kon": "K",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "39",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född mellan 1890 och 1904, årtalet saknas i boken",
+     "ar": 1894,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Ösaren, på senare år i Valbo",
+     "ar": null,
+     "ort": "Valbo",
+     "lager": "bok",
+     "kalla": "Boken, s. 39"
+    },
+    {
+     "typ": "mer",
+     "text": "Blev 91 år",
+     "ar": null,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 39"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "einar-hellman",
+   "namn": "Einar Hellman (Hillman)",
+   "kon": "M",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "butler och chaufför",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "39",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1904, årtalet saknas i boken",
+     "ar": 1905,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 38"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Amerika från ungdomen, där han tog namnet Hillman",
+     "ar": null,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 39"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Stockholm efter 1936",
+     "ar": 1937,
+     "ort": "Stockholm",
+     "lager": "bok",
+     "kalla": "Boken, s. 39"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "erik-hellman",
+   "namn": "Erik Hellman",
+   "kon": "M",
+   "far": "johan-hellman",
+   "mor": "kristina-a",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "39",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1904, yngst i syskonskaran, årtalet saknas i boken",
+     "ar": 1906,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 39"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "harry",
+   "namn": "Harry Thunberg",
+   "kon": "M",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1901, årtalet saknas i boken",
+     "ar": 1902,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": null,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "helga",
+   "namn": "Helga Thunberg",
+   "kon": "K",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1901, årtalet saknas i boken",
+     "ar": 1903,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i USA, dit hon flyttade med sin dotter när hon blivit änka",
+     "ar": null,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "herman",
+   "namn": "Herman Thunberg",
+   "kon": "M",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "målarmästare",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1901, årtalet saknas i boken",
+     "ar": 1904,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": 1946,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "hanna-t",
+   "namn": "Hanna Thunberg",
+   "kon": "K",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1901, årtalet saknas i boken",
+     "ar": 1905,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": null,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "holger",
+   "namn": "Holger Thunberg",
+   "kon": "M",
+   "far": "oscar-edvin",
+   "mor": "emma",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "40",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "yngst i syskonskaran, årtalet saknas i boken",
+     "ar": 1912,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    },
+    {
+     "typ": "död",
+     "text": "25 år gammal, omkring 1937 eller något senare",
+     "ar": 1937,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 40"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "carl-b",
+   "namn": "Carl (Karl Oskar) Björkman",
+   "kon": "M",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": 1941,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "judith",
+   "namn": "Judith Josefina Björkman",
+   "kon": "K",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "27 år gammal, omkring 1916",
+     "ar": 1916,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "allan",
+   "namn": "Per Allan Björkman",
+   "kon": "M",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [],
+   "sambor": []
+  },
+  {
+   "id": "hanna-b",
+   "namn": "Hanna Adolfina Björkman",
+   "kon": "K",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "i Västerås",
+     "ar": 1941,
+     "ort": "Västerås",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
+  },
+  {
+   "id": "erik-b",
+   "namn": "Erik Emanuel Björkman",
+   "kon": "M",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [],
+   "sambor": []
+  },
+  {
+   "id": "eskil",
+   "namn": "Eskil Björkman",
+   "kon": "M",
+   "far": "per-ulrik",
+   "mor": "augusta",
+   "anm": "",
+   "yrke": "",
+   "status": "bok",
+   "lager": [
+    "bok"
+   ],
+   "sida": "41",
+   "makar": [],
+   "kallor": [],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "född efter 1903, yngst i syskonskaran, årtalet saknas i boken",
+     "ar": 1904,
+     "ort": "",
+     "lager": "bok",
+     "kalla": "Boken, s. 41"
+    }
+   ],
+   "sambor": []
   }
  ],
  "orter": {
@@ -1460,6 +2646,41 @@
    "lat": 56.5867,
    "lon": 16.0841,
    "kalla": "TORA, Riksarkivet"
+  },
+  "Kalmar": {
+   "lat": 56.6643,
+   "lon": 16.3656,
+   "kalla": "Wikidata, tätort"
+  },
+  "Chicago": {
+   "lat": 41.8819,
+   "lon": -87.6278,
+   "kalla": "Wikidata"
+  },
+  "Saint Paul, USA": {
+   "lat": 44.9442,
+   "lon": -93.0936,
+   "kalla": "Wikidata"
+  },
+  "Vikbolandet": {
+   "lat": 58.55,
+   "lon": 16.55,
+   "kalla": "allmän karta"
+  },
+  "Halmstad": {
+   "lat": 56.674,
+   "lon": 12.8573,
+   "kalla": "Wikidata, tätort"
+  },
+  "Norrköping": {
+   "lat": 58.5793,
+   "lon": 16.1493,
+   "kalla": "Wikidata, tätort"
+  },
+  "Valbo": {
+   "lat": 60.6519,
+   "lon": 17.015,
+   "kalla": "Wikidata, tätort"
   }
  },
  "avvikelser": [

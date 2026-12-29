@@ -12,6 +12,8 @@ if privat.exists():
     for p in d["personer"]:
         ids.add(p["id"]); hela = re.sub(r"\(.*?\)|, född", "", p["namn"]).split()
         if len(hela) > 1: namn |= {" ".join(hela[:2]), " ".join([hela[0], hela[-1]])}
+    # Ett namn som även en död i de öppna filerna bär avslöjar ingen levande
+    namn -= {" ".join(re.sub(r"\(.*?\)|, född", "", p["namn"]).split()) for f in [ROT / "data/bok.json", *(ROT / "data/grenar").glob("*.json")] for p in json.load(open(f, encoding="utf-8"))["personer"]}
     monster = re.compile(r"\b(" + "|".join(map(re.escape, sorted(namn))) + r")\b")
     for f in filer:
         if f.startswith(("site/maplibre", "site/orter.js", "site/karta.js", "webb/package-lock")): continue

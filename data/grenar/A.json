@@ -13,7 +13,7 @@
    ],
    "yrke": "lantbrukare",
    "status": "belagt",
-   "anm": "Födelseboken har 11 november 1871, husförhörslängderna 11 oktober. Födelseboken gäller. Han och Karolina var kusiner: hans mor och hennes far var syskon.",
+   "anm": "Husförhörslängderna skrev länge 11 oktober 1871. I församlingsboken efter 1900 har prästen rättat till 11 november, med orden \"se födelseboken\". Han och Karolina var kusiner: hans mor och hennes far var syskon.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -32,6 +32,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027290_00125",
      "lasning": "Trottorp nr 1: Bonden Olaus Olsson 1817 27/9 Woxtorp; Hustr. Kajsa Lena Petersdr 1833 27/6 Mortorp; vigda 21/10 1858; barn bl.a. Carl Emil 1871 11/10",
      "styrker": "Föräldrar, födelseförsamlingar, vigseldatum, barn"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Vigseldag, yrke, barn. Prästen har rättat födelsedagen efter födelseboken"
     }
    ],
    "uppgifter": [
@@ -48,6 +57,13 @@
      "ar": 1871,
      "ort": "Trottorp, Halltorp",
      "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    },
+    {
+     "typ": "gift",
+     "text": "27 maj 1897 med Hilda Karolina Petersson",
+     "ar": 1897,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
     }
    ]
   },
@@ -81,6 +97,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028229_00304",
      "lasning": "Österhult nr 1: Bond. Peter Petersson 29 18/1 Mortorp, gift 62 30/12(?); Hustru Christina Olsdtr 38 13/1 Woxtorp, inflyttad från Woxtorp; barn Pehr Olof Victor 63 15/9, Carl Johan 65 31/10, Elise Marie 67, Amanda Christina 69 28/10, Ida Sofia 71 27/10, Hilda Carolina 73 25/7, Sture Fabian(?) 77 5/5, död",
      "styrker": "Hushållet, födelsedata, barnen"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Vigseldag, barn"
     }
    ],
    "uppgifter": [
@@ -97,6 +122,13 @@
      "ar": 1873,
      "ort": "Österhult, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/9 (1871-1877)"
+    },
+    {
+     "typ": "gift",
+     "text": "27 maj 1897 med Karl Emil Olsson",
+     "ar": 1897,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
     }
    ]
   },
@@ -148,6 +180,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
      "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
      "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    },
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Dödsdag"
     }
    ],
    "uppgifter": [
@@ -178,6 +219,13 @@
      "ar": 1861,
      "ort": "Trottorp, Halltorp",
      "kalla": "Halltorp, SE/VALA/00123/A I/9 (1861-1870)"
+    },
+    {
+     "typ": "död",
+     "text": "31 januari 1906",
+     "ar": 1906,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
     }
    ]
   },
@@ -601,7 +649,7 @@
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Dog före 1851, då hustrun var änka.",
+   "anm": "Var 44 år 1805 och är alltså född omkring 1761. Vigseln, omkring 1795, finns inte i Mortorps vigselbok.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -611,6 +659,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00048",
      "lasning": "Bonden Olof Nilssons och dess hust. Stina Olofs dotters barn i Österhult",
      "styrker": "Nämns som far när Maria Olsdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 16",
+     "bild": "C0028223_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00023",
+     "lasning": "Österhult No 16, åldrar 1805: Bond. Olof Nilsson 44, Hustru Stina 27, Son Nils 10, Dott. Maria 7, Dott. Lena 3, Son Jöns f. 12 aug 1807",
+     "styrker": "Hushåll och ålder"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 502",
+     "bild": "C0028235_00273",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00273",
+     "lasning": "d 27(?) [oktober 1795] Föddes Bonden Olof Nilssons och dess hust: Stina Olofs dotters barn i Österhult, Nils. Mod: ålder 18",
+     "styrker": "Första kända barnet"
     }
    ],
    "uppgifter": [
@@ -620,6 +686,20 @@
      "ar": 1799,
      "ort": "Österhult, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    },
+    {
+     "typ": "född",
+     "text": "omkring 1761",
+     "ar": 1761,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1795 till 1810",
+     "ar": 1795,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
     }
    ]
   },
@@ -627,14 +707,14 @@
    "id": "stina-olofsdotter-1778",
    "namn": "Stina Olofsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-persson-osterhult",
+   "mor": "kerstin-persdotter-1749",
    "makar": [
     "olof-nilsson-osterhult"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Var 72 år när hon dog i maj 1851, så födelseåret är 1778 eller 1779.",
+   "anm": "Född på samma gård där hon senare bodde. Födelsedagen i längden från 1850-talet är svårläst och stämmer inte säkert med dopboken.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -653,16 +733,27 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028227_00098",
      "lasning": "Undantags Enk. Stina Olsdoter, Mortorp 1778(?) 20/3(?), död den 18 maji 1851, 72",
      "styrker": "Död, ålder, födelsesocken, boende på dotterns gård"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 357",
+     "bild": "C0028235_00197",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00197",
+     "lasning": "d: 28 Octobris [1778] Föddes Bondens Olof Perssons og Hustrus Kierstin Pers dotters Barn i Österhult, som döptes d. 1 Novemb: og Kallades Stina. Faddr: Lars Månsson i Österhult, drängen Swen Persson i Igersdela, Hustru Ingerd Persdotter på Österhults ägor, og Pigan Ingerd Månsdotter i Gungjärde",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 16",
+     "bild": "C0028223_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00023",
+     "lasning": "Österhult No 16, åldrar 1805: Bond. Olof Nilsson 44, Hustru Stina 27",
+     "styrker": "Ålder och make"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "1778",
-     "ar": 1778,
-     "ort": "Mortorp",
-     "kalla": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)"
-    },
     {
      "typ": "död",
      "text": "18 maj 1851",
@@ -676,6 +767,13 @@
      "ar": 1799,
      "ort": "Österhult, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/7 (1850-1860)"
+    },
+    {
+     "typ": "född",
+     "text": "28 oktober 1778",
+     "ar": 1778,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
@@ -690,7 +788,7 @@
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Dog före 1814, då hustrun var änka.",
+   "anm": "Kom som dräng från Mortorps kyrkby och gifte sig med änkan Ingrid i Runtorp. Hennes förste man, Petter Nilsson från Gungjärde, är en annan person som dog 1777. Alla födda i Mortorp 1754 till hösten 1756 är lästa utan att någon Per med en far Nils finns, så han kan vara född i en annan socken.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -700,6 +798,33 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00263",
      "lasning": "Bonden Pehr Nilssons och dess hust. Ingrid Olofs dotters barn i Runtorp",
      "styrker": "Nämns som far när Peter Persson föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 22",
+     "bild": "C0028235_00018",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00018",
+     "lasning": "3 Octobr [1779] Wigdes drängen Per Nilßon i Mortorps Kyrke Bÿ med Enkjan Ingrid Olofsdotter i Runtorp",
+     "styrker": "Vigsel, hans hemby och att hon var änka"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 13",
+     "bild": "C0028222_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00025",
+     "lasning": "Runtorps by 1785: Per Nilsson 30 Bondeman, Hust. Ingrid 26, Son Olof 5, dottren Stina 4(?), Sonen Nils 1/2 år",
+     "styrker": "Hushåll och ålder"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 347",
+     "bild": "C0028235_00190",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00190",
+     "lasning": "d. 3 [februari 1796] Peter Nilsson, Bonde i Runtorp, gift, död af Pleuresie, 40 år gl",
+     "styrker": "Död och ålder"
     }
    ],
    "uppgifter": [
@@ -709,6 +834,41 @@
      "ar": 1793,
      "ort": "Runtorp, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "född",
+     "text": "omkring 1755",
+     "ar": 1755,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "före vigseln 1779",
+     "ar": 1779,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "3 oktober 1779 med änkan Ingrid Olofsdotter",
+     "ar": 1779,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1785",
+     "ar": 1785,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    },
+    {
+     "typ": "död",
+     "text": "3 februari 1796, 40 år",
+     "ar": 1796,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
@@ -716,14 +876,14 @@
    "id": "ingrid-olofsdotter-1760",
    "namn": "Ingrid Olofsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-trulsson-runtorp",
+   "mor": "gertrud-jonsdotter-runtorp",
    "makar": [
     "pehr-nilsson-runtorp"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Bodde kvar i Runtorp som änka på undantag 1810 till 1814.",
+   "anm": "Gifte sig första gången 20 oktober 1776, knappt 17 år gammal, med Petter Nilsson i Gungjärde, som dog 6 april 1777 (C0028235_00016 och C0028235_00171). Systern Elin gifte sig samma dag 1776 med Nils Nilsson i Gungjärde. En annan Ingrid Olofsdotter i Runtorp, dotter till Olof Larsson, var för ung.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -742,22 +902,72 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00067",
      "lasning": "Runtorp No 3: Bond. Nils Pehrsson 1787, Hust. Cajsa 1796; Dr. Petter Pehrson 9/8 1793; Und. Enk. Ingrid 1760",
      "styrker": "Drängen Peter Pehrsson f. 1793 på samma gård som undantagsänkan Ingrid f. 1760 och bonden Nils Pehrsson"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 132",
+     "bild": "C0028235_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00077",
+     "lasning": "[1759] Ålderm. Olof Truelsß: Gertru Jonsd: Barn i Runtorp, Ingrid d. 21 [dec]. Fadd: h. Marie ibm. pig: Ingrid i Stenhagset: Mf: ol: Håkß: i Runtorp, And: Davidßon i Näframärke",
+     "styrker": "Födelse och föräldrar. Hon var 26 år 1785 och 33 år i juni 1793, vilket stämmer"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 19",
+     "bild": "C0028235_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00016",
+     "lasning": "20 octobris [1776] Wigdes drängen Petter Nilsson i Gungjärde, med Pigan Ingrid Olofsdotter i Runtorp",
+     "styrker": "Första vigseln"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 22",
+     "bild": "C0028235_00018",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00018",
+     "lasning": "3 Octobr [1779] Wigdes drängen Per Nilßon i Mortorps Kyrke Bÿ med Enkjan Ingrid Olofsdotter i Runtorp",
+     "styrker": "Andra vigseln, med Pehr"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 13",
+     "bild": "C0028222_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00025",
+     "lasning": "Runtorps by 1785: Per Nilsson 30 Bondeman, Hust. Ingrid 26, Son Olof 5",
+     "styrker": "Ålder och hushåll"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "1760",
-     "ar": 1760,
-     "ort": "",
-     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
-    },
     {
      "typ": "bodde",
      "text": "1793 till 1814",
      "ar": 1793,
      "ort": "Runtorp, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
+    },
+    {
+     "typ": "född",
+     "text": "21 december 1759",
+     "ar": 1759,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "20 oktober 1776 med Petter Nilsson i Gungjärde, som dog 1777",
+     "ar": 1776,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "3 oktober 1779 med Pehr Nilsson",
+     "ar": 1779,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
@@ -765,14 +975,14 @@
    "id": "olof-jonsson-1784",
    "namn": "Olof Jonsson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "jonas-persson-yxneberga",
+   "mor": "ulrica-asilander-1760",
    "makar": [
     "elin-jonsdotter-1793"
    ],
    "yrke": "bonde, ålderman",
    "status": "belagt",
-   "anm": "Gift första gången med Brita Nilsdotter, som dog 15 januari 1815. Hade en son, Johan, i det äktenskapet.",
+   "anm": "Födelseplatsen och föräldrarna är troliga, inte säkra. Dagen, året och faderns namn stämmer, och ingen annan Olof Jonsson född den dagen är funnen i Voxtorp, Mortorp, Arby eller Halltorp. Men ingen längd har ännu sagt att han kom från Hagby.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -827,6 +1037,24 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027294_00014",
      "lasning": "1814 nr 4: Olof Jonsson från Mortorp tillika med hustru och Sonen Jo[han], skola bo i Broby",
      "styrker": "Flytten från Mortorp"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/3 (1768-1820)",
+     "sida": "sida 95",
+     "bild": "C0027280_00057",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00057",
+     "lasning": "1784 N:13: Dom. 8. post Trinit. Tredingsbruk. Jonas Perss: goßeb. Olof ifr. Yxneberga, född d. 25. Julii. Faddr. Daniel Anderss. i Ljungby, dr. Olof Olsson i Yxneberga, Carl Olss. Hu. Cajsa i Hossmo, Pig. Kirstin Olofsd. i Södr. Hageby. modr. 24 år gl.",
+     "styrker": "Exakt samma födelsedag som i längden, och en far med rätt namn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Arby, SE/VALA/00017/C/4 (1786-1821)",
+     "sida": "sida 53",
+     "bild": "C0026732_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026732_00033",
+     "lasning": "1806 No 17: Dom. 25 p. Trin., 1sta gång för Drängen Olof Jonsson och Pigan Brita Nilsdotter från Idehult. De vigdes d. 28 Dec.",
+     "styrker": "Hans första vigsel. Hustruns namn och Idehult stämmer med dopet 1814"
     }
    ],
    "uppgifter": [
@@ -864,6 +1092,13 @@
      "ar": 1816,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "gift",
+     "text": "28 december 1806 med Brita Nilsdotter från Idehult",
+     "ar": 1806,
+     "ort": "Arby",
+     "kalla": "Arby, SE/VALA/00017/C/4 (1786-1821)"
     }
    ]
   },
@@ -1091,14 +1326,14 @@
    "id": "pehr-hakansson-1764",
    "namn": "Pehr Håkansson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "hakan-trulsson-1722",
+   "mor": "kerstin-persdotter-mortorp",
    "makar": [
     "elin-jonsdotter-1767"
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Skrivs även Peter. Kom till gården som måg hos Jon Persson.",
+   "anm": "Kom från Västergården i Mortorps by och är född i november 1763, inte 1764. Han och brodern Nils gifte sig samma dag med två pigor Jonsdotter i Runtorp.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1144,22 +1379,56 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00068",
      "lasning": "Runtorp No 4: Bond. Peter Håkansson 1764, Hust. Elin 1767, Son Nils 1789, Olof 6/8 1798, Stina, Maria, Anders, Jon 1794; Und. Enkan Cissilia 1744",
      "styrker": "Födelseår, Olofs födelsedatum, och änkan Sissela kvar på gården"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 30",
+     "bild": "C0028235_00022",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00022",
+     "lasning": "d. 13 Novemb [1785] Vigdes gårdsbruk tillträdande drängen Petter Håkansson i Mortorps Wäst: gård, med Pigan Elin Jonsdr i Runtorp",
+     "styrker": "Vigsel och att han kom från Västergården"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 149",
+     "bild": "C0028235_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00086",
+     "lasning": "17 Novembr(?) [1763] Fadr Håkan Trulsson och Modren Kierstin Persdotter barn, Peter",
+     "styrker": "Födelse och föräldrar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)",
+     "sida": "sida 3",
+     "bild": "C0028222_00015",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00015",
+     "lasning": "Mortorps by 1785: Nils Håkansson 26 Bondeman ogift, hust. Cajsa 22, dr. Petter 21 Bondedräng",
+     "styrker": "Ålder, och bror till Nils på gården"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "1764",
-     "ar": 1764,
-     "ort": "",
-     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
-    },
     {
      "typ": "bodde",
      "text": "1785 till 1814",
      "ar": 1785,
      "ort": "Runtorp, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    },
+    {
+     "typ": "född",
+     "text": "17 november 1763 (dagen osäker)",
+     "ar": 1763,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "13 november 1785 med Elin Jonsdotter",
+     "ar": 1785,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
@@ -1243,14 +1512,14 @@
    "id": "thore-olofsson-nanntorp",
    "namn": "Thore Olofsson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "olof-toresson-1731",
+   "mor": "ingrid-nilsdotter-1725",
    "makar": [
     "kjerstin-jansdotter-1777"
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Bara känd från dotterns födelsepost.",
+   "anm": "Dag, år, by och fadersnamn stämmer exakt mellan längden och födelseboken. Var extra nämndeman redan innan han gifte sig.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1260,6 +1529,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00050",
      "lasning": "f. 23 april 1809, döpt 30: Bonden Thore Olofssons med Hustru Kjerstin Jansdotter [32 år] i Nantorp Dotter, i marginalen Stina",
      "styrker": "Nämns som far när Stina Thoresdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)",
+     "sida": "sida 312",
+     "bild": "C0027284_00163",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027284_00163",
+     "lasning": "Nantorp: Bonde Olof Thorsson 1731 21/2, 1804 1/6. Talm(an) och Riksdagsman, det förra wid Riksdag: i Gefle 1792. Barn: Maria 1763(?) 28/10; Kjerstin 1770; Thore 1773 22/6; Ingrid 1776. Åboe Thore Olofsson 1773 22/6, 1804 24/11; Hustru Kjerstin Jansdotter 1777; Barn Olof 1805 9/10; Ingrid 1807 7/9; Stina 1809 23/4",
+     "styrker": "Två led på samma gård, vigseldagen 24 november 1804 och faderns uppdrag"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 374",
+     "bild": "C0027286_00198",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00198",
+     "lasning": "Nantorp No 3: Bond Thor Olss. 1773 22/6, död d. 2 Maj(?) 1814; Hust. Kjerst. Jaens 1777; Barn Stina 1809 23/4; Olof 1814 26/2 död 19/5 1814; Maria 1815 13/11(?) död 21 Juli 1816; Maria 1817 4/10. Bond Anders Jonss. 1780, gift 1815, död 1820 22/2",
+     "styrker": "Thores födelsedag och död, hustrun och dottern Stina"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 130",
+     "bild": "C0029168_00078",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00078",
+     "lasning": "1773: d. 22 Junii Föddes Nämndemannens och Riksdagsmannens Olof Torssons och hustru Ingrid Niels dotters i Nantorp Son, Christnades d. 25 ejusdem hemma af Comministren Herr Eric Schottenio och kallades Toren. Witne Per Börgesson i Nantorp, drängen Olof Davidsson ibid, Hustru Caren Anders Dotter ibid, Pigan Ingrid Håkans dotter i Wäxtorp",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och faderns uppdrag"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 81",
+     "bild": "C0027958_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00056",
+     "lasning": "1804 November d. 24. Drängen och Extra Nämndemannen Thore Olofsson i Nantorp, Woxtorps Socken, och Pigan Kjerstin Jaens Dtr i Sundtorp.",
+     "styrker": "Vigseldagen, som är samma dag som i längden, och brudens hemby"
     }
    ],
    "uppgifter": [
@@ -1269,6 +1574,41 @@
      "ar": 1809,
      "ort": "Nanntorp, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "född",
+     "text": "22 juni 1773",
+     "ar": 1773,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "död",
+     "text": "maj 1814",
+     "ar": 1814,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "gift",
+     "text": "24 november 1804 med Kjerstin Jaensdotter",
+     "ar": 1804,
+     "ort": "Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "mer",
+     "text": "Extra nämndeman när han gifte sig 1804",
+     "ar": 1804,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1773 till 1814",
+     "ar": 1773,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
     }
    ]
   },
@@ -1276,14 +1616,14 @@
    "id": "kjerstin-jansdotter-1777",
    "namn": "Kjerstin Jansdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "jaen-jonsson-sundtorp",
+   "mor": "kjerstin-olofsdotter-1738",
    "makar": [
     "thore-olofsson-nanntorp"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Bara känd från dotterns födelsepost. Födelseåret är räknat från åldern 32 år 1809.",
+   "anm": "Vigselboken säger att hon kom från Sundtorp i Ljungby, och längden där har henne som dotter, gift 1804. Voxtorps längd skriver 1777, men dopboken har oktober 1776. En annan Jaen Jönsson i Ljungby by hade hustrun Anna Andersdotter, och ingen Kjerstin är funnen där.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1293,22 +1633,97 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00050",
      "lasning": "f. 23 april 1809, döpt 30: Bonden Thore Olofssons med Hustru Kjerstin Jansdotter [32 år] i Nantorp Dotter, i marginalen Stina",
      "styrker": "Nämns som mor när Stina Thoresdotter föddes"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 81",
+     "bild": "C0027958_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00056",
+     "lasning": "1804 November d. 24. Drängen och Extra Nämndemannen Thore Olofsson i Nantorp, Woxtorps Socken, och Pigan Kjerstin Jaens Dtr i Sundtorp.",
+     "styrker": "Vigseldagen, som är samma dag som i längden, och brudens hemby"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 234",
+     "bild": "C0027958_00134",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00134",
+     "lasning": "1776 October: Kjerstin. Jaens Jönssons o. Hust. Stina (39) Olofs dr. i Sundtorp, f. d. 15, d. Dom. XX p. tr. M.F.F. Olof Persson i Österhult. dr. Anders Andersson i Vreby(?) ... Q.F.F. H. Ingrid Jakobs dr i Ölfver. Pig. Maja Gummes dr ib.",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och moderns ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/3 (1783-1794)",
+     "sida": "sida 647",
+     "bild": "C0027916_00331",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027916_00331",
+     "lasning": "Sundtorp Hemmans Br.: Jaen Jönsson 60 (1783), 61, 62 sjuk, död; H. Kjerstin Olofs 45; S. Olof 22; D. Cajsa 19; S. Jöns 13; S. Anders 12; D. Maja 9; D. Kjerstin 7; D. Elin 5; Systersonen Nils Pettersson",
+     "styrker": "Hela hushållet med åldrar, och dottern Kjerstin 7 år 1783"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)",
+     "sida": "sida 157",
+     "bild": "C0027918_00087",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027918_00087",
+     "lasning": "Sundtorp Hembr.: Enk. Kjerstin Olsdr 56 (1795) ... 69 (1808); S. Olof 33, död 1805; D. Cajsa 30, gift; S. Jöns 24; S. Anders; D. Maja 24 (1797), gift 1800; D. Kjerstin tjenar, 19 (1797), 23 (1801), 25 (1803), gift (1804); D. Elin 16",
+     "styrker": "Änkan med barnen, och att dottern Kjerstin gifte sig 1804"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)",
+     "sida": "sida 312",
+     "bild": "C0027284_00163",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027284_00163",
+     "lasning": "Nantorp: Bonde Olof Thorsson 1731 21/2, 1804 1/6. Talm(an) och Riksdagsman, det förra wid Riksdag: i Gefle 1792. Barn: Maria 1763(?) 28/10; Kjerstin 1770; Thore 1773 22/6; Ingrid 1776. Åboe Thore Olofsson 1773 22/6, 1804 24/11; Hustru Kjerstin Jansdotter 1777; Barn Olof 1805 9/10; Ingrid 1807 7/9; Stina 1809 23/4",
+     "styrker": "Två led på samma gård, vigseldagen 24 november 1804 och faderns uppdrag"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)",
+     "sida": "sida 374",
+     "bild": "C0027286_00198",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00198",
+     "lasning": "Nantorp No 3: Bond Thor Olss. 1773 22/6, död d. 2 Maj(?) 1814; Hust. Kjerst. Jaens 1777; Barn Stina 1809 23/4; Olof 1814 26/2 död 19/5 1814; Maria 1815 13/11(?) död 21 Juli 1816; Maria 1817 4/10. Bond Anders Jonss. 1780, gift 1815, död 1820 22/2",
+     "styrker": "Thores födelsedag och död, hustrun och dottern Stina"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1777",
-     "ar": 1777,
-     "ort": "",
-     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
-    },
     {
      "typ": "bodde",
      "text": "1809",
      "ar": 1809,
      "ort": "Nanntorp, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "född",
+     "text": "15 oktober 1776",
+     "ar": 1776,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "gift",
+     "text": "24 november 1804 med Thore Olofsson",
+     "ar": 1804,
+     "ort": "Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1776 till 1804",
+     "ar": 1776,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)"
+    },
+    {
+     "typ": "mer",
+     "text": "Änka 1814, omgift 1815 med bonden Anders Jonsson, som dog 22 februari 1820",
+     "ar": 1815,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
     }
    ]
   },
@@ -1316,14 +1731,14 @@
    "id": "jon-jonsson-1744",
    "namn": "Jon Jönsson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "jons-jonsson-igelosa",
+   "mor": "gertrud-olofsdotter-igelosa",
    "makar": [
     "brita-olofsdotter-1766"
    ],
    "yrke": "bonde, ålderman",
    "status": "belagt",
-   "anm": "Födelseåret är svårläst, 1744 eller 1747.",
+   "anm": "Dag, år, by och fadersnamn stämmer mellan längden och födelseboken, och åldern vid döden stämmer också. Hela 1744 är läst: den enda andra Jon i Igelösa det året var son till Per Nilsson och passar inte.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1342,29 +1757,88 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
      "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
      "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 108 till 109",
+     "bild": "C0029157_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00068",
+     "lasning": "Jöns Jonsson 2 Jul 1719, död 22 Maji 1764; H. Gertrud Olofsd. 28 Nov 1722; Sonen Jon 28 Jun 1744; Sonen Eskil 12 Jan 1747, d. 2 Sept 1757; Son Olof 11 Maji 1750; Son Per 19 Aug 1754; Dott. Marin 15 Aug 1757, d. 20 Jul 1764; Dott. Kirstin 24 Oct 1760; Dott. Marin 9 Oct 1764",
+     "styrker": "Hela hushållet med födelsedagar, två led i samma längd"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)",
+     "sida": "sida 367",
+     "bild": "C0027284_00190",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027284_00190",
+     "lasning": "Södra Igelösa: Bonde Jonas Jönsson 1744 28/6, 1788; Hustru Brita Olofsdotter 1766 26/7; Barn: Gertrud 1791 17/6, 1810 gift i Hagby; Elin 1793 30/1; Maja 1796 4/2; Jonas 1798; Jöns 1800 16/7; Olof 1802 26/11; Eskel 1806 22/1(?)",
+     "styrker": "Bådas födelsedagar, vigselåret och barnen"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/3 (1768-1820)",
+     "sida": "sida 16",
+     "bild": "C0027280_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00016",
+     "lasning": "1788 N:2: 3die Söndag. eft. Påsk 1sta g:g för Drängen och Hemmansbruk. Jon Jönsson ifr. Igellösa och Woxtorp Sokn, samt Pig. Britta Olofs D. ifr. N. Hageby.",
+     "styrker": "Bådas hemorter och vigselåret, som stämmer med längden"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 279",
+     "bild": "C0029169_00156",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00156",
+     "lasning": "1818 Januarii den 1sta. Förra bonden sedan undantagsmannen Jon Jönsson i Igellösa på så kallade Backegården af Ålderdoms svaghet 73 1/2 år gl",
+     "styrker": "Dödsdag, ålder, gårdsnamn"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 22 till 23",
+     "bild": "C0029168_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00023",
+     "lasning": "1744: d. 28 Junii Föddes Jöns Jonssons och hustru Gertrud Olofs dotters i Igelösa Son, Christnades ... och kallades Jonn. Witne Olof Thorsson i Nantorp, Håkan Jonsson i Igelösa, dr. Per Persson ibid, hustru Lisbeth Eskils dotter i Öggesbo, pigan Ingrid Olofs dotter i Igelösa, pigan Elin Måns dotter ibid",
+     "styrker": "Födelsedag, hemby och båda föräldrarna"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1744",
-     "ar": 1744,
-     "ort": "",
-     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
-    },
-    {
-     "typ": "död",
-     "text": "januari 1818",
-     "ar": 1818,
-     "ort": "Igelösa, Voxtorp",
-     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
-    },
     {
      "typ": "bodde",
      "text": "1793 till 1818",
      "ar": 1793,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "född",
+     "text": "28 juni 1744",
+     "ar": 1744,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "död",
+     "text": "1 januari 1818, begravd 6 januari",
+     "ar": 1818,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "1788 med Brita Olofsdotter, lysning i Hagby tredje söndagen efter påsk",
+     "ar": 1788,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/3 (1768-1820)"
+    },
+    {
+     "typ": "mer",
+     "text": "Bodde på Backegården i Igelösa",
+     "ar": 1818,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
     }
    ]
   },
@@ -1372,14 +1846,14 @@
    "id": "brita-olofsdotter-1766",
    "namn": "Brita Olofsdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "olof-persson-1737",
+   "mor": "brita-persdotter-1746",
    "makar": [
     "jon-jonsson-1744"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Åldern 27 år i födelseboken 1793 stämmer med längdens födelseår.",
+   "anm": "Dopboken har 20 juli och längden 26 juli, men hela 1766 är läst och ingen annan Brita Olofsdotter föddes då i Hagby. Vigselboken säger att hon kom från Hagby, och barnens dopvittnen kom därifrån.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -1398,22 +1872,72 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027286_00177",
      "lasning": "Igellösa nr 1: Bonden Olof Jonsson 1784 25/7, hust. Elin Jonsd. 1793 30/1, Johan 1814 8/2, Olaus 1817 29/9, Jacob 1819 21/11. Äldre paret: Bond Jon Jönss. 1744(?) 28/9(?), hustru Brita 1766; Barn Elin 1793 30/1, Gift 1816 Broby med Bond Olof J[onsson]",
      "styrker": "Olaus i föräldrarnas hushåll, och att Elin är dotter till Jon Jönsson och Brita"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)",
+     "sida": "sida 367",
+     "bild": "C0027284_00190",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027284_00190",
+     "lasning": "Södra Igelösa: Bonde Jonas Jönsson 1744 28/6, 1788; Hustru Brita Olofsdotter 1766 26/7; Barn: Gertrud 1791 17/6, 1810 gift i Hagby; Elin 1793 30/1; Maja 1796 4/2; Jonas 1798; Jöns 1800 16/7; Olof 1802 26/11; Eskel 1806 22/1(?)",
+     "styrker": "Bådas födelsedagar, vigselåret och barnen"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/3 (1768-1820)",
+     "sida": "sida 16",
+     "bild": "C0027280_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00016",
+     "lasning": "1788 N:2: 3die Söndag. eft. Påsk 1sta g:g för Drängen och Hemmansbruk. Jon Jönsson ifr. Igellösa och Woxtorp Sokn, samt Pig. Britta Olofs D. ifr. N. Hageby.",
+     "styrker": "Bådas hemorter och vigselåret, som stämmer med längden"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 181",
+     "bild": "C0027279_00099",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00099",
+     "lasning": "1766 N:13: Dom: 9. p: Trinit: Olof Pärssons dotter från S. Hageby, kallad Brita, född d: 20. Julii. Faddrar: Pär Jönssons Hustru Annika i N. Hageby, Niels Månsson i S. Hageby, Ung: Olof Olsson på Slät, Gabriel Pärsson på Strömmen, Pig: Elin Niels dotter i S. Hageby",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 37",
+     "bild": "C0029169_00029",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00029",
+     "lasning": "1791 d. 17 Junii: Jon Jönssons i Igelösa dotter Gertrud, vittnen från Norra och Södra Hageby",
+     "styrker": "Dopvittnen från hennes hembygd"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "1766",
-     "ar": 1766,
-     "ort": "",
-     "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
-    },
     {
      "typ": "bodde",
      "text": "1793 till 1818",
      "ar": 1793,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Halltorp, SE/VALA/00123/A I/5 (1813-1825)"
+    },
+    {
+     "typ": "född",
+     "text": "20 juli 1766",
+     "ar": 1766,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "gift",
+     "text": "1788 med Jon Jönsson, lysning i Hagby tredje söndagen efter påsk",
+     "ar": 1788,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/3 (1768-1820)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1788 och framåt",
+     "ar": 1788,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)"
     }
    ]
   },
@@ -1421,14 +1945,14 @@
    "id": "jon-persson-1730",
    "namn": "Jon Persson",
    "kon": "M",
-   "far": null,
+   "far": "per-andersson-runtorp",
    "mor": null,
    "makar": [
     "sissela-1743"
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Åldern i längden läses som 52 eller 56 år, vilket ger ett födelseår mellan 1729 och 1733. Dog före 1814.",
+   "anm": "Var änkling 1761, första hustrun dog 29 maj 1760. Han dog 67 år gammal och är alltså född omkring 1727. En äldre Jon Persson i Runtorp dog i september samma år.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -1438,37 +1962,87 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028222_00028",
      "lasning": "Runtorps by 1785: Jon Persson 52 (52 eller 56) Bondeman, inhyses; Hust. Sissela 43; dott. Elin 18 (struken), dott. Stina 12. Bredvid: Mågen Petter Håkansson, Bonde, 23, hustr. Elin Jonsdotter 19, sonen Håkan 4, son Nils 2",
      "styrker": "Att Pehr Håkansson är måg till Jon Persson och Sissela, alltså att Elin är deras dotter"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 1",
+     "bild": "C0028235_00007",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00007",
+     "lasning": "d. 18(?) Octob: [1761] ank: Jon Perss: i Runtorp, og pig: Sissilia Nilsd: i Mortorp",
+     "styrker": "Vigsel, att han var änkling"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 157",
+     "bild": "C0028235_00090",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00090",
+     "lasning": "d. 18 Septembr [1764] Föddes Jon Perssons och Sissela Nilsdrs Barn i Runtorp, Cajsa",
+     "styrker": "Hustruns fulla namn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 341",
+     "bild": "C0028235_00187",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00187",
+     "lasning": "d. 21 [mars 1794] Jon Pehrson, Inhyses, i Runtorp, gift, af bröstplåga, 67 år gl",
+     "styrker": "Död och ålder"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 79",
+     "bild": "C0028221_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00056",
+     "lasning": "Dnica Reminiscere [1727] döptes Pähr Anderßons Son i runtorp, Joen",
+     "styrker": "Troligt dop, åldern stämmer på året"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1730",
-     "ar": 1730,
-     "ort": "",
-     "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
-    },
     {
      "typ": "bodde",
      "text": "1785 till 1792",
      "ar": 1785,
      "ort": "Runtorp, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    },
+    {
+     "typ": "född",
+     "text": "troligen döpt söndagen Reminiscere (26 februari) 1727",
+     "ar": 1727,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    },
+    {
+     "typ": "gift",
+     "text": "18 oktober 1761 (dagen osäker) med Sissela Nilsdotter",
+     "ar": 1761,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "död",
+     "text": "21 mars 1794, 67 år",
+     "ar": 1794,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
     }
    ]
   },
   {
    "id": "sissela-1743",
-   "namn": "Sissela",
+   "namn": "Sissela Nilsdotter",
    "kon": "K",
-   "far": null,
+   "far": "nils-persson-vastergarden",
    "mor": null,
    "makar": [
     "jon-persson-1730"
    ],
    "yrke": "",
-   "status": "troligt",
-   "anm": "Att hon är Elins mor, och inte styvmor, bygger bara på åldrarna. Efternamnet är inte läst.",
+   "status": "belagt",
+   "anm": "Hette Nilsdotter och kom från Västergården i Mortorp. Hon är mor till Elin, född 1767, eftersom hon gifte sig redan 1761.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -1487,22 +2061,3016 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00068",
      "lasning": "Runtorp No 4: Bond. Peter Håkansson 1764, Hust. Elin 1767, Son Nils 1789, Olof 6/8 1798, Stina, Maria, Anders, Jon 1794; Und. Enkan Cissilia 1744",
      "styrker": "Födelseår, Olofs födelsedatum, och änkan Sissela kvar på gården"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 1",
+     "bild": "C0028235_00007",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00007",
+     "lasning": "d. 18(?) Octob: [1761] ank: Jon Perss: i Runtorp, og pig: Sissilia Nilsd: i Mortorp",
+     "styrker": "Vigsel, efternamn och hemby"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 65",
+     "bild": "C0028235_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00039",
+     "lasning": "[våren 1743] Nils Pärßons barn i wästergården, Sißla. fad: Oluf Nilßons hustru i wästrag. Lisbet, klockaren Jacob Moberg",
+     "styrker": "Dop, far och gård"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 157",
+     "bild": "C0028235_00090",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00090",
+     "lasning": "d. 18 Septembr [1764] Föddes Jon Perssons och Sissela Nilsdrs Barn i Runtorp, Cajsa",
+     "styrker": "Efternamn och make"
     }
    ],
    "uppgifter": [
-    {
-     "typ": "född",
-     "text": "omkring 1743",
-     "ar": 1743,
-     "ort": "",
-     "kalla": "Mortorp, SE/VALA/00252/A I/4 (1810-1814)"
-    },
     {
      "typ": "bodde",
      "text": "1785 till 1814",
      "ar": 1785,
      "ort": "Runtorp, Mortorp",
      "kalla": "Mortorp, SE/VALA/00252/A I/2 (1785-1792)"
+    },
+    {
+     "typ": "född",
+     "text": "våren 1743",
+     "ar": 1743,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "18 oktober 1761 (dagen osäker) med Jon Persson",
+     "ar": 1761,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "emil",
+   "namn": "Emil Valfrid Johannes Karlsson",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "12 oktober 1900",
+     "ar": 1900,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ],
+   "makar": [
+    "ester"
+   ],
+   "anm": "Namnet Karlsson tog barnen efter fadern Karl Emil, som själv skrevs Olsson."
+  },
+  {
+   "id": "maria-k",
+   "namn": "Maria Viktoria Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "10 augusti 1897",
+     "ar": 1897,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "adina",
+   "namn": "Adina Maria Elisabet Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "10 januari 1899",
+     "ar": 1899,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    },
+    {
+     "typ": "död",
+     "text": "8 april 1905",
+     "ar": 1905,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "elin-k",
+   "namn": "Elin Maria Helena Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "26 augusti 1902",
+     "ar": 1902,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "eber",
+   "namn": "Eber Olof Arnold Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "7 augusti 1904",
+     "ar": 1904,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "elsie",
+   "namn": "Rut Elsi Adina Karlsson",
+   "kon": "K",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "29 augusti 1906",
+     "ar": 1906,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "enok",
+   "namn": "Bror Enok Gustaf Adolf Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "22 juni 1908",
+     "ar": 1908,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "erik-k",
+   "namn": "Erik Otto David Karlsson (Foborg)",
+   "kon": "M",
+   "far": "karl-emil",
+   "mor": "karolina",
+   "status": "belagt",
+   "kallor": [
+    {
+     "typ": "Församlingsbok",
+     "ref": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)",
+     "sida": "sida 109",
+     "bild": "00014269_00113",
+     "url": "https://sok.riksarkivet.se/bildvisning/00014269_00113",
+     "lasning": "Trottorp nr 1, 1/4 mtl: Egare Olaus Olsson 17 29/9 Växtorp, [gift] 58 21/10, [död] 06 31/1; h. Kajsa Lena Petersdtr 33 27/5 Mortorp. Karl Emil Olsson, arrendator, 71 11/11 'se födelseboken!' förs., [gift] 97 27/5; h. Hilda Karolina Petersson 73 25/7 Mortorp; d. Maria Viktoria 97 10/8 [död] 01; d. Adina Maria Elisabet 99 10/1 [död] 05 8/4; s. Emil Walfrid Johannes 1900 12/10; d. Elin Maria Helena 02 26/8; s. Eber Olof Arnold 04 7/8; d. Rut Elsi Adina 06 29/8; s. Bror Enok Gustaf Adolf 08 22/6; s. Erik Otto David 10 8/2",
+     "styrker": "Födelsedag, föräldrar, syskon"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "8 februari 1910",
+     "ar": 1910,
+     "ort": "Trottorp, Halltorp",
+     "kalla": "Halltorp, SE/VALA/00123/A II a/1 (1900-1911)"
+    }
+   ]
+  },
+  {
+   "id": "jons-jonsson-igelosa",
+   "namn": "Jöns Jonsson",
+   "kon": "M",
+   "far": "jon-jonsson-igelosa-1732",
+   "mor": "marja-eskilsdotter-1686",
+   "makar": [
+    "gertrud-olofsdotter-igelosa"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Dödboken räknar åldern så noga att den pekar ut födelsedagen i dopboken, och den nämner fadern vid namn.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 108 till 109",
+     "bild": "C0029157_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00068",
+     "lasning": "Jöns Jonsson 2 Jul 1719, död 22 Maji 1764; H. Gertrud Olofsd. 28 Nov 1722; Sonen Jon 28 Jun 1744; Sonen Eskil 12 Jan 1747, d. 2 Sept 1757; Son Olof 11 Maji 1750; Son Per 19 Aug 1754; Dott. Marin 15 Aug 1757, d. 20 Jul 1764; Dott. Kirstin 24 Oct 1760; Dott. Marin 9 Oct 1764",
+     "styrker": "Hela hushållet med födelsedagar, två led i samma längd"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 41",
+     "bild": "C0029167_00026",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00026",
+     "lasning": "1719 d. 2 Julii föddes Joen Jönssons Sohn i Igellösa Jöns benemd och Christnades Dom. 6 P. Trinit. Vitnen: Anders Amundsson i Wäxtorp, Swen Larsson i Biursnäs, drängen Jöns Carlsson ibidem, Hustru Karen i Beslöcka(?), Pigan Karen Olufs dotter i Wäxtorp",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 181",
+     "bild": "C0029168_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00103",
+     "lasning": "1764 d. 22 Maji: ... bonden Jöns Jonsson i Jgelösa ... och begrofs i stillhet d. 25 Maji ... sin Fader Jon Jönsson ... d. 7 Maji 1732. Han war 45 År på en månad och 12 dagar när gammal.",
+     "styrker": "Dödsdag, ålder på dagen när, och faderns namn och dödsdag"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 22 till 23",
+     "bild": "C0029168_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00023",
+     "lasning": "1744: d. 28 Junii Föddes Jöns Jonssons och hustru Gertrud Olofs dotters i Igelösa Son, Christnades ... och kallades Jonn. Witne Olof Thorsson i Nantorp, Håkan Jonsson i Igelösa, dr. Per Persson ibid, hustru Lisbeth Eskils dotter i Öggesbo, pigan Ingrid Olofs dotter i Igelösa, pigan Elin Måns dotter ibid",
+     "styrker": "Födelsedag, hemby och båda föräldrarna"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 25",
+     "bild": "C0029167_00018",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00018",
+     "lasning": "1743 d. 13 Feb: Wigdes drängen Jöns Jonsson wid Pigan Gertrud Olofs dotter i Igelösa och blefwo dersammastädes boendes",
+     "styrker": "Vigseln och hembyn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "2 juli 1719",
+     "ar": 1719,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "död",
+     "text": "22 maj 1764, begravd 25 maj",
+     "ar": 1764,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "gift",
+     "text": "13 februari 1743 med Gertrud Olofsdotter",
+     "ar": 1743,
+     "ort": "Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1743 och 1744",
+     "ar": 1743,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "gertrud-olofsdotter-igelosa",
+   "namn": "Gertrud Olofsdotter",
+   "kon": "K",
+   "far": "olof-jonsson-1696",
+   "mor": "ingrid-olofsdotter-1696",
+   "makar": [
+    "jons-jonsson-igelosa"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dag, år och by är desamma i längden och dopboken, och åldern vid döden stämmer.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 108 till 109",
+     "bild": "C0029157_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00068",
+     "lasning": "Jöns Jonsson 2 Jul 1719, död 22 Maji 1764; H. Gertrud Olofsd. 28 Nov 1722; Sonen Jon 28 Jun 1744; Sonen Eskil 12 Jan 1747, d. 2 Sept 1757; Son Olof 11 Maji 1750; Son Per 19 Aug 1754; Dott. Marin 15 Aug 1757, d. 20 Jul 1764; Dott. Kirstin 24 Oct 1760; Dott. Marin 9 Oct 1764",
+     "styrker": "Hela hushållet med födelsedagar, två led i samma längd"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 53",
+     "bild": "C0029167_00032",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00032",
+     "lasning": "1722 d. 28 Novemb föddes Oluf Joenssons dotter i Igellösa Gertrud benemd och Christnades Dom. Advent. Vitnen: Jöns Larsson i Igellösa, Nils Olufsson ibide, Tore Joensson ibidem, drängen Joen Joensson i Trotorp, Hustru Marje Olufs dr i Nammerum(?), Pigan Anna Olufs dr i Igellösa, Pigan Kirstin Joens dr i Trotorp",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 22 till 23",
+     "bild": "C0029168_00023",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00023",
+     "lasning": "1744: d. 28 Junii Föddes Jöns Jonssons och hustru Gertrud Olofs dotters i Igelösa Son, Christnades ... och kallades Jonn. Witne Olof Thorsson i Nantorp, Håkan Jonsson i Igelösa, dr. Per Persson ibid, hustru Lisbeth Eskils dotter i Öggesbo, pigan Ingrid Olofs dotter i Igelösa, pigan Elin Måns dotter ibid",
+     "styrker": "Födelsedag, hemby och båda föräldrarna"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 25",
+     "bild": "C0029167_00018",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00018",
+     "lasning": "1743 d. 13 Feb: Wigdes drängen Jöns Jonsson wid Pigan Gertrud Olofs dotter i Igelösa och blefwo dersammastädes boendes",
+     "styrker": "Vigseln och hembyn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 260",
+     "bild": "C0029169_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00147",
+     "lasning": "1789 Julius d. 8. Blef Enkan Hiertru Olofs dotter i Backegården Igelösa död af Lungsot, begrofs Dom 5 post Trinit. 67 år gammal",
+     "styrker": "Dödsdag, ålder, gårdsnamn och att hon var änka"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "28 november 1722",
+     "ar": 1722,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "död",
+     "text": "8 juli 1789",
+     "ar": 1789,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "mer",
+     "text": "Änka på Backegården i Igelösa",
+     "ar": 1789,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "gift",
+     "text": "13 februari 1743 med Jöns Jonsson",
+     "ar": 1743,
+     "ort": "Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1743 och 1744",
+     "ar": 1743,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "jaen-jonsson-sundtorp",
+   "namn": "Jaen Jönsson",
+   "kon": "M",
+   "far": "jons-aronsson-sundtorp",
+   "mor": null,
+   "makar": [
+    "kjerstin-olofsdotter-1738"
+   ],
+   "yrke": "hemmansbrukare",
+   "status": "belagt",
+   "anm": "Han skrivs Johan 1761 och Jaen senare. Åldern pekar på 1718 i dödboken och 1723 i längden, men dopet som passar bäst är från 1726.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 234",
+     "bild": "C0027958_00134",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00134",
+     "lasning": "1776 October: Kjerstin. Jaens Jönssons o. Hust. Stina (39) Olofs dr. i Sundtorp, f. d. 15, d. Dom. XX p. tr. M.F.F. Olof Persson i Österhult. dr. Anders Andersson i Vreby(?) ... Q.F.F. H. Ingrid Jakobs dr i Ölfver. Pig. Maja Gummes dr ib.",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och moderns ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/3 (1783-1794)",
+     "sida": "sida 647",
+     "bild": "C0027916_00331",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027916_00331",
+     "lasning": "Sundtorp Hemmans Br.: Jaen Jönsson 60 (1783), 61, 62 sjuk, död; H. Kjerstin Olofs 45; S. Olof 22; D. Cajsa 19; S. Jöns 13; S. Anders 12; D. Maja 9; D. Kjerstin 7; D. Elin 5; Systersonen Nils Pettersson",
+     "styrker": "Hela hushållet med åldrar, och dottern Kjerstin 7 år 1783"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 904",
+     "bild": "C0027958_00472",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00472",
+     "lasning": "1785 April d. 20. Jaen Jönsson i Sundtorp, gift, wid 67 år gl. af gickt och torrwerk, begr. Dom. Rogate.",
+     "styrker": "Dödsdag, ålder och hemby"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/4 (1732-1764)",
+     "sida": "sida 300",
+     "bild": "C0027957_00159",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00159",
+     "lasning": "1761: Olof. Född i Sundtorp d. 16 Decemb. Fadern Johan Jönsson, modern H. Kirsten Olofsdotter, döpt Dom. p. N.C. Faddrar woro Per Jonsson i Hagby, H. Karin Jönsdotter i Ljungby(?), dr. Per Larsson i Hossmo.",
+     "styrker": "Äldsta kända barnet, båda föräldrarna, och att Jaen också skrevs Johan"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 260",
+     "bild": "C0027958_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00147",
+     "lasning": "1778: Elin. Jaen Jönssons och Hustru Stina (40) Olofs Dotters i Sundtorp, föd. d. 22, dop. Dca Rogate. M.F.F. Pähr Jacobs i Ölfvingstorp",
+     "styrker": "Systern Elin, samma föräldrar och moderns ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1718 till 1726",
+     "ar": null,
+     "ort": "",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1761 till 1785",
+     "ar": 1761,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/4 (1732-1764)"
+    },
+    {
+     "typ": "död",
+     "text": "20 april 1785, enligt dödboken 67 år",
+     "ar": 1785,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    }
+   ]
+  },
+  {
+   "id": "kjerstin-olofsdotter-1738",
+   "namn": "Kjerstin Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jaen-jonsson-sundtorp"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken kallar henne Stina 1776 och 1778, men Kirsten 1761 och Kjerstin i längderna. Åldrarna 1776, 1778, 1783 och 1795 pekar alla på 1737 till 1739.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 234",
+     "bild": "C0027958_00134",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00134",
+     "lasning": "1776 October: Kjerstin. Jaens Jönssons o. Hust. Stina (39) Olofs dr. i Sundtorp, f. d. 15, d. Dom. XX p. tr. M.F.F. Olof Persson i Österhult. dr. Anders Andersson i Vreby(?) ... Q.F.F. H. Ingrid Jakobs dr i Ölfver. Pig. Maja Gummes dr ib.",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och moderns ålder"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 260",
+     "bild": "C0027958_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00147",
+     "lasning": "1778: Elin. Jaen Jönssons och Hustru Stina (40) Olofs Dotters i Sundtorp, föd. d. 22, dop. Dca Rogate. M.F.F. Pähr Jacobs i Ölfvingstorp",
+     "styrker": "Systern Elin, samma föräldrar och moderns ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/3 (1783-1794)",
+     "sida": "sida 647",
+     "bild": "C0027916_00331",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027916_00331",
+     "lasning": "Sundtorp Hemmans Br.: Jaen Jönsson 60 (1783), 61, 62 sjuk, död; H. Kjerstin Olofs 45; S. Olof 22; D. Cajsa 19; S. Jöns 13; S. Anders 12; D. Maja 9; D. Kjerstin 7; D. Elin 5; Systersonen Nils Pettersson",
+     "styrker": "Hela hushållet med åldrar, och dottern Kjerstin 7 år 1783"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)",
+     "sida": "sida 157",
+     "bild": "C0027918_00087",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027918_00087",
+     "lasning": "Sundtorp Hembr.: Enk. Kjerstin Olsdr 56 (1795) ... 69 (1808); S. Olof 33, död 1805; D. Cajsa 30, gift; S. Jöns 24; S. Anders; D. Maja 24 (1797), gift 1800; D. Kjerstin tjenar, 19 (1797), 23 (1801), 25 (1803), gift (1804); D. Elin 16",
+     "styrker": "Änkan med barnen, och att dottern Kjerstin gifte sig 1804"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/4 (1732-1764)",
+     "sida": "sida 300",
+     "bild": "C0027957_00159",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027957_00159",
+     "lasning": "1761: Olof. Född i Sundtorp d. 16 Decemb. Fadern Johan Jönsson, modern H. Kirsten Olofsdotter, döpt Dom. p. N.C. Faddrar woro Per Jonsson i Hagby, H. Karin Jönsdotter i Ljungby(?), dr. Per Larsson i Hossmo.",
+     "styrker": "Äldsta kända barnet, båda föräldrarna, och att Jaen också skrevs Johan"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1738",
+     "ar": 1738,
+     "ort": "",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1761 till 1808",
+     "ar": 1761,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)"
+    },
+    {
+     "typ": "mer",
+     "text": "Änka 1785",
+     "ar": 1785,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "levde",
+     "text": "1808",
+     "ar": 1808,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/A I/5 (1795-1810)"
+    }
+   ]
+  },
+  {
+   "id": "jons-aronsson-sundtorp",
+   "namn": "Jöns Aronsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "En gammal längd har honom i Sundtorp med sönerna Per och Jan, och 1726 döptes hans son Johan. Jaen var hemmansbrukare i samma by 1761 och kallades då Johan Jönsson. Men Jaens ålder vid döden gör honom åtta år äldre än dopet.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ljungby, SE/VALA/00228/A I/1 (1700-tal)",
+     "sida": "sida 62",
+     "bild": "C0027914_00044",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027914_00044",
+     "lasning": "Suntorp: Jöns Aronson, Hustru, Son Per, Son Jan",
+     "styrker": "Att Jöns Aronsson i Sundtorp hade en son Jan"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/3 (1712-1731)",
+     "sida": "sida 94",
+     "bild": "C0027956_00054",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027956_00054",
+     "lasning": "1726: 20 Martij Jöns Arons i Suntorp, Johan. testes Oluf Jonsson i Liungby, Hustru Kierstin(?)",
+     "styrker": "Dop, hemby och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Ljungby, SE/VALA/00228/C/3 (1712-1731)",
+     "sida": "sida 52",
+     "bild": "C0027956_00033",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027956_00033",
+     "lasning": "1717, elfte söndagen efter trefaldighet: Jöns Aronssons barn i Sundtorp Karin. Test. Abraham Olofss. hustru i Ölfvingtorp, Pehr Pehrsson i Sundtorp",
+     "styrker": "Att Jöns Aronsson bodde i Sundtorp 1717"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1717 till 1726",
+     "ar": 1717,
+     "ort": "Sundtorp, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/3 (1712-1731)"
+    }
+   ]
+  },
+  {
+   "id": "olof-toresson-1731",
+   "namn": "Olof Toresson",
+   "kon": "M",
+   "far": "tore-olofsson-1692",
+   "mor": "ingrid-jonsdotter-1690",
+   "makar": [
+    "ingrid-nilsdotter-1725"
+   ],
+   "yrke": "bonde, häradsdomare och talman för bondeståndet",
+   "status": "belagt",
+   "anm": "Bönderna var ett av riksdagens fyra stånd, och Olof ledde deras möten i Gävle 1792. Både husförhörslängden, dödboken och riksdagens egen förteckning säger det. En annan Olof Toresson i Nanntorp var född 1715 och dog 1774.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 130",
+     "bild": "C0029168_00078",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00078",
+     "lasning": "1773: d. 22 Junii Föddes Nämndemannens och Riksdagsmannens Olof Torssons och hustru Ingrid Niels dotters i Nantorp Son, Christnades d. 25 ejusdem hemma af Comministren Herr Eric Schottenio och kallades Toren. Witne Per Börgesson i Nantorp, drängen Olof Davidsson ibid, Hustru Caren Anders Dotter ibid, Pigan Ingrid Håkans dotter i Wäxtorp",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och faderns uppdrag"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 12",
+     "bild": "C0029157_00019",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00019",
+     "lasning": "Nantorp: Toren Olofsson 1692, död 2 Apr. 1770; Hu. Ingrid Jonsd. 1690, död 23 Dec. 1770; Sonedottern Brita 1743. Olof Toresson 21 Feb. 1731; Hust. Ingrid Nielsd. 20 Jun. 1725; vigda 30 Sept 1753; Son Olof 30 Nov 1753; Dott. Ingrid 27 Sept 1756, d. 28 Sept 1759; Niels 19 Dec 1758; Per 16 Feb 1761; Marin 22 Oct 1763; Ingrid 10 Oct 1766, d. 28 Oct 1766; Elin 12 Dec 1767; Kirstin 22 Nov 1770",
+     "styrker": "Två led i samma hushåll, med födelsedagar, vigseldag och dödsdagar"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Halltorp, SE/VALA/00123/A I/3 (1790-1810)",
+     "sida": "sida 312",
+     "bild": "C0027284_00163",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027284_00163",
+     "lasning": "Nantorp: Bonde Olof Thorsson 1731 21/2, 1804 1/6. Talm(an) och Riksdagsman, det förra wid Riksdag: i Gefle 1792. Barn: Maria 1763(?) 28/10; Kjerstin 1770; Thore 1773 22/6; Ingrid 1776. Åboe Thore Olofsson 1773 22/6, 1804 24/11; Hustru Kjerstin Jansdotter 1777; Barn Olof 1805 9/10; Ingrid 1807 7/9; Stina 1809 23/4",
+     "styrker": "Två led på samma gård, vigseldagen 24 november 1804 och faderns uppdrag"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 5",
+     "bild": "C0029168_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00010",
+     "lasning": "1753: Wigdes drängen Olof Thorsson i Nantorp och Pigan Ingrid Niels dotter i Igelösa, och blefwo boende i Nantorp",
+     "styrker": "Vigseln, och att Ingrid kom från Igelösa"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 82",
+     "bild": "C0029167_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00048",
+     "lasning": "1731: d. 21 Februarii föddes Tore Olufssons Sohn i Nantorp Oluf benemd och Christnades fastelag Sondag. Vitnen: Nils Pehrsson i Kiäsbäck(?) och Mortorp Sn, David Joensson i Nufwaraderde(?) i Mortorp Sochen, drängen Ögge Olufsson i Igellösa, drängen Oluf Torsson i Nantorp, Hustru Anna Pehrs dr i Nantorp, Pigan Elin Pehrs dotter, Pigan Ingärd Pehrs dotter i Nantorp, Pigan Kirstin Olufs dotter i Igellösa",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 268",
+     "bild": "C0029169_00151",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00151",
+     "lasning": "1804 Junii 1: Talemannen och Härads Domaren Olof Thorsson i Nantorp af Ålderd: 73 år 4 m: gl",
+     "styrker": "Dödsdag, ålder och uppdrag"
+    },
+    {
+     "typ": "Förteckning",
+     "ref": "Riksdagsförvaltningen, Ståndsriksdagens talmän (2021)",
+     "sida": "sida 5",
+     "bild": "",
+     "url": "https://www.riksdagen.se/globalassets/05.-sa-fungerar-riksdagen/arbetet-i-riksdagen/talmannen/talmannens-uppdrag/standsriksdagens-talman-16271866pdf-205-kb.pdf",
+     "lasning": "1792, Gävle. Bondeståndets talmän: Olof Thorsson, Nantorp",
+     "styrker": "Talman för bondeståndet 1792, med namn och by"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "21 februari 1731",
+     "ar": 1731,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "gift",
+     "text": "30 september 1753 med Ingrid Nilsdotter",
+     "ar": 1753,
+     "ort": "Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "1 juni 1804, 73 år",
+     "ar": 1804,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1731 till 1804",
+     "ar": 1731,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "mer",
+     "text": "Kallas nämndeman och riksdagsman när sonen Thore döptes 1773",
+     "ar": 1773,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "mer",
+     "text": "Talman för bondeståndet vid riksdagen i Gävle 1792",
+     "ar": 1792,
+     "ort": "Gävle",
+     "kalla": "Riksdagsförvaltningen, Ståndsriksdagens talmän (2021)"
+    }
+   ]
+  },
+  {
+   "id": "ingrid-nilsdotter-1725",
+   "namn": "Ingrid Nilsdotter",
+   "kon": "K",
+   "far": "nils-persson-igelosa",
+   "mor": "elin-olofsdotter-1693",
+   "makar": [
+    "olof-toresson-1731"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hon var 48 år när Thore föddes, vilket är sent men möjligt. Samma dag föddes en annan Ingrid i Igelösa, dotter till en båtsman Per, men fadersnamnet skiljer dem åt. Dödboken gör henne fyra år yngre än dopboken.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 12",
+     "bild": "C0029157_00019",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00019",
+     "lasning": "Nantorp: Toren Olofsson 1692, död 2 Apr. 1770; Hu. Ingrid Jonsd. 1690, död 23 Dec. 1770; Sonedottern Brita 1743. Olof Toresson 21 Feb. 1731; Hust. Ingrid Nielsd. 20 Jun. 1725; vigda 30 Sept 1753; Son Olof 30 Nov 1753; Dott. Ingrid 27 Sept 1756, d. 28 Sept 1759; Niels 19 Dec 1758; Per 16 Feb 1761; Marin 22 Oct 1763; Ingrid 10 Oct 1766, d. 28 Oct 1766; Elin 12 Dec 1767; Kirstin 22 Nov 1770",
+     "styrker": "Två led i samma hushåll, med födelsedagar, vigseldag och dödsdagar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 5",
+     "bild": "C0029168_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00010",
+     "lasning": "1753: Wigdes drängen Olof Thorsson i Nantorp och Pigan Ingrid Niels dotter i Igelösa, och blefwo boende i Nantorp",
+     "styrker": "Vigseln, och att Ingrid kom från Igelösa"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 64",
+     "bild": "C0029167_00038",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00038",
+     "lasning": "1725: d. 20 Junii föddes Nils Pehrssons dotter i Igellösa Ingärd benämd och Christnades Dom 5 p. Trinitatis. Vitnen: Lars Mårtensson i Igellösa, Båtsman Oluf Pehrsson Styf, Abram Olufsson i Hageby torp, drängen Håken Jönsson i Igellösa, Hustru Marja Olufs dotter i Igellösa, Pigan Brita Olufs dotter i Igellösa, Pigan Ingrid Pehrs dotter vid Låfret",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 130",
+     "bild": "C0029168_00078",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00078",
+     "lasning": "1773: d. 22 Junii Föddes Nämndemannens och Riksdagsmannens Olof Torssons och hustru Ingrid Niels dotters i Nantorp Son, Christnades d. 25 ejusdem hemma af Comministren Herr Eric Schottenio och kallades Toren. Witne Per Börgesson i Nantorp, drängen Olof Davidsson ibid, Hustru Caren Anders Dotter ibid, Pigan Ingrid Håkans dotter i Wäxtorp",
+     "styrker": "Födelsedag, hemby, båda föräldrarna och faderns uppdrag"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)",
+     "sida": "sida 258",
+     "bild": "C0029169_00146",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00146",
+     "lasning": "1788: Blef Nämdemanens Olof Torssons Hustru Ingri Nils dotter i Nantorp död af Bröstverk och Lungsot, 58 år på 2ne månader och 3 veckor, begrafdes Kyndelsmässo Dagen",
+     "styrker": "Död i januari 1788 och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "20 juni 1725",
+     "ar": 1725,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "gift",
+     "text": "30 september 1753 med Olof Toresson",
+     "ar": 1753,
+     "ort": "Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "21 januari 1788",
+     "ar": 1788,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1753 till 1788",
+     "ar": 1753,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    }
+   ]
+  },
+  {
+   "id": "tore-olofsson-1692",
+   "namn": "Tore Olofsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ingrid-jonsdotter-1690"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 12",
+     "bild": "C0029157_00019",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00019",
+     "lasning": "Nantorp: Toren Olofsson 1692, död 2 Apr. 1770; Hu. Ingrid Jonsd. 1690, död 23 Dec. 1770; Sonedottern Brita 1743. Olof Toresson 21 Feb. 1731; Hust. Ingrid Nielsd. 20 Jun. 1725; vigda 30 Sept 1753; Son Olof 30 Nov 1753; Dott. Ingrid 27 Sept 1756, d. 28 Sept 1759; Niels 19 Dec 1758; Per 16 Feb 1761; Marin 22 Oct 1763; Ingrid 10 Oct 1766, d. 28 Oct 1766; Elin 12 Dec 1767; Kirstin 22 Nov 1770",
+     "styrker": "Två led i samma hushåll, med födelsedagar, vigseldag och dödsdagar"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 82",
+     "bild": "C0029167_00048",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00048",
+     "lasning": "1731: d. 21 Februarii föddes Tore Olufssons Sohn i Nantorp Oluf benemd och Christnades fastelag Sondag. Vitnen: Nils Pehrsson i Kiäsbäck(?) och Mortorp Sn, David Joensson i Nufwaraderde(?) i Mortorp Sochen, drängen Ögge Olufsson i Igellösa, drängen Oluf Torsson i Nantorp, Hustru Anna Pehrs dr i Nantorp, Pigan Elin Pehrs dotter, Pigan Ingärd Pehrs dotter i Nantorp, Pigan Kirstin Olufs dotter i Igellösa",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 192",
+     "bild": "C0029168_00109",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00109",
+     "lasning": "1770 d. 2 April: Blef gamle bonden Toren Olofsson i Nantorp död, och begrofs Dom: Palm: 78 År gammal. Död af ålderdom och bräcklighet",
+     "styrker": "Dödsdag och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1692",
+     "ar": 1692,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1725 till 1770",
+     "ar": 1725,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "2 april 1770",
+     "ar": 1770,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "ingrid-jonsdotter-1690",
+   "namn": "Ingrid Jonsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": "elin-persdotter-nanntorp",
+   "makar": [
+    "tore-olofsson-1692"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken nämner inte mammans namn 1731. Hon står som Tores hustru i samma hushåll som sonen, och inget omgifte för Tore finns bland vigslarna 1714 till 1743.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 12",
+     "bild": "C0029157_00019",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00019",
+     "lasning": "Nantorp: Toren Olofsson 1692, död 2 Apr. 1770; Hu. Ingrid Jonsd. 1690, död 23 Dec. 1770; Sonedottern Brita 1743. Olof Toresson 21 Feb. 1731; Hust. Ingrid Nielsd. 20 Jun. 1725; vigda 30 Sept 1753; Son Olof 30 Nov 1753; Dott. Ingrid 27 Sept 1756, d. 28 Sept 1759; Niels 19 Dec 1758; Per 16 Feb 1761; Marin 22 Oct 1763; Ingrid 10 Oct 1766, d. 28 Oct 1766; Elin 12 Dec 1767; Kirstin 22 Nov 1770",
+     "styrker": "Två led i samma hushåll, med födelsedagar, vigseldag och dödsdagar"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 193",
+     "bild": "C0029168_00109",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00109",
+     "lasning": "1770 d. 23 Dec: Blef Toren Olofssons i Nantorp Enka Ingrid Jons dotter död och begrofs Dom: p Nativit. Dom: 80 åhr gammal. Död af ålderdom och bräcklighet",
+     "styrker": "Dödsdag, ålder och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1690",
+     "ar": 1690,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "23 december 1770",
+     "ar": 1770,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "elin-persdotter-nanntorp",
+   "namn": "Elin Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hon kallas Tores svärmor och dog i hans hem. Tores enda kända hustru är Ingrid Jonsdotter, men dödboken skriver inte ut dotterns namn.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 178",
+     "bild": "C0029167_00080",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00080",
+     "lasning": "1735 d. 10 Januarii: Wid Ottemål blef Thoren Olofssons i Nantorp Swärmoder Elin Pers dotter död och begrofs 1 Söndagen efter Trettondedagen",
+     "styrker": "Släktskapen med Tore, dödsdag och hemvist"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "10 januari 1735",
+     "ar": 1735,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    }
+   ]
+  },
+  {
+   "id": "nils-persson-igelosa",
+   "namn": "Nils Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "elin-olofsdotter-1693"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 78 till 79",
+     "bild": "C0029157_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00053",
+     "lasning": "Niels Persson 1695, d. 24 Oct 1758; H. Elin Olofs d. 1693, d. 3 Sept 1767; Dott. Caren 4 Nov 1732; Dott. Marin 24 Apr 1736, d. 2 Marti 1759; Dott. Elin 30 Jan 1740",
+     "styrker": "Makarna, deras födelseår och dödsdagar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 19",
+     "bild": "C0027278_00017",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00017",
+     "lasning": "1716 Dnica Quinquagesima wigdes drängen Nils Pärson från Woxtorp sochn och Igelösa, med pigan Elin Olsdotter uti Torp, Olof Olsons dotter i Torp, då brudg: lofwade sin brud 16 lod sölfwer ... i morgongåfwa",
+     "styrker": "Vigseln, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 64",
+     "bild": "C0029167_00038",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00038",
+     "lasning": "1725: d. 20 Junii föddes Nils Pehrssons dotter i Igellösa Ingärd benämd och Christnades Dom 5 p. Trinitatis. Vitnen: Lars Mårtensson i Igellösa, Båtsman Oluf Pehrsson Styf, Abram Olufsson i Hageby torp, drängen Håken Jönsson i Igellösa, Hustru Marja Olufs dotter i Igellösa, Pigan Brita Olufs dotter i Igellösa, Pigan Ingrid Pehrs dotter vid Låfret",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 174",
+     "bild": "C0029168_00100",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00100",
+     "lasning": "1758 d. 24 Octob: Blef Niels Persson i Jgelösa död ... 63 År gammal. Död af bröstsjuka",
+     "styrker": "Dödsdag och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1695",
+     "ar": 1695,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "gift",
+     "text": "1716, fastlagssöndagen, med Elin Olofsdotter",
+     "ar": 1716,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "död",
+     "text": "24 oktober 1758",
+     "ar": 1758,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1716 till 1758",
+     "ar": 1716,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    }
+   ]
+  },
+  {
+   "id": "elin-olofsdotter-1693",
+   "namn": "Elin Olofsdotter",
+   "kon": "K",
+   "far": "olof-olsson-torp",
+   "mor": null,
+   "makar": [
+    "nils-persson-igelosa"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken 1725 nämner inte modern. Hon var Nils hustru både vid vigseln 1716 och i längden på 1750-talet, så hon är mor till Ingrid 1725.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 78 till 79",
+     "bild": "C0029157_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00053",
+     "lasning": "Niels Persson 1695, d. 24 Oct 1758; H. Elin Olofs d. 1693, d. 3 Sept 1767; Dott. Caren 4 Nov 1732; Dott. Marin 24 Apr 1736, d. 2 Marti 1759; Dott. Elin 30 Jan 1740",
+     "styrker": "Makarna, deras födelseår och dödsdagar"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 19",
+     "bild": "C0027278_00017",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00017",
+     "lasning": "1716 Dnica Quinquagesima wigdes drängen Nils Pärson från Woxtorp sochn och Igelösa, med pigan Elin Olsdotter uti Torp, Olof Olsons dotter i Torp, då brudg: lofwade sin brud 16 lod sölfwer ... i morgongåfwa",
+     "styrker": "Vigseln, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 187",
+     "bild": "C0029168_00106",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00106",
+     "lasning": "1767 d. 3 Sept: Blef Niels Perssons Enka Elin Olofs dotter i Jgelösa död och begrofs Dom: 13 p. Trin 74 År gammal. Död af ålderdom",
+     "styrker": "Dödsdag, ålder och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1693",
+     "ar": 1693,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "gift",
+     "text": "1716, fastlagssöndagen, med Nils Persson",
+     "ar": 1716,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "död",
+     "text": "3 september 1767",
+     "ar": 1767,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "olof-olsson-torp",
+   "namn": "Olof Olsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Bara känd som brudens far i vigselboken 1716.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 19",
+     "bild": "C0027278_00017",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00017",
+     "lasning": "1716 Dnica Quinquagesima wigdes drängen Nils Pärson från Woxtorp sochn och Igelösa, med pigan Elin Olsdotter uti Torp, Olof Olsons dotter i Torp, då brudg: lofwade sin brud 16 lod sölfwer ... i morgongåfwa",
+     "styrker": "Vigseln, bådas hemorter och brudens far"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1716",
+     "ar": 1716,
+     "ort": "Torp, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    }
+   ]
+  },
+  {
+   "id": "jon-jonsson-igelosa-1732",
+   "namn": "Jon Jönsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "marja-eskilsdotter-1686"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Sonen Jöns dödsnotis 1764 nämner honom med namn och dödsdag.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 181",
+     "bild": "C0029168_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00103",
+     "lasning": "1764 d. 22 Maji: ... bonden Jöns Jonsson i Jgelösa ... och begrofs i stillhet d. 25 Maji ... sin Fader Jon Jönsson ... d. 7 Maji 1732. Han war 45 År på en månad och 12 dagar när gammal.",
+     "styrker": "Dödsdag, ålder på dagen när, och faderns namn och dödsdag"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 177",
+     "bild": "C0029167_00079",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00079",
+     "lasning": "1732 d. 7 Maii Om natten emot dagningen ... Bonden Joen Jönsson i Igellösa ...",
+     "styrker": "Samma namn, by och dödsdag som i sonens dödsnotis"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "död",
+     "text": "7 maj 1732",
+     "ar": 1732,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1719 till 1732",
+     "ar": 1719,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    }
+   ]
+  },
+  {
+   "id": "marja-eskilsdotter-1686",
+   "namn": "Marja Eskilsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jon-jonsson-igelosa-1732"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken 1719 nämner inte modern. Alla vigslar och dödsfall i Voxtorp 1714 till 1732 är lästa, och Jon har varken gift om sig eller förlorat en hustru. Sonsonen Eskil fick namn efter hennes far.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 189",
+     "bild": "C0029167_00085",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00085",
+     "lasning": "1742 d. 12 Octob: Blef Jonn Jönssons Enka Marja Eskils dotter i Jgelösa död och begrofs Dom: 23 p: Trinitatis 56 Åhr gammal",
+     "styrker": "Dödsdag, ålder och mannens namn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 108 till 109",
+     "bild": "C0029157_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00068",
+     "lasning": "Jöns Jonsson 2 Jul 1719, död 22 Maji 1764; H. Gertrud Olofsd. 28 Nov 1722; Sonen Jon 28 Jun 1744; Sonen Eskil 12 Jan 1747, d. 2 Sept 1757; Son Olof 11 Maji 1750; Son Per 19 Aug 1754; Dott. Marin 15 Aug 1757, d. 20 Jul 1764; Dott. Kirstin 24 Oct 1760; Dott. Marin 9 Oct 1764",
+     "styrker": "Hela hushållet med födelsedagar, två led i samma längd"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1686",
+     "ar": 1686,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    },
+    {
+     "typ": "död",
+     "text": "12 oktober 1742",
+     "ar": 1742,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)"
+    }
+   ]
+  },
+  {
+   "id": "olof-jonsson-1696",
+   "namn": "Olof Jonsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ingrid-olofsdotter-1696"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Den enda Olof Jonsson i Igelösa i rätt ålder. En äldre med samma namn var inhysesman och dog 1720, 70 år gammal, alltså innan Gertrud föddes.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Voxtorp, SE/VALA/00430/C/1 (1714-1743)",
+     "sida": "sida 53",
+     "bild": "C0029167_00032",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029167_00032",
+     "lasning": "1722 d. 28 Novemb föddes Oluf Joenssons dotter i Igellösa Gertrud benemd och Christnades Dom. Advent. Vitnen: Jöns Larsson i Igellösa, Nils Olufsson ibide, Tore Joensson ibidem, drängen Joen Joensson i Trotorp, Hustru Marje Olufs dr i Nammerum(?), Pigan Anna Olufs dr i Igellösa, Pigan Kirstin Joens dr i Trotorp",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 102 till 103",
+     "bild": "C0029157_00065",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00065",
+     "lasning": "Olof Jonsson 1696, d. 2 Oct 1757; H. Ingrid 1696, d. 16 Feb 1768; Sonen Toren 25 Nov 1729; Sonen Ögge 16 Nov 1733; Dott. Marin 19 Mart 1740",
+     "styrker": "Makarna, deras födelseår och dödsdagar"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 173",
+     "bild": "C0029168_00099",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00099",
+     "lasning": "1757 d. 2 Octob: Blef Olof Jonsson i Jgelösa död och begrofs Dom: 18 p: Trin: 61 År gammal. Död af rödsoten",
+     "styrker": "Dödsdag och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1696",
+     "ar": 1696,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1722 till 1757",
+     "ar": 1722,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "2 oktober 1757",
+     "ar": 1757,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "ingrid-olofsdotter-1696",
+   "namn": "Ingrid Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-jonsson-1696"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Hon var Olofs hustru på 1750-talet, men dopboken 1722 nämner inte modern och vigseln är inte funnen i Voxtorp 1714 till 1743. Hon kan alltså vara en senare hustru.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)",
+     "sida": "sida 102 till 103",
+     "bild": "C0029157_00065",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029157_00065",
+     "lasning": "Olof Jonsson 1696, d. 2 Oct 1757; H. Ingrid 1696, d. 16 Feb 1768; Sonen Toren 25 Nov 1729; Sonen Ögge 16 Nov 1733; Dott. Marin 19 Mart 1740",
+     "styrker": "Makarna, deras födelseår och dödsdagar"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)",
+     "sida": "sida 188",
+     "bild": "C0029168_00107",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00107",
+     "lasning": "1768 d. 16 Feb: Blef Olof Jonssons i Jgelösa Enka Ingrid Olofs dotter död, och begrofs Dom: Invocavit något öfver 70 År gammal. Död af mattusot(?)",
+     "styrker": "Dödsdag, ålder och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1696",
+     "ar": 1696,
+     "ort": "",
+     "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "död",
+     "text": "16 februari 1768",
+     "ar": 1768,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    }
+   ]
+  },
+  {
+   "id": "olof-persson-1737",
+   "namn": "Olof Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "brita-persdotter-1746"
+   ],
+   "yrke": "hemmansbrukare",
+   "status": "belagt",
+   "anm": "Han kom från Rinkaby i Hossmo och hade sitt intyg från Ljungby. Det är osäkert i vilken av socknarna han föddes.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 181",
+     "bild": "C0027279_00099",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00099",
+     "lasning": "1766 N:13: Dom: 9. p: Trinit: Olof Pärssons dotter från S. Hageby, kallad Brita, född d: 20. Julii. Faddrar: Pär Jönssons Hustru Annika i N. Hageby, Niels Månsson i S. Hageby, Ung: Olof Olsson på Slät, Gabriel Pärsson på Strömmen, Pig: Elin Niels dotter i S. Hageby",
+     "styrker": "Födelsedag, hemby och far"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 43",
+     "bild": "C0027279_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00028",
+     "lasning": "1763 N:2: Dom: 20. p: Trinit: lystes 1. gång för drängen Olof Pärsson från Rinkeby i Hossmo Sokn och afledne Pär Månssons dotter, Pigan Brita Pärs dotter i S. Hageby. Stämp: p: Betygande från Ljungby har han aflemnat",
+     "styrker": "Vigselåret, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hagby, SE/VALA/00117/A I/1 (1755-1797)",
+     "sida": "sida 30",
+     "bild": "C0027267_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00024",
+     "lasning": "S. Hagby 1766: Olof Pärsson 29; H: Brita 20; Syst: Kjerstin i Broby 17; Karin 14; Brod: Pär 8",
+     "styrker": "Makarnas ålder och hustruns syskon på gården"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1737",
+     "ar": 1737,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/A I/1 (1755-1797)"
+    },
+    {
+     "typ": "gift",
+     "text": "1763 med Brita Persdotter, lysning tjugonde söndagen efter trefaldighet",
+     "ar": 1763,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "före 1763",
+     "ar": null,
+     "ort": "Rinkaby, Hossmo",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1766",
+     "ar": 1766,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/A I/1 (1755-1797)"
+    }
+   ]
+  },
+  {
+   "id": "brita-persdotter-1746",
+   "namn": "Brita Persdotter",
+   "kon": "K",
+   "far": "per-mansson-1711",
+   "mor": "brita-jonsdotter-1717",
+   "makar": [
+    "olof-persson-1737"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 89",
+     "bild": "C0027279_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00053",
+     "lasning": "1746 N:5: Christnades Pär Månssons barn från S: Hageby, kallades Brita. Faddrar: Tore Amundssons Hustru i N: Hageby, Anders Pärsson i S: Hageby, Amund Jönsson på Slät.",
+     "styrker": "Dop, hemby och far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hagby, SE/VALA/00117/A I/1 (1755-1797)",
+     "sida": "sida 10",
+     "bild": "C0027267_00013",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00013",
+     "lasning": "S. Hagby 1755: Pär Månsson 44; H: Brita 38; Son: Nils 11; dot: Brita 9; Kjerstin 6; Karin 3",
+     "styrker": "Hela hushållet med åldrar, samma barn som 1766"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hagby, SE/VALA/00117/A I/1 (1755-1797)",
+     "sida": "sida 30",
+     "bild": "C0027267_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00024",
+     "lasning": "S. Hagby 1766: Olof Pärsson 29; H: Brita 20; Syst: Kjerstin i Broby 17; Karin 14; Brod: Pär 8",
+     "styrker": "Makarnas ålder och hustruns syskon på gården"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 43",
+     "bild": "C0027279_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00028",
+     "lasning": "1763 N:2: Dom: 20. p: Trinit: lystes 1. gång för drängen Olof Pärsson från Rinkeby i Hossmo Sokn och afledne Pär Månssons dotter, Pigan Brita Pärs dotter i S. Hageby. Stämp: p: Betygande från Ljungby har han aflemnat",
+     "styrker": "Vigselåret, bådas hemorter och brudens far"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "våren 1746, döpt i fastan",
+     "ar": 1746,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "gift",
+     "text": "1763 med Olof Persson, lysning tjugonde söndagen efter trefaldighet",
+     "ar": 1763,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1755 till 1766",
+     "ar": 1755,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/A I/1 (1755-1797)"
+    }
+   ]
+  },
+  {
+   "id": "per-mansson-1711",
+   "namn": "Per Månsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "brita-jonsdotter-1717"
+   ],
+   "yrke": "hemmansbrukare",
+   "status": "belagt",
+   "anm": "En annan Per Månsson bodde i Norra Hagby och dog 28 mars 1757, 68 år gammal. Längden 1755 har dem i var sin by.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hagby, SE/VALA/00117/A I/1 (1755-1797)",
+     "sida": "sida 10",
+     "bild": "C0027267_00013",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00013",
+     "lasning": "S. Hagby 1755: Pär Månsson 44; H: Brita 38; Son: Nils 11; dot: Brita 9; Kjerstin 6; Karin 3",
+     "styrker": "Hela hushållet med åldrar, samma barn som 1766"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 8",
+     "bild": "C0027279_00011",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00011",
+     "lasning": "1737 N:3: 1 gång för drängen Pär Månsson i S: Hageby och Joen Amundssons dotter i N: Hagby Pigan Brijta Joens dotter ... Vigdes andag Jühl.",
+     "styrker": "Vigseldag, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 246",
+     "bild": "C0027279_00133",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00133",
+     "lasning": "1757 N:12: Böne Söndag Hemmansbruk: Pär Månsson från S: Hageby, död af hetsig sjukdom d: 6. Maii, g: 45. 3/4. år.",
+     "styrker": "Dödsdag, ålder och hemby"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1711",
+     "ar": 1711,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "gift",
+     "text": "annandag jul 1737 med Brita Jonsdotter",
+     "ar": 1737,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "död",
+     "text": "6 maj 1757",
+     "ar": 1757,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1737 till 1757",
+     "ar": 1737,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    }
+   ]
+  },
+  {
+   "id": "brita-jonsdotter-1717",
+   "namn": "Brita Jonsdotter",
+   "kon": "K",
+   "far": "jon-amundsson-norra-hagby",
+   "mor": "karin-jonsdotter-1671",
+   "makar": [
+    "per-mansson-1711"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Åldern i längden 1755 är 38 år och stämmer med dopet 1717. Hennes död är inte eftersökt.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 108",
+     "bild": "C0027278_00063",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00063",
+     "lasning": "1717 N:17: Dnica V p: tr: Christnades Joen Amundssons barn i Norre Hageby, kallades Brita, Faddrar woro Hr Inspector Repplers Käresta i Calmar, des Syst: J: Helena Wippert och Pär Mårtensson i Norre Hageby",
+     "styrker": "Dop, hemby och far"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 8",
+     "bild": "C0027279_00011",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00011",
+     "lasning": "1737 N:3: 1 gång för drängen Pär Månsson i S: Hageby och Joen Amundssons dotter i N: Hagby Pigan Brijta Joens dotter ... Vigdes andag Jühl.",
+     "styrker": "Vigseldag, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Hagby, SE/VALA/00117/A I/1 (1755-1797)",
+     "sida": "sida 10",
+     "bild": "C0027267_00013",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00013",
+     "lasning": "S. Hagby 1755: Pär Månsson 44; H: Brita 38; Son: Nils 11; dot: Brita 9; Kjerstin 6; Karin 3",
+     "styrker": "Hela hushållet med åldrar, samma barn som 1766"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "sommaren 1717, döpt femte söndagen efter trefaldighet",
+     "ar": 1717,
+     "ort": "Norra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "gift",
+     "text": "annandag jul 1737 med Per Månsson",
+     "ar": 1737,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1737 till 1757",
+     "ar": 1737,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    }
+   ]
+  },
+  {
+   "id": "jon-amundsson-norra-hagby",
+   "namn": "Jon Amundsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "karin-jonsdotter-1671"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hagbys kyrkböcker börjar 1701, så hans dop är inte bevarat där.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 8",
+     "bild": "C0027279_00011",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00011",
+     "lasning": "1737 N:3: 1 gång för drängen Pär Månsson i S: Hageby och Joen Amundssons dotter i N: Hagby Pigan Brijta Joens dotter ... Vigdes andag Jühl.",
+     "styrker": "Vigseldag, bådas hemorter och brudens far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 108",
+     "bild": "C0027278_00063",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00063",
+     "lasning": "1717 N:17: Dnica V p: tr: Christnades Joen Amundssons barn i Norre Hageby, kallades Brita, Faddrar woro Hr Inspector Repplers Käresta i Calmar, des Syst: J: Helena Wippert och Pär Mårtensson i Norre Hageby",
+     "styrker": "Dop, hemby och far"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 4",
+     "bild": "C0027278_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00010",
+     "lasning": "1703 Dom: 2. post Epiph: wigdes Jon Amundsson och Enkian Karin Jons dotter ifrån [oläsligt]",
+     "styrker": "Vigseln och att bruden var änka"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 245",
+     "bild": "C0027279_00132",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00132",
+     "lasning": "1757 N:3: Sönd: Septuagesima Jon Amundssons Enka, Hustru Karin Jons dotter från N: Hageby, död af ålder och bröstsjuka d: 28. Januarii, g: 86. år.",
+     "styrker": "Dödsdag, ålder, hemby och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "1703, andra söndagen efter trettondedagen, med änkan Karin Jonsdotter",
+     "ar": 1703,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1717 till 1737",
+     "ar": 1717,
+     "ort": "Norra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    }
+   ]
+  },
+  {
+   "id": "karin-jonsdotter-1671",
+   "namn": "Karin Jonsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jon-amundsson-norra-hagby"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Dopboken 1717 nämner inte modern, och Karin var då omkring 46 år. Hon var Jons hustru både 1703 och vid hans död, och inget annat gifte för Jon finns bland vigslarna 1703 till 1716.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Hagby, SE/VALA/00117/C/1 (1701-1734)",
+     "sida": "sida 4",
+     "bild": "C0027278_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027278_00010",
+     "lasning": "1703 Dom: 2. post Epiph: wigdes Jon Amundsson och Enkian Karin Jons dotter ifrån [oläsligt]",
+     "styrker": "Vigseln och att bruden var änka"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Hagby, SE/VALA/00117/C/2 (1735-1767)",
+     "sida": "sida 245",
+     "bild": "C0027279_00132",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027279_00132",
+     "lasning": "1757 N:3: Sönd: Septuagesima Jon Amundssons Enka, Hustru Karin Jons dotter från N: Hageby, död af ålder och bröstsjuka d: 28. Januarii, g: 86. år.",
+     "styrker": "Dödsdag, ålder, hemby och mannens namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1671",
+     "ar": 1671,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "gift",
+     "text": "1703, andra söndagen efter trettondedagen, med Jon Amundsson",
+     "ar": 1703,
+     "ort": "Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/1 (1701-1734)"
+    },
+    {
+     "typ": "död",
+     "text": "28 januari 1757, 86 år",
+     "ar": 1757,
+     "ort": "Norra Hagby, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    }
+   ]
+  },
+  {
+   "id": "jonas-persson-yxneberga",
+   "namn": "Jonas Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "ulrica-asilander-1760"
+   ],
+   "yrke": "tredingsbrukare",
+   "status": "troligt",
+   "anm": "Han gifte sig i oktober 1783 och Olof föddes i juli 1784. Länken från Olof är bara trolig, så även han är trolig.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/3 (1768-1820)",
+     "sida": "sida 95",
+     "bild": "C0027280_00057",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00057",
+     "lasning": "1784 N:13: Dom. 8. post Trinit. Tredingsbruk. Jonas Perss: goßeb. Olof ifr. Yxneberga, född d. 25. Julii. Faddr. Daniel Anderss. i Ljungby, dr. Olof Olsson i Yxneberga, Carl Olss. Hu. Cajsa i Hossmo, Pig. Kirstin Olofsd. i Södr. Hageby. modr. 24 år gl.",
+     "styrker": "Exakt samma födelsedag som i längden, och en far med rätt namn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 36",
+     "bild": "C0027958_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00028",
+     "lasning": "1783 d. 4 Octobr. drängen och hemmansbruk: i Yxnebärga Jonas Persson, med Pigan Ulrica Asilander i Probstegården.",
+     "styrker": "Vigseldagen, bådas hemorter och hustruns namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "gift",
+     "text": "4 oktober 1783 med Ulrica Asilander",
+     "ar": 1783,
+     "ort": "Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1783 till 1784",
+     "ar": 1783,
+     "ort": "Yxneberga, Hagby",
+     "kalla": "Hagby, SE/VALA/00117/C/3 (1768-1820)"
+    }
+   ]
+  },
+  {
+   "id": "ulrica-asilander-1760",
+   "namn": "Ulrica Asilander",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "jonas-persson-yxneberga"
+   ],
+   "yrke": "piga i prostgården i Ljungby",
+   "status": "troligt",
+   "anm": "Dopboken 1784 nämner inte mammans namn men säger att hon var 24 år. Ulrica gifte sig med Jonas Persson i Yxneberga nio månader tidigare.",
+   "kallor": [
+    {
+     "typ": "Vigselbok",
+     "ref": "Ljungby, SE/VALA/00228/C/5 (1765-1808)",
+     "sida": "sida 36",
+     "bild": "C0027958_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027958_00028",
+     "lasning": "1783 d. 4 Octobr. drängen och hemmansbruk: i Yxnebärga Jonas Persson, med Pigan Ulrica Asilander i Probstegården.",
+     "styrker": "Vigseldagen, bådas hemorter och hustruns namn"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Hagby, SE/VALA/00117/C/3 (1768-1820)",
+     "sida": "sida 95",
+     "bild": "C0027280_00057",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027280_00057",
+     "lasning": "1784 N:13: Dom. 8. post Trinit. Tredingsbruk. Jonas Perss: goßeb. Olof ifr. Yxneberga, född d. 25. Julii. Faddr. Daniel Anderss. i Ljungby, dr. Olof Olsson i Yxneberga, Carl Olss. Hu. Cajsa i Hossmo, Pig. Kirstin Olofsd. i Södr. Hageby. modr. 24 år gl.",
+     "styrker": "Exakt samma födelsedag som i längden, och en far med rätt namn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1760",
+     "ar": 1760,
+     "ort": "",
+     "kalla": "Hagby, SE/VALA/00117/C/3 (1768-1820)"
+    },
+    {
+     "typ": "gift",
+     "text": "4 oktober 1783 med Jonas Persson",
+     "ar": 1783,
+     "ort": "Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1783",
+     "ar": 1783,
+     "ort": "Prostgården, Ljungby",
+     "kalla": "Ljungby, SE/VALA/00228/C/5 (1765-1808)"
+    }
+   ]
+  },
+  {
+   "id": "hakan-trulsson-1722",
+   "namn": "Håkan Trulsson",
+   "kon": "M",
+   "far": "truls-persson-1686",
+   "mor": "botil-hakansdotter-1700",
+   "makar": [
+    "kerstin-persdotter-mortorp"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Kallas dannemannen när han dör, 42 år gammal. En äldre Håkan Trulsson i Runtorp dog 1755 och en yngre bodde kvar där, de är andra personer.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 73",
+     "bild": "C0028221_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00053",
+     "lasning": "Dnca 19 p: Trinit. [1722] Truls Pehrßons i Mortorp, Håkan",
+     "styrker": "Dop och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 128",
+     "bild": "C0028235_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00075",
+     "lasning": "[1758] Bond. Håken Trulss: Kirstin Persdr barn i w: Mortorp, Nils",
+     "styrker": "Hustru och gård, sonen Nils"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 286",
+     "bild": "C0028235_00159",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00159",
+     "lasning": "D: 1 Junii [1764] Dannemannen Håkan Trulsson ifrån Mortorps By Wästra gården af hetsig sjukdom gl. 42 åhr",
+     "styrker": "Död, ålder och gård"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "döpt 19 söndagen efter trefaldighet (30 september) 1722",
+     "ar": 1722,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    },
+    {
+     "typ": "död",
+     "text": "1 juni 1764, 42 år",
+     "ar": 1764,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-persdotter-mortorp",
+   "namn": "Kerstin Persdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "hakan-trulsson-1722"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Nämns som mor 1758 och 1763. Hennes egen födelse, vigsel och död är inte funna.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 149",
+     "bild": "C0028235_00086",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00086",
+     "lasning": "17 Novembr(?) [1763] Fadr Håkan Trulsson och Modren Kierstin Persdotter barn, Peter",
+     "styrker": "Mor till Pehr"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 128",
+     "bild": "C0028235_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00075",
+     "lasning": "[1758] Bond. Håken Trulss: Kirstin Persdr barn i w: Mortorp, Nils",
+     "styrker": "Mor till Nils, samma gård"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1758 till 1763",
+     "ar": 1758,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "truls-persson-1686",
+   "namn": "Truls Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "botil-hakansdotter-1700"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Barnen Maja 1725, Nils 1727 och Olof 1731 skrivs också i Västergården eller Mortorp. En annan Truls Persson, i Runtorp, dog 1737 vid 78 års ålder.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 73",
+     "bild": "C0028221_00053",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00053",
+     "lasning": "Dnca 19 p: Trinit. [1722] Truls Pehrßons i Mortorp, Håkan",
+     "styrker": "Far till Håkan"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 76",
+     "bild": "C0028221_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00055",
+     "lasning": "[1725] Truls Pährßons doter i Mortorp wästragård, Maij[a]",
+     "styrker": "Gården"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 79",
+     "bild": "C0028221_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00056",
+     "lasning": "[1727] Truls Pärßons Son i wästergården, Nils",
+     "styrker": "Gården"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 278",
+     "bild": "C0028235_00154",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00154",
+     "lasning": "Inhys: Truls Perß: wid Mortorp död af okänd siuk: d. 10 [maj 1759] gl. 73 åhr",
+     "styrker": "Död och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1686",
+     "ar": 1686,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1722 till 1759",
+     "ar": 1722,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    },
+    {
+     "typ": "död",
+     "text": "10 maj 1759, 73 år",
+     "ar": 1759,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "botil-hakansdotter-1700",
+   "namn": "Botil Håkansdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "truls-persson-1686"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Änka på samma gård, i rätt ålder, och sonen Håkan bär hennes fars namn. Men inget dop nämner henne som Truls hustru, därför bara troligt. En mycket blekt vigsel 1715 (bild C0028221_00075) kan vara deras, men förnamnen går inte att läsa.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 286",
+     "bild": "C0028235_00159",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00159",
+     "lasning": "[5 juni 1764] Enkan Botil Håkansdotter ifrån Mortorp Bys Wästergård af hetsig sjukdom gl. 64 åhr",
+     "styrker": "Änka i Västergården, dog fyra dagar efter Håkan i samma sjukdom"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1700",
+     "ar": 1700,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "död",
+     "text": "5 juni 1764, 64 år",
+     "ar": 1764,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "per-andersson-runtorp",
+   "namn": "Per Andersson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Länken bygger på åldern och byn. Det fanns två Per Andersson i Runtorp på 1720-talet, en unge och en gamle, och dopet säger inte vilken. Den andre möjlige fadern, Per Jonsson i Runtorp, är struken eftersom hans son Jon från december 1724 begravdes redan fjärde advent 1725 (C0028221_00037).",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 79",
+     "bild": "C0028221_00056",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00056",
+     "lasning": "Dnica Reminiscere [1727] döptes Pähr Anderßons Son i runtorp, Joen",
+     "styrker": "Far till en Jon i rätt by och rätt år"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1727",
+     "ar": 1727,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    }
+   ]
+  },
+  {
+   "id": "nils-persson-vastergarden",
+   "namn": "Nils Persson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Sisselas mor är okänd. En Nils Persson i Mortorp gifte sig 10 november 1725 med Karin Olofsdotter från Meltorp, men hon begravdes redan 19 december samma år (C0028221_00077 och C0028221_00037) och kan inte vara modern. Dopen ligger så tätt 1742 till 1744 att det kan ha funnits två Nils Persson.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 65",
+     "bild": "C0028235_00039",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00039",
+     "lasning": "[våren 1743] Nils Pärßons barn i wästergården, Sißla",
+     "styrker": "Far till Sissela"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 288",
+     "bild": "C0028235_00160",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00160",
+     "lasning": "D: 19 Februar: [1765] Enkomannen Bonden Nils Persson i Mortorps Byy af hetzig sjukdomb 73 Åhr",
+     "styrker": "Troligen hans död, men gården står inte"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "troligen omkring 1692",
+     "ar": 1692,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1743",
+     "ar": 1743,
+     "ort": "Västergården, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "död",
+     "text": "troligen 19 februari 1765, 73 år",
+     "ar": 1765,
+     "ort": "Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "olof-trulsson-runtorp",
+   "namn": "Olof Trulsson",
+   "kon": "M",
+   "far": "truls-hakansson-runtorp",
+   "mor": null,
+   "makar": [
+    "gertrud-jonsdotter-runtorp"
+   ],
+   "yrke": "bonde och ålderman",
+   "status": "belagt",
+   "anm": "Åldermannen i Runtorp. Barnen Nils 1755, Kerstin 1757 och Elin 1761 har samma föräldrar. Han är den ende Olof med en far som hette Truls i dopboken 1710 till 1713.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 65",
+     "bild": "C0028221_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00049",
+     "lasning": "Dnia 12. p: trin [1712] Truls Håkensons Barn i Runtorp, Oloff",
+     "styrker": "Dop och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 132",
+     "bild": "C0028235_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00077",
+     "lasning": "[1759] Ålderm. Olof Truelsß: Gertru Jonsd: Barn i Runtorp, Ingrid d. 21 [dec]",
+     "styrker": "Far till Ingrid"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 136",
+     "bild": "C0028235_00079",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00079",
+     "lasning": "[1761] Bond: og ålderman oluf Truelsß Gertru Jonsd: barn i Runtorp, Elin d. 12 [okt(?)]",
+     "styrker": "Systern Elin"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 300",
+     "bild": "C0028235_00167",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00167",
+     "lasning": "D: 6 Februarii [1773] dog Gifta Danneman Olof Trullsson ifrån Runtorp af Bröstsjuka 61 åhr",
+     "styrker": "Död och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "döpt 12 söndagen efter trefaldighet (7 september) 1712",
+     "ar": 1712,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1755 till 1773",
+     "ar": 1755,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "död",
+     "text": "6 februari 1773, 61 år",
+     "ar": 1773,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "truls-hakansson-runtorp",
+   "namn": "Truls Håkansson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hade barnen Jon 1702, Botil 1705, Ingjerd 1708 och Elin 1711 i Runtorp. Under pesten sommaren 1711 begravdes en son, tre döttrar och två barn till, och Olof föddes året efter. Hustrun nämns men inte med namn, och hon finns inte bland pestens döda.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 65",
+     "bild": "C0028221_00049",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00049",
+     "lasning": "Dnia 12. p: trin [1712] Truls Håkensons Barn i Runtorp, Oloff",
+     "styrker": "Far till Olof"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 18",
+     "bild": "C0028221_00025",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00025",
+     "lasning": "[omkring 1688] Runtorp: Truls Håkonßon, kan väl läsa i bok, kan väl sin Christendoms stycke både i bok som och uthan till. Hustrun",
+     "styrker": "Hushåll, var redan gift"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 103",
+     "bild": "C0028221_00068",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00068",
+     "lasning": "[Döda af pesten 1711, juni] Truls Håkensons Sohn, [juli] Truls Håkensons dotter ibid [Runtorp], [augusti] Truls Håkensons dotter i Runtorp",
+     "styrker": "Barnen som dog i pesten, listan fortsätter i september på nästa bild"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)",
+     "sida": "sida 44",
+     "bild": "C0028221_00038",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028221_00038",
+     "lasning": "Dnica Septuagesima [1728] begrafdes Truls Håkanßon i Runtorp",
+     "styrker": "Begravning"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "omkring 1688 till 1728",
+     "ar": 1688,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    },
+    {
+     "typ": "död",
+     "text": "begravd söndagen Septuagesima (18 februari) 1728",
+     "ar": 1728,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/1 (1688-1736)"
+    }
+   ]
+  },
+  {
+   "id": "gertrud-jonsdotter-runtorp",
+   "namn": "Gertrud Jonsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-trulsson-runtorp"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Nämns som mor till Ingrid 1759 och Elin 1761.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 132",
+     "bild": "C0028235_00077",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00077",
+     "lasning": "[1759] Ålderm. Olof Truelsß: Gertru Jonsd: Barn i Runtorp, Ingrid d. 21 [dec]",
+     "styrker": "Mor till Ingrid"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1755 till 1761",
+     "ar": 1755,
+     "ort": "Runtorp, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "olof-persson-osterhult",
+   "namn": "Olof Persson",
+   "kon": "M",
+   "far": "per-jacobsson-osterhult",
+   "mor": "kerstin-olofsdotter-osterhult",
+   "makar": [
+    "kerstin-persdotter-1749"
+   ],
+   "yrke": "bonde, senare inhyses",
+   "status": "belagt",
+   "anm": "Var 50 år när han dog, vilket stämmer på dopet 1746. Per Jacobsson fick en Olof till 28 juli 1751, så den förste kan ha dött liten, men fadern är densamme i båda fallen. Vigseln med Kerstin stod i hennes hemsocken Madesjö.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 81",
+     "bild": "C0028235_00047",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00047",
+     "lasning": "12te p. Trinit: [1746] Pär Jacobs i Österhult Kalades Oluf. Fad: [oläsligt] i Mortorp, Pär Månsen i Tranetorp(?) i Madesjö Socken",
+     "styrker": "Dop och far"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 105",
+     "bild": "C0028235_00061",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00061",
+     "lasning": "Dom: X p: Trinit: [1751] Bondens Per Jacobss: och Kierstin Olufsd:s barn i Österhult. Fadd: Maria Jacobsd: i Simnatorp(?), Per Nilss: ibid. Jacob Johansson i Österhultsmåla. Olof född d. 28 Julii",
+     "styrker": "En andra Olof med samma far, modern nämns"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 357",
+     "bild": "C0028235_00197",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00197",
+     "lasning": "d: 28 Octobris [1778] Föddes Bondens Olof Perssons og Hustrus Kierstin Pers dotters Barn i Österhult, Stina. Fadder bland andra Hustru Ingerd Persdotter på Österhults ägor",
+     "styrker": "Far till Stina. Faddern Ingerd passar på systern Ingärd, döpt 1747"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/3 (1754-1782)",
+     "sida": "sida 294",
+     "bild": "C0028159_00162",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028159_00162",
+     "lasning": "23 [maj 1774] Drängen Olof Persson i Österhult och Mortorp Sockn, och Pigan Kierstin Persdotter i Norra Ottes[kruf]",
+     "styrker": "Vigsel, och att båda var ogifta"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/2 (1797-1833)",
+     "sida": "sida 507",
+     "bild": "C0028236_00265",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00265",
+     "lasning": "d. 16 [mars 1797] Olof Pehrson, Inhyses i Österhult, gift, död af tärande sjukd: 50 år gl",
+     "styrker": "Död och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "döpt 12 söndagen efter trefaldighet (17 augusti) 1746",
+     "ar": 1746,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "gift",
+     "text": "23 maj 1774 med Kerstin Persdotter",
+     "ar": 1774,
+     "ort": "Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/3 (1754-1782)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1774 till 1797",
+     "ar": 1774,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Madesjö, SE/VALA/00241/C I/3 (1754-1782)"
+    },
+    {
+     "typ": "död",
+     "text": "16 mars 1797, 50 år",
+     "ar": 1797,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/2 (1797-1833)"
+    }
+   ]
+  },
+  {
+   "id": "per-jacobsson-osterhult",
+   "namn": "Per Jacobsson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "kerstin-olofsdotter-osterhult"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Blev bara 28 år gammal. Han är den ende Per som har barn döpta i Österhult 1744 till 1752. Ingen Per med en far Jacob hittades bland dopen i Mortorp 1721 till 1725 eller i Madesjö maj 1721 till april 1724.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 81",
+     "bild": "C0028235_00047",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00047",
+     "lasning": "12te p. Trinit: [1746] Pär Jacobs i Österhult Kalades Oluf",
+     "styrker": "Far till Olof"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 86",
+     "bild": "C0028235_00050",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00050",
+     "lasning": "Adväntz Söndag [1747] Crisnades Pär Jacobs barn i Östrhultt Kalades Ingärd. fad: Måns Pärs hustru därstedes, Eskell Larsen i Runtorp, Pär Nilsen i Nårra Råsbeck, Caren Månsdoter i Högbo",
+     "styrker": "Dottern Ingärd på samma gård"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 105",
+     "bild": "C0028235_00061",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00061",
+     "lasning": "[1751] Bondens Per Jacobss: och Kierstin Olufsd:s barn i Österhult, Olof född d. 28 Julii",
+     "styrker": "Bonde, och hustruns namn"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 274",
+     "bild": "C0028235_00152",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00152",
+     "lasning": "Bonden Per Jakobss: i Österhult död af håll och sting d. 20 Nov: [1751] gamal 28 å[hr]",
+     "styrker": "Död och ålder"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1723",
+     "ar": 1723,
+     "ort": "",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1746 till 1751",
+     "ar": 1746,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    },
+    {
+     "typ": "död",
+     "text": "20 november 1751, 28 år",
+     "ar": 1751,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-olofsdotter-osterhult",
+   "namn": "Kerstin Olofsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "per-jacobsson-osterhult"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Är säkert Per Jacobssons hustru i juli 1751, men dopet 1746 nämner inte modern. En Kerstin Olofsdotter i Österhult dog 12 februari 1773, 61 år gammal (C0028235_00167), men hon var då gift, så är det samma person måste hon ha gift om sig efter 1751.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 105",
+     "bild": "C0028235_00061",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00061",
+     "lasning": "Dom: X p: Trinit: [1751] Bondens Per Jacobss: och Kierstin Olufsd:s barn i Österhult, Olof född d. 28 Julii",
+     "styrker": "Hustru till Per Jacobsson och mor till en Olof"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1751",
+     "ar": 1751,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/C/1 (1737-1796)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-persdotter-1749",
+   "namn": "Kerstin Persdotter",
+   "kon": "K",
+   "far": "per-persson-otteskruv-1719",
+   "mor": "kerstin-olofsdotter-otteskruv",
+   "makar": [
+    "olof-persson-osterhult"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hon kom från Norra Otteskruv i Madesjö, på andra sidan sockengränsen, och var 29 år 1778 enligt dopboken. Husförhöret i Mortorp 1805 säger 53 år, men det är fel, för både dopet och husförhöret i Madesjö ger 1749.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 324",
+     "bild": "C0028158_00178",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00178",
+     "lasning": "[januari 1749] 7:15 Chierstin, Per Persons dott: i N: otteskruf. F. Jon Olofson ibid. dr. Jon Anderson i S: Bondtorp, Hust: Ingrid Persdott: i Madesjö, Pig. Elin Carlsdotter i Blågdagierde",
+     "styrker": "Född 7 januari, döpt 15 januari, far och by"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)",
+     "sida": "sida 1",
+     "bild": "C0028119_00008",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028119_00008",
+     "lasning": "Norra Otteskruf. Per Persson 1719 d. 14 April. Hustru Kierstin Olofsdotter 172[oläsligt]. Dotter Brita 1745 d. 5 Sept. gift, Kierstin 1749 d. 7 Jan. gift, Son Per 1752 d. 18 Maj, Dotter Karin 1756 d. 1 Sept. gift i Kroksiö",
+     "styrker": "Båda föräldrarna, födelsedag och att hon gifte sig"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/3 (1754-1782)",
+     "sida": "sida 294",
+     "bild": "C0028159_00162",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028159_00162",
+     "lasning": "23 [maj 1774] Drängen Olof Persson i Österhult och Mortorp Sockn, och Pigan Kierstin Persdotter i Norra Ottes[kruf]",
+     "styrker": "Vigsel och hennes hemby i Madesjö"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Mortorp, SE/VALA/00252/C/1 (1737-1796)",
+     "sida": "sida 357",
+     "bild": "C0028235_00197",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028235_00197",
+     "lasning": "d: 28 Octobris [1778] Bondens Olof Perssons og Hustrus Kierstin Pers dotters Barn i Österhult, Stina. Moderns ålder 29",
+     "styrker": "Mor till Stina, ålder"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)",
+     "sida": "sida 17",
+     "bild": "C0028223_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028223_00024",
+     "lasning": "Österhult och ägorne, 1805: Und. Enk. Kerstin 53, senare 58",
+     "styrker": "Änka på undantag"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "7 januari 1749",
+     "ar": 1749,
+     "ort": "Norra Otteskruv, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    },
+    {
+     "typ": "gift",
+     "text": "23 maj 1774 med Olof Persson",
+     "ar": 1774,
+     "ort": "Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/3 (1754-1782)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1778 till 1810",
+     "ar": 1778,
+     "ort": "Österhult, Mortorp",
+     "kalla": "Mortorp, SE/VALA/00252/A I/3 (1805-1810)"
+    }
+   ]
+  },
+  {
+   "id": "per-persson-otteskruv-1719",
+   "namn": "Per Persson",
+   "kon": "M",
+   "far": "per-otteskruv",
+   "mor": null,
+   "makar": [
+    "kerstin-olofsdotter-otteskruv"
+   ],
+   "yrke": "bonde",
+   "status": "belagt",
+   "anm": "Dagen 14 april 1719 står likadant i dopboken och i husförhöret. Dopet nämner bara att fadern hette Per, och två bönder kan vara den Per som menas.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)",
+     "sida": "sida 1",
+     "bild": "C0028119_00008",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028119_00008",
+     "lasning": "Norra Otteskruf. Per Persson 1719 d. 14 April. Hustru Kierstin Olofsdotter 172[oläsligt]. Dotter Kierstin 1749 d. 7 Jan. gift",
+     "styrker": "Födelsedag, hustru och barn"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 40",
+     "bild": "C0028158_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00028",
+     "lasning": "[april 1719] 14. Pärs Son Pär i Otteskruf(?). F. Skogv. Olof, Jon Eskilss i [oläsligt], S. Karin i V: Madesjö",
+     "styrker": "Dop, far och by"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 280",
+     "bild": "C0028158_00153",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00153",
+     "lasning": "18(?) Junii [1743] Bonden Per Person i N: otteskruf med Pigan Chierstin olofsdot: i W: Råsebo",
+     "styrker": "Vigsel, och att han redan var bonde där"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "14 april 1719",
+     "ar": 1719,
+     "ort": "Norra Otteskruv, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)"
+    },
+    {
+     "typ": "gift",
+     "text": "18 juni 1743 (dagen osäker) med Kerstin Olofsdotter",
+     "ar": 1743,
+     "ort": "Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1743 till 1756, troligen längre",
+     "ar": 1743,
+     "ort": "Norra Otteskruv, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)"
+    }
+   ]
+  },
+  {
+   "id": "per-otteskruv",
+   "namn": "Per i Norra Otteskruv",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [],
+   "yrke": "",
+   "status": "osäkert",
+   "anm": "Dopet 1719 säger bara att fadern hette Per, och två vuxna bönder med det namnet bodde då i Norra Otteskruv. Per Persson dog 15 april 1721, och Per Månsson blev ihjälskjuten i ett vargskall 13 maj 1723. Per Månsson fick en son Jon som dog nöddöpt i februari 1720, bara tio månader efter dopet, och det talar något för Per Persson, men det räcker inte för att välja.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 40",
+     "bild": "C0028158_00028",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00028",
+     "lasning": "[april 1719] 14. Pärs Son Pär i Otteskruf(?). F. Skogv. Olof, Jon Eskilss i [oläsligt], S. Karin i V: Madesjö",
+     "styrker": "Att fadern hette Per"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 55",
+     "bild": "C0028158_00035",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00035",
+     "lasning": "[april 1721] 15. Bonden Pär Pärson i Norra Otteskruf",
+     "styrker": "Första kandidaten och hans död"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 77",
+     "bild": "C0028158_00047",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00047",
+     "lasning": "[maj 1723] 13. Bonden Pär månson i N: ottaskruf ihiälskuten i vargaskall",
+     "styrker": "Andra kandidaten och hans död"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 19",
+     "bild": "C0028158_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00016",
+     "lasning": "[december 1715] 11. Pär Månsons Son Swen i N. Otteskruf",
+     "styrker": "Per Månsson bodde där redan 1715"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 48",
+     "bild": "C0028158_00032",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00032",
+     "lasning": "[februari 1720] Pär Månsons Son Jon i Norra ottaskruf hemma nöddöpt",
+     "styrker": "Barn i Per Månssons hushåll tio månader efter dopet 1719"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)",
+     "sida": "sida 202",
+     "bild": "C0028117_00117",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028117_00117",
+     "lasning": "Norra Ottaskruf [1728 till 1740]: Lars Nilsson, H. Brita med flera. H. Elin, dr. Sven Persson, E: Pär Pärson, E: Pär Pärson",
+     "styrker": "Två unga Per Persson på gården, så listan avgör inte vem som är fadern"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1719",
+     "ar": 1719,
+     "ort": "Norra Otteskruv, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    }
+   ]
+  },
+  {
+   "id": "kerstin-olofsdotter-otteskruv",
+   "namn": "Kerstin Olofsdotter",
+   "kon": "K",
+   "far": "olof-joransson-rasebo",
+   "mor": "karin-rasebo",
+   "makar": [
+    "per-persson-otteskruv-1719"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "I husförhöret efter 1728 är hon den enda Kerstin Olofsdotter i Västra Råsebo. Där bor hon med syskonen Karin och Olof.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 74",
+     "bild": "C0028158_00045",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00045",
+     "lasning": "[december 1723] 8. Olof Jöransons dotter Kirstin i V: Råsebo. F: Länsman Wahlsten, Gisse i Brunnshult, S: Ingre i V: Råsebo, P: Elin i St: Pärsmåla",
+     "styrker": "Dop, far och by"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)",
+     "sida": "sida 248",
+     "bild": "C0028117_00141",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028117_00141",
+     "lasning": "Wästra Råsebo: Olof Jöranson (överstruken, ersatt av Nils Svensson), H. Karin, Karin Olofsdotter, Kirstin Olofsdotter, Olof Olson",
+     "styrker": "Familjen på gården, moderns förnamn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 280",
+     "bild": "C0028158_00153",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00153",
+     "lasning": "18(?) Junii [1743] Bonden Per Person i N: otteskruf med Pigan Chierstin olofsdot: i W: Råsebo",
+     "styrker": "Vigsel och hennes hemby"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)",
+     "sida": "sida 1",
+     "bild": "C0028119_00008",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028119_00008",
+     "lasning": "Norra Otteskruf. Per Persson 1719 d. 14 April. Hustru Kierstin Olofsdotter 172[oläsligt]",
+     "styrker": "Hustru till Per och mor till Kerstin"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "8 december 1723",
+     "ar": 1723,
+     "ort": "Västra Råsebo, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    },
+    {
+     "typ": "gift",
+     "text": "18 juni 1743 (dagen osäker) med Per Persson",
+     "ar": 1743,
+     "ort": "Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    },
+    {
+     "typ": "bodde",
+     "text": "efter 1743",
+     "ar": 1743,
+     "ort": "Norra Otteskruv, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/A I/3 (1755-1788)"
+    }
+   ]
+  },
+  {
+   "id": "olof-joransson-rasebo",
+   "namn": "Olof Jöransson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "karin-rasebo"
+   ],
+   "yrke": "",
+   "status": "belagt",
+   "anm": "Hade också sonen Olof, döpt i juni 1721, och troligen sonen Göran som dog i början av 1718. Hans namn är struket i husförhöret och en Nils Svensson står på hans plats.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 74",
+     "bild": "C0028158_00045",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00045",
+     "lasning": "[december 1723] 8. Olof Jöransons dotter Kirstin i V: Råsebo",
+     "styrker": "Far till Kerstin"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 57",
+     "bild": "C0028158_00036",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00036",
+     "lasning": "[juni 1721] Olof Jöransons Son Olof i V: Råsebo. F. Måns Olson ibid: Måns i [oläsligt], S: Ingred i Elmberg, P: Karin i [oläsligt]",
+     "styrker": "Sonen Olof, samma gård"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)",
+     "sida": "sida 35",
+     "bild": "C0028158_00024",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028158_00024",
+     "lasning": "[början av 1718] 19. Olof Jöransons Son Göran i Råsebo",
+     "styrker": "Troligen hans son, men vilket Råsebo står inte"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)",
+     "sida": "sida 248",
+     "bild": "C0028117_00141",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028117_00141",
+     "lasning": "Wästra Råsebo: Olof Jöranson (överstruken, ersatt av Nils Svensson), H. Karin, Karin Olofsdotter, Kirstin Olofsdotter, Olof Olson",
+     "styrker": "Hustru och barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "1721 till omkring 1728",
+     "ar": 1721,
+     "ort": "Västra Råsebo, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/C I/2 (1713-1754)"
+    }
+   ]
+  },
+  {
+   "id": "karin-rasebo",
+   "namn": "Karin i Västra Råsebo",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "olof-joransson-rasebo"
+   ],
+   "yrke": "",
+   "status": "troligt",
+   "anm": "Bara förnamnet är känt. Hon står som hustru på gården i husförhöret efter 1728, men dopen nämner inte modern.",
+   "kallor": [
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)",
+     "sida": "sida 248",
+     "bild": "C0028117_00141",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028117_00141",
+     "lasning": "Wästra Råsebo: Olof Jöranson (överstruken, ersatt av Nils Svensson), H. Karin, Karin Olofsdotter, Kirstin Olofsdotter, Olof Olson",
+     "styrker": "Hustru på gården"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "bodde",
+     "text": "omkring 1728 till 1740",
+     "ar": 1728,
+     "ort": "Västra Råsebo, Madesjö",
+     "kalla": "Madesjö, SE/VALA/00241/A I/1 (1728-1740)"
     }
    ]
   }
@@ -1513,20 +5081,118 @@
    "bok": "Heter Nils Peter (boken, s. 32).",
    "motsagelse": "Kallas bara Peter eller Petter i födelseboken 1829 och i fyra husförhörslängder.",
    "person": "nils-peter"
+  },
+  {
+   "titel": "Var föddes Olof Jonsson 1784?",
+   "bok": "",
+   "motsagelse": "Den enda Olof som är funnen med rätt födelsedag, 25 juli 1784, och en far som hette Jonas är född i Yxneberga i Hagby. Ingen längd säger ännu att han kom därifrån, så föräldrarna är troliga men inte säkra.",
+   "person": "olof-jonsson-1784"
+  },
+  {
+   "titel": "Jaen Jönssons ålder",
+   "bok": "Dödboken 1785 säger 67 år, alltså född omkring 1718.",
+   "motsagelse": "Längden 1783 säger 60 år, alltså omkring 1723. Det enda dop som är funnet i Sundtorp är från 20 mars 1726.",
+   "person": "jaen-jonsson-sundtorp"
+  },
+  {
+   "titel": "Pehr Nilssons död och vigsel",
+   "bok": "",
+   "motsagelse": "Tidigare stod bara att han dog före 1814. Dödboken säger 3 februari 1796, 40 år gammal, och vigselboken att han gifte sig 3 oktober 1779 som Ingrids andre man.",
+   "person": "pehr-nilsson-runtorp"
+  },
+  {
+   "titel": "Jon Perssons födelseår",
+   "bok": "",
+   "motsagelse": "Tidigare stod omkring 1730. Han dog 21 mars 1794, 67 år gammal, och är alltså född omkring 1727.",
+   "person": "jon-persson-1730"
+  },
+  {
+   "titel": "Vem var mor till Elin 1767?",
+   "bok": "",
+   "motsagelse": "Sissela hette Nilsdotter och gifte sig med Jon redan i oktober 1761, så hon är mor till Elin. Jons första hustru dog 1760.",
+   "person": "sissela-1743"
+  },
+  {
+   "titel": "Stinas födelsedag",
+   "bok": "",
+   "motsagelse": "Dopboken säger 28 oktober 1778. Längden från 1850-talet ser ut att ha 20 mars, men är svårläst.",
+   "person": "stina-olofsdotter-1778"
+  },
+  {
+   "titel": "Pehr Håkanssons födelseår",
+   "bok": "",
+   "motsagelse": "Tidigare stod 1764. Dopboken har honom i november 1763.",
+   "person": "pehr-hakansson-1764"
+  },
+  {
+   "titel": "Ingrids födelseår",
+   "bok": "",
+   "motsagelse": "Tidigare stod 1760. Dopboken säger 21 december 1759.",
+   "person": "ingrid-olofsdotter-1760"
+  },
+  {
+   "titel": "Kerstins ålder i Mortorp",
+   "bok": "",
+   "motsagelse": "Husförhöret 1805 säger 53 år, vilket ger 1752. Dopboken och husförhöret i Madesjö säger båda 7 januari 1749.",
+   "person": "kerstin-persdotter-1749"
   }
  ],
  "steg": {
-  "olof-jonsson-1784": "Födelseposten finns varken i Voxtorp, Mortorp eller Arby. Halltorp, Ljungby och Hagby står på tur.",
-  "olof-nilsson-osterhult": "Vigseln, troligen 1798, är inte läst än.",
-  "stina-olofsdotter-1778": "Ingen födelsepost i Mortorp i mars 1778. Vigseln, troligen 1798, är inte läst än.",
-  "pehr-nilsson-runtorp": "Vigsel och föräldrar är inte sökta än.",
-  "ingrid-olofsdotter-1760": "Vigsel och föräldrar är inte sökta än.",
-  "pehr-hakansson-1764": "Föräldrarna är inte sökta än.",
-  "jon-persson-1730": "Vigseln i Mortorp på 1760-talet är inte läst än.",
-  "sissela-1743": "Vigseln i Mortorp på 1760-talet är inte läst än.",
-  "thore-olofsson-nanntorp": "Vigseln finns inte i Voxtorp 1792 till 1806. Åren därefter återstår.",
-  "kjerstin-jansdotter-1777": "Vigseln finns inte i Voxtorp 1792 till 1806. Åren därefter återstår.",
-  "jon-jonsson-1744": "Dödsnotisen i januari 1818 kan ge ålder och födelseår.",
-  "brita-olofsdotter-1766": "Ingen Brita i Voxtorps födelsebok januari till november 1766."
+  "olof-jonsson-1784": "Mortorps längd för Meltorp (A I/4, volym C0028224) och Arbys längd för Idehult 1806 till 1812 kan skriva ut att han var född i Hagby. Då blir länken säker.",
+  "ulrica-asilander-1760": "Ljungbys dopbok 1759 till 1760 (C0027957, bild 143 till 153) och längden för prostgården 1783 (volym C0027916).",
+  "jonas-persson-yxneberga": "Yxneberga i Hagbys längd 1755 till 1797 (volym C0027267), för ålder och föräldrar.",
+  "kjerstin-olofsdotter-1738": "Vigselboken i Hossmo 1755 till 1761, och Ljungbys längd 1771 till 1782 (volym C0027915) för Sundtorp.",
+  "jaen-jonsson-sundtorp": "Ljungbys längd 1771 till 1782 (volym C0027915) för Sundtorp. Den kan ge hans födelseår och visa om Jöns Aronsson var hans far.",
+  "jons-aronsson-sundtorp": "Ljungbys dopbok 1698 till 1712 (volym C0027955) och dödboken efter 1731 för hans ålder och hustruns namn.",
+  "olof-persson-1737": "Hossmos dopbok 1732 till 1733 och 1739 till 1741 (volym C0027372, bild 32 och 36).",
+  "brita-jonsdotter-1717": "Hennes död efter december 1757 i Hagby är inte eftersökt.",
+  "jon-amundsson-norra-hagby": "Hans död mellan 1737 och 1757 i Hagby (volym C0027279, dödboken från bild 103).",
+  "truls-persson-1686": "Läs mantalslängder för Södra Möre härad omkring 1690 till 1715, Mortorps by, och se vem som hade Västergården före Truls.",
+  "botil-hakansdotter-1700": "Få vigseln 1715 på bild C0028221_00075 läst av någon som är van vid blekt skrift.",
+  "kerstin-persdotter-mortorp": "Leta efter hennes dödsfall efter 1763 i Mortorps dödbok, åldern kan visa vilket dop som är hennes.",
+  "per-andersson-runtorp": "Leta efter båda Per Anderssons dödsfall i Runtorp i Mortorp C/1 från 1737, och jämför med mantalslängderna.",
+  "nils-persson-vastergarden": "Se i mantalslängderna för 1740-talet om det fanns en eller två Nils Persson i Mortorps by.",
+  "pehr-nilsson-runtorp": "Läs Madesjös dop 1754 till 1756, bild C0028159_00009 till 00021, och sedan samma år i Karlslunda, Ljungby, Arby, Hagby och Voxtorp.",
+  "truls-hakansson-runtorp": "Läs mantalslängder och jordeböcker för Runtorp 1670 till 1702 och se om Truls tog över efter Håkan Nilsson.",
+  "gertrud-jonsdotter-runtorp": "Leta efter hennes dödsfall efter 1761 i Mortorps dödbok, och efter en Gertrud med en far Jon i dopen 1715 till 1738.",
+  "olof-nilsson-osterhult": "Läs husförhöret 1810 till 1814 (C0028224) för Österhult, och Mortorps dödbok efter 1810 (C0028236 bild 285 till 326).",
+  "per-jacobsson-osterhult": "Läs dopen i Madesjö, Karlslunda och Ljungby 1720 till 1725 efter en Per med en far Jacob, först i och runt Tranetorp.",
+  "kerstin-olofsdotter-osterhult": "Leta efter en ny vigsel för änkan Kerstin i Österhult 1752 till 1760.",
+  "per-otteskruv": "Läs mantalslängder för Norra Otteskruv 1715 till 1735 och bouppteckningar efter Per Persson 1721 och Per Månsson 1723.",
+  "olof-joransson-rasebo": "Läs dopen i Råsebo 1677 till 1700 i Madesjö C I/1 (C0028157) efter en Olof med en far Jöran.",
+  "karin-rasebo": "Leta efter vigseln mellan Olof Jöransson och Karin i Madesjö före 1708, och hennes dödsfall efter 1740."
+ },
+ "stopp": {
+  "jon-jonsson-igelosa-1732": "Dopböckerna i Voxtorp börjar 1714, så hans eget dop finns inte där. Vigseln med Marja Eskilsdotter är inte funnen bland vigslarna från 1714 och framåt. En människa kan pröva mantalslängder och domböcker för Södra Möre före 1719.",
+  "marja-eskilsdotter-1686": "Hon föddes omkring 1686, långt före Voxtorps första dopbok 1714. Fadern hette Eskil, men ingen Eskil är knuten till henne i någon källa. Domböcker och bouppteckningar för Södra Möre är nästa väg.",
+  "olof-jonsson-1696": "Han föddes omkring 1696 och Voxtorps dopbok börjar 1714. Vigseln är inte funnen i Voxtorp 1714 till 1743. Mantalslängder för Igelösa kan visa vem som hade gården före honom.",
+  "ingrid-olofsdotter-1696": "Dopet är för tidigt för Voxtorps böcker och vigseln är inte funnen. En ledtråd är Olof Öggesson i Igelösa, som dog 13 april 1736, 76 år gammal (bild C0029167_00080). Olof och Ingrid gav en son namnet Ögge 1733. Namnet räcker inte som bevis, men en bouppteckning kan visa barnen.",
+  "nils-persson-igelosa": "Han föddes omkring 1695 och kom från Igelösa enligt vigselboken 1716. Voxtorps dopbok börjar 1714. Mantalslängder för Igelösa före 1716 kan visa fadern Per.",
+  "olof-olsson-torp": "Han är bara känd från dotterns vigsel 1716. Hagbys böcker börjar 1701, efter dotterns födelse omkring 1693. Mantalslängder för Torp i Hagby är nästa väg.",
+  "tore-olofsson-1692": "Han föddes omkring 1692 och Voxtorps dopbok börjar 1714. En ledtråd är inhysesmannen Olof Larsson i Nanntorp, som dog i december 1728, 73 år gammal (bild C0029167_00077 i dödboken). Ingen källa säger att han var Tores far. En bouppteckning eller dombok kan avgöra det.",
+  "ingrid-jonsdotter-1690": "Modern är trolig, men fadern Jon nämns bara genom hennes namn. Dop och vigsel är äldre än Voxtorps böcker. Domböcker för Södra Möre är nästa väg.",
+  "elin-persdotter-nanntorp": "Hon är bara känd från sin dödsnotis 1735, som saknar ålder. Hennes dop och vigsel är äldre än Voxtorps böcker, som börjar 1714. En dombok eller bouppteckning för Nanntorp kan ge mannens namn.",
+  "olof-persson-1737": "Han kom från Rinkaby i Hossmo med intyg från Ljungby. Dopen i Hossmo 1734 till 1738 är lästa utan träff. Dopen 1732, 1733 och 1739 till 1741 är inte lästa, och inte heller en genomgång av Ljungby efter en Olof med fadern Per.",
+  "per-mansson-1711": "Dopen i Hagby 1710 till 1712 är lästa. Den enda möjliga är Per, son till Måns Jonsson i Yxneberga, döpt fjortonde söndagen efter trefaldighet 1712 (bild C0027278_00051). Det är ett år för sent mot åldern i dödboken, så han är inte kopplad. Mantalslängder för Södra Hagby kan visa om Måns Jonsson bodde där.",
+  "jon-amundsson-norra-hagby": "Hagbys böcker börjar 1701 och han gifte sig redan 1703. Hans död före januari 1757 är inte eftersökt och kan ge en ålder. Mantalslängder för Norra Hagby kan visa om fadern Amund hade gården.",
+  "karin-jonsdotter-1671": "Hon var änka när hon gifte sig 1703, och hennes förra hemort går inte att läsa i vigselboken. Dopet är äldre än Hagbys böcker. En människa med vana vid handstilen kan pröva ortnamnet på bild C0027278_00010.",
+  "kjerstin-olofsdotter-1738": "Vigseln med Jaen finns varken i Ljungby 1756 till 1762 eller i Hagby 1758 till 1763. Faddrarna 1761 kom från Hagby och Hossmo, så hon kan ha kommit därifrån. En Kerstin, dotter till Olof Ingesson i Yxneberga, döptes 13 mars 1738, men hon gifte sig med en annan man 1758. Vigselboken i Hossmo 1755 till 1761 är inte läst.",
+  "jons-aronsson-sundtorp": "Ljungbys dopbok från 1698 till 1712 är inte läst, och han kan vara äldre än den. Fadern hette Aron. En människa kan leta efter en Aron i Sundtorp i den boken (volym C0027955) och i mantalslängderna.",
+  "jonas-persson-yxneberga": "Hans ålder och födelsesocken är inte funna. Vigselboken 1783 säger bara att han var dräng och hemmansbrukare i Yxneberga. Hagbys längd 1755 till 1797 för Yxneberga är inte läst för hans hushåll.",
+  "ulrica-asilander-1760": "Hennes föräldrar är inte funna. Namnet Asilander är ovanligt och kan höra till en präst eller en soldat. Dopen i Ljungby 1759 till 1760 är inte lästa efter henne.",
+  "truls-persson-1686": "Truls dog 1759 och var född omkring 1686, men Mortorps dopbok börjar först 1700. Fadern hette Per. I Mortorps by bodde en Per Nilsson 1688 (C0028221_00022), men inget säger att han är rätt man. Mantalslängder på Riksarkivet kan visa vem som hade gården före Truls.",
+  "botil-hakansdotter-1700": "Inget dop nämner Botil som Truls hustru. En vigsel från 1715 kan vara deras, men bläcket är så blekt att förnamnen inte går att läsa. Ett vant öga eller en bättre bild kan avgöra det.",
+  "kerstin-persdotter-mortorp": "Hon nämns bara som mor 1758 och 1763. Vigseln faller i luckan 1728 till 1758, då Mortorp saknar vigslar. Utan ålder eller hemby går det inte att skilja henne från andra med samma namn.",
+  "per-andersson-runtorp": "Det fanns två Per Andersson i Runtorp på 1720-talet, en unge och en gamle. Dopet 1727 säger inte vilken som är fadern. Mantalslängderna kan visa vilken gård var och en hade.",
+  "nils-persson-vastergarden": "Han dog troligen 1765, 73 år gammal, och är då född innan dopboken börjar 1700. Vigslar saknas 1728 till 1758, så hustrun är okänd. Dopen nämner inte modern.",
+  "pehr-nilsson-runtorp": "Alla dop i Mortorp 1754 till hösten 1756 är lästa utan träff. Han är alltså troligen född i en grannsocken, men ingen bok säger vilken. Flera socknar runt om har dopböcker från de åren som kan läsas en i taget.",
+  "truls-hakansson-runtorp": "Truls fick barn från 1702, så han är född före 1680 och finns inte i någon dopbok. En Håkan Nilsson i Runtorp begravdes 1702 (C0028221_00066) och kan vara fadern, men det är bara en gissning efter namn och by. Mantalslängder, jordeböcker och häradets domböcker från 1650 till 1700 är vägen vidare.",
+  "gertrud-jonsdotter-runtorp": "Hon nämns bara som mor. Vigseln med Olof faller i luckan 1728 till 1758 och hennes död är inte funnen. Därför saknas både ålder och hemby.",
+  "olof-nilsson-osterhult": "Vigseln omkring 1795 finns varken i Mortorp eller i Madesjö. Två pojkar i Mortorp passar i ålder: Olof från Kroxtorpsmåla 1763 (C0028235_00084) och Olof från Folkahylta 1762 (C0028235_00082). Ingen källa knyter någon av dem till Österhult, så han kan också komma utifrån.",
+  "per-jacobsson-osterhult": "Han är född omkring 1723, men dopen i Mortorp 1721 till 1725 och i Madesjö maj 1721 till april 1724 gav ingen träff. Det mesta i Madesjö är läst i översikt, så ett dop kan ha missats. Ett spår är att faddern 1746, Per Månsson, bodde i Tranetorp i Madesjö, där det också fanns en Jacob med familj (C0028117_00170). Något dop av en Per där är inte funnet.",
+  "kerstin-olofsdotter-osterhult": "Hon är bara känd genom dopet 1751. Vigseln omkring 1744 faller i luckan i Mortorp. Namnet är så vanligt att en ålder eller hemby behövs för att komma vidare.",
+  "per-otteskruv": "Dopet 1719 säger bara Per, och två bönder med det namnet bodde i Norra Otteskruv. Båda var döda när husförhöret börjar 1728, och där står två unga Per Persson. En bouppteckning eller mantalslängd som räknar upp barnen kan avgöra saken. Per Perssons änka var troligen Brita Månsdotter, som gifte om sig i maj 1722 (C0028158_00039).",
+  "olof-joransson-rasebo": "Ingen vigsel för honom syns bland Madesjös vigslar 1708 till 1724, men de är bara lästa i översikt och delvis svårlästa. Han försvinner ur husförhöret efter 1728 och hans ålder är inte känd. Fadern hette Jöran, mer säger källorna inte.",
+  "karin-rasebo": "Dopen nämner bara fadern, och husförhöret bara förnamnet Karin. Utan vigseln går det inte att få fram hennes efternamn."
  }
 }

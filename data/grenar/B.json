@@ -383,7 +383,7 @@
   },
   {
    "id": "anders-thunberg",
-   "namn": "Anders Thunberg",
+   "namn": "Anders Fredrik Thunberg",
    "kon": "M",
    "far": null,
    "mor": null,
@@ -392,7 +392,7 @@
    ],
    "yrke": "dräng",
    "status": "belagt",
-   "anm": "Kallas Anders Fredrik i vigselboken men Carl Fredrik i dödboken 1834 och i två längder. Födelsedagen, Stockholm och sonen visar att det är samma man. Var namnet Thunberg kommer från är inte känt.",
+   "anm": "Barnhusbarn från Allmänna barnhuset i Stockholm. Fosterson hos bonden Sven Nilsson, född 1776, och hustrun Anna Maria Andersdotter, född 1786, i Kölsebo i Ukna. Namnet Tunberg hade han redan på barnhuset, så det kommer inte från fosterföräldrarna.",
    "kallor": [
     {
      "typ": "Husförhörslängd",
@@ -456,6 +456,105 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
      "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
      "styrker": "Död, föräldrar, giftermålsdag och en son"
+    },
+    {
+     "typ": "Barnhusregister",
+     "ref": "Allmänna barnhuset, SE/SSA/0809A/D 2 CB/1",
+     "sida": "bokstaven T, pojkar, år 1808",
+     "bild": "A0024700_00060",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0024700_00060",
+     "lasning": "1808: Tunberg Anders Fredric, 135",
+     "styrker": "Barnhusets register över äldre barn. Namnet står på nummer 135 i rullan för 1808"
+    },
+    {
+     "typ": "Barnhusregister",
+     "ref": "Allmänna barnhuset, SE/SSA/0809A/D 2 FB/3",
+     "sida": "bokstaven T, serie 4, 1812 till 1813",
+     "bild": "A0024704_00088",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0024704_00088",
+     "lasning": "1812-13: Thunberg Anders Fredrik, 1965",
+     "styrker": "Barnhusets register över utlämnade barn. Utlämnad som nummer 1965"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ukna, SE/VALA/00397/A I/4",
+     "sida": "sida 268, Kölsebo",
+     "bild": "C0028930_00142",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028930_00142",
+     "lasning": "Fosterson And. Fr. Tunberg, Stockholm 1801 25/6. Antaget d. 21 Juli 1814. Barnhus Barn. Hos B. Sven Nilsson 1776 16/9, H. Anna M. Andersdotter 1786 6/3",
+     "styrker": "Födelsedag, födelseort, fosterföräldrar och ordet barnhusbarn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Ukna, SE/VALA/00397/A I/5",
+     "sida": "sida 364, Kölsebo",
+     "bild": "C0028931_00192",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028931_00192",
+     "lasning": "Fosterson And. Fred. Tunberg, Stockh 1801 25/6. Barnhus Barn. Utflyttad 1820, Eds Capell. Hos B. Sven Nilsson 1776 16/9",
+     "styrker": "Samma födelsedag och samma fosterföräldrar, och flytten till Eds kapell"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/14",
+     "sida": "sida 150, inflyttade 1824",
+     "bild": "C0029293_00158",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029293_00158",
+     "lasning": "Nov, nr 97: Dr. Anders Fr. Tunberg, Ukna, Edsätter",
+     "styrker": "Kom från Ukna till Västra Ed 1824"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/15",
+     "sida": "sida 138, Edsätter",
+     "bild": "C0029294_00147",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029294_00147",
+     "lasning": "Dr. Anders Fredrik Tunberg, Stockh. 01 25/6, Ukna 24, nr 97",
+     "styrker": "Födelsedag, födelseort och flyttår"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/15",
+     "sida": "sida 81, Hökedalen",
+     "bild": "C0029294_00090",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029294_00090",
+     "lasning": "Dr. Anders Thunberg, Stockholm 01 25/6, från Vikändan(?) 28",
+     "styrker": "Samma födelsedag och födelseort"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/17",
+     "sida": "sida 63, Hökedalen",
+     "bild": "C0029296_00072",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00072",
+     "lasning": "Dr. Anders Thunberg, Stockholm 1801 25/6, Ukna 1824, nr 97, till Eds Cap. 1829, 66",
+     "styrker": "Binder ihop flytten från Ukna 1824 med flytten till Eds kapell 1829"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/17",
+     "sida": "sida 171, utflyttade 1829",
+     "bild": "C0029296_00181",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00181",
+     "lasning": "26 Oct, nr 66: Dräng. And. Fredr. Tunberg, Hökdalen, Eds Capell",
+     "styrker": "Flytten till Östra Ed 1829"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Östra Ed, SE/VALA/00484/A I/8",
+     "sida": "sida 179, Skrutviken",
+     "bild": "C0029460_00188",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029460_00188",
+     "lasning": "D. Anders Fredric Tunberg, Stockholm 1801 25/6, Ed 1829, besked 21",
+     "styrker": "Samma födelsedag i Eds kapell, som är Östra Ed"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Östra Ed, SE/VALA/00484/A I/8",
+     "sida": "sida 200, utflyttade 1830",
+     "bild": "C0029460_00204",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029460_00204",
+     "lasning": "29 Nov, nr 65: Dr Anders Fredric Tunberg, Skrutviken, till Ed",
+     "styrker": "Lämnade Eds kapell i november 1830, strax före Lofta 1831"
     }
    ],
    "uppgifter": [
@@ -514,6 +613,48 @@
      "ar": 1837,
      "ort": "Segersgärde, Lofta",
      "kalla": "Lofta, SE/VALA/00231/A I/12"
+    },
+    {
+     "typ": "mer",
+     "text": "Inskriven på Allmänna barnhuset 1808 som nummer 135",
+     "ar": 1808,
+     "ort": "Allmänna barnhuset, Stockholm",
+     "kalla": "Allmänna barnhuset, SE/SSA/0809A/D 2 CB/1"
+    },
+    {
+     "typ": "mer",
+     "text": "Utlämnad från barnhuset 1812 till 1813 som nummer 1965",
+     "ar": 1813,
+     "ort": "Allmänna barnhuset, Stockholm",
+     "kalla": "Allmänna barnhuset, SE/SSA/0809A/D 2 FB/3"
+    },
+    {
+     "typ": "bodde",
+     "text": "fosterson, omkring 1813 till 1820",
+     "ar": 1814,
+     "ort": "Kölsebo, Ukna",
+     "kalla": "Ukna, SE/VALA/00397/A I/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1824 till 1825",
+     "ar": 1824,
+     "ort": "Edsätter, Västra Ed",
+     "kalla": "Västra Ed, SE/VALA/00444/A I/15"
+    },
+    {
+     "typ": "bodde",
+     "text": "1828 till oktober 1829",
+     "ar": 1828,
+     "ort": "Hökedalen, Västra Ed",
+     "kalla": "Västra Ed, SE/VALA/00444/A I/17"
+    },
+    {
+     "typ": "bodde",
+     "text": "november 1829 till november 1830",
+     "ar": 1829,
+     "ort": "Skrutviken, Östra Ed",
+     "kalla": "Östra Ed, SE/VALA/00484/A I/8"
     }
    ]
   },
@@ -528,7 +669,7 @@
    ],
    "yrke": "piga",
    "status": "belagt",
-   "anm": "Födelsedagen kommer från dödboken och är svårläst. Hon dog 22 år gammal.",
+   "anm": "Dopet 1812 är inte funnet. Födelsedagen i dödsnotisen är svår att läsa och kan vara 11 januari 1812.",
    "kallor": [
     {
      "typ": "Dödbok",
@@ -583,6 +724,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00192",
      "lasning": "Maji 13: 13. Pig. Anna Cajsa Lomberg, från Stenbrovad, till Loftahammar",
      "styrker": "Flytten till Loftahammar ett år före sonens födelse"
+    },
+    {
+     "typ": "Flyttningslängd",
+     "ref": "Västra Ed, SE/VALA/00444/A I/17",
+     "sida": "sida 171, utflyttade 1829",
+     "bild": "C0029296_00181",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029296_00181",
+     "lasning": "26 Oct, nr 78: Pig. Anna Cajsa Lomberg, Wråka, Lofta",
+     "styrker": "Flytten från Västra Ed till Lofta 1829, som Lofta också skriver"
     }
    ],
    "uppgifter": [
@@ -641,6 +791,13 @@
      "ar": 1834,
      "ort": "Bågvik, Loftahammar",
      "kalla": "Loftahammar, SE/VALA/00232/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "till oktober 1829",
+     "ar": 1829,
+     "ort": "Wråka, Västra Ed",
+     "kalla": "Västra Ed, SE/VALA/00444/A I/17"
     }
    ]
   },
@@ -653,7 +810,7 @@
    "makar": [],
    "yrke": "sergeant",
    "status": "troligt",
-   "anm": "Bara känd från dotterns dödsnotis. Förnamn och regemente saknas.",
+   "anm": "Dotterns dödsnotis kallar fadern sergeant Lomberg. En sergeant med det namnet bodde i Aleglo i Loftahammar 1814 till 1816, och han är den enda vi har hittat, men ingen källa säger att det är samma man.",
    "kallor": [
     {
      "typ": "Dödbok",
@@ -663,9 +820,42 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028052_00232",
      "lasning": "November 11, Bågvik: Anna Cajsa Lomberg. Dotter af Sergeanten Lomberg och Pigan Cajsa Rabb; född 11(?)/1 1812; Gift 1833 den 4 Aug med Dräng. Carl Fredric Thunberg fr. Winö. Begr. den 16 och efterlemnat 1 Son. Ålder 22",
      "styrker": "Död, föräldrar, giftermålsdag och en son"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Loftahammar, SE/VALA/00232/A I/5",
+     "sida": "sida 8, Aleglo",
+     "bild": "C0028033_00010",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028033_00010",
+     "lasning": "Sergeant Hr Lomberg, Loftahr 1789 [små siffror, kanske 11/3]",
+     "styrker": "En sergeant med rätt namn i rätt socken, född 1789"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Loftahammar, SE/VALA/00232/A I/3",
+     "sida": "sida 6, Aleglo",
+     "bild": "C0028031_00009",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0028031_00009",
+     "lasning": "Contor. Em. Longberg(?) 23, hos controllör L. Rydström",
+     "styrker": "Möjligen samma man före sergeantstiden. Åldern stämmer med 1789"
     }
    ],
-   "uppgifter": []
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "kanske 1789, om han är sergeanten i Aleglo",
+     "ar": 1789,
+     "ort": "Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/A I/5"
+    },
+    {
+     "typ": "bodde",
+     "text": "någon gång 1814 till 1816, om det är samma man",
+     "ar": 1814,
+     "ort": "Aleglo, Loftahammar",
+     "kalla": "Loftahammar, SE/VALA/00232/A I/5"
+    }
+   ]
   },
   {
    "id": "cajsa-rabb",
@@ -694,14 +884,14 @@
    "id": "johan-fredrik-andersson-golpan",
    "namn": "Johan Fredrik Andersson",
    "kon": "M",
-   "far": null,
-   "mor": null,
+   "far": "anders-sunesson-1759",
+   "mor": "catharina-nilsdotter-1781",
    "makar": [
     "lovisa-andersdotter-1824"
    ],
    "yrke": "dräng",
    "status": "belagt",
-   "anm": "Bara känd från dotterns födelsepost.",
+   "anm": "Kallades bara Johan som barn. Fadern dog 1827, och han växte upp hos modern i Vimmerby. I februari 1844 flyttade han till Solhult i Frödinge och gifte sig där samma vår. Från juli 1854 skrevs han som frånvarande, troligen i Stockholm. Sönerna Anders Johan, född 1844, och Nils Peter, född 1849, föddes i Frödinge.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -711,15 +901,163 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029360_00074",
      "lasning": "59. Maria Sophia från Gölpa, född 17, döpt 23 October 1853. Föräldrar Gifta drängen Johan Fredric Andersson o. H. Lovisa Andersdotter, moderns ålder 29",
      "styrker": "Nämns som far när Maria Sophia Johansdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västrum, SE/VALA/00454/A I/13",
+     "sida": "sida 197, Gölpa pappersbruk",
+     "bild": "C0029344_00212",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029344_00212",
+     "lasning": "Gifta Drängen Joh. Fredric Andsson, f. 11/11 22 Vimby. H. Lovisa Andersd. 17/12 23 Frödinge. S. Anders Johan 25/5(?) 44 Frödinge. S. Nils Peter 6/9 49 Frödinge. D. Maria Sofia 17/10 53 Vrum, döpt 23/10 53. Afvikit från Hn och Barn. Tros vara i Stockholm sedan Julii 1854",
+     "styrker": "Hela familjen med dotterns födelsedag och dopdag, och hans egen födelsedag och födelseort"
+    },
+    {
+     "typ": "Inflyttningslängd",
+     "ref": "Frödinge, SE/VALA/00088/B I/1",
+     "sida": "sida 23, inflyttade 1844",
+     "bild": "C0027010_00020",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027010_00020",
+     "lasning": "Februari 18, nr 2: Drängen Johan Fred Andersson, Wimmerby, Solhult",
+     "styrker": "Kom från Vimmerby tre månader före vigseln"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/8",
+     "sida": "Solhult",
+     "bild": "C0026997_00201",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026997_00201",
+     "lasning": "Dr. Johan Fredric Andersson, Wimby 1822 11/11, från Wimby 44 18/2",
+     "styrker": "Samma födelsedag och samma flytt från Vimmerby"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/4",
+     "sida": "1844 nr 4",
+     "bild": "C0027015_00117",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027015_00117",
+     "lasning": "Maj 18: Joh. Fred. Andersson, Brudgummen Dräng från Solhult. Lyst första gången d. 14 Apr. 1844, 22. Lovisa Andersdr, Bruden Piga från Hvenaholm under Flugenäs, 21",
+     "styrker": "Vigseln med Lovisa Andersdotter 18 maj 1844"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/8",
+     "sida": "Hvenaholm under Flugenäs",
+     "bild": "C0026997_00091",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026997_00091",
+     "lasning": "Enk. Lena Cajsa Andersdotter, Blackst. 1784 4/12. Arbetsk. Joh. Fredr. Andersf., Wby 22 11/11, från Solhult 44. Hust. Lovisa Andersdr, Fröd 23 17/12, till Skråphem 45",
+     "styrker": "Bor med hustrun hos hennes mor i Hvenaholm 1844 till 1845"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Frödinge, SE/VALA/00088/C I/4",
+     "sida": "sida 8, 1844",
+     "bild": "C0027015_00012",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027015_00012",
+     "lasning": "Föräldr. Drängen Johan Andersson och Hust Lovisa Andersdotter, 21. Faddr. Petter Månsson i Solhult, Hust Inga Gust. Mosesdr i Lindkullen",
+     "styrker": "Sonen Anders Johans födelse 1844"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5",
+     "sida": "sida 649, landsförsamlingen 1822 nr 60",
+     "bild": "C0029040_00365",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00365",
+     "lasning": "Johan, 7/11, 11/11. Föräldr: Torp. Anders Sunesson och H. Cath: Nilsdr i Stormen under Qvafhult, 46(?). Dopvittnen Bond. Samuel Jonsson i Ingelstorp, Dr Jonas Samuelsson ibidem, Hustrun Anna Andersdr i Qvafhult(?), Pigan Eva Samuelsdotter Ingelstorp",
+     "styrker": "Döpt 11 november, den dag som husförhörslängderna senare skriver som hans födelsedag. Visar föräldrarna"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/9",
+     "sida": "sida 9, Bredshult",
+     "bild": "C0029054_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029054_00016",
+     "lasning": "Enkan Karin Nilsdotter, Wby 1781 25/3. D. Anna Lisa, Do 1813 4/3. S. Anders, Do 16 8/8. S. Johan, Do 22 11/11",
+     "styrker": "Johan född 11/11 1822 i Vimmerby, samma dag som Johan Fredrik har i Frödinge och Västrum"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/10",
+     "sida": "sida 9, Bredshult",
+     "bild": "C0029055_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029055_00016",
+     "lasning": "Inh. Enk. Carin Nilsdr, Wby 1781 25/3(?), Fattighuset. D. Anna Lisa, Wby 1813 4/3. S. Anders Peter, Wby 1816 8/8. S. Johan, Wby 1822 11/11, Fattighuset hos modren",
+     "styrker": "Samma dag igen, och att han flyttade till fattighuset hos modern"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/10",
+     "sida": "sida 226, Fattigstugan",
+     "bild": "C0029055_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029055_00232",
+     "lasning": "Enkan Carin Nilsdr, Wby 1781, 25[oläsligt], från Bredshult 30, sida 9, död 35 28/3. Son Johan Andersson, Ibm 1822 [ändrad dag]/11, till Lönberga(?) 35",
+     "styrker": "Här kallas han Johan Andersson, i Fattigstugan med modern Carin Nilsdotter"
+    },
+    {
+     "typ": "Utflyttningslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/B I/1",
+     "sida": "utflyttade 1844",
+     "bild": "A0010433_00072",
+     "url": "https://sok.riksarkivet.se/bildvisning/A0010433_00072",
+     "lasning": "18/2: Dr. Joh. Fredr. Andersson, Land. Fattighus, Frödinge",
+     "styrker": "Han flyttade från landsförsamlingens fattighus till Frödinge samma dag som Frödinge skriver att han kom. Det binder ihop pojken i Fattigstugan med drängen i Solhult"
     }
    ],
    "uppgifter": [
     {
+     "typ": "född",
+     "text": "7 november 1822, döpt 11 november",
+     "ar": 1822,
+     "ort": "Stormen under Qvafhult, Vimmerby",
+     "kalla": "Vimmerby, SE/VALA/00419/C I/5"
+    },
+    {
      "typ": "bodde",
-     "text": "1853",
+     "text": "1827 till 1830, med modern",
+     "ar": 1827,
+     "ort": "Bredshult, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1830 till 1835, med modern",
+     "ar": 1830,
+     "ort": "Fattigstugan, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/10"
+    },
+    {
+     "typ": "bodde",
+     "text": "februari till maj 1844",
+     "ar": 1844,
+     "ort": "Solhult, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/8"
+    },
+    {
+     "typ": "gift",
+     "text": "18 maj 1844 med Lovisa Andersdotter",
+     "ar": 1844,
+     "ort": "Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/C I/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1844 till 1845",
+     "ar": 1844,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/8"
+    },
+    {
+     "typ": "bodde",
+     "text": "1853 till 1854",
      "ar": 1853,
      "ort": "Gölpan, Västrum",
-     "kalla": "Västrum, SE/VALA/00454/C I/4"
+     "kalla": "Västrum, SE/VALA/00454/A I/13"
+    },
+    {
+     "typ": "mer",
+     "text": "Frånvarande sedan juli 1854, troddes vara i Stockholm",
+     "ar": 1854,
+     "ort": "Västrum",
+     "kalla": "Västrum, SE/VALA/00454/A I/13"
     }
    ]
   },
@@ -727,14 +1065,14 @@
    "id": "lovisa-andersdotter-1824",
    "namn": "Lovisa Andersdotter",
    "kon": "K",
-   "far": null,
-   "mor": null,
+   "far": "anders-nilsson-1784",
+   "mor": "lena-cajsa-andersdotter-1784",
    "makar": [
     "johan-fredrik-andersson-golpan"
    ],
    "yrke": "",
    "status": "belagt",
-   "anm": "Bara känd från dotterns födelsepost. Födelseåret är räknat från åldern 29 år 1853.",
+   "anm": "Åldern 29 år 1853 ger 1824, men dopboken har december 1823. Efter 1854 bodde hon med barnen vid Åldersbäck i Västrum.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -744,22 +1082,676 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029360_00074",
      "lasning": "59. Maria Sophia från Gölpa, född 17, döpt 23 October 1853. Föräldrar Gifta drängen Johan Fredric Andersson o. H. Lovisa Andersdotter, moderns ålder 29",
      "styrker": "Nämns som mor när Maria Sophia Johansdotter föddes"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Västrum, SE/VALA/00454/A I/13",
+     "sida": "sida 197, Gölpa pappersbruk",
+     "bild": "C0029344_00212",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029344_00212",
+     "lasning": "Gifta Drängen Joh. Fredric Andsson, f. 11/11 22 Vimby. H. Lovisa Andersd. 17/12 23 Frödinge. S. Anders Johan 25/5(?) 44 Frödinge. S. Nils Peter 6/9 49 Frödinge. D. Maria Sofia 17/10 53 Vrum, döpt 23/10 53. Afvikit från Hn och Barn. Tros vara i Stockholm sedan Julii 1854",
+     "styrker": "Hennes födelsedag och födelsesocken"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 104, 1823",
+     "bild": "C0027014_00059",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00059",
+     "lasning": "1823 d. 17 Dec. föddes och d. 21 döptes Lovisa fr. Hvenaholm under Flugenäs. Föräldr. T. And. Nilsson, H. Lena Cajsa Andersdr, 39",
+     "styrker": "Föräldrarna. Dagen, socknen och torpet stämmer med längden i Västrum och med vigseln"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/4",
+     "sida": "1844 nr 4",
+     "bild": "C0027015_00117",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027015_00117",
+     "lasning": "Maj 18: Joh. Fred. Andersson, Brudgummen Dräng från Solhult. Lyst första gången d. 14 Apr. 1844, 22. Lovisa Andersdr, Bruden Piga från Hvenaholm under Flugenäs, 21",
+     "styrker": "Bruden kom från samma torp, Hvenaholm"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/5",
+     "sida": "sida 45, Hvenaholm",
+     "bild": "C0026994_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026994_00055",
+     "lasning": "Lovisa, Fröd 1823 17/12, hos Anders Nilsson och H. Lena Cajsa Andersdr",
+     "styrker": "Dotter i hushållet"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/8",
+     "sida": "Hvenaholm under Flugenäs",
+     "bild": "C0026997_00091",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026997_00091",
+     "lasning": "Enk. Lena Cajsa Andersdotter, Blackst. 1784 4/12. Arbetsk. Joh. Fredr. Andersf., Wby 22 11/11, från Solhult 44. Hust. Lovisa Andersdr, Fröd 23 17/12, till Skråphem 45",
+     "styrker": "Bor som gift hos modern i Hvenaholm"
     }
    ],
    "uppgifter": [
     {
      "typ": "född",
-     "text": "omkring 1824",
-     "ar": 1824,
-     "ort": "",
-     "kalla": "Västrum, SE/VALA/00454/C I/4"
+     "text": "17 december 1823, döpt 21 december",
+     "ar": 1823,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/C I/3"
+    },
+    {
+     "typ": "gift",
+     "text": "18 maj 1844 med Johan Fredrik Andersson",
+     "ar": 1844,
+     "ort": "Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/C I/4"
     },
     {
      "typ": "bodde",
-     "text": "1853",
+     "text": "1844 till 1845",
+     "ar": 1844,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/8"
+    },
+    {
+     "typ": "bodde",
+     "text": "1853 till 1854",
      "ar": 1853,
      "ort": "Gölpan, Västrum",
-     "kalla": "Västrum, SE/VALA/00454/C I/4"
+     "kalla": "Västrum, SE/VALA/00454/A I/13"
+    },
+    {
+     "typ": "bodde",
+     "text": "efter 1854 med barnen",
+     "ar": 1854,
+     "ort": "Åldersbäck, Västrum",
+     "kalla": "Västrum, SE/VALA/00454/A I/13"
+    }
+   ]
+  },
+  {
+   "id": "anders-nilsson-1784",
+   "namn": "Anders Nilsson",
+   "kon": "M",
+   "far": "nils-torstensson-1758",
+   "mor": "gunnilla-jonsdotter",
+   "makar": [
+    "lena-cajsa-andersdotter-1784"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Föräldrarna gifte sig fem veckor efter hans födelse. Torpare i Hvenaholm under Flugenäs. Dog när dottern Lovisa var ett år.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 202 till 203, januari 1784",
+     "bild": "C0027987_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00103",
+     "lasning": "Anders Jaen, 7. 9. æt. matr. 30. Oächta. Pigans i Töfverum Gunnila Jönsdrs Son. Fader til barnet angafs drängen Nils Torstensson ibm",
+     "styrker": "Dagen 7 januari 1784 och båda föräldrarna, samma som i dödboken i Frödinge"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 339, februari 1825",
+     "bild": "C0027014_00164",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00164",
+     "lasning": "Anders Nilsson, 9, begr. 13. Torpare från Hvenaholm under Flugenäs. Född i Böllerum af Locknewi Socken den 7. Jan. 1784. Föräldr Torparen Nils Torstensson och Modren i lifstiden Gunnilla Jönsdotter från Åkroken under Flugenäs. Gift med Pigan Lena Cajsa Andersdotter i Hvenaholm. Med henne 7 barn, 6 flickor och 1 gosse, som alla ännu lefva. Slag, 41, Gift",
+     "styrker": "Födelsedag, födelseby, föräldrar, hustru och antal barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/5",
+     "sida": "sida 45, Hvenaholm",
+     "bild": "C0026994_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026994_00055",
+     "lasning": "Anders Nilsson, Locknevi 1784 7/1, död 1825 9/2. H. Lena Cajsa Andersdr, Blackst. 1784 4/12. Dottr. Anna Stina 1809, Lena Lotta 1814 2/3, Carolina 1816 25/6, Son Carl Gustaf 1818 6/12, Lovisa Fröd 1823 17/12",
+     "styrker": "Samma födelsedag och dödsdag, och hela hushållet"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 104, 1823",
+     "bild": "C0027014_00059",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00059",
+     "lasning": "Föräldr. T. And. Nilsson, H. Lena Cajsa Andersdr, 39",
+     "styrker": "Far till Lovisa"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "7 januari 1784, döpt 9 januari",
+     "ar": 1784,
+     "ort": "Töfverum, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1820 till 1825",
+     "ar": 1820,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/5"
+    },
+    {
+     "typ": "död",
+     "text": "9 februari 1825 av slag, begravd 13 februari",
+     "ar": 1825,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/C I/3"
+    }
+   ]
+  },
+  {
+   "id": "lena-cajsa-andersdotter-1784",
+   "namn": "Lena Cajsa Andersdotter",
+   "kon": "K",
+   "far": "anders-ottosson-skuttersta",
+   "mor": "sara-nilsdotter-skuttersta",
+   "makar": [
+    "anders-nilsson-1784"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Änka från 1825. Bodde kvar i Hvenaholm och levde ännu 1847.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Blackstad, SE/VALA/00035/C/2",
+     "sida": "sida 142, december 1784",
+     "bild": "C0026756_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026756_00075",
+     "lasning": "Lena Caisa, 4. 5. Anders Ottosons och Hust. Sara Nilsdrs dotter i Skuttersta. Faddr. Anders Pehrsson och Johan Andersson ibm. dr. Eric Jonsson ibm. Hust. Anna Ericsdr. Hust. Maija Ericsdr. Pig. Caisa Nilsdr ibm",
+     "styrker": "Samma dag, namn och socken som längden i Frödinge. Visar föräldrarna och byn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/5",
+     "sida": "sida 45, Hvenaholm",
+     "bild": "C0026994_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026994_00055",
+     "lasning": "Anders Nilsson, Locknevi 1784 7/1, död 1825 9/2. H. Lena Cajsa Andersdr, Blackst. 1784 4/12. Dottr. Anna Stina 1809, Lena Lotta 1814 2/3, Carolina 1816 25/6, Son Carl Gustaf 1818 6/12, Lovisa Fröd 1823 17/12",
+     "styrker": "Födelsedag, födelsesocken, man och barn"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/8",
+     "sida": "Hvenaholm under Flugenäs",
+     "bild": "C0026997_00091",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026997_00091",
+     "lasning": "Enk. Lena Cajsa Andersdotter, Blackst. 1784 4/12. Arbetsk. Joh. Fredr. Andersf., Wby 22 11/11, från Solhult 44. Hust. Lovisa Andersdr, Fröd 23 17/12, till Skråphem 45",
+     "styrker": "Änka i Hvenaholm. Dottern Lovisa och mågen bor hos henne"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 339, februari 1825",
+     "bild": "C0027014_00164",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00164",
+     "lasning": "Anders Nilsson, 9, begr. 13. Torpare från Hvenaholm under Flugenäs. Född i Böllerum af Locknewi Socken den 7. Jan. 1784. Föräldr Torparen Nils Torstensson och Modren i lifstiden Gunnilla Jönsdotter från Åkroken under Flugenäs. Gift med Pigan Lena Cajsa Andersdotter i Hvenaholm. Med henne 7 barn, 6 flickor och 1 gosse, som alla ännu lefva. Slag, 41, Gift",
+     "styrker": "Hustru till Anders Nilsson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "4 december 1784, döpt 5 december",
+     "ar": 1784,
+     "ort": "Skuttersta, Blackstad",
+     "kalla": "Blackstad, SE/VALA/00035/C/2"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1820 till 1847",
+     "ar": 1820,
+     "ort": "Hvenaholm under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/8"
+    }
+   ]
+  },
+  {
+   "id": "nils-torstensson-1758",
+   "namn": "Nils Torstensson",
+   "kon": "M",
+   "far": "torsten-hansson-rafshult",
+   "mor": "lisken-svensdotter-rafshult",
+   "makar": [
+    "gunnilla-jonsdotter"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Stalldräng vid Töfverum i Locknevi när han gifte sig, och senare torpare i Åkroken, granntorpet till Hvenaholm. Änkling på 1820-talet.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 339, februari 1825",
+     "bild": "C0027014_00164",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00164",
+     "lasning": "Anders Nilsson, 9, begr. 13. Torpare från Hvenaholm under Flugenäs. Född i Böllerum af Locknewi Socken den 7. Jan. 1784. Föräldr Torparen Nils Torstensson och Modren i lifstiden Gunnilla Jönsdotter från Åkroken under Flugenäs. Gift med Pigan Lena Cajsa Andersdotter i Hvenaholm. Med henne 7 barn, 6 flickor och 1 gosse, som alla ännu lefva. Slag, 41, Gift",
+     "styrker": "Far till Anders Nilsson, torpare i Åkroken"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Frödinge, SE/VALA/00088/A I/5",
+     "sida": "sida 45, Åkroken",
+     "bild": "C0026994_00055",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026994_00055",
+     "lasning": "Enkl. Nils Torstensson, Locknevi 1758 2/3. Flick. Maja Lisa Andersdr, Fröd 1811 2/7",
+     "styrker": "Födelsedag och födelsesocken. Sondottern Maja Lisa bor hos honom"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 69, 1758 nr 11",
+     "bild": "C0027987_00036",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00036",
+     "lasning": "Nils, Mars 2. 12. Torsten Hanssons och H. Lisken Svens Drs barn i Rafshult. Wittnen Nils Svensson i Wiken(?), Sven Knutsson(?) ib., Jacob [oläsligt] i Wästerhult(?), Pigan Greta i Rafshult",
+     "styrker": "Samma födelsedag och socken som längden i Frödinge. Visar föräldrarna och byn"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "1784 nr 1, mitt emot sida 263",
+     "bild": "C0027987_00133",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00133",
+     "lasning": "Stalldrängen wid Töfverum Nils Torstensson och Pigan därstädes Gunnila Jönsdotter wigde d. 15 Februarii",
+     "styrker": "Vigseln med Gunnilla Jönsdotter"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 202 till 203, januari 1784",
+     "bild": "C0027987_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00103",
+     "lasning": "Anders Jaen, 7. 9. æt. matr. 30. Oächta. Pigans i Töfverum Gunnila Jönsdrs Son. Fader til barnet angafs drängen Nils Torstensson ibm",
+     "styrker": "Far till Anders"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "2 mars 1758, döpt 12 mars",
+     "ar": 1758,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "15 februari 1784 med Gunnilla Jönsdotter",
+     "ar": 1784,
+     "ort": "Töfverum, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1784, stalldräng",
+     "ar": 1784,
+     "ort": "Töfverum, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "omkring 1820 till 1826",
+     "ar": 1820,
+     "ort": "Åkroken under Flugenäs, Frödinge",
+     "kalla": "Frödinge, SE/VALA/00088/A I/5"
+    }
+   ]
+  },
+  {
+   "id": "gunnilla-jonsdotter",
+   "namn": "Gunnilla Jönsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "nils-torstensson-1758"
+   ],
+   "yrke": "piga",
+   "status": "belagt",
+   "anm": "Piga i Töfverum när sonen Anders föddes. Prästen skrev att hon var 30 år i januari 1784, alltså född omkring 1754. Död före februari 1825, eftersom sonens dödsnotis kallar henne modern i livstiden.",
+   "kallor": [
+    {
+     "typ": "Dödbok",
+     "ref": "Frödinge, SE/VALA/00088/C I/3",
+     "sida": "sida 339, februari 1825",
+     "bild": "C0027014_00164",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027014_00164",
+     "lasning": "Anders Nilsson, 9, begr. 13. Torpare från Hvenaholm under Flugenäs. Född i Böllerum af Locknewi Socken den 7. Jan. 1784. Föräldr Torparen Nils Torstensson och Modren i lifstiden Gunnilla Jönsdotter från Åkroken under Flugenäs. Gift med Pigan Lena Cajsa Andersdotter i Hvenaholm. Med henne 7 barn, 6 flickor och 1 gosse, som alla ännu lefva. Slag, 41, Gift",
+     "styrker": "Mor till Anders Nilsson"
+    },
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 202 till 203, januari 1784",
+     "bild": "C0027987_00103",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00103",
+     "lasning": "Anders Jaen, 7. 9. æt. matr. 30. Oächta. Pigans i Töfverum Gunnila Jönsdrs Son. Fader til barnet angafs drängen Nils Torstensson ibm",
+     "styrker": "Mor till Anders, 30 år gammal, piga i Töfverum"
+    },
+    {
+     "typ": "Vigselbok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "1784 nr 1, mitt emot sida 263",
+     "bild": "C0027987_00133",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00133",
+     "lasning": "Stalldrängen wid Töfverum Nils Torstensson och Pigan därstädes Gunnila Jönsdotter wigde d. 15 Februarii",
+     "styrker": "Vigseln med Nils Torstensson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "omkring 1754, räknat från åldern 30 år i januari 1784",
+     "ar": 1754,
+     "ort": "",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1784, piga",
+     "ar": 1784,
+     "ort": "Töfverum, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    },
+    {
+     "typ": "gift",
+     "text": "15 februari 1784 med Nils Torstensson",
+     "ar": 1784,
+     "ort": "Töfverum, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    }
+   ]
+  },
+  {
+   "id": "torsten-hansson-rafshult",
+   "namn": "Torsten Hansson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "lisken-svensdotter-rafshult"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Känd från sonen Nils dop 1758. Ålder och yrke står inte där.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 69, 1758 nr 11",
+     "bild": "C0027987_00036",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00036",
+     "lasning": "Nils, Mars 2. 12. Torsten Hanssons och H. Lisken Svens Drs barn i Rafshult. Wittnen Nils Svensson i Wiken(?), Sven Knutsson(?) ib., Jacob [oläsligt] i Wästerhult(?), Pigan Greta i Rafshult",
+     "styrker": "Far till Nils, bosatt i Rafshult"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1758, då sonen Nils föddes",
+     "ar": 1758,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    }
+   ]
+  },
+  {
+   "id": "lisken-svensdotter-rafshult",
+   "namn": "Lisken Svensdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "torsten-hansson-rafshult"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Lisken är en gammal form av Elisabet. Känd från sonen Nils dop 1758.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Locknevi, SE/VALA/00230/C/4",
+     "sida": "sida 69, 1758 nr 11",
+     "bild": "C0027987_00036",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0027987_00036",
+     "lasning": "Nils, Mars 2. 12. Torsten Hanssons och H. Lisken Svens Drs barn i Rafshult. Wittnen Nils Svensson i Wiken(?), Sven Knutsson(?) ib., Jacob [oläsligt] i Wästerhult(?), Pigan Greta i Rafshult",
+     "styrker": "Mor till Nils, hustru till Torsten Hansson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1758, då sonen Nils föddes",
+     "ar": 1758,
+     "ort": "Rafshult, Locknevi",
+     "kalla": "Locknevi, SE/VALA/00230/C/4"
+    }
+   ]
+  },
+  {
+   "id": "anders-ottosson-skuttersta",
+   "namn": "Anders Ottosson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "sara-nilsdotter-skuttersta"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Känd från dottern Lena Cajsas dop 1784. Ålder och yrke står inte där.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Blackstad, SE/VALA/00035/C/2",
+     "sida": "sida 142, december 1784",
+     "bild": "C0026756_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026756_00075",
+     "lasning": "Lena Caisa, 4. 5. Anders Ottosons och Hust. Sara Nilsdrs dotter i Skuttersta. Faddr. Anders Pehrsson och Johan Andersson ibm. dr. Eric Jonsson ibm. Hust. Anna Ericsdr. Hust. Maija Ericsdr. Pig. Caisa Nilsdr ibm",
+     "styrker": "Far till Lena Cajsa, bosatt i Skuttersta"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1784, då dottern Lena Cajsa föddes",
+     "ar": 1784,
+     "ort": "Skuttersta, Blackstad",
+     "kalla": "Blackstad, SE/VALA/00035/C/2"
+    }
+   ]
+  },
+  {
+   "id": "sara-nilsdotter-skuttersta",
+   "namn": "Sara Nilsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-ottosson-skuttersta"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Känd från dottern Lena Cajsas dop 1784.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Blackstad, SE/VALA/00035/C/2",
+     "sida": "sida 142, december 1784",
+     "bild": "C0026756_00075",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0026756_00075",
+     "lasning": "Lena Caisa, 4. 5. Anders Ottosons och Hust. Sara Nilsdrs dotter i Skuttersta. Faddr. Anders Pehrsson och Johan Andersson ibm. dr. Eric Jonsson ibm. Hust. Anna Ericsdr. Hust. Maija Ericsdr. Pig. Caisa Nilsdr ibm",
+     "styrker": "Mor till Lena Cajsa, hustru till Anders Ottosson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "levde",
+     "text": "1784, då dottern Lena Cajsa föddes",
+     "ar": 1784,
+     "ort": "Skuttersta, Blackstad",
+     "kalla": "Blackstad, SE/VALA/00035/C/2"
+    }
+   ]
+  },
+  {
+   "id": "anders-sunesson-1759",
+   "namn": "Anders Sunesson",
+   "kon": "M",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "catharina-nilsdotter-1781"
+   ],
+   "yrke": "torpare",
+   "status": "belagt",
+   "anm": "Torpare i Stormen under Qvafhult. Kom från Hvena 1810 och gifte sig 1813, enligt husförhörslängden.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5",
+     "sida": "sida 649, landsförsamlingen 1822 nr 60",
+     "bild": "C0029040_00365",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00365",
+     "lasning": "Johan, 7/11, 11/11. Föräldr: Torp. Anders Sunesson och H. Cath: Nilsdr i Stormen under Qvafhult, 46(?). Dopvittnen Bond. Samuel Jonsson i Ingelstorp, Dr Jonas Samuelsson ibidem, Hustrun Anna Andersdr i Qvafhult(?), Pigan Eva Samuelsdotter Ingelstorp",
+     "styrker": "Far till Johan, torpare i Stormen"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/9",
+     "sida": "sida 103, Stormen under Qvafhult",
+     "bild": "C0029054_00110",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029054_00110",
+     "lasning": "T. Anders Sunesson, [oläslig socken] 1759, fr. Hvena 1810, wigde 1813, ofärdig, död 1827 17/6. H. Karin Nilsdr, Wby 1781(?) 25/3. D. Karin(?), Wby 1799. D. Anna Lisa, Wby 1813. S. Anders, Wby 16. S. Johan, Wby 1822 [ändrad dag]/11. De yngsta till sida 9, 1827",
+     "styrker": "Födelseår, flytten från Hvena, vigselår, dödsdag, hustru och barn"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "1759, födelsesocknen går inte att läsa",
+     "ar": 1759,
+     "ort": "",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "gift",
+     "text": "1813, enligt husförhörslängden",
+     "ar": 1813,
+     "ort": "",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1822 till 1827",
+     "ar": 1822,
+     "ort": "Stormen under Qvafhult, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "död",
+     "text": "17 juni 1827",
+     "ar": 1827,
+     "ort": "Stormen under Qvafhult, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    }
+   ]
+  },
+  {
+   "id": "catharina-nilsdotter-1781",
+   "namn": "Catharina Nilsdotter",
+   "kon": "K",
+   "far": null,
+   "mor": null,
+   "makar": [
+    "anders-sunesson-1759"
+   ],
+   "yrke": null,
+   "status": "belagt",
+   "anm": "Kallas också Karin och Carin. Som änka bodde hon först i Bredshult och från 1830 i Fattigstugan.",
+   "kallor": [
+    {
+     "typ": "Födelsebok",
+     "ref": "Vimmerby, SE/VALA/00419/C I/5",
+     "sida": "sida 649, landsförsamlingen 1822 nr 60",
+     "bild": "C0029040_00365",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029040_00365",
+     "lasning": "Johan, 7/11, 11/11. Föräldr: Torp. Anders Sunesson och H. Cath: Nilsdr i Stormen under Qvafhult, 46(?). Dopvittnen Bond. Samuel Jonsson i Ingelstorp, Dr Jonas Samuelsson ibidem, Hustrun Anna Andersdr i Qvafhult(?), Pigan Eva Samuelsdotter Ingelstorp",
+     "styrker": "Mor till Johan"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/9",
+     "sida": "sida 103, Stormen under Qvafhult",
+     "bild": "C0029054_00110",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029054_00110",
+     "lasning": "T. Anders Sunesson, [oläslig socken] 1759, fr. Hvena 1810, wigde 1813, ofärdig, död 1827 17/6. H. Karin Nilsdr, Wby 1781(?) 25/3. D. Karin(?), Wby 1799. D. Anna Lisa, Wby 1813. S. Anders, Wby 16. S. Johan, Wby 1822 [ändrad dag]/11. De yngsta till sida 9, 1827",
+     "styrker": "Hustru till Anders Sunesson"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/9",
+     "sida": "sida 9, Bredshult",
+     "bild": "C0029054_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029054_00016",
+     "lasning": "Enkan Karin Nilsdotter, Wby 1781 25/3. D. Anna Lisa, Do 1813 4/3. S. Anders, Do 16 8/8. S. Johan, Do 22 11/11",
+     "styrker": "Änka med de tre yngsta barnen, född 25 mars 1781"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/10",
+     "sida": "sida 9, Bredshult",
+     "bild": "C0029055_00016",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029055_00016",
+     "lasning": "Inh. Enk. Carin Nilsdr, Wby 1781 25/3(?), Fattighuset. D. Anna Lisa, Wby 1813 4/3. S. Anders Peter, Wby 1816 8/8. S. Johan, Wby 1822 11/11, Fattighuset hos modren",
+     "styrker": "Samma hushåll, flytten till fattighuset"
+    },
+    {
+     "typ": "Husförhörslängd",
+     "ref": "Vimmerby landsförsamling, SE/VALA/00418/A I/10",
+     "sida": "sida 226, Fattigstugan",
+     "bild": "C0029055_00232",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0029055_00232",
+     "lasning": "Enkan Carin Nilsdr, Wby 1781, 25[oläsligt], från Bredshult 30, sida 9, död 35 28/3. Son Johan Andersson, Ibm 1822 [ändrad dag]/11, till Lönberga(?) 35",
+     "styrker": "Dödsdagen och sonen Johan Andersson"
+    }
+   ],
+   "uppgifter": [
+    {
+     "typ": "född",
+     "text": "25 mars 1781 enligt husförhörslängderna",
+     "ar": 1781,
+     "ort": "Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1822 till 1827",
+     "ar": 1822,
+     "ort": "Stormen under Qvafhult, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1827 till 1830, änka",
+     "ar": 1827,
+     "ort": "Bredshult, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/9"
+    },
+    {
+     "typ": "bodde",
+     "text": "1830 till 1835",
+     "ar": 1830,
+     "ort": "Fattigstugan, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/10"
+    },
+    {
+     "typ": "död",
+     "text": "28 mars 1835",
+     "ar": 1835,
+     "ort": "Fattigstugan, Vimmerby",
+     "kalla": "Vimmerby landsförsamling, SE/VALA/00418/A I/10"
     }
    ]
   }
@@ -782,13 +1774,67 @@
    "bok": "Två barn (boken, s. 40).",
    "motsagelse": "Det fanns minst ett till: Carl Fredrik, född 29 mars 1859 i Tintorp, Lofta. Han var troligen den C. F. Thunberg som var dopvittne åt Oscar Edvin 1878.",
    "person": "anders-fredrik"
+  },
+  {
+   "titel": "När kom Anders Fredrik Thunberg till Kölsebo?",
+   "bok": "Husförhörslängden i Ukna säger 21 juli 1814.",
+   "motsagelse": "Barnhusets register har honom bland barnen som lämnades ut 1812 till 1813. En annan barnhuspojke i samma by kom 21 juli 1813, så prästen kan ha skrivit fel år.",
+   "person": "anders-thunberg"
+  },
+  {
+   "titel": "Var bodde Anders Fredrik Thunberg 1820 till 1824?",
+   "bok": "Längden i Ukna säger att han flyttade till Eds kapell 1820.",
+   "motsagelse": "Längden i Västra Ed säger att han kom från Ukna först i november 1824. Åren emellan är inte lästa.",
+   "person": "anders-thunberg"
+  },
+  {
+   "titel": "Vilken dag föddes Johan Fredrik Andersson?",
+   "bok": "Husförhörslängderna i Vimmerby, Frödinge och Västrum har 11 november 1822.",
+   "motsagelse": "Dopboken i Vimmerby säger född 7 november och döpt 11 november. Längderna har alltså tagit dopdagen.",
+   "person": "johan-fredrik-andersson-golpan"
+  },
+  {
+   "titel": "I vilken by föddes Anders Nilsson?",
+   "bok": "Dödboken i Frödinge 1825 säger Böllerum i Locknevi.",
+   "motsagelse": "Dopboken i Locknevi 1784 säger att modern var piga i Töfverum. Den skrevs samma vecka och väger tyngst.",
+   "person": "anders-nilsson-1784"
+  },
+  {
+   "titel": "Var föddes sergeant Lomberg?",
+   "bok": "Husförhörslängden i Loftahammar säger att han föddes där 1789.",
+   "motsagelse": "Alla 47 dop i Loftahammar 1789 är lästa, och ingen Lomberg finns bland dem.",
+   "person": "sergeant-lomberg"
   }
  ],
  "steg": {
-  "anders-thunberg": "Husförhörslängderna i Östra Ed från 1820-talet bör visa när och varifrån han kom.",
-  "sergeant-lomberg": "Kalmar regementes rullor omkring 1810 kan ge förnamnet.",
-  "cajsa-rabb": "Dotterns födelsepost är inte hittad än.",
-  "johan-fredrik-andersson-golpan": "Vigseln i Västrum är inte läst än.",
-  "lovisa-andersdotter-1824": "Vigseln i Västrum är inte läst än."
+  "cajsa-rabb": "Läs resten av Loftahammar A I/5 (bild 87 till 109) och A I/6, och sök pigan Cajsa Rabb i Västra Ed kring 1812 till 1829.",
+  "johan-fredrik-andersson-golpan": "Sök honom i Lönnebergas inflyttningslängd 1835 och husförhörslängd 1835 till 1844, och i Vimmerby landsförsamling A I/11 (C0029056). För tiden efter 1854: sök i Stockholm på födelsedagen 7 eller 11 november 1822 och födelseorten Vimmerby.",
+  "lena-cajsa-andersdotter-1784": "Sök hennes död i Frödinges dödbok från 1847 och framåt.",
+  "nils-torstensson-1758": "Sök hans död i Frödinges dödbok från 1826 och framåt. Dödsnotiserna där nämner ofta föräldrar.",
+  "gunnilla-jonsdotter": "Sök hennes död i Frödinges dödbok före 1820, för födelseort och föräldrar. Sök sedan dopet omkring 1754, först i Locknevi C/4.",
+  "torsten-hansson-rafshult": "Leta upp Rafshult i Locknevis husförhörslängder kring 1758 och vigseln före 1758 i Locknevi C/4.",
+  "lisken-svensdotter-rafshult": "Leta upp Rafshult i Locknevis husförhörslängder kring 1758 och vigseln före 1758 i Locknevi C/4.",
+  "anders-ottosson-skuttersta": "Leta upp Skuttersta i Blackstads husförhörslängd A I/2 (C0026739) för födelseår och födelseort.",
+  "sara-nilsdotter-skuttersta": "Leta upp Skuttersta i Blackstads husförhörslängd A I/2 (C0026739) för födelseår och födelseort.",
+  "anders-sunesson-1759": "Läs dödsnotisen 17 juni 1827 i Vimmerby och hushållet Stormen i Vimmerby landsförsamling A I/7 och A I/8 (C0029052, C0029053) för födelsesocknen.",
+  "catharina-nilsdotter-1781": "Läs dopen i mars 1781 i Vimmerby C I/5, från bild C0029040_00175 och några bilder framåt.",
+  "sergeant-lomberg": "Beställ generalmönsterrullorna för Kalmar regemente kring 1810 hos Krigsarkivet och sök en sergeant Lomberg född 1789. Läs också Västerviks dop 1789 (C/5, C0029263) med inloggning.",
+  "anders-thunberg": "Sök Anders Fredrik Tunberg eller Thunberg i Stockholms stadsarkivs databas över Allmänna barnhusets rullor 1798 till 1916: nummer 135 år 1808 och nummer 1965 åren 1812 till 1813. När moderns namn är känt, sök födelsen 25 juni 1801 i Stockholms församlingar."
+ },
+ "stopp": {
+  "johan-fredrik-andersson-golpan": "Hans föräldrar är funna i Vimmerby. Efter juli 1854 är han inte följd, och prästen i Västrum trodde att han var i Stockholm. Åren 1835 till 1844 är också en lucka: Lönneberga är inte uppsökt och i Vimmerby A I/11 är ingen sida läst.",
+  "lena-cajsa-andersdotter-1784": "Föräldrarna är funna i Blackstads födelsebok 1784. Hennes egen död är inte uppsökt. Sista spåret är Hvenaholm i Frödinge 1847.",
+  "nils-torstensson-1758": "Föräldrarna är funna i Locknevis födelsebok 1758. Hans egen död är inte uppsökt. Sista spåret är Åkroken i Frödinge 1826.",
+  "gunnilla-jonsdotter": "Födelseboken 1784 ger bara åldern 30 år, inte var hon föddes. Hennes dop omkring 1754 är inte uppsökt. Dödsnotisen är inte heller uppsökt, den bör ligga före 1820.",
+  "torsten-hansson-rafshult": "Bara sonens dop 1758 är läst. Ålder, vigsel och död är inte uppsökta.",
+  "lisken-svensdotter-rafshult": "Bara sonens dop 1758 är läst. Ålder, vigsel och död är inte uppsökta.",
+  "anders-ottosson-skuttersta": "Bara dotterns dop 1784 är läst. Familjen är inte uppsökt i Blackstads husförhörslängd.",
+  "sara-nilsdotter-skuttersta": "Bara dotterns dop 1784 är läst. Familjen är inte uppsökt i Blackstads husförhörslängd.",
+  "anders-sunesson-1759": "Födelsesocknen i längden går inte att läsa. Dödsnotisen 1827 och Hvena före 1810 är inte uppsökta.",
+  "catharina-nilsdotter-1781": "Födelsedagen är känd, men dopet är inte uppslaget. Vi hann hitta var 1781 ligger i boken men läste inte sidorna.",
+  "sergeant-lomberg": "Förnamnet är inte säkert och ingen källa binder honom till dottern. Kalmar regementes rullor från omkring 1810 hittade vi inte skannade hos Riksarkivet. Dopboken för Västervik 1770 till 1804 krävde inloggning och är inte läst.",
+  "cajsa-rabb": "Hon är bara känd från dotterns dödsnotis. Ingen Rabb eller Lomberg finns i dopen vi läste: Loftahammar februari 1810 till juni 1813, och tiden kring januari 1812 i Lofta, Västra Ed, Östra Ed, Gladhammar och Västervik. Loftahammars längd 1814 till 1816 är läst till bild 86 av 109 utan träff.",
+  "anders-thunberg": "Föräldrarna står inte i kyrkböckerna, eftersom han kom från Allmänna barnhuset. De bör stå i barnhusets rulla över äldre barn, volym D 2 CA/3 för 1807 och 1808, nummer 135 år 1808. Fosterplatsen bör stå i rullan över barn utanför barnhuset, volym D 2 H/5 för 1812 och 1813, nummer 1965. De rullorna är inte skannade hos Riksarkivet utan finns hos Stockholms stadsarkiv, vars databas inte svarade när vi försökte.",
+  "maja-lena-carlsdotter-1830": "Hon är Anders Fredriks första hustru och inte anmoder till Ingrid, så hennes föräldrar är inte sökta. Dopboken i Lofta 1830 är nästa ställe att leta."
  }
 }

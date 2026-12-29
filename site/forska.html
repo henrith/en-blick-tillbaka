@@ -32,6 +32,10 @@ ul{margin:8px 0 0;padding-left:1.1em}ul li{margin-bottom:6px}
 .prompt pre{margin:0;padding:16px;font:inherit;font-size:16px;line-height:1.55;white-space:pre-wrap;max-height:420px;overflow:auto}
 button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:0;border-radius:3px;background:var(--guld);color:#1a1718;cursor:pointer}
 small{font-size:15px;color:var(--dov)}
+h3{font:600 22px/1.3 "Source Sans 3",system-ui,sans-serif;margin:34px 0 8px}
+details{border-top:1px solid var(--linje)}details:last-child{border-bottom:1px solid var(--linje)}
+summary{min-height:48px;padding:10px 0;font-weight:600;cursor:pointer}summary span{font-weight:300;color:var(--dov)}
+.rad{padding:0 0 18px}.rad p{margin:0}.rad b{display:block}
 </style>
 </head>
 <body>
@@ -46,9 +50,9 @@ small{font-size:15px;color:var(--dov)}
   <dl class="val">
     <div><dt>Du vill fylla i något du redan vet</dt><dd>Gör det direkt på släktsidan, under <a href="index.html#bidra">Fyll på trädet</a>. Det gäller både levande och döda. Du behöver varken AI eller GitHub.</dd></div>
     <div><dt>Du vill ta reda på mer, och har en vanlig AI</dt><dd>Gå till <a href="#gratis">Forska med en gratis AI</a>. Det du hittar fyller du i på släktsidan.</dd></div>
-    <div><dt>Du vill lägga in mycket på en gång, eller ändra på sidan</dt><dd>Gå till <a href="#github">Bygg vidare på GitHub</a>. Det kräver oftast en AI som du betalar för.</dd></div>
+    <div><dt>Du vill lägga in mycket på en gång, eller ändra på sidan</dt><dd>Gå till <a href="#github">Bygg vidare på GitHub</a>. Då behöver du en AI som får arbeta med filer på GitHub. Vad som krävs står i steg 3.</dd></div>
   </dl>
-  <p style="margin-top:18px">Under <a href="index.html#fragor">Det vi inte vet än</a> finns en lista över var linjerna tar slut och vad som behöver läsas härnäst.</p>
+  <p style="margin-top:18px">Vill du veta var det behövs hjälp? Läs om <a href="#stopp">varför det tar stopp</a> längre ner.</p>
 </div></section>
 
 <section class="gul"><div class="in">
@@ -88,8 +92,9 @@ Börja med att fråga mig vem eller vilken gren jag vill veta mer om, och vad ja
     <li>Öppna <a href="https://github.com/henrith/en-blick-tillbaka" target="_blank" rel="noopener">släktens filer</a>, tryck på <b>Fork</b> uppe till höger och sedan på <b>Create fork</b>. Nu har du en egen kopia.</li>
     <li>Koppla din AI till GitHub och ge den tillgång till just den kopian.
       <ul>
-        <li>ChatGPT: starta en chatt, välj <b>Work in</b> och <b>Cloud</b>, och lägg till din kopia. Det ingår inte i Free eller Go. <a href="https://learn.chatgpt.com/docs/cloud" target="_blank" rel="noopener">OpenAI:s instruktioner</a></li>
-        <li>Claude: öppna <a href="https://claude.ai/code" target="_blank" rel="noopener">claude.ai/code</a> och koppla GitHub där. Det ingår inte i gratisversionen. <a href="https://code.claude.com/docs/en/claude-code-on-the-web" target="_blank" rel="noopener">Anthropics instruktioner</a></li>
+        <li>ChatGPT, direkt i webbläsaren: starta en chatt, välj <b>Work in</b> och <b>Cloud</b>, och lägg till din kopia. Molndelen ingår inte i Free eller Go, utan kräver Plus eller ett dyrare abonnemang. <a href="https://learn.chatgpt.com/docs/cloud" target="_blank" rel="noopener">OpenAI:s instruktioner</a></li>
+        <li>ChatGPT, med ett program på datorn: programmet heter Codex och ingår även i Free och Go, men med lägre gräns för hur mycket du får använda det. Det är lite krångligare att komma igång med, eftersom du först måste hämta hem din kopia till datorn. <a href="https://help.openai.com/en/articles/11369540" target="_blank" rel="noopener">Vad som ingår i olika abonnemang</a></li>
+        <li>Claude: öppna <a href="https://claude.ai/code" target="_blank" rel="noopener">claude.ai/code</a> och koppla GitHub där. Claude Code ingår inte i gratisversionen, varken i webbläsaren eller på datorn. Det finns i Pro och dyrare abonnemang. <a href="https://code.claude.com/docs/en/claude-code-on-the-web" target="_blank" rel="noopener">Anthropics instruktioner</a></li>
       </ul></li>
     <li>Kopiera prompten här nedanför, klistra in den och berätta vad du vill göra.</li>
     <li>Be AI:n skicka förslaget när du är nöjd. Kan den inte det, öppna din kopia på GitHub och välj <b>Contribute</b> och sedan <b>Open pull request</b>. Kontrollera att förslaget går till <b>henrith/en-blick-tillbaka</b>.</li>
@@ -112,8 +117,29 @@ Om du bara kan läsa repot och inte ändra i det, säg det direkt. Skriv då i s
 Börja nu med att kort berätta vad som finns i repot, vilka grenar som är svagast belagda och vad jag skulle kunna hjälpa till med.</pre></div>
   <p><small>Vad som ingår i olika abonnemang kontrollerades i december 2026. Knapparna kan ha bytt namn sedan dess.</small></p>
 </div></section>
+
+<section id="stopp"><div class="in">
+  <h2>Varför det tar stopp</h2>
+  <p>I varje gren finns en person vars föräldrar vi inte har hittat. Oftast beror det på något av det här, och till varje hinder finns det något att pröva.</p>
+  <dl class="val">
+    <div><dt>Boken är borta, eller började föras för sent</dt><dd>Kyrkböckerna börjar olika år i olika socknar, och en del har brunnit. Då finns andra listor som skrevs av staten: mantalslängder från 1640-talet, som visar vem som betalade skatt i varje by, och domböcker från häradsrätten, där arv och jordköp skrevs in.</dd></div>
+    <div><dt>Samma namn på flera i samma socken</dt><dd>När tre bönder i samma socken heter Anders Ersson går det inte att välja en av dem på namnet. Bouppteckningar löser det ofta, för där står barnen uppräknade med namn och hemby.</dd></div>
+    <div><dt>Åldern i boken stämmer inte</dt><dd>Prästen skrev ofta upp en ungefärlig ålder, så födelsen kan ligga flera år bort. Läs några år åt båda håll, och jämför med husförhörslängden, alltså prästens lista över alla som bodde i varje gård.</dd></div>
+    <div><dt>Personen kom från en annan socken</dt><dd>Då står det sällan varifrån i de äldsta böckerna. In- och utflyttningslängder, vigselboken och vittnena vid barnens dop kan visa vägen. Dopvittnena var ofta syskon till föräldrarna.</dd></div>
+    <div><dt>Soldater och barnhusbarn</dt><dd>Soldater bytte namn när de antogs, och barn från Stockholms barnhus kom utan uppgift om föräldrar. Soldaterna går att följa i regementets rullor hos Krigsarkivet. Barnhusets egna böcker finns hos Stockholms stadsarkiv.</dd></div>
+    <div><dt>Bilden går inte att läsa</dt><dd>Ibland är sidan blekt, fläckig eller sönderriven. En van läsare ser ofta mer än en AI. Be om hjälp i släktforskarföreningens forum på Rötter, och skicka med länken till bilden.</dd></div>
+  </dl>
+  <h3>Knepen som har hjälpt mest</h3>
+  <p><strong>Läs dödsboken, inte bara dopboken.</strong> På 1700-talet skrev många präster en liten levnadsbeskrivning när någon dog. I Kungsåra begravdes Brita Pedersdotter på nyårsdagen 1705. Där står att hon föddes 1628 i Tillberga, vad båda föräldrarna hette och var hon hade tjänat som piga. Ingen dopbok från 1628 finns kvar, men hennes föräldrar är kända ändå.</p>
+  <p><strong>Följ gården i stället för namnet.</strong> En familj bodde ofta på samma gård i flera led. Finns bara en man med rätt förnamn på gården är han troligen den rätte, och nästa bok kan bekräfta det.</p>
+  <p><strong>Läs dopvittnena.</strong> De var ofta syskon eller grannar från hembyn, och visar vart man ska leta när ett föräldrapar dyker upp från ingenstans.</p>
+  <h3>Här tar varje gren slut</h3>
+  <p>Öppna en gren för att se vad som redan är läst och vad som går att göra. Den som vill hjälpa till kan börja var som helst.</p>
+  <div id="stopplista"></div>
+</div></section>
 </main>
 <footer><div class="in"><a href="index.html">Till släktsidan</a></div></footer>
+<script src="data.js"></script>
 <script src="forska.js"></script>
 </body>
 </html>
