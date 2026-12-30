@@ -224,6 +224,11 @@ dialog h2{font-family:inherit;font-weight:300;font-size:30px;line-height:1.15;pa
 .fakta{list-style:none;margin:0;padding:0}.fakta li{display:grid;grid-template-columns:64px 1fr;gap:2px 12px;border-top:1px solid var(--linje);padding:8px 0}.fakta .t{color:var(--dov)}
 .fakta .kalla{grid-column:2;font-size:14px;color:var(--dov)}
 .kort{border-left:0;border-top:1px solid var(--linje);padding:10px 0}.kort q{font-style:italic}
+/* Bilder ur gamla handlingar: klipp, bomärken och bykartor */
+figure{margin:0}figure img,.klipp img{display:block;max-width:100%;height:auto;border-radius:2px;background:#ece6cf}
+.klipp{margin:8px 0 6px;overflow-x:auto}.klipp img{max-width:none;width:max(100%,540px)}.bom img{width:100%;max-height:110px;object-fit:contain;object-position:center;border:1px solid var(--linje)}figcaption{margin-top:8px;max-width:66ch}figcaption .liten{display:block;margin-top:4px}.dov{color:var(--dov)}
+#r-topp .bom{margin:4px 0 14px}.gamla{border-top:1px solid var(--linje);padding:9px 0}.gamla summary{cursor:pointer;color:var(--guld)}.gamla figure{margin:10px 0 14px}
+.bilder{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:30px 28px;margin:20px 0 36px}.bilder figure{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0;align-items:start}#marklista img{align-self:end}#kartlista img{width:100%;height:240px;object-fit:cover;object-position:50% 30%}
 .slakten{display:flex;flex-wrap:wrap;gap:8px}
 footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 @media(max-width:600px){body{font-size:16px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-top:1px solid var(--linje)}.stack td{display:flow-root;border:0;padding:2px 0 2px 7.5em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;color:var(--dov)}.stack td:empty{display:none}}
@@ -246,7 +251,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
 
 <div id="rad"><div class="in">
   <button type="button" id="menyknapp" aria-expanded="false" aria-controls="meny" aria-label="Meny"><i aria-hidden="true"></i><span id="harar">Början</span></button>
-  <nav id="meny" aria-label="Avsnitt"><a href="#start">Början</a><a href="#trad-del">Träd</a><a href="#bidra" class="fyll">Fyll i</a><a href="#karta-del">Karta</a><a href="#platser">Platser</a><a href="#siffror">Siffror</a><a href="#kallor">Personer</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
+  <nav id="meny" aria-label="Avsnitt"><a href="#start">Början</a><a href="#trad-del">Träd</a><a href="#bidra" class="fyll">Fyll i</a><a href="#karta-del">Karta</a><a href="#platser">Platser</a><a href="#bomarken">Bomärken</a><a href="#siffror">Siffror</a><a href="#kallor">Personer</a><a href="#fragor">Frågor</a><a href="#andringar">Ändringar</a><a href="forska.html">Forska vidare</a></nav>
   <label id="vemlista"><i aria-hidden="true"></i><select aria-label="Visa vem som har hittat uppgifterna"></select></label>
   <a class="fyll genvag" href="#bidra">Fyll i</a>
 </div></div>
@@ -318,6 +323,18 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
   <button type="button" class="knapp vikupp">Fäll ihop</button></div>
 </div></section>
 
+<section id="bomarken" class="band vik" hidden><div class="in">
+  <h2><button type="button" class="vikrub" aria-expanded="false" aria-controls="bomarken-in">Bomärken och bykartor<span class="vikord" aria-hidden="true"></span></button></h2>
+  <p class="vikrad" id="bomarken-rad"></p>
+  <div id="bomarken-in" hidden>
+  <p>Den som inte skrev sitt namn ritade sitt bomärke i stället, och någon annan skrev namnet bredvid. Märket hörde ofta till gården och gick vidare till nästa bonde, som på Ön där Per Olsson tog över svärfaderns märke. Pappren är troligen avskrifter som gjordes för Lantmäteristyrelsen i Stockholm. Då är det en skrivare som har ritat av märkena.</p>
+  <div id="marklista" class="bilder"></div>
+  <h3>Byarna på gamla kartor</h3>
+  <p>När jorden skulle mätas eller delas om ritade lantmätaren en karta och skrev upp vem som hade vilken gård. Klicka på en karta för att se den större.</p>
+  <div id="kartlista" class="bilder"></div>
+  <button type="button" class="knapp vikupp">Fäll ihop</button></div>
+</div></section>
+
 <section id="siffror" class="band djup vik"><div class="in">
   <div id="siffertips" role="status" hidden></div>
   <h2><button type="button" class="vikrub" aria-expanded="false" aria-controls="siffror-in">Släkten i siffror<span class="vikord" aria-hidden="true"></span></button></h2>
@@ -355,7 +372,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
   <h2><button type="button" class="vikrub" aria-expanded="false" aria-controls="kallor-in">Personer och källor<span class="vikord" aria-hidden="true"></span></button></h2>
   <p class="vikrad" id="kallor-rad"></p>
   <div id="kallor-in" hidden>
-  <p>Släktskapet räknas från <span data-namn="mitt">mittpersonen</span>. Varje uppgift går att spåra till en sida i boken, en bild hos Riksarkivet eller den släkting som lade in den. Uppgifter som bara finns i boken är märkta så tills originalet är läst.</p>
+  <p>Släktskapet räknas från <span data-namn="mitt">mittpersonen</span>. Varje uppgift går att spåra till en sida i boken, en handling hos Riksarkivet eller Lantmäteriet, eller den släkting som lade in den. Uppgifter som bara finns i boken är märkta så tills originalet är läst.</p>
   <div class="sok"><input id="sok" type="search" placeholder="Sök namn, ort eller årtal" aria-label="Sök namn, ort eller årtal"><select id="niva" aria-label="Säkerhet"></select></div>
   <table class="stack"><thead><tr><th>Person</th><th>Släktskap</th><th>Född</th><th>Säkerhet</th><th>Hittad av</th></tr></thead><tbody id="lista"></tbody></table>
   <p class="liten" id="antal" style="margin-top:12px"></p><div class="knappar" id="lista-fler"><button type="button" class="knapp" data-fler="50">Visa 50 till</button><button type="button" class="knapp" data-fler="9999">Visa alla</button></div>
@@ -377,7 +394,7 @@ footer{padding:28px max(4vw,16px) 44px;background:var(--djup)}
   <ul id="logg"></ul><p class="liten" id="logg-status" role="status"></p><button class="knapp" id="logg-fler" hidden>Visa fler</button>
 </div></section>
 </main>
-<footer><div class="in"><p class="liten">För personer som kan vara i livet visas bara namn, födelsedatum, födelseort och bostadsort, och det som släkten själv har skrivit in. <span id="synk" role="status"></span> Kyrkböckerna finns hos Riksarkivet. Platslägen kommer främst från TORA, Riksarkivets register över medeltida bebyggelse, och från Wikidata. Kartbilden bygger på OpenStreetMap och kommer från OpenFreeMap. <span id="datum"></span></p><form id="ut" method="post" action="/logga-ut" hidden><button class="lank">Logga ut</button></form></div></footer>
+<footer><div class="in"><p class="liten">För personer som kan vara i livet visas bara namn, födelsedatum, födelseort och bostadsort, och det som släkten själv har skrivit in. <span id="synk" role="status"></span> Kyrkböckerna finns hos Riksarkivet. Bomärkena och de gamla kartorna kommer från Lantmäteristyrelsens arkiv hos Lantmäteriet. Platslägen kommer främst från TORA, Riksarkivets register över medeltida bebyggelse, och från Wikidata. Kartbilden bygger på OpenStreetMap och kommer från OpenFreeMap. <span id="datum"></span></p><form id="ut" method="post" action="/logga-ut" hidden><button class="lank">Logga ut</button></form></div></footer>
 
 <dialog id="stor"><div id="storrad"><div id="storval"></div><button id="stor-stang" aria-label="Stäng helskärm">×</button></div><div id="storbox"></div></dialog>
 <dialog id="stalle" aria-labelledby="st-namn"><button id="st-stang" aria-label="Stäng">×</button><div id="st"></div></dialog>

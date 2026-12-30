@@ -5,16 +5,16 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 const S = join(tmpdir(), "slakt-");
-const start = async (port, env) => { const p = spawn("node", [fileURLToPath(new URL("lokal.mjs", import.meta.url))], { env: { ...process.env, PORT: port, PROVFIL: S + "prov-" + port + ".json", ...env }, stdio: ["ignore", "pipe", "inherit"] }); await new Promise(r => p.stdout.once("data", r)); return p; };
+const start = async (port, env) => { const p = spawn("node", [fileURLToPath(new URL("lokal.mjs", import.meta.url))], { env: { ...process.env, PORT: port, PROVFIL: S + "prov-" + port + ".json", ...env }, stdio: ["ignore", "pipe", "inherit"] }); await new Promise((r, nej) => { p.stdout.once("data", r); p.once("exit", k => nej(new Error("provservern startade inte, kod " + k))); }); return p; };
 for (const p of [8351, 8352]) rmSync(S + `prov-${p}.json`, { force: true });
 const [A, B] = await Promise.all([start(8351, {}), start(8352, { UTAN_LOSENORD: "1" })]);
 let ok = 0, fel = 0; const koll = (n, v, info = "") => { v ? ok++ : fel++; if (!v) console.log("FEL", n, info); };
-const H = "http://localhost:8351", O = { Origin: H }, NAMN = /Thunberg|Karlsson|Björkman|SLAKT|ORTLISTA|KARTA/;
+const H = "http://localhost:8351", O = { Origin: H }, NAMN = /Thunberg|Karlsson|Björkman|SLAKT|ORTLISTA|KARTA|JFIF/;
 const g = (v, h = {}, m = {}) => fetch(H + v, { headers: h, redirect: "manual", ...m });
 const post = (v, body, h = {}) => g(v, {}, { method: "POST", body, headers: h });
 const form = l => new URLSearchParams({ losenord: l }).toString(), F = { "Content-Type": "application/x-www-form-urlencoded", ...O };
 try {
-  for (const v of ["/", "/index.html", "/forska.html", "/data.js", "/sida.js", "/siffror.js", "/karta.js", "/kartan.js", "/maplibre-gl.mjs", "/orter.js", "/skyddat/data.js", "/api/tillagg", "/api/sida?vag=data.js", "/api/sida?vag=api/tillagg", "/lib/las.js", "/package.json", "/../skyddat/data.js", "/%2e%2e/skyddat/data.js", "/tillagg.json", "/?vag=data.js"]) {
+  for (const v of ["/", "/index.html", "/forska.html", "/data.js", "/sida.js", "/siffror.js", "/karta.js", "/kartan.js", "/maplibre-gl.mjs", "/orter.js", "/bilder/bom-jan.jpg", "/skyddat/bilder/bom-jan.jpg", "/api/sida?vag=bilder/bom-jan.jpg", "/skyddat/data.js", "/api/tillagg", "/api/sida?vag=data.js", "/api/sida?vag=api/tillagg", "/lib/las.js", "/package.json", "/../skyddat/data.js", "/%2e%2e/skyddat/data.js", "/tillagg.json", "/?vag=data.js"]) {
     const r = await g(v), t = await r.text(); koll("utan lösen " + v, r.status === 401 && !NAMN.test(t), r.status + " " + t.slice(0, 80));
     const u = await fetch("http://localhost:8352" + v), tt = await u.text(); koll("utan inställning " + v, u.status === 503 && !NAMN.test(tt), u.status);
   }
@@ -25,7 +25,8 @@ try {
   for (const d of [K.slice(0, -1) + (K.endsWith("0") ? "1" : "0"), K.replace(/=\d/, "=9"), "__Host-slakt=", "__Host-slakt=1.2", "__Host-slakt=9999999999999."]) koll("falsk kaka " + d.slice(0, 24), (await g("/data.js", { Cookie: d })).status === 401);
   for (const [v, re] of [["/", /En blick/], ["/forska.html", /Kopiera prompten/], ["/forska.js", /clipboard/], ["/data.js", /SLAKT/], ["/sida.js", /laddaIn/], ["/siffror.js", /SLAKTVERK/], ["/karta.js", /KARTA/], ["/kartan.js", /slaktkarta/], ["/maplibre-gl.mjs", /MapLibre/], ["/maplibre-gl-worker.mjs", /MapLibre/], ["/maplibre-gl.css", /maplibregl-map/], ["/orter.js", /ORTLISTA/]]) { const r = await g(v, C); koll("inne " + v, r.status === 200 && re.test(await r.text()), r.status); }
   const d1 = await g("/data.js", C), et = d1.headers.get("etag"); koll("304 inne", (await g("/data.js", { ...C, "If-None-Match": et })).status === 304); koll("304 kräver inloggning", (await g("/data.js", { "If-None-Match": et })).status === 401);
-  for (const v of ["/skyddat/data.js", "/package.json", "/constructor", "/__proto__", "/../package.json"]) koll("okänd fil " + v, (await g(v, C)).status === 404);
+  const b1 = await g("/bilder/bom-jan.jpg", C); koll("bild inne", b1.status === 200 && b1.headers.get("content-type") === "image/jpeg" && Buffer.from(await b1.arrayBuffer()).subarray(0, 3).toString("hex") === "ffd8ff", b1.status);
+  for (const v of ["/skyddat/data.js", "/package.json", "/constructor", "/__proto__", "/../package.json", "/bilder/finns-inte.jpg", "/bilder", "/bilder/", "/bilder/..%2fdata.js", "/api/sida?vag=bilder/../data.js", "/api/sida?vag=bilder/../../package.json", "/api/sida?vag=bilder/bom-jan.jpg%0a"]) koll("okänd fil " + v, (await g(v, C)).status === 404);
   const sp = (id, data, h = J) => post("/api/tillagg", JSON.stringify({ id, data }), h);
   koll("spara utan kaka", (await sp("tabcdef", { namn: "x" }, { ...O, "Content-Type": "application/json" })).status === 401); koll("spara från annan sajt", (await sp("tabcdef", { namn: "x" }, { ...J, Origin: "https://ond.example" })).status === 403);
   koll("dåligt id", (await sp("__proto__", { namn: "x" })).status === 400); koll("trasig json", (await post("/api/tillagg", "{", J)).status === 400); koll("för långt", (await sp("tabcdef", { text: "x".repeat(21000) })).status === 413);

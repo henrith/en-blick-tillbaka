@@ -4679,6 +4679,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009467_00155",
      "lasning": "Åhsgården 1. Johan Mattzson, Hust: Brita, Son Erich, Son Johan, Dott: Brita",
      "styrker": "Sonen Johan i hushållet, med Brita som husbondens hustru"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T13:41 (Åsgården 1724)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T13:41#page=2",
+     "lasning": "Academiæ hemmanet Åsgården, som åbos af Johan Johansson och Lars Ericksson",
+     "styrker": "Att gården tillhörde akademin, vilket stämmer med dödboken 1751 som säger att fadern var akademins rättare",
+     "klipp": "asgarden-t.jpg"
     }
    ],
    "uppgifter": [
@@ -4709,6 +4718,13 @@
      "ar": 1751,
      "ort": "Åhsgården, Kumla",
      "kalla": "Kumla, SE/ULA/10667/C/4"
+    },
+    {
+     "typ": "bodde",
+     "text": "1724 på Åhsgården i Kumla, som tillhörde akademin. Han brukade gården tillsammans med Lars Ericksson",
+     "ar": 1724,
+     "ort": "Åhsgården, Kumla",
+     "kalla": "Lantmäteristyrelsens arkiv, T13:41 (Åsgården 1724)"
     }
    ]
   },
@@ -5311,6 +5327,29 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009850_00326",
      "lasning": "Wisbäck. Eric Olsson 1791 15/8 W. Bennbäck, 1815; Hu Anna Olsdr 1799 26/12; Sv.M. Sara Andersdr 1768 5/9 W. Bennbäck, 1791; barn Olof 1816, Eric 1819, Anna 1821, Stina 1826, Jan 1827(?), Sara Greta 1831, And. Gustaf 1833 31/3",
      "styrker": "Hela hushållet, tre led under samma tak"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:4 (Visbäck 1815-1820)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:4#page=2",
+     "lasning": "i stället för Olof Persson infant sig dess måg Eric Olsson",
+     "styrker": "Svärfar och måg i samma mening",
+     "klipp": "visback-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:4 (Visbäck 1815-1820)",
+     "sida": "sida 3 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:4#page=3",
+     "lasning": "Eric [bomärke] Olsson",
+     "styrker": "Underskrift med bomärke 1820",
+     "klipp": "bom-eric.jpg",
+     "bomarke": {
+      "ar": 1820,
+      "ort": "Visbäck, Möklinta",
+      "text": "En pil uppåt med två ben och små tvärstreck. Den liknar Per Olssons, som var hans hustrus farfar, men om det är samma märke går inte att avgöra."
+     }
     }
    ],
    "uppgifter": [
@@ -5334,6 +5373,13 @@
      "ar": 1815,
      "ort": "Visbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/A I/10"
+    },
+    {
+     "typ": "mer",
+     "text": "Gick i svärfaderns ställe när byns jord delades 1816, och skrev under med sitt bomärke 1820",
+     "ar": 1816,
+     "ort": "Visbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-50:4 (Visbäck 1815-1820)"
     }
    ]
   },
@@ -5609,6 +5655,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009842_00129",
      "lasning": "Wästerbänback. Anders Janßon 691; hustro Brita Ers. 691; Son Erik 1722; dottren Sara",
      "styrker": "Föräldrarnas födelseår"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-4:1 (Väster Bännbäck 1763-1765)",
+     "sida": "sida 5 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-4:1#page=5",
+     "lasning": "Unga Eric Andersson dernäst",
+     "styrker": "Samma sätt att skilja två namnar åt som prästen använde 1760",
+     "klipp": "bennback-t.jpg"
     }
    ],
    "uppgifter": [
@@ -5632,6 +5687,13 @@
      "ar": 1754,
      "ort": "Västerbännbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/E I/1 (1746-1834)"
+    },
+    {
+     "typ": "mer",
+     "text": "Var med när byns jord delades 1764, och kallas då unge Eric Andersson",
+     "ar": 1764,
+     "ort": "Västerbännbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-4:1 (Väster Bännbäck 1763-1765)"
     }
    ]
   },
@@ -5766,6 +5828,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009849_00294",
      "lasning": "Wisbeck. Olof Person 1768 3/3(?), 1791, Död 1822(?) 29/1; Hu Sara Andersdr 1768 5/9 W. Benbeck; Mågen Eric Olsson 1791 15/8 V. Benbeck, 1815; Hu Anna Olsdr 1799 26/12",
      "styrker": "Mågen tog över svärfaderns gård"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:4 (Visbäck 1815-1820)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:4#page=2",
+     "lasning": "i stället för Olof Persson infant sig dess måg Eric Olsson",
+     "styrker": "Svärfar och måg i samma mening",
+     "klipp": "visback-t.jpg"
     }
    ],
    "uppgifter": [
@@ -5789,6 +5860,13 @@
      "ar": 1822,
      "ort": "Visbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/A I/9"
+    },
+    {
+     "typ": "mer",
+     "text": "Lät mågen Eric Olsson gå i sitt ställe när byns jord delades 1816",
+     "ar": 1816,
+     "ort": "Visbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-50:4 (Visbäck 1815-1820)"
     }
    ]
   },
@@ -5932,6 +6010,36 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009846_00237",
      "lasning": "Wisbäck. Enkan Ho Brita Ersdr 1740 3/31, 1759; S Olof Persson 1768 3/3, 1791; Ho Sara Anders Dotter 1768 9/5 W. Bennback, 1791 d. 17 de Maii; Dr Brita Persdr 1770; Brodr. Olof Olsson 1741",
      "styrker": "Hushållet binder ihop tre led"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:1 (Visbäck 1767)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:1#page=1",
+     "lasning": "Pär Olsson",
+     "styrker": "En av sju byamän 10 oktober 1767"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:2 (Visbäck 1775-1776)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:2#page=1",
+     "lasning": "D: Bonden Pehr Olsson 1/7",
+     "styrker": "Hans andel av byn"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:2 (Visbäck 1775-1776)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:2#page=2",
+     "lasning": "Pehr [bomärke] Olsson",
+     "styrker": "Underskrift med bomärke",
+     "klipp": "bom-pehr.jpg",
+     "bomarke": {
+      "ar": 1776,
+      "ort": "Visbäck, Möklinta",
+      "text": "En pil uppåt med ett extra streck längs ena sidan."
+     }
     }
    ],
    "uppgifter": [
@@ -5955,6 +6063,20 @@
      "ar": null,
      "ort": "Visbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/A I/6"
+    },
+    {
+     "typ": "levde",
+     "text": "1767 som en av sju bönder i byn",
+     "ar": 1767,
+     "ort": "Visbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-50:1 (Visbäck 1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1775 i Visbäck, Möklinta, där han ägde en sjundedel av byn",
+     "ar": 1775,
+     "ort": "Visbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-50:2 (Visbäck 1775-1776)"
     }
    ]
   },
@@ -6006,6 +6128,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009846_00237",
      "lasning": "Wisbäck. Enkan Ho Brita Ersdr 1740 3/31, 1759; S Olof Persson 1768 3/3, 1791; Ho Sara Anders Dotter 1768 9/5 W. Bennback, 1791 d. 17 de Maii; Dr Brita Persdr 1770; Brodr. Olof Olsson 1741",
      "styrker": "Hushållet binder ihop tre led"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-50:3 (Visbäck 1785)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-50:3#page=2",
+     "lasning": "Pehr Ols Enka Lit. F",
+     "styrker": "Att hon var änka och hade kvar gården",
+     "klipp": "visback-u.jpg"
     }
    ],
    "uppgifter": [
@@ -6029,6 +6160,13 @@
      "ar": 1785,
      "ort": "Visbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/A I/6"
+    },
+    {
+     "typ": "mer",
+     "text": "Stod för gården efter sin man när byn mättes 1785",
+     "ar": 1785,
+     "ort": "Visbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-50:3 (Visbäck 1785)"
     }
    ]
   },
@@ -6793,6 +6931,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009847_00024",
      "lasning": "W. Bennbäck. Eric Andersson 1759 10/1, 1784; Ho Stina Persdr 1760; Fad: And: Olsson 1726 16/7; Ho Anna Ersdr 1730 27/2",
      "styrker": "Föräldrarna levde kvar hos sonen"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T39-4:1 (Väster Bännbäck 1763-1765)",
+     "sida": "sida 5 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T39-4:1#page=5",
+     "lasning": "men Anders Olsson undfick här then bästa lotten",
+     "styrker": "Troligt: namn, by och tid stämmer, men namnet är vanligt",
+     "klipp": "bennback-u.jpg"
     }
    ],
    "uppgifter": [
@@ -6809,6 +6956,13 @@
      "ar": 1726,
      "ort": "Västerbännbäck, Möklinta",
      "kalla": "Möklinta, SE/ULA/11089/A I/7"
+    },
+    {
+     "typ": "mer",
+     "text": "Fick troligen bästa lotten när byns jord delades 1764",
+     "ar": 1764,
+     "ort": "Västerbännbäck, Möklinta",
+     "kalla": "Lantmäteristyrelsens arkiv, T39-4:1 (Väster Bännbäck 1763-1765)"
     }
    ]
   },
@@ -8220,7 +8374,7 @@
    ],
    "yrke": "bonde",
    "status": "belagt",
-   "anm": "Omgift 1793 med Anna Larsdotter från Berg. Dagen för hans död är svårläst.",
+   "anm": "Omgift 1793 med Anna Larsdotter från Berg. Husförhörslängdens dödsdag ser ut som 3 mars 1806, men dödboken säger 25 juni. Det gör lantmätaren också, som hade träffat honom på gården i maj.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -8257,6 +8411,33 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0020036_00057",
      "lasning": "Sörby. Olof Danielsson 1755 Ram, 1777, 2do 1793, Död 3/3(?) 1806; Ho Ana Larsdr 1747, Död 1810 29/7; S. Olof Olsson 1784 2/12; Piga Anna Ersdr 1782 10/12 Söderbärke, 1808; dess dr Ana Stina 1809 4/10; Olof Olsson 1784 2/12, 1810; H. Anna Ersdr 1782 10/12 Söderbärke",
      "styrker": "Tre led på samma sida"
+    },
+    {
+     "typ": "Dödbok",
+     "ref": "Ramnäs, SE/ULA/11258/F I/2 (1775-1828)",
+     "sida": "1806 nr 23",
+     "bild": "C0020057_00125",
+     "url": "https://sok.riksarkivet.se/bildvisning/C0020057_00125",
+     "lasning": "Olof Danielsson i Sörby, 1755 d: 12 Oct:, Fad. Dan: Jansson, Mod. Lisa Olsdr [...] d: 25 Junii i Sörby, 50 år 8 månader 13 dagar, d: 1 Julii",
+     "styrker": "Dödsdagen, åldern, föräldrarna och begravningen 1 juli"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T45-51:3 (Sörby 1806)",
+     "sida": "sida 7 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T45-51:3#page=7",
+     "lasning": "Olof Danielsson ägare af hälften eller 2½ öresland",
+     "styrker": "Hans del av gården 19 maj 1806",
+     "klipp": "sorby-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T45-51:3 (Sörby 1806)",
+     "sida": "sida 8 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T45-51:3#page=8",
+     "lasning": "ifrån den 25te Junii [...] å hvilken förstnämde dag Olof Danielsson med döden afgått",
+     "styrker": "Dödsdagen, de vuxna sönerna Lars och Olof och förmyndarna för den yngste",
+     "klipp": "sorby-v.jpg"
     }
    ],
    "uppgifter": [
@@ -8276,10 +8457,24 @@
     },
     {
      "typ": "död",
-     "text": "3 mars 1806 (dagen osäker)",
+     "text": "25 juni 1806, 50 år gammal",
      "ar": 1806,
      "ort": "Sörby, Ramnäs",
-     "kalla": "Ramnäs, SE/ULA/11258/A I/8"
+     "kalla": "Ramnäs, SE/ULA/11258/F I/2 (1775-1828)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1806 på Norrgården i Sörby, Ramnäs, där han ägde hälften",
+     "ar": 1806,
+     "ort": "Sörby, Ramnäs",
+     "kalla": "Lantmäteristyrelsens arkiv, T45-51:3 (Sörby 1806)"
+    },
+    {
+     "typ": "mer",
+     "text": "Fick sex barn med Sara, och fyra av dem levde när han dog",
+     "ar": 1806,
+     "ort": "",
+     "kalla": "Ramnäs, SE/ULA/11258/F I/2 (1775-1828)"
     }
    ]
   },
@@ -8423,6 +8618,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0020049_00012",
      "lasning": "d. 8 Maij föddes Pehr Mattsons pilteb[arn] i Räfnäs och döptes d. 15 Dito. [Test:] Hans Pehrsson i Hökbo och And. [oläsligt] i Fermansbo. Sampt hust: Anna [oläsligt] och pigan Lisbet Pehrßd. i ferma[nsbo] barnet kallat Olof",
      "styrker": "Dop på samma dag som i personalieboken, fadern och byn"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T45-39:1 (Rävnäs 1729)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T45-39:1#page=1",
+     "lasning": "bebos af 3ne Åboer, Olof Pärsson, Hans Larsson och Mats Eljasson",
+     "styrker": "Troligt: namn och by stämmer, och han var 27 år. De två sista namnen är svårlästa",
+     "klipp": "ravnas-t.jpg"
     }
    ],
    "uppgifter": [
@@ -8453,6 +8657,13 @@
      "ar": 1754,
      "ort": "Rävnäs, Ramnäs",
      "kalla": "Ramnäs, SE/ULA/11258/F I/1 (1730-1774)"
+    },
+    {
+     "typ": "bodde",
+     "text": "troligen 1729 i Rävnäs, Ramnäs, som en av tre bönder",
+     "ar": 1729,
+     "ort": "Rävnäs, Ramnäs",
+     "kalla": "Lantmäteristyrelsens arkiv, T45-39:1 (Rävnäs 1729)"
     }
    ]
   },
@@ -11187,6 +11398,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0020054_00012",
      "lasning": "d. 19 Maj wigdes drängen Olof Dani[oläsligt]son i Sörbÿ med pigan Margeta Mårtensdotter Ibid: dos erat 3 R[oläsligt]",
      "styrker": "Vigsel två år före Lisas dop"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T45-51:1 (Sörby 1708)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T45-51:1#page=1",
+     "lasning": "Daniel Olufsons Hemman Frelse 5 Örtug",
+     "styrker": "En ledtråd: en Daniel hade gård i Sörby sex år innan Olof Danielsson gifte sig där",
+     "klipp": "sorby-u.jpg"
     }
    ],
    "uppgifter": [
@@ -14888,6 +15108,33 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0009390_00101",
      "lasning": "Afsked. Sold. och Bon[oläsligt] And. Persson Flinck 6/8(?) 1775 Romfartuna, [gift] 1805, [ankom] 1810 [ifrån] Frankrike; H. Brita Jansdr 23/1 1780; S. Petter 28/8 1811 Grällsta, död 1812 19/5; Dr Brita 27/2 1814 ibm; Styfmor åt Flinks hustru, Inhyses Jan Zachr. Enka Stina Andersdr 17/12 1741 Kumla, [gift] 1791, [ankom] 1791 Kumla",
      "styrker": "Hela hushållet i Grällsta med dottern Brita, och att hustruns far hette Jan Zachrisson"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T24-15:1 (Grällsta 1789)",
+     "sida": "sida 2 och 3 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T24-15:1#page=2",
+     "lasning": "Jan Zachrisson, Pehr Pehrsson, Olof Andersson",
+     "styrker": "Att han var en av ägarna. Hans del var ett öresland. Två av de andra i listan var faddrar åt dottern Brita 1780",
+     "klipp": "grallsta-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T24-15:2 (Grällsta 1801-1805)",
+     "sida": "sida 6 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T24-15:2#page=6",
+     "lasning": "Jan Zachrissons Arfvingar för 1 öresland",
+     "styrker": "Att han var död",
+     "klipp": "grallsta-v.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, T24-15:2 (Grällsta 1801-1805)",
+     "sida": "sida 4 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=T24-15:2#page=4",
+     "lasning": "Såsom Förmyndare för Jan Zachrissons omyndige barn underskrifva Unge Jan Jansson, Gamle Jan Jansson",
+     "styrker": "Underskrivet 6 april 1805",
+     "klipp": "grallsta-u.jpg"
     }
    ],
    "uppgifter": [
@@ -14904,6 +15151,27 @@
      "ar": 1791,
      "ort": "",
      "kalla": "Kila (Västmanland), SE/ULA/10524/A I/10 (1811-1816)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1789 i Grällsta, Kila, där han ägde ett öresland",
+     "ar": 1789,
+     "ort": "Grällsta, Kila",
+     "kalla": "Lantmäteristyrelsens arkiv, T24-15:1 (Grällsta 1789)"
+    },
+    {
+     "typ": "död",
+     "text": "mellan 1791 och 1805",
+     "ar": null,
+     "ort": "",
+     "kalla": "Lantmäteristyrelsens arkiv, T24-15:2 (Grällsta 1801-1805)"
+    },
+    {
+     "typ": "mer",
+     "text": "Hans arvingar ägde gården när byns jord delades 1801 till 1805. Unge och Gamle Jan Jansson var förmyndare för de omyndiga barnen",
+     "ar": 1805,
+     "ort": "Grällsta, Kila",
+     "kalla": "Lantmäteristyrelsens arkiv, T24-15:2 (Grällsta 1801-1805)"
     }
    ]
   },
@@ -15037,7 +15305,7 @@
   "gustaf-ersson-sahlqvist": "Ösby i Sala landsförsamlings längd 1796 till 1805 (C0020229).",
   "stina-ersdotter-osby": "Ösby i Sala landsförsamlings längd 1796 till 1805 (C0020229). Därefter dopen omkring 1779 till 1783 (C0020244, bild 21 till 35).",
   "anders-persson-flinck-1775": "Romfartuna dopbok 1775 (C0020097), augusti.",
-  "jan-zachrisson-grallsta": "Grällsta i Kilas längder 1756 till 1775 (C0009383) och 1775 till 1792 (C0009384 och C0009385).",
+  "jan-zachrisson-grallsta": "Kilas döda 1791 till 1805, efter Jan Zachrisson. Åldern i dödboken ger födelseåret. Därefter Grällsta i Kilas längder 1756 till 1775 (C0009383) och 1775 till 1792 (C0009384 och C0009385).",
   "sara-jansdotter-grallsta": "Grällsta i Kilas längder 1775 till 1792 (C0009384 och C0009385), och vigslarna 1762 till 1780 (C0009415 och C0009416).",
   "olof-andersson-kilbacken": "Fläckebo dopbok 1662 och 1663 (C0009054).",
   "anders-andersson-flackebo": "Fläckebos längd 1677 till 1700 (C0009033), efter kyrkovärden Anders Andersson med hustrun Brita Ersdotter.",
@@ -15046,7 +15314,9 @@
   "karin-andersdotter-1723": "Ramnäs dopbok oktober 1723 (C0020049).",
   "anders-ersson-haraker": "Harakers längd 1761 till 1775 (C0009134).",
   "anna-andersdotter-haraker": "Harakers längd 1761 till 1775 (C0009134).",
-  "anders-larsson-kulan": "Kulan i Västanfors längder 1770 till 1794 (C0020763 till C0020765) och i Gunnilbos längd 1765 till 1775 (C0009097)."
+  "anders-larsson-kulan": "Kulan i Västanfors längder 1770 till 1794 (C0020763 till C0020765) och i Gunnilbos längd 1765 till 1775 (C0009097).",
+  "olof-persson-1700": "Se i Möklintas längd A I/4 om Olof Persson levde 1775. Då ägde en Olof Persson lott C i Visbäck, en sjundedel av byn. Han kan vara Olof, som var 75 år, eller en yngre med samma namn (lantmäteriakt T39-50:2).",
+  "sara-olsdotter-1749": "Leta i Ramnäs dopbok efter en Lars, son till Olof Persson i Rävnäs. En Lars Olsson i Rävnäs blev förmyndare för Saras yngste son 1806, och kan ha varit hennes bror (lantmäteriakt T45-51:3)."
  },
  "stopp": {
   "kerstin-lillkyrka": "Dopet 1729 i Lillkyrka ger bara förnamnet. Boken har inga vigslar för 1708 till 1728, och omkring en fjärdedel av bilderna i husförhörslängden 1730 till 1745 är genomsedda utan att familjen hittats. En människa kan läsa resten av längden och leta efter Erik Ersson, Kerstin och sonen Erik.",
@@ -15119,7 +15389,7 @@
   "kerstin-hansdotter-farmansbo": "Hon är bara känd från notisen om sonen i personalieboken. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Hennes egen dödsnotis är inte funnen.",
   "daniel-jonsson-svartmuren": "Han är bara känd från notisen om dottern i personalieboken. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Jordeböcker och mantalslängder för Svartmuren kan visa vem som hade gården före honom.",
   "sara-andersdotter-svartmuren": "Hon är bara känd från notisen om dottern i personalieboken, och förnamnet är svårläst. Någon med vana vid gammal handstil bör läsa bilden (C0020061, bild 135) en gång till.",
-  "olof-danielsson-sorby": "Vigseln 1714 och dottern Lisas dop 1716 nämner inte hans föräldrar. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Johan Danielsson i Liarsbo kom också från Sörby och kan vara hans bror, men det är inte visat.",
+  "olof-danielsson-sorby": "Vigseln 1714 och dottern Lisas dop 1716 nämner inte hans föräldrar. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Johan Danielsson i Liarsbo kom också från Sörby och kan vara hans bror, men det är inte visat. På en karta från 1708 heter en av gårdarna i Sörby Daniel Olufssons hemman. Han kan vara Olofs far, men inget papper säger det (lantmäteriakt T45-51:1).",
   "margareta-martensdotter-sorby": "Hon är bara känd från vigseln 1714, som inte nämner föräldrarna. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Hennes egen dödsnotis är inte funnen.",
   "margareta-olofsdotter-ravnas": "Hon kom från Färmansbo när hon gifte sig 1700. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Hon var änka 1731, så en notis i dödboken efter det året kan nämna föräldrarna.",
   "matts-olofsson-ravnas": "Han är känd från två söners personalia, födda 1665 och 1670. Ramnäs äldsta längd börjar 1697 och dopboken 1700, så dopet finns inte kvar. Jordeböcker och mantalslängder för Rävnäs på 1600-talet är nästa källa.",
@@ -15135,8 +15405,8 @@
   "anders-larsson-kulan": "Han är bara känd som giftoman 1789. Vigselboken säger att dottern och hennes man var kusiner, så Anders kan vara bror till Jacob Larsson, men det är inte visat. Kulan i längden kan ge ålder och födelseort.",
   "stina-ersdotter-osby": "Hon är känd från sonens dop 1803 i Ösby. Mårten Ersson i Ösby var vittne och kan vara hennes bror, men det är inte visat. Ösby i längden 1796 till 1805 kan ge födelsedag och föräldrar.",
   "anders-persson-flinck-1775": "Längden säger född 1775 i Romfartuna. Dopet där är inte läst. Dagen är svårläst, troligen 6 augusti.",
-  "jan-zachrisson-grallsta": "Han är känd från dottern Britas dop 1780 och från längden 1811 till 1816, där bara änkan lever. Grällsta i Kilas längd 1756 till 1775 är inte läst och kan ge hans ålder och hans far Zachris.",
-  "sara-jansdotter-grallsta": "Hon är bara känd från dottern Britas dop 1780. Jan Zachrisson gifte om sig 1791, så hon dog troligen före det året. Grällsta i Kilas längd 1775 till 1792 är inte läst och kan ge hennes ålder och födelseort.",
+  "jan-zachrisson-grallsta": "Han är känd från dottern Britas dop 1780, ägde ett öresland i Grällsta 1789 och gifte om sig 1791. Senast 1805 var han död, för då äger hans arvingar gården. Hans dödsnotis är inte läst och kan ge åldern. Grällsta i Kilas längd 1756 till 1775 är inte heller läst och kan ge hans far Zachris.",
+  "sara-jansdotter-grallsta": "Hon är bara känd från dottern Britas dop 1780. Jan Zachrisson gifte om sig 1791, så hon dog troligen före det året. Grällsta i Kilas längd 1775 till 1792 är inte läst och kan ge hennes ålder och födelseort. När Jan var död blev Gamle Jan Jansson i Grällsta förmyndare för barnen. Han kan ha varit Saras far eller bror, men barnen kan också ha haft styvmodern Stina till mor, så det är bara en gissning (lantmäteriakt T24-15:2).",
   "carl-andersson-balsbo": "Fadern hette Anders, men längdens första tolv sidor för 1686 till 1705 saknas, och där borde Balsbo stå. En styvson Anders Andersson vid Balsbo nämns i Hillersbo på 1650-talet (C0009840, bild 47) och kan vara fadern, men det är inte visat.",
   "kerstin-1648-balsbo": "Längden skriver bara hustru Kerstin, född omkring 1648. Fadersnamn och hemby är okända. Längdens första tolv sidor för 1686 till 1705 saknas, och där borde Balsbo stå.",
   "eric-mickelsson-malartorp": "Längden ger födelseåret omkring 1644 men inte hembyn. Längdens första tolv sidor för 1686 till 1705 saknas, och där borde Mälartorpet stå. Inga vigslar mellan 1654 och 1672 är bevarade i boken.",

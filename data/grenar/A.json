@@ -522,6 +522,14 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028224_00067",
      "lasning": "Runtorp No 3: Bond. Nils Pehrsson 1787, Hust. Cajsa 1796; Dr. Petter Pehrson 9/8 1793; Und. Enk. Ingrid 1760",
      "styrker": "Drängen Peter Pehrsson f. 1793 på samma gård som undantagsänkan Ingrid f. 1760 och bonden Nils Pehrsson"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G64-23:1 (Runtorp 1814)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G64-23:1#page=1",
+     "lasning": "Bönderne och Sökanden Nils Pärsson med dess Gårdbo Gumme Jönsson",
+     "styrker": "En Nils Pärsson ägde del i Runtorp nr 3 år 1814. Han kan vara Peters bror, född 1787"
     }
    ],
    "uppgifter": [
@@ -1802,6 +1810,23 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00023",
      "lasning": "1744: d. 28 Junii Föddes Jöns Jonssons och hustru Gertrud Olofs dotters i Igelösa Son, Christnades ... och kallades Jonn. Witne Olof Thorsson i Nantorp, Håkan Jonsson i Igelösa, dr. Per Persson ibid, hustru Lisbeth Eskils dotter i Öggesbo, pigan Ingrid Olofs dotter i Igelösa, pigan Elin Måns dotter ibid",
      "styrker": "Födelsedag, hemby och båda föräldrarna"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-4:2 (Igelösa 1787)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-4:2#page=2",
+     "lasning": "Jon Jönsson å Modren Gertrud Olofsdotters med the fleres vägnar",
+     "styrker": "Mor och son i samma mening",
+     "klipp": "igelosa-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-4:3 (Igelösa 1805-1806)",
+     "sida": "sida 2 och 4 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-4:3#page=2",
+     "lasning": "No 1 John Håkansson, John Jönsson",
+     "styrker": "Gårdens nummer, och att den fick ligga kvar 1806"
     }
    ],
    "uppgifter": [
@@ -1839,6 +1864,27 @@
      "ar": 1818,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/C/3 (1781-1856)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1805 på gård nr 1 i Igelösa, Voxtorp",
+     "ar": 1805,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:3 (Igelösa 1805-1806)"
+    },
+    {
+     "typ": "mer",
+     "text": "Talade för sig själv och sin mor Gertrud när lantmätaren kom till byn 1787",
+     "ar": 1787,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:2 (Igelösa 1787)"
+    },
+    {
+     "typ": "mer",
+     "text": "När byns jord delades om 1806 fick gård nr 1 behålla sin gamla jord och hustomt. Fem andra gårdar fick flytta husen",
+     "ar": 1806,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:3 (Igelösa 1805-1806)"
     }
    ]
   },
@@ -2496,6 +2542,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029169_00147",
      "lasning": "1789 Julius d. 8. Blef Enkan Hiertru Olofs dotter i Backegården Igelösa död af Lungsot, begrofs Dom 5 post Trinit. 67 år gammal",
      "styrker": "Dödsdag, ålder, gårdsnamn och att hon var änka"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-4:2 (Igelösa 1787)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-4:2#page=2",
+     "lasning": "Jon Jönsson å Modren Gertrud Olofsdotters med the fleres vägnar",
+     "styrker": "Mor och son i samma mening",
+     "klipp": "igelosa-t.jpg"
     }
    ],
    "uppgifter": [
@@ -2533,6 +2588,13 @@
      "ar": 1743,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "mer",
+     "text": "Ägde ännu del i gården 1787, och sonen Jon talade för henne",
+     "ar": 1787,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:2 (Igelösa 1787)"
     }
    ]
   },
@@ -2844,7 +2906,7 @@
    ],
    "yrke": "bonde, häradsdomare och talman för bondeståndet",
    "status": "belagt",
-   "anm": "Bönderna var ett av riksdagens fyra stånd, och Olof ledde deras möten i Gävle 1792. Både husförhörslängden, dödboken och riksdagens egen förteckning säger det. En annan Olof Toresson i Nanntorp var född 1715 och dog 1774.",
+   "anm": "Bönderna var ett av riksdagens fyra stånd, och Olof ledde deras möten i Gävle 1792. Både husförhörslängden, dödboken och riksdagens egen förteckning säger det. En annan Olof Toresson i Nanntorp var född 1715 och dog 1774. Lantmätaren skiljer 1764 på gamla Olof Torsson på gård nr 1 och unga Olof Torsson på nr 3, och det är den unga som är vår. I ett papper från 1762 står bara nämndemannen Olof Torsson i Nanntorp, och det kan vara vem som helst av de två.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -2908,6 +2970,33 @@
      "url": "https://www.riksdagen.se/globalassets/05.-sa-fungerar-riksdagen/arbetet-i-riksdagen/talmannen/talmannens-uppdrag/standsriksdagens-talman-16271866pdf-205-kb.pdf",
      "lasning": "1792, Gävle. Bondeståndets talmän: Olof Thorsson, Nantorp",
      "styrker": "Talman för bondeståndet 1792, med namn och by"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-5:1 (Nanntorp 1764)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-5:1#page=2",
+     "lasning": "Bebos af unga Olof Torsson och Håkan Olufsson",
+     "styrker": "Gården, delägaren och att han kallas unga Olof, till skillnad från den äldre Olof Torsson på gård nr 1",
+     "klipp": "nanntorp-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G32-2:1 (Södra Hagby 1759-1762)",
+     "sida": "sida 4 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G32-2:1#page=4",
+     "lasning": "Nämdemän vid förrättningen: Jon Olsson i Grässkjäle, Olof Torsson i Nantorp",
+     "styrker": "Osäkert: en nämndeman med hans namn från Nanntorp, men det kan vara den äldre Olof, född 1715",
+     "klipp": "hagby-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G32-2:2 (Norra Hagby 1765)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G32-2:2#page=1",
+     "lasning": "Olof Torsson, Håkan Olofsson",
+     "styrker": "Troligt: han står bredvid Håkan Olofsson, som han ägde Nanntorp nr 3 med året före",
+     "klipp": "hagby-u.jpg"
     }
    ],
    "uppgifter": [
@@ -2952,6 +3041,20 @@
      "ar": 1792,
      "ort": "Gävle",
      "kalla": "Riksdagsförvaltningen, Ståndsriksdagens talmän (2021)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1764 på gård nr 3 i Nanntorp, Voxtorp, tillsammans med Håkan Olofsson. De hade löst in gården från kronan och ägde den själva",
+     "ar": 1764,
+     "ort": "Nanntorp, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-5:1 (Nanntorp 1764)"
+    },
+    {
+     "typ": "mer",
+     "text": "Var kanske nämndeman redan 1762. En Olof Torsson i Nanntorp var det när Södra Hagby mättes, men det kan ha varit den äldre Olof",
+     "ar": 1762,
+     "ort": "",
+     "kalla": "Lantmäteristyrelsens arkiv, G32-2:1 (Södra Hagby 1759-1762)"
     }
    ]
   },
@@ -3238,6 +3341,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00100",
      "lasning": "1758 d. 24 Octob: Blef Niels Persson i Jgelösa död ... 63 År gammal. Död af bröstsjuka",
      "styrker": "Dödsdag och ålder"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-4:1 (Igelösa 1727)",
+     "sida": "sida 4 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-4:1#page=4",
+     "lasning": "Nils Ohlson och Nils Pährson",
+     "styrker": "Troligt: namn, by och tid stämmer",
+     "klipp": "igelosa-u.jpg"
     }
    ],
    "uppgifter": [
@@ -3268,6 +3380,13 @@
      "ar": 1716,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/A I/1 (1756-1771)"
+    },
+    {
+     "typ": "bodde",
+     "text": "troligen på gård nr 8 i Igelösa, Voxtorp, 1727, tillsammans med Nils Olofsson",
+     "ar": 1727,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:1 (Igelösa 1727)"
     }
    ]
   },
@@ -3504,6 +3623,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0029168_00099",
      "lasning": "1757 d. 2 Octob: Blef Olof Jonsson i Jgelösa död och begrofs Dom: 18 p: Trin: 61 År gammal. Död af rödsoten",
      "styrker": "Dödsdag och ålder"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G109-4:1 (Igelösa 1727)",
+     "sida": "sida 3 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G109-4:1#page=3",
+     "lasning": "Olof Yggeson och Olof Johnson",
+     "styrker": "Troligt: namn, by och tid stämmer, och han döpte en son till det ovanliga namnet Ögge 1733",
+     "klipp": "igelosa-v.jpg"
     }
    ],
    "uppgifter": [
@@ -3527,6 +3655,13 @@
      "ar": 1757,
      "ort": "Igelösa, Voxtorp",
      "kalla": "Voxtorp, SE/VALA/00430/C/2 (1743-1781)"
+    },
+    {
+     "typ": "bodde",
+     "text": "troligen på gård nr 5 i Igelösa, Voxtorp, 1727, tillsammans med Olof Yggesson",
+     "ar": 1727,
+     "ort": "Igelösa, Voxtorp",
+     "kalla": "Lantmäteristyrelsens arkiv, G109-4:1 (Igelösa 1727)"
     }
    ]
   },
@@ -3836,6 +3971,20 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0027267_00013",
      "lasning": "S. Hagby 1755: Pär Månsson 44; H: Brita 38; Son: Nils 11; dot: Brita 9; Kjerstin 6; Karin 3",
      "styrker": "Hela hushållet med åldrar, samma barn som 1766"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G32-2:1 (Södra Hagby 1759-1762)",
+     "sida": "sida 4 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G32-2:1#page=4",
+     "lasning": "Brita Jonsdotter, B.",
+     "styrker": "Troligt: en kvinna som själv skriver under för gården. Maken Per Månsson dog 1757",
+     "klipp": "bom-brita.jpg",
+     "bomarke": {
+      "ar": 1762,
+      "ort": "Södra Hagby, Hagby",
+      "text": "Bokstaven B. Det är troligt men inte säkert att det är vår Brita."
+     }
     }
    ],
    "uppgifter": [
@@ -3859,6 +4008,13 @@
      "ar": 1737,
      "ort": "Södra Hagby, Hagby",
      "kalla": "Hagby, SE/VALA/00117/C/2 (1735-1767)"
+    },
+    {
+     "typ": "levde",
+     "text": "troligen ännu 1762, då en Brita Jonsdotter skrev under för gård nr 6 med märket B",
+     "ar": 1762,
+     "ort": "Södra Hagby, Hagby",
+     "kalla": "Lantmäteristyrelsens arkiv, G32-2:1 (Södra Hagby 1759-1762)"
     }
    ]
   },
@@ -4611,7 +4767,7 @@
    ],
    "yrke": "bonde, senare inhyses",
    "status": "belagt",
-   "anm": "Var 50 år när han dog, vilket stämmer på dopet 1746. Per Jacobsson fick en Olof till 28 juli 1751, så den förste kan ha dött liten, men fadern är densamme i båda fallen. Vigseln med Kerstin stod i hennes hemsocken Madesjö.",
+   "anm": "Var 50 år när han dog, vilket stämmer på dopet 1746. Per Jacobsson fick en Olof till 28 juli 1751, så den förste kan ha dött liten, men fadern är densamme i båda fallen. Vigseln med Kerstin stod i hennes hemsocken Madesjö. Byn Österhult ägdes 1771 av Måns Persson och Lars Månsson, hälften var, så Olof hade troligen ingen egen jord där.",
    "kallor": [
     {
      "typ": "Födelsebok",
@@ -4657,6 +4813,14 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0028236_00265",
      "lasning": "d. 16 [mars 1797] Olof Pehrson, Inhyses i Österhult, gift, död af tärande sjukd: 50 år gl",
      "styrker": "Död och ålder"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, G64-29:1 (Österhult 1771)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=G64-29:1#page=2",
+     "lasning": "Jordägarne Måns Persson och Lars Månsson",
+     "styrker": "Hela byn ägdes 1771 av två andra, så Olof hade troligen ingen egen jord när han flyttade ihop med Kerstin 1774"
     }
    ],
    "uppgifter": [
@@ -5866,7 +6030,10 @@
   "per-otteskruv": "Läs mantalslängder för Norra Otteskruv 1715 till 1735 och bouppteckningar efter Per Persson 1721 och Per Månsson 1723.",
   "olof-joransson-rasebo": "Läs dopen i Råsebo 1677 till 1700 i Madesjö C I/1 (C0028157) efter en Olof med en far Jöran.",
   "karin-rasebo": "Leta efter vigseln mellan Olof Jöransson och Karin i Madesjö före 1708, och hennes dödsfall efter 1740.",
-  "jon-amundsson-norra-hagby": "Läs dopen 1703 till 1716 i Hagby (C0027278, före bild 63) efter Jons barn. En dotter som heter Gertrud, Marja eller Sisla kan peka ut rätt mor."
+  "jon-amundsson-norra-hagby": "Läs dopen 1703 till 1716 i Hagby (C0027278, före bild 63) efter Jons barn. En dotter som heter Gertrud, Marja eller Sisla kan peka ut rätt mor.",
+  "olof-toresson-1731": "Ta reda på vem av de två Olof Toresson i Nanntorp som var nämndeman 1762. Se om den äldre, som dog 1774, kallas nämndeman i Voxtorps dödbok eller husförhörslängd, och läs Södra Möre härads domböcker omkring 1762 efter vilka som satt i nämnden.",
+  "brita-jonsdotter-1717": "Läs Hagbys döda från 1762 och framåt efter Brita Jonsdotter, och se i husförhörslängden Hagby A I/1 om hennes gård var nr 6.",
+  "peter-persson-1793": "Läs Mortorps dopbok 1787 efter Nils. En Nils Pärsson ägde del i Runtorp nr 3 år 1814, samma gård som Peter bodde på. Har Nils och Peter samma föräldrar blir också Peters koppling till Ingrid säkrare."
  },
  "stopp": {
   "jon-jonsson-igelosa-1732": "Dopböckerna i Voxtorp börjar 1714, så hans eget dop finns inte där. Vigseln med Marja Eskilsdotter är inte funnen bland vigslarna från 1714 och framåt. En människa kan pröva mantalslängder och domböcker för Södra Möre före 1719.",

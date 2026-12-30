@@ -1,6 +1,6 @@
 # Metod och källor
 
-Läget den 29 december 2026. Anorna räknas uppåt från paret i mitten av trädet. Det finns inget bestämt årtal som mål. Varje gren följs så långt källorna håller.
+Läget den 30 december 2026. Anorna räknas uppåt från paret i mitten av trädet. Det finns inget bestämt årtal som mål. Varje gren följs så långt källorna håller.
 
 ## Källor som fungerar
 
@@ -12,6 +12,7 @@ Läget den 29 december 2026. Anorna räknas uppåt från paret i mitten av träd
 | Handskrivna protokoll som en dator har läst av | Mest hovrätternas och Bergskollegiums böcker, 1600-tal till 1800-tal. Kyrkböckerna ingår inte | `verktyg/textsok.py`, till exempel `python3 verktyg/textsok.py Runtorp` |
 | Folkräkningar 1860 till 1910 och 1930 | Hela landet, över 24 miljoner personer. 1930 visar bara personer äldre än 100 år | Webbläsaren. En människa måste kryssa i "Jag är inte en robot" |
 | Skannade originalsidor (bildvisaren) | Kyrkböcker, mantalslängder 1642 till 1820, jordeböcker med mera | Webbläsaren, `sok.riksarkivet.se/bildvisning/<bildid>` |
+| Lantmäteriets gamla kartor och akter | Hela landet, från 1630-talet. Vem som hade vilken gård, delägare, arvingar, underskrifter och bomärken | Webbläsaren, `historiskakartor.lantmateriet.se`. Öppet utan konto |
 
 Volymer med uppgifter yngre än 110 år kräver ett eget gratis konto hos Riksarkivet.
 
@@ -29,6 +30,7 @@ Volymer med uppgifter yngre än 110 år kräver ett eget gratis konto hos Riksar
 1. **Dödsböcker från 1700-talet.** I Västmanland och Östergötland skrev prästen ofta var den döde var född och vad båda föräldrarna hette. Kungsåra, Kärrbo och Björksta är de bästa exemplen.
 2. **Husförhörslängder med födelsesocken.** De visar vilken sockens dopbok som ska läsas härnäst.
 3. **Gården som ledtråd.** När familjen bor kvar på samma gård går det att följa den bakåt även när bara förnamnet står i dopboken. Sådana led märks som troliga tills en andra uppgift bekräftar dem.
+4. **Lantmäteriets akter.** De ger inga nya led av sig själva, men de visar vilken gård någon hade och när gården gick till arvingarna. I Sörby i Ramnäs stämde akten inte med dödsdagen i husförhörslängden, den 3 mars 1806. Dödboken gav akten rätt: Olof Danielsson dog den 25 juni.
 
 ## Vem hittade vad
 

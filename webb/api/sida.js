@@ -7,7 +7,8 @@ import { giltigtId, laggTill, laggTillbaka, lista, taBort } from "../lib/tillagg
 import { loginsida } from "../lib/loginsida.js";
 
 const FILER = { "": "index.html", ...Object.fromEntries(["index.html", "forska.html", "forska.js", "sida.js", "siffror.js", "data.js", "kartan.js", "karta.js", "orter.js", "maplibre-gl.mjs", "maplibre-gl-worker.mjs", "maplibre-gl.css"].map(f => [f, f])) };
-const TYP = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8" };
+const TYP = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8", jpg: "image/jpeg" };
+const BILD = /^bilder\/[a-z0-9-]{1,40}\.jpg$/; // klipp, bomärken och bykartor: bara enkla namn i just den mappen
 const SKYDD = {
   "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex, nofollow, noarchive", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin", "X-Frame-Options": "DENY",
   "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; worker-src 'self'; connect-src 'self' https://tiles.openfreemap.org; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
@@ -35,9 +36,11 @@ async function hantera(r) {
     if (!giltigtId(b?.id)) return json({ fel: "ogiltigt id" }, 400);
     return json(b.bort === true ? await taBort(b.id, b.av) : b.tillbaka === true ? await laggTillbaka(b.id, b.av) : await laggTill(b.id, b.data));
   }
-  if (!Object.hasOwn(FILER, vag) || r.method !== "GET") return svar("Sidan finns inte.", 404, { "Content-Type": "text/plain; charset=utf-8" });
+  const saknas = () => svar("Sidan finns inte.", 404, { "Content-Type": "text/plain; charset=utf-8" }), arBild = BILD.test(vag);
+  if (!(arBild || Object.hasOwn(FILER, vag)) || r.method !== "GET") return saknas();
   // Webbläsaren får spara filerna, men måste fråga varje gång om de fortfarande gäller. Då kontrolleras inloggningen också.
-  const fil = FILER[vag], kropp = await readFile(join(process.cwd(), "skyddat", fil)), etag = `"${createHash("sha256").update(kropp).digest("hex").slice(0, 32)}"`;
+  const fil = arBild ? vag : FILER[vag], kropp = await readFile(join(process.cwd(), "skyddat", fil)).catch(fel => { if (arBild && fel.code === "ENOENT") return null; throw fel; }); if (!kropp) return saknas();
+  const etag = `"${createHash("sha256").update(kropp).digest("hex").slice(0, 32)}"`;
   const extra = { "Content-Type": TYP[fil.split(".").pop()], "Cache-Control": "private, no-cache", ETag: etag, ...(fil === "index.html" ? { "Set-Cookie": nyKaka() } : {}) };
   return (r.headers.get("if-none-match") || "").replace(/^W\//, "") === etag ? svar(null, 304, extra) : svar(kropp, 200, extra);
 }

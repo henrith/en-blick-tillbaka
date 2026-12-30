@@ -5,7 +5,8 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFi
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 process.chdir(new URL("../webb/", import.meta.url).pathname.split("/").map(decodeURIComponent).join("/"));
-mkdirSync("skyddat", { recursive: true }); for (const f of readdirSync("../site")) copyFileSync("../site/" + f, "skyddat/" + f);
+// Kopierar över det som redan finns utan att ta bort det först, så att två provservrar kan starta samtidigt
+for (const m of ["", "bilder/"]) { mkdirSync("skyddat/" + m, { recursive: true }); for (const f of readdirSync("../site/" + m, { withFileTypes: true })) if (f.isFile()) copyFileSync("../site/" + m + f.name, "skyddat/" + m + f.name); }
 const { gorAvtryck } = await import("../webb/lib/las.js"), { bytLagring } = await import("../webb/lib/tillagg.js"), fn = await import("../webb/api/sida.js");
 if (!process.env.UTAN_LOSENORD) process.env.FAMILJELOSENORD = gorAvtryck("prov prov prov");
 const fil = process.env.PROVFIL || join(tmpdir(), "slakt-prov.json"); let version = 0;

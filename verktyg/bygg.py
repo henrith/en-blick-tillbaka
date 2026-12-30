@@ -41,6 +41,10 @@ for q in PLATSER:
     if q.get("typ") not in ("kyrka", "annat") and q.get("status") != "osäkert" and q.get("egetlage", True):
         for o in q.get("orter", []): ORT.setdefault(o, dict(lat=q["lat"], lon=q["lon"], kalla=q.get("lagekalla", "")))
 
+# Gamla kartor över byar där släkten levde. Bilderna ligger i site/bilder/.
+KARTOR = las(ROT / "data/kartor.json")["kartor"] if (ROT / "data/kartor.json").exists() else []
+BILDER = {f.name for f in (ROT / "site/bilder").glob("*.jpg")}
+
 # Antal barn per par, räknat i källorna. Används bara till statistiken.
 BARN = las(ROT / "data/barn.json")["par"] if (ROT / "data/barn.json").exists() else []
 
@@ -138,6 +142,9 @@ for p in P.values():
     if "arkiv" in p["lager"] and not p["kallor"]: fel.append(f"{p['id']}: arkivfynd utan källa")
     for k in p["kallor"]:
         if not k.get("ref"): fel.append(f"{p['id']}: en källa saknar ref")
+        if k.get("klipp") and k["klipp"] not in BILDER: fel.append(f"{p['id']}: bilden {k['klipp']} finns inte i site/bilder")
+        b = k.get("bomarke")
+        if b and not (k.get("klipp") and isinstance(b.get("ar"), int) and b.get("ort") and b.get("text")): fel.append(f"{p['id']}: ett bomärke ska ha ar, ort och text, och källan ett klipp")
     if "tilltal" in p and not (isinstance(p["tilltal"], str) and 0 < len(p["tilltal"].strip()) <= 40): fel.append(f"{p['id']}: tilltal ska vara ett namn på högst 40 tecken, eller utelämnas")
     if p["status"] == "belagt" and not p["kallor"]: fel.append(f"{p['id']}: belagt men utan läst original")
 for vad, lista in (("steg", STEG), ("stopp", STOPP)):
@@ -162,6 +169,18 @@ for q in PLATSER:
     fel += [f"{vad}: ingen i trädet har orten {o}" for o in q.get("orter", []) if o not in orter]
     if q.get("socken") and not any(o.split(", ")[-1] == q["socken"] for o in orter): fel.append(f"{vad}: ingen i trädet har socknen {q['socken']}")
 
+for q in KARTOR:
+    vad = f"data/kartor.json, {q.get('by')} {q.get('ar')}"
+    for k in ("by", "akt", "text"):
+        if not q.get(k): fel.append(f"{vad}: {k} saknas")
+    if q.get("bild") not in BILDER: fel.append(f"{vad}: bilden {q.get('bild')} finns inte i site/bilder")
+    if not isinstance(q.get("ar"), int) or q["ar"] > datetime.date.today().year - 70: fel.append(f"{vad}: ar saknas, eller så är kartan yngre än 70 år och får inte visas fritt")
+    if not q.get("url", "").startswith("https://"): fel.append(f"{vad}: url ska börja med https")
+    if not q.get("orter"): fel.append(f"{vad}: orter saknas")
+    fel += [f"{vad}: ingen i trädet har orten {o}" for o in q.get("orter", []) if o not in orter]
+for b in sorted(BILDER):
+    if not re.fullmatch(r"[a-z0-9-]+\.jpg", b): fel.append(f"site/bilder/{b}: namnet får bara ha små bokstäver a till z, siffror och bindestreck")
+
 sett = set()
 for q in BARN:
     par = (q.get("far"), q.get("mor")); vad = f"data/barn.json, {par[0]} och {par[1]}"
@@ -173,7 +192,7 @@ for q in BARN:
     if not q.get("bilder"): fel.append(f"{vad}: skriv bildnumret där barnen är räknade")
 
 # ---------- 6. Skriv filen ----------
-ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, platser=PLATSER, barn=[[q["far"], q["mor"], q["antal"], bool(q.get("alla"))] for q in BARN], steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
+ut = dict(mitt=priv["mitt"], make=priv["make"], boknamn=priv["boknamn"], boktitel=priv["boktitel"], personer=list(P.values()), orter=ORT, avvikelser=AVV, platser=PLATSER, kartor=KARTOR, barn=[[q["far"], q["mor"], q["antal"], bool(q.get("alla"))] for q in BARN], steg=STEG, stopp=STOPP, uppdaterad=datetime.date.today().isoformat())
 text = json.dumps(ut, ensure_ascii=False, indent=0).replace("<", "\\u003c")
 if priv["boktitel"] != "Boken": text = re.sub(r"\b[Bb]oken, s\.", priv["boktitel"] + ", s.", text)
 (ROT / "site/data.js").write_text("window.SLAKT=" + text + ";\n", encoding="utf-8")

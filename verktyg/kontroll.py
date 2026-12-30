@@ -16,7 +16,7 @@ if privat.exists():
     namn -= {" ".join(re.sub(r"\(.*?\)|, född", "", p["namn"]).split()) for f in [ROT / "data/bok.json", *(ROT / "data/grenar").glob("*.json")] for p in json.load(open(f, encoding="utf-8"))["personer"]}
     monster = re.compile(r"\b(" + "|".join(map(re.escape, sorted(namn))) + r")\b")
     for f in filer:
-        if f.startswith(("site/maplibre", "site/orter.js", "site/karta.js", "webb/package-lock")): continue
+        if f.startswith(("site/maplibre", "site/orter.js", "site/karta.js", "webb/package-lock")) or re.fullmatch(r"site/bilder/[a-z0-9-]+\.jpg", f): continue
         t = (ROT / f).read_text(encoding="utf-8")
         fel += [f"{f} rad {t[:m.start()].count(chr(10)) + 1} nämner en levande person" for m in monster.finditer(t)]
         fel += [f"{f} pekar på den levande personen {i}" for i in ids if re.search(rf'"(id|far|mor|person)"\s*:\s*"{re.escape(i)}"', t)]

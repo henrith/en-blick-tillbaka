@@ -86,7 +86,7 @@
   {"far": "olof-andersson-fange", "mor": "karin-jonsdotter-fange", "antal": 2, "alla": false, "bilder": ["C0017674_00101", "C0017674_00070", "C0017674_00229", "C0017672_00099"]},
   {"far": "olof-andersson-harf", "mor": "anna-andersdotter-harf", "antal": 4, "alla": false, "bilder": ["C0031243_00198", "C0031242_00083", "C0031204_00172", "C0031208_00180"]},
   {"far": "olof-andersson-narebo", "mor": "anna-maja-persdotter-1791", "antal": 4, "alla": false, "bilder": ["C0017676_00218", "C0017623_00067", "C0017620_00035", "C0017619_00051"]},
-  {"far": "olof-danielsson-1755", "mor": "sara-olsdotter-1749", "antal": 4, "alla": false, "bilder": ["C0020049_00156", "C0020034_00058", "C0020036_00057", "C0020049_00133"]},
+  {"far": "olof-danielsson-1755", "mor": "sara-olsdotter-1749", "antal": 6, "alla": true, "bilder": ["C0020057_00125", "C0020049_00156", "C0020034_00058", "C0020036_00057", "C0020049_00133"]},
   {"far": "olof-ersson-1701", "mor": "sara-matsdotter-1704", "antal": 6, "alla": true, "bilder": ["C0009605_00154"]},
   {"far": "olof-ersson-hallby", "mor": "cicilia-nilsdotter-hallby", "antal": 5, "alla": false, "bilder": ["C0031195_00141", "C0031196_00073", "C0031241_00022", "C0031240_00016"]},
   {"far": "olof-jansson-asgarden", "mor": "margta-asgarden", "antal": 4, "alla": true, "bilder": ["C0009497_00082", "C0009350_00061"]},

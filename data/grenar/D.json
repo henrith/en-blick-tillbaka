@@ -2179,6 +2179,14 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031244_00389",
      "lasning": "Bondeson: Olof Olsson i Harmyra och Bondedottren Lena Nilsdr i Sevalbo, 25 [och] 22 [år]. Bond. Nils Larsson i Sevalbo, Giftom.",
      "styrker": "vigsel, åldrar, båda hemorterna och brudens far"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-92:3 (Sevallbo 1847)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-92:3#page=1",
+     "lasning": "Harmyra No 1 Olof Olsson",
+     "styrker": "Troligt: nämns som granne i papper om Sevallbo. Namnet är tydligt men årtalet är svårläst"
     }
    ],
    "uppgifter": [
@@ -2202,6 +2210,13 @@
      "ar": 1827,
      "ort": "Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/5 (1822-1861)"
+    },
+    {
+     "typ": "bodde",
+     "text": "troligen ännu 1847 i Harmyra, Hedesunda",
+     "ar": 1847,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-92:3 (Sevallbo 1847)"
     }
    ]
   },
@@ -4545,6 +4560,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00054",
      "lasning": "53 Lars född d 26(?). Föräldr. Sold. Anders Tröger och H. Marngta Jönsd. W. Sold. Palmlöf. dr Olof Nilson i Berg. H. Karin Pehrsd. i Öhlbo P. Brita Olofsd. i Berg.",
      "styrker": "Troligen hans dop. Fadern kallas där soldat Anders Tröger"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-113:2 (Västbyggeby 1770)",
+     "sida": "sida 3 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-113:2#page=3",
+     "lasning": "Lars Andersson",
+     "styrker": "Troligt: namn, by och tid stämmer, men gårdens nummer går inte att jämföra",
+     "klipp": "vast-t.jpg"
     }
    ],
    "uppgifter": [
@@ -4568,6 +4592,13 @@
      "ar": 1759,
      "ort": "Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "mer",
+     "text": "Var troligen med bland byns bönder när jorden delades 1770",
+     "ar": 1770,
+     "ort": "Västbyggeby, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-113:2 (Västbyggeby 1770)"
     }
    ]
   },
@@ -4695,6 +4726,20 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031200_00208",
      "lasning": "1. B. Olof Perßon 52; Hu Cicilia Ersdr 45, 48; Son Eric Olß 22, 26; Olof 13; Lars 10, 14; Dottr Anna 6, 8; Son Per Olßon 20, 21; Swärmod: Hu Anna Olsdr 73, 76",
      "styrker": "tre led i samma hushåll, med åldrar"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-122:5 (Ön 1772)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-122:5#page=2",
+     "lasning": "5. Per [bomärke] Olofsson",
+     "styrker": "Underskrift för samma gård och med samma bomärke som svärfadern",
+     "klipp": "bom-per.jpg",
+     "bomarke": {
+      "ar": 1772,
+      "ort": "Ön, Hedesunda",
+      "text": "Samma märke som svärfadern Jan Jonsson hade. Märket följde gården."
+     }
     }
    ],
    "uppgifter": [
@@ -4711,6 +4756,13 @@
      "ar": 1764,
      "ort": "Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1772 på gård nr 5 på Ön i Hedesunda, efter svärfadern Jan Jonsson",
+     "ar": 1772,
+     "ort": "Ön, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-122:5 (Ön 1772)"
     }
    ]
   },
@@ -4838,6 +4890,45 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031242_00039",
      "lasning": "Brudg. dr. Per Olsson på Öhn, 27 år g. Fadr: afl. B. Olof Persson och modr: Enk. Hu Cicilia Nilsdr i Hällby. Brud: Pig. Karin Jansdr på Öhn, 21 år g. Fadr: B. Jan Jönss. modr: Hu Karin Olsdr på Öhn.",
      "styrker": "vigsel, åldrar och båda föräldraparen"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-122:1 (Ön 1755)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-122:1#page=1",
+     "lasning": "No 5 Jan Jonsson",
+     "styrker": "Gårdens nummer",
+     "klipp": "on-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-122:2 (Ön 1756)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-122:2#page=2",
+     "lasning": "No 5 Jan Jönsson",
+     "styrker": "Samma gård året efter"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-122:3 (Ön 1768)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-122:3#page=2",
+     "lasning": "Jan [bomärke] Jonsson",
+     "styrker": "Underskrift med bomärke",
+     "klipp": "bom-jan.jpg",
+     "bomarke": {
+      "ar": 1768,
+      "ort": "Ön, Hedesunda",
+      "text": "Tre streck uppåt på en tvärlinje, det mittersta högst. Han använde det 1768 och 1769, och mågen Per Olsson tog över det."
+     }
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-122:4 (Ön 1769)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-122:4#page=2",
+     "lasning": "Jan Jonsson, nr 5, med bomärke",
+     "styrker": "Att han levde 1769, och uppgörelsen om veden"
     }
    ],
    "uppgifter": [
@@ -4857,10 +4948,24 @@
     },
     {
      "typ": "levde",
-     "text": "ännu 1764",
-     "ar": 1764,
+     "text": "ännu 1769, då han skrev under med sitt bomärke",
+     "ar": 1769,
      "ort": "Ön, Hedesunda",
-     "kalla": "Hedesunda, SE/HLA/1010068/C/3 (1762-1784)"
+     "kalla": "Lantmäteristyrelsens arkiv, V19-122:4 (Ön 1769)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1755 till 1769 på gård nr 5 på Ön i Hedesunda",
+     "ar": 1755,
+     "ort": "Ön, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-122:1 (Ön 1755)"
+    },
+    {
+     "typ": "mer",
+     "text": "Lät grannen på gård nr 7 ta ved till en kolmila 1769",
+     "ar": 1769,
+     "ort": "Ön, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-122:4 (Ön 1769)"
     }
    ]
   },
@@ -5020,6 +5125,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031200_00222",
      "lasning": "5. B. Jan Jonßon 48, 50, 51, 53; Hu Karin Olsdr 40, 43, 44, 46; Son Jon; Dottr Karin Jansdr 15, 17, 18; Annika; Ingeborg; Cicilia; Fadr: Jon Olßon 78, 80, 81, 83; Måg Per Ohlson 25; dott. Anna Persdr",
      "styrker": "fyra led i samma hushåll, med åldrar"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V5:88 (Ön 1731)",
+     "sida": "sida 1 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V5:88#page=1",
+     "lasning": "No 5: Jon Oleßon 4 öre",
+     "styrker": "Gårdens nummer. Sonen Jan har samma gård 1755",
+     "klipp": "on-u.jpg"
     }
    ],
    "uppgifter": [
@@ -5043,6 +5157,13 @@
      "ar": 1760,
      "ort": "Ön, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/A I/6 (1755-1767)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1731 på gård nr 5 på Ön i Hedesunda",
+     "ar": 1731,
+     "ort": "Ön, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V5:88 (Ön 1731)"
     }
    ]
   },
@@ -6469,6 +6590,29 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031196_00029",
      "lasning": "B. Eric Anderson; H. Kjerstin Andersd.; Svd. Nils Olson; modr. H. Brita Bengtsd.; Dot: Kjerstin på 22; Sohn Anders på 19; Sohn Nils Erson på 12te; Dot. Brita på 9de; Sohn Eric på 4de",
      "styrker": "Sonen Anders 19 år gammal 1724, med föräldrar, mormor och syskon"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-5:1 (Berg 1757)",
+     "sida": "sida 7 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-5:1#page=7",
+     "lasning": "No 3 Anders Ersson",
+     "styrker": "Gårdens nummer, samma som i husförhörslängden",
+     "klipp": "berg-t.jpg"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-5:2 (Berg 1761)",
+     "sida": "sida 6 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-5:2#page=6",
+     "lasning": "Anders Ersson [bomärke]",
+     "styrker": "Underskrift med bomärke, två gånger på samma sida",
+     "klipp": "bom-anders.jpg",
+     "bomarke": {
+      "ar": 1761,
+      "ort": "Berg, Hedesunda",
+      "text": "Ett kors på en tvärlinje med två böjda ben."
+     }
     }
    ],
    "uppgifter": [
@@ -6492,6 +6636,13 @@
      "ar": 1706,
      "ort": "Berg, Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/1 (1688-1727)"
+    },
+    {
+     "typ": "bodde",
+     "text": "1757 på gård nr 3 i Berg, Hedesunda",
+     "ar": 1757,
+     "ort": "Berg, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-5:1 (Berg 1757)"
     }
    ]
   },
@@ -8453,6 +8604,15 @@
      "url": "https://sok.riksarkivet.se/bildvisning/C0031241_00225",
      "lasning": "75. Caisa. född d: 20. Föräldr: B: Olof Jönsson ors Hu Anna And: dr i Harmyra: W: B: Lars Anderß: i Kågbo, dr: Jan Jönsson i Harmyra, Hu Anna Lars dr i Harback, Pig: Karin Anders dr i Kågbo.",
      "styrker": "Far till Caisa, i Harmyra, med två faddrar från Kågbo"
+    },
+    {
+     "typ": "Lantmäteriakt",
+     "ref": "Lantmäteristyrelsens arkiv, V19-44:2 (Harmyra 1785)",
+     "sida": "sida 2 i pdf-filen",
+     "url": "https://historiskakartor.lantmateriet.se/data/image-service/document.pdf?archive=lms2&id=V19-44:2#page=2",
+     "lasning": "Olof Jönsson i Harmyra",
+     "styrker": "Tvisten om skogen. Kartan han visade var från 1693",
+     "klipp": "harmyra-t.jpg"
     }
    ],
    "uppgifter": [
@@ -8476,6 +8636,13 @@
      "ar": 1754,
      "ort": "Hedesunda",
      "kalla": "Hedesunda, SE/HLA/1010068/C/2 (1728-1761)"
+    },
+    {
+     "typ": "mer",
+     "text": "Tvistade med Söderfors bruk om skogen 1785 och lade fram en gammal karta. Lantmätaren lämnade tvisten till rätten",
+     "ar": 1785,
+     "ort": "Harmyra, Hedesunda",
+     "kalla": "Lantmäteristyrelsens arkiv, V19-44:2 (Harmyra 1785)"
     }
    ]
   },
@@ -10160,7 +10327,8 @@
   "nils-persson-ohlbo": "Läs vigslarna 1733 i C/2, bild C0031241_00043 till 00048.",
   "kerstin-larsdotter-ohlbo": "Läs vigslarna 1733 i C/2, bild C0031241_00043 till 00048.",
   "jons-ek-sevallbo": "Läs vigslarna 1770 till 1774 i C/3 (1762 till 1784), volym C0031242.",
-  "cajsa-holm-sevallbo": "Läs vigslarna 1770 till 1774 i C/3 (1762 till 1784), volym C0031242."
+  "cajsa-holm-sevallbo": "Läs vigslarna 1770 till 1774 i C/3 (1762 till 1784), volym C0031242.",
+  "jan-jonsson-on": "Läs Hedesundas döda från 1769 och framåt i C/3 (C0031242) efter Jan Jonsson. 1772 är det mågen Per Olsson som skriver under för gården, så Jan kan ha dött däremellan."
  },
  "stopp": {
   "ingiall-mansdotter-gottsten": "Fadern är funnen men inte modern: dopet 1699 nämner bara Måns i Passdal. Vigseln med Nils Nilsson finns inte i Mogata 1716 till 1730. En bouppteckning eller arvsuppgörelse i Hammarkinds häradsrätt 1737 kan nämna hennes syskon och föräldrar.",

@@ -97,6 +97,15 @@ Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, 
 - **`status`:** `belagt` när en pålitlig källa visar att huset eller miljön finns kvar och är från släktens tid. `troligt` när byn eller gården finns kvar men husens ålder inte är visad. `osäkert` när läget eller kopplingen är en gissning. Skriv då alltid i `osakert` vad som saknas.
 - Skriv aldrig vem som äger, bor på eller driver platsen i dag, och länka inte till privatpersoners sidor eller bostadsannonser.
 
+## Bilder ur gamla handlingar
+
+Små bilder ur handlingar som är äldre än 70 år får ligga i `site/bilder/`. Det gäller klipp ur en text, bomärken och kartor över byar. Skannade sidor från Riksarkivet läggs inte där. Dem länkar vi till.
+
+- **Filen:** `.jpg`, namnet i små bokstäver a till z, siffror och bindestreck. Högst omkring 2 000 bildpunkter på längsta sidan, och ingen dold information om var eller när bilden togs. Varje bild ska användas någonstans, annars säger `bygg.py` till. Lägg aldrig dit foton på levande personer.
+- **Klipp:** skriv `"klipp": "filnamn.jpg"` på källan i `kallor`. Bilden visas under läsningen, så att den som vill kan läsa själv.
+- **Bomärke:** skriv dessutom `"bomarke": {"ar": 1772, "ort": "Ön, Hedesunda", "text": "Hur märket ser ut och vad som är känt."}` på samma källa. Då visas märket överst i personrutan och i avsnittet Bomärken.
+- **Bykartor:** står i `data/kartor.json` med `bild`, `by`, `orter` (så som de står i trädet), `ar`, `akt`, `url` och `text`. Skriv också `artal` när året är osäkert, till exempel "omkring 1650". Kartan visas på platsen, hos dem som levde där och under Bomärken.
+
 ## Antal barn
 
 `data/barn.json` säger hur många barn varje par fick och används bara till siffrorna på sidan. Där räknas också de barn som inte har någon egen ruta i trädet.
@@ -110,6 +119,7 @@ Bygger något på vad en släkting minns, på ett brev eller på ett fotografi, 
 ## Källor och hur de nås
 
 - Skannade kyrkböcker finns hos Riksarkivet, `https://sok.riksarkivet.se/bildvisning/<bildid>_<fem siffror>`. De läses i en vanlig webbläsare. Sajten släpper oftast inte in automatiska hämtningar. Försök inte ta dig runt det, och kryssa aldrig i "Jag är inte en robot". Be användaren öppna sidan.
+- Lantmäteriets gamla akter är öppna för alla i Historiska kartor, `https://historiskakartor.lantmateriet.se/`. Sök på socken och by. Där står vem som hade vilken gård, och bönderna skrev under med namn eller bomärke. Skriv `"typ": "Lantmäteriakt"`, aktens nummer i `ref` och sidan i pdf-filen i `sida`. Namnteckningarna i Lantmäteristyrelsens arkiv är oftast avskrifter, så säg inte att någon själv har ritat sitt märke. Två män med samma namn i samma by är vanligt: stämmer inte gården, året eller en granne också är det bara en ledtråd.
 - Volymer med uppgifter yngre än 110 år kräver att användaren loggar in med ett eget gratis konto.
 - `verktyg/bocker.py` listar alla böcker i ett sockenarkiv med år och bildid: `python3 verktyg/bocker.py Mortorp C`. `verktyg/textsok.py` söker i domböcker som Riksarkivet har låtit en dator läsa av: `python3 verktyg/textsok.py Runtorp 40 1650 1800`. Båda använder Riksarkivets öppna data, som är gjord för program. En träff i texten är en ledtråd, inte en källa, förrän någon har läst bilden.
 - `verktyg/ra.py` söker i Riksarkivets öppna register: `python3 verktyg/ra.py tools` visar vad som går att söka. Det kräver att din miljö når internet, och registren täcker bara vissa län.
@@ -129,7 +139,7 @@ Sidan är vanlig HTML, CSS och JavaScript utan byggsteg eller ramverk. Håll det
 - `site/kartan.js`: kartan, med MapLibre och OpenFreeMap. `site/karta.js` är en enklare reservkarta när kartbilden inte går att nå.
 - `site/maplibre-gl*` är MapLibre 6.21.0, oförändrad. Ändra inte i filerna.
 - `site/orter.js`: ortlistan som formuläret föreslår ur, gjord med `verktyg/ortlista.py`.
-- `webb/`: lösenordsskyddet. En ny fil i `site/` måste också läggas till i listan `FILER` i `webb/api/sida.js`, annars hittas den inte på familjens sida. Nya externa adresser måste in i `Content-Security-Policy` i samma fil.
+- `webb/`: lösenordsskyddet. En ny fil i `site/` måste också läggas till i listan `FILER` i `webb/api/sida.js`, annars hittas den inte på familjens sida. Bilderna i `site/bilder/` behöver inte det. De följer med ändå och ligger bakom samma lösenord. Nya externa adresser måste in i `Content-Security-Policy` i samma fil.
 - Prova skyddet med `npm ci --prefix webb` och sedan `node verktyg/prov.mjs`. Allt ska vara ok.
 - Skriv aldrig ut namn direkt i koden. Paret i mitten kommer från `GRUND.mitt` och `GRUND.make`.
 

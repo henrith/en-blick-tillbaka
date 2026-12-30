@@ -53,7 +53,9 @@ python3 -m http.server 8347 --directory site
 | `data/grenar/` | Fynden i arkiven, en fil per gren |
 | `data/socknar.json` | Lägen på kartan för socknar och byar |
 | `data/platser.json` | Gårdar, byar, kyrkor och bruk som finns kvar att se, med källor |
+| `data/kartor.json` | Gamla kartor över byar där släkten levde |
 | `site/` | Själva sidan |
+| `site/bilder/` | Klipp, bomärken och kartor ur Lantmäteristyrelsens arkiv |
 | `verktyg/` | Skript som bygger och kontrollerar sidan, och som söker i Riksarkivets öppna data |
 | `webb/` | Lösenordsskyddet på familjens webbadress |
 | `docs/METOD.md` | Källor, regler för beläggen och vad som återstår |

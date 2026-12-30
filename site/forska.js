@@ -17,9 +17,14 @@ if (D && ruta) {
   // Alla anor som saknar båda föräldrarna, ovanför en viss person.
   const ytterst = (id, sett = new Set()) => { const p = alla.get(id); if (!p || sett.has(id)) return []; sett.add(id); return p.far || p.mor ? [...ytterst(p.far, sett), ...ytterst(p.mor, sett)] : [p]; };
   const grenar = [D.mitt, D.make].flatMap(id => { const p = alla.get(id); return p ? [p.far, p.mor] : []; }).filter(id => alla.has(id));
+  const rader = l => l.map(p =>
+      `<div class="rad"><b>${esc(p.namn)}${ar(p, "född") ? ", född " + ar(p, "född") : ""}</b><p>${lank(D.stopp?.[p.id] || D.steg[p.id])}</p></div>`).join(""), visade = new Set(), fodda = (a, b) => (ar(a, "född") ?? 1900) - (ar(b, "född") ?? 1900);
+  const lista = (rubrik, l) => l.length ? `<details><summary>${rubrik} <span>${l.length} ${l.length === 1 ? "person" : "personer"}</span></summary>${rader(l)}</details>` : "";
   ruta.innerHTML = grenar.map(id => {
-    const slut = ytterst(id).filter(p => p.id !== id && (D.stopp?.[p.id] || D.steg?.[p.id])).sort((a, b) => (ar(a, "född") ?? 1900) - (ar(b, "född") ?? 1900));
-    return slut.length ? `<details><summary>${esc(alla.get(id).namn)}s anor <span>${slut.length} ${slut.length === 1 ? "person" : "personer"}</span></summary>${slut.map(p =>
-      `<div class="rad"><b>${esc(p.namn)}${ar(p, "född") ? ", född " + ar(p, "född") : ""}</b><p>${lank(D.stopp?.[p.id] || D.steg[p.id])}</p></div>`).join("")}</details>` : "";
+    const slut = ytterst(id).filter(p => p.id !== id && (D.stopp?.[p.id] || D.steg?.[p.id])).sort(fodda);
+    slut.forEach(p => visade.add(p.id)); return lista(`${esc(alla.get(id).namn)}s anor`, slut);
   }).join("");
+  // Frågor om personer längre in i trädet, till exempel vem av två namnar som en källa handlar om
+  const inne = [...alla.values()].filter(p => !visade.has(p.id) && (D.stopp?.[p.id] || D.steg?.[p.id])).sort(fodda);
+  ruta.innerHTML += lista("Frågor längre in i trädet", inne);
 }

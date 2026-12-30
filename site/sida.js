@@ -88,6 +88,14 @@ const platserVid = ort => PLATSER.filter(s => s.socken === ort || s.orter.some(o
 const folkVid = s => alla.filter(p => !p.levande).map(p => ({p, u:p.uppgifter.filter(u => u.ort && (s.orter.includes(u.ort) || s.socken === sista(u.ort)))})).filter(x => x.u.length).map(x => ({...x, ar:Math.min(...x.u.map(u => u.ar || 9999))})).sort((a, b) => a.ar - b.ar);
 const antalLed = folk => { const ids = new Set(folk.map(x => x.p.id)), m = {}, f = id => m[id] ??= 1 + Math.max(0, ...[P[id].far, P[id].mor].filter(i => ids.has(i)).map(f)); return Math.max(0, ...[...ids].map(f)); };
 const platslank = (s, t = s.namn) => `<button type="button" class="platslank" data-stalle="${esc(s.id)}">${esc(t)}</button>`;
+// Gamla kartor över byarna, och bomärken: släktingarnas egna märken i stället för namnteckning. Bilderna ligger i bilder/.
+const KARTOR = GRUND.kartor || [], bild = (fil, alt) => `<img src="bilder/${esc(fil)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+const kartar = k => k.artal || String(k.ar), kartfig = (k, namn = esc(k.by)) => `<figure class="bykarta"><a href="bilder/${esc(k.bild)}" target="_blank" rel="noopener" aria-label="Visa kartan över ${esc(k.by)} större">${bild(k.bild, `Karta över ${k.by}, ${kartar(k)}`)}</a><figcaption><b>${namn}, ${esc(kartar(k))}</b><br>${esc(k.text)}<span class="liten">Ur Lantmäteristyrelsens arkiv, ${esc(k.akt)}. <a href="${esc(k.url)}" target="_blank" rel="noopener">Öppna hela akten hos Lantmäteriet</a></span></figcaption></figure>`;
+const marken = p => p.kallor.filter(k => k.bomarke);
+const markfig = (k, namn, rubrik) => `<figure class="bom">${bild(k.klipp, `${namn} med bomärke: ${k.bomarke.text}`)}<figcaption>${rubrik}${esc(k.bomarke.text)}<span class="liten">Ur ${esc(k.ref)}. <a href="${esc(k.url)}" target="_blank" rel="noopener">Öppna hos Lantmäteriet</a></span></figcaption></figure>`;
+const kartorTill = p => { const byar = new Map(); if (!p.levande) for (const k of KARTOR) if (p.uppgifter.some(u => k.orter.includes(u.ort))) byar.set(k.by, [...(byar.get(k.by) || []), k]); return [...byar].map(([by, l]) => `<details class="gamla"><summary>Se ${esc(by)} på ${l.length > 1 ? "kartor" : "en karta"} från ${esc(l.map(kartar).join(" och "))}</summary>${l.map(k => kartfig(k)).join("")}</details>`).join(""); };
+// Bildnummer som "C0031242" i tipsen blir länkar till Riksarkivets bildvisare. Samma sak görs i forska.js.
+const volym = s => esc(s).replace(/\b([A-Z]\d{7})(?:_(\d{5})|, bild (\d{1,4}))?/g, (hela, v, b, nr) => `<a href="https://sok.riksarkivet.se/bildvisning/${v}_${b || (nr || "1").padStart(5, "0")}" target="_blank" rel="noopener">${hela}</a>`);
 // Samma text som uppText, men med länk på gården och på socknen när något finns kvar där
 const uppHtml = u => {
   const t = uppText(u), sn = sista(u.ort || ""), by = u.ort && sn !== u.ort ? u.ort.slice(0, -sn.length - 2) : "", kyrka = PLATSER.find(s => s.socken === sn);
@@ -199,10 +207,11 @@ const fyllRuta = () => {
   const id = p.id, nara = (r, x) => x && P[x] ? `<button class="knapp" data-id="${esc(x)}">${r}: ${esc(P[x].namn)}${p.lankbok?.includes(r.toLowerCase()) ? " (enligt boken)" : ""}</button>` : "";
   const ordn = {"född":0, bor:1, gift:2, bodde:2, levde:2, "död":3, mer:4};
   const fakta = [...p.uppgifter].sort((a, b) => ordn[a.typ] - ordn[b.typ] || (a.ar || 0) - (b.ar || 0));
-  $("r-topp").innerHTML = `<h2 id="r-namn">${namnHtml(p)}</h2><p class="liten">${esc([slakt(p), p.yrke, kallad(p)].filter(Boolean).join(", "))}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}`;
+  $("r-topp").innerHTML = `<h2 id="r-namn">${namnHtml(p)}</h2><p class="liten">${esc([slakt(p), p.yrke, kallad(p)].filter(Boolean).join(", "))}</p>${p.levande ? "" : `<p>${nivaHtml(p)}</p>`}${p.anm ? `<p>${esc(p.anm)}</p>` : ""}${marken(p).map(k => markfig(k, p.namn, `<b>Bomärke ${k.bomarke.ar}.</b> `)).join("")}`;
   $("r-nya").innerHTML = parrader(p) + nyknappar(p, kanNy(p)) + (p.levande ? `<button type="button" class="ny-k" data-dodfalt="1">+ Dödsdatum</button>` : "") + `<button type="button" class="ny-k" data-bidra="${esc(id)}">${p.nutid ? "Berättelse eller källa" : "Fyll i mer om " + esc(fornamn(p))}</button>`;
-  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${uppHtml(u)}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.nutid && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}
-    ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.nutid || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
+  $("r-rest").innerHTML = `${fakta.length ? `<h3>Uppgifter</h3><ul class="fakta">${fakta.map(u => `<li class="${vem !== "alla" && u.lager !== vem ? "dim" : ""}"><span class="t">${TYP[u.typ] || ""}</span><span>${uppHtml(u)}</span><span class="kalla"><span class="prick" style="--f:${FARG[u.lager]}">${esc(u.vem || VEM[u.lager])}</span>${esc(u.kalla)}${u.tid && u.tid !== p.ny && !(p.nutid && ["född", "bor"].includes(u.typ)) ? ` <button class="lank liten snabbdel" data-bort="${esc(u.tid)}">Ta bort</button>` : ""}</span></li>`).join("")}</ul>` : ""}${kartorTill(p)}
+    ${p.kallor.length ? `<h3>Lästa original</h3>${p.kallor.map(k => `<div class="kort"><div>${esc(k.typ)}, ${esc(k.ref)}${k.sida ? ", " + esc(k.sida) : ""}</div>${k.lasning ? `<div><q>${esc(k.lasning)}</q></div>` : ""}${k.klipp && !k.bomarke ? `<div class="klipp">${bild(k.klipp, `Så här står det i originalet: ${k.lasning}`)}</div>` : ""}<div class="liten">${esc(k.styrker)}</div>${/^https:\/\//.test(k.url || "") ? `<a href="${esc(k.url)}" target="_blank" rel="noopener">${k.url.includes("sok.riksarkivet.se") ? "Öppna bilden hos Riksarkivet" : k.url.includes("lantmateriet.se") ? "Öppna hos Lantmäteriet" : "Öppna källan"}</a>` : ""}</div>`).join("")}` : p.nutid || p.ny ? "" : "<h3>Lästa original</h3><p>Inget ännu. Uppgifterna kommer bara från boken.</p>"}
+    ${p.nutid || !(D.stopp[id] || D.steg[id]) ? "" : `<h3>Forska vidare</h3>${D.stopp[id] ? `<p>${volym(D.stopp[id])}</p>` : ""}${D.steg[id] ? `<p>${D.stopp[id] ? "Nästa steg: " : ""}${volym(D.steg[id])}</p>` : ""}`}
     <h3>Närmast</h3><div class="slakten">${nara("Far", p.far)}${nara("Mor", p.mor)}${partners(id).map(m => nara(gifta(id, m) ? "Gift med" : sambor(id, m) ? "Partner" : skilda(id, m) ? "Skild från" : "Har barn med", m)).join("")}${barnTill(id).map(b => nara("Barn", b.id)).join("")}<button class="knapp" data-mitt="${esc(id)}">Sätt ${esc(fornamn(p))} i mitten av trädet</button>${p.ny ? `<button class="knapp snabbdel" data-bort="${esc(p.ny)}">Ta bort ${esc(fornamn(p))}</button>` : ""}</div><p class="liten" id="r-status" role="status"></p>`;
   const fm = $("r").querySelector("form.snabb"); // den som har fått ett dödsdatum behöver andra rutor, och tvärtom om det tas bort
   if (fm && fm.dataset.lever !== String(p.levande) && !fm.classList.contains("smutsig")) { const f = fm.contains(document.activeElement) && document.activeElement.name; lagUndan(fm); fm.outerHTML = snabbrad(p, true); if (f) $("r").querySelector("form.snabb").elements[f]?.focus({preventScroll:true}); visaBesked(id); }
@@ -258,6 +267,7 @@ const visaStalle = id => {
   $("st").innerHTML = `<h2 id="st-namn">${esc(s.namn)}</h2><p class="liten">${esc(platsort(s))}</p>${platsmarken(s)}
     <h3>Det som finns kvar</h3><p>${esc(s.finns)}</p>${s.historia ? `<h3>Historia</h3><p>${esc(s.historia)}</p>` : ""}
     <h3>Släkten här</h3><p>${esc(s.familjen)}</p>${folk.length > 8 ? `<details><summary>${esc(platsrad(s, folk))}</summary><div class="slakten">${personer}</div></details>` : `<div class="slakten">${personer}</div>`}
+    ${(l => l.length ? `<h3>På gammal karta</h3>${l.map(k => kartfig(k)).join("")}` : "")(KARTOR.filter(k => k.orter.some(o => s.orter.includes(o))))}
     <h3>Åka dit</h3><p>${esc(s.besoktext || BESOK[s.besok] + ".")}</p><div class="slakten"><button class="knapp" data-pakarta="${esc(s.id)}">Visa på kartan</button><a class="knapp" href="https://www.google.com/maps/search/?api=1&amp;query=${+s.lat},${+s.lon}" target="_blank" rel="noopener noreferrer">Öppna i Google Maps</a></div>
     ${s.osakert ? `<h3>Det som inte är säkert</h3><p>${esc(s.osakert)}</p>` : ""}${fler.length ? `<h3>Mer i ${esc(sn)}</h3><div class="slakten">${fler.map(x => `<button class="knapp" data-stalle="${esc(x.id)}">${esc(x.namn)}</button>`).join("")}</div>` : ""}
     <h3>Källor</h3>${s.kallor.map(k => `<div class="kort"><a href="${esc(/^https:\/\//.test(k.url) ? k.url : "#")}" target="_blank" rel="noopener noreferrer">${esc(k.titel)}</a>${k.styrker ? `<div class="liten">${esc(k.styrker)}</div>` : ""}</div>`).join("")}`;
@@ -274,6 +284,15 @@ const ritaPlatser = () => {
   $("platslista").innerHTML = tips ? kort(visas) : [...new Set(visas.map(s => s.omrade))].map(o => `<h3>${esc(o)}</h3>${kort(visas.filter(s => s.omrade === o))}`).join("");
 };
 $("platsval").onclick = e => { const b = e.target.closest("[data-platsval]"); if (!b) return; platsval = b.dataset.platsval; ritaPlatser(); $("platsval").querySelector("[aria-pressed=true]").focus({preventScroll:true}); };
+
+// ---------- Bomärken och bykartor ----------
+const ritaMarken = () => {
+  const l = alla.flatMap(p => marken(p).map(k => ({p, k}))).sort((a, b) => b.k.bomarke.ort.localeCompare(a.k.bomarke.ort, "sv") || a.k.bomarke.ar - b.k.bomarke.ar), tomt = !l.length && !KARTOR.length;
+  $("bomarken").hidden = tomt; document.querySelectorAll('nav a[href="#bomarken"]').forEach(a => a.hidden = tomt);
+  $("marklista").innerHTML = l.map(({p, k}) => markfig(k, p.namn, `<button type="button" class="lank" data-id="${esc(p.id)}">${esc(p.namn)}</button><br><span class="dov">${esc(k.bomarke.ort)}, ${k.bomarke.ar}</span><br>`)).join("");
+  $("kartlista").innerHTML = KARTOR.map(k => { const s = PLATSER.find(s => s.orter.some(o => k.orter.includes(o))); return kartfig(k, s ? platslank(s, k.by) : undefined); }).join("");
+  $("bomarken-rad").textContent = `${l.length} släktingar som skrev under med sitt eget märke, och ${KARTOR.length} gamla kartor över byar där släkten bodde.`;
+};
 
 // ---------- Tidsbågen: anorna ovanför mittpersonen, de yngre nedanför ----------
 // Det går att dra och zooma i bågen. zoom är förstoringen, vyX och vyY är mitten av det som visas (0 till 1 av hela bilden).
@@ -928,7 +947,7 @@ $("datum").textContent = "Uppdaterad " + new Date(D.uppdaterad + "T12:00").toLoc
 if (PRIVATA_NAMN) for (const [k, n] of [["mitt", fornamn(P[MITT])], ["mitthel", P[MITT].namn.split(",")[0]], ["make", fornamn(P[MAKE])], ["bok", GRUND.boktitel]]) document.querySelectorAll(`[data-namn=${k}]`).forEach(e => e.textContent = n);
 
 // ---------- Rita allt ----------
-const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); window.ritaSiffror?.(); ritaVik(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
+const allt = () => { ritaFilter(); ritaTal(); ritaBage(); ritaTrad(); ritaKarta(); ritaPlatser(); ritaMarken(); window.ritaSiffror?.(); ritaVik(); ritaLista(); ritaSlut(); fyllVal(); visaFalt(); ritaSnabb(); ritaLogg(); if (iRutan) fyllRuta(); };
 allt();
 try { const s = JSON.parse(localStorage.getItem("bidrag") || "{}"); falt.forEach(f => { if (s[f] != null && s[f] !== "") $(f).value = s[f]; }); if ($("b-person").selectedIndex < 0) $("b-person").value = ""; if ($("b-till").selectedIndex < 0) $("b-till").value = ""; visaFalt(); } catch {}
 centrera();
